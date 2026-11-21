@@ -274,7 +274,7 @@
       }
 
       if (isAndroid() && PLAY_STORE_URL) {
-        window.open(PLAY_STORE_URL, '_blank', 'noopener');
+        window.location.href = PLAY_STORE_URL; // Android abre la app de Play Store; sin ella, la ficha web
         return;
       }
 
