@@ -211,7 +211,19 @@
     { id: 'tawba', emo: '💧', ar: 'أُرِيدُ أَنْ أَتُوبَ', es: 'Quiero arrepentirme',
       groups: [['azkar', 'istighfar_tawbah'], ['adya', 'adya_tawba_maghfirah'], ['munajat', 'perdon'], ['munajat', 'arrepentimiento']] },
     { id: 'protect', emo: '🛡️', ar: 'أَحْتَاجُ إِلَى الْحِمَايَةِ', es: 'Necesito protección',
-      groups: [['azkar', 'sabah'], ['azkar', 'masaa'], ['azkar', 'waswasa'], ['azkar', 'radd_kayd_shayatin'], ['azkar', 'himayat_din'], ['munajat', 'refugio'], ['ruqyah', 'ruqyah_shariyah_complete_healing'], ['ruqyah', 'ruqyah_bayt']] }
+      groups: [['azkar', 'sabah'], ['azkar', 'masaa'], ['azkar', 'waswasa'], ['azkar', 'radd_kayd_shayatin'], ['azkar', 'himayat_din'], ['munajat', 'refugio'], ['ruqyah', 'ruqyah_shariyah_complete_healing'], ['ruqyah', 'ruqyah_bayt']] },
+    { id: 'grief', emo: '😔', ar: 'أَنَا حَزِينٌ', es: 'Estoy triste / de duelo',
+      groups: [['adya', 'adya_hamm_huzn'], ['azkar', 'janaiz'], ['munajat', 'alivio'], ['munajat', 'final']] },
+    { id: 'anger', emo: '😡', ar: 'أَنَا غَاضِبٌ', es: 'Estoy enfadado',
+      groups: [['azkar', 'waswasa'], ['munajat', 'refugio'], ['munajat', 'guia']] },
+    { id: 'travel', emo: '🧳', ar: 'أُرِيدُ أَنْ أُسَافِرَ', es: 'Voy de viaje',
+      groups: [['azkar', 'safar_all'], ['azkar', 'istikhara'], ['munajat', 'refugio']] },
+    { id: 'debt', emo: '💼', ar: 'عَلَيَّ دَيْنٌ وَضِيقٌ مَالِيٌّ', es: 'Deudas y apuros económicos',
+      groups: [['adya', 'adya_rizq'], ['azkar', 'shadaid'], ['munajat', 'sustento']] },
+    { id: 'study', emo: '📚', ar: 'أَطْلُبُ الْعِلْمَ', es: 'Estudio y conocimiento',
+      groups: [['adya', 'adya_quraniya'], ['adya', 'adya_anbiya'], ['munajat', 'guia'], ['azkar', 'istikhara']] },
+    { id: 'injustice', emo: '⚖️', ar: 'أَنَا مَظْلُومٌ', es: 'Sufro una injusticia',
+      groups: [['adya', 'adya_karb_shidda'], ['adya', 'adya_anbiya'], ['munajat', 'alivio'], ['munajat', 'confianza']] }
   ];
   var ZG = ['linear-gradient(135deg,#059669,#115e59)', 'linear-gradient(135deg,#0284c7,#0f766e)', 'linear-gradient(135deg,#0d9488,#065f46)', 'linear-gradient(135deg,#0891b2,#0369a1)', 'linear-gradient(135deg,#047857,#164e63)', 'linear-gradient(135deg,#14b8a6,#0369a1)'];
   var TITLE = ['دُعَاءٌ حَسَبَ الْحَالَةِ', 'Súplicas según la situación'];
