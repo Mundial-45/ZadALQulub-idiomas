@@ -54,6 +54,13 @@
     '.zx-title{flex:1;text-align:center;font-weight:700;font-size:1.1rem;line-height:1.5;color:#1e293b}',
     'html.dark .zx-title{color:#f1f5f9}',
     '.zx-list{display:flex;flex-direction:column;gap:.7rem}',
+    '.zx-chip,.zx-card,.zx-back{font-family:inherit}',
+    '.zx-chip{background:linear-gradient(135deg,#059669,#115e59)!important;color:#fff!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:1rem;font-weight:700;font-size:.95rem;box-shadow:0 4px 6px rgba(0,0,0,.12)}',
+    '.zx-chip .zx-emo{background:rgba(255,255,255,.2);border-radius:.75rem;padding:.5rem .6rem;font-size:1.3rem}',
+    '.zx-card{background:linear-gradient(135deg,#0d9488,#065f46)!important;color:#fff!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:1rem}',
+    '.zx-card small{color:#d1fae5}',
+    '.zx-title{font-size:1.25rem}',
+    '.zx-back{background-color:#d1fae5;color:#065f46;border-color:#6ee7b7}html.dark .zx-back{background-color:#064e3b;color:#d1fae5;border-color:#047857}',
     '.zx-hint{font-size:.85rem;color:#64748b;text-align:center;margin-bottom:.8rem}'
   ].join('');
   (function () { var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st); })();
@@ -176,6 +183,7 @@
     { id: 'protect', emo: '🛡️', ar: 'أَحْتَاجُ إِلَى الْحِمَايَةِ', es: 'Necesito protección',
       groups: [['azkar', 'sabah'], ['azkar', 'masaa'], ['azkar', 'waswasa'], ['azkar', 'radd_kayd_shayatin'], ['azkar', 'himayat_din'], ['munajat', 'refugio'], ['ruqyah', 'ruqyah_shariyah_complete_healing'], ['ruqyah', 'ruqyah_bayt']] }
   ];
+  var ZG = ['linear-gradient(135deg,#059669,#115e59)', 'linear-gradient(135deg,#0284c7,#0f766e)', 'linear-gradient(135deg,#0d9488,#065f46)', 'linear-gradient(135deg,#0891b2,#0369a1)', 'linear-gradient(135deg,#047857,#164e63)', 'linear-gradient(135deg,#14b8a6,#0369a1)'];
   var TITLE = ['دُعَاءٌ حَسَبَ الْحَالَةِ', 'Súplicas según la situación'];
   var SUB = ['اختر حالتك لتظهر لك الأدعية المناسبة', 'Elige cómo te sientes y verás las súplicas relacionadas'];
 
@@ -206,7 +214,7 @@
     if (!sit) {
       v.appendChild(mk('p', 'zx-hint', es ? SUB[1] : SUB[0]));
       SITUATIONS.forEach(function (s) {
-        var b = mk('button', 'zx-chip');
+        var b = mk('button', 'zx-chip'); b.style.background = ZG[SITUATIONS.indexOf(s) % ZG.length];
         b.type = 'button';
         b.appendChild(mk('span', 'zx-emo', s.emo));
         b.appendChild(mk('span', '', es ? s.es : s.ar));
@@ -268,16 +276,15 @@
     if (!card) {
       card = mk('button', fav.className.replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim());
       card.id = 'zxHomeCard';
-      card.style.background = 'linear-gradient(135deg,#d97706,#9a3412)';
+      card.style.cssText = 'background: linear-gradient(135deg, #0f766e, #134e4a) !important;';
       card.type = 'button';
       card.onclick = function () { showSituation(null, true); };
       fav.parentNode.insertBefore(card, fav);
     }
     var es = isEs();
-    card.innerHTML = '<span class="home-icon-wrap"><span style="font-size:2rem;line-height:1">🤲</span></span>' +
-      '<span class="block"><span class="block text-base sm:text-lg font-bold"></span>' +
-      '<span class="block text-amber-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1"></span></span>';
-    var sp = card.querySelectorAll('.block span');
+    card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Situaciones.webp" alt="دعاء حسب الحالة" class="home-category-icon" loading="lazy" decoding="async"></span>' +
+      '<span class="block"><span class="block text-lg sm:text-xl font-bold" id="btnSitTitle"></span><span class="block text-teal-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1" id="btnSitSub"></span></span>';
+    var sp = [card.querySelector('#btnSitTitle'), card.querySelector('#btnSitSub')];
     sp[0].textContent = es ? 'Súplicas según la situación' : 'دعاء حسب الحالة';
     sp[1].textContent = es ? 'Elige cómo te sientes' : 'اختر حالتك';
   }

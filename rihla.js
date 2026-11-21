@@ -12,6 +12,7 @@
   function mk(tag, cls, text) { var el = document.createElement(tag); if (cls) el.className = cls; if (text != null) el.textContent = text; return el; }
   function modGroup(sec, id) { try { var m = getSectionModule(sec); return m && typeof m.findGroup === 'function' ? m.findGroup(id) : null; } catch (e) { return null; } }
   var SEC = { azkar: ['أذكار', 'Azkar'], adya: ['أدعية', 'Súplicas'], munajat: ['مناجاة', 'Munayat'] };
+  var GRAD = ['linear-gradient(135deg,#059669,#115e59)', 'linear-gradient(135deg,#0284c7,#0f766e)', 'linear-gradient(135deg,#0d9488,#065f46)', 'linear-gradient(135deg,#0891b2,#0369a1)', 'linear-gradient(135deg,#047857,#164e63)', 'linear-gradient(135deg,#14b8a6,#0369a1)'];
   var KEY = 'zad_rihla_done_v1';
   function done() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
   function setDone(id, v) { var d = done(); if (v) d[id] = 1; else delete d[id]; try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
@@ -56,6 +57,15 @@
     '.rh-btn{flex:1;padding:.75rem;border-radius:.9rem;border:1px solid #bae6fd;background:#e0f2fe;color:#075985;font-weight:800;cursor:pointer}',
     '.rh-btn.p{background:#059669;color:#fff;border-color:#059669}',
     'html.dark .rh-btn{background:#0c4a6e;color:#e0f2fe;border-color:#075985}',
+    '.rh-stage,.rh-dua,.rh-btn,.rh-back{font-family:inherit}',
+    '.rh-stage{border:1px solid rgba(255,255,255,.1)!important;color:#fff!important;border-radius:1rem;box-shadow:0 4px 6px rgba(0,0,0,.12)}',
+    '.rh-stage b{font-weight:700;font-size:.95rem;line-height:1.4;color:#fff}.rh-stage small{color:#d1fae5!important;opacity:1}',
+    '.rh-num{background:rgba(255,255,255,.22)!important}.rh-num.ok{background:#10b981!important}',
+    '.rh-emo{background:rgba(255,255,255,.2);border-radius:.75rem;padding:.5rem .6rem;font-size:1.3rem;line-height:1}',
+    '.rh-dua{background:linear-gradient(135deg,#0d9488,#065f46)!important;color:#fff!important;border:1px solid rgba(255,255,255,.1)!important}',
+    '.rh-dua small{color:#d1fae5}',
+    '.rh-title{font-size:1.25rem}',
+    '.rh-back{background-color:#d1fae5;color:#065f46;border-color:#6ee7b7}html.dark .rh-back{background-color:#064e3b;color:#d1fae5;border-color:#047857}',
     '.rh-note{font-size:.72rem;color:#94a3b8;text-align:center;margin-top:1.2rem;line-height:1.7}'
   ].join('');
   (function () { var s = document.createElement('style'); s.textContent = CSS; document.head.appendChild(s); })();
@@ -86,7 +96,7 @@
     v.appendChild(prog);
     var list = mk('div', 'rh-list');
     STAGES.forEach(function (s, i) {
-      var b = mk('button', 'rh-stage'); b.type = 'button';
+      var b = mk('button', 'rh-stage'); b.type = 'button'; b.style.background = GRAD[i % GRAD.length];
       b.appendChild(mk('span', 'rh-num' + (d[s.id] ? ' ok' : ''), d[s.id] ? '✓' : String(i + 1)));
       b.appendChild(mk('span', 'rh-emo', s.emo));
       var t = mk('div'); t.style.flex = '1';
@@ -101,14 +111,14 @@
   function renderStage(s) {
     var es = isEs(), v = ensureView(); v.innerHTML = '';
     var idx = STAGES.indexOf(s);
-    v.appendChild(head(s.emo + ' ' + (es ? s.es + ' · ' + s.ar : s.ar)));
+    v.appendChild(head(s.emo + ' ' + (es ? s.es : s.ar)));
     v.appendChild(mk('p', 'rh-hint', (es ? 'Etapa ' : 'المحطة ') + (idx + 1) + ' / ' + STAGES.length + ' — ' + (es ? s.de : s.da)));
 
     v.appendChild(mk('div', 'rh-sec', es ? '📖 Ayat' : '📖 آيات'));
     s.ayat.forEach(function (a) {
       var c = mk('div', 'rh-card');
       c.appendChild(mk('div', 'rh-ar quran-font', '﴿ ' + a.ar + ' ﴾'));
-      c.appendChild(mk('div', 'rh-es', a.es));
+      if (es) c.appendChild(mk('div', 'rh-es', a.es));
       var src = mk('div', 'rh-src'); src.appendChild(mk('span', '', es ? a.res : a.rar)); c.appendChild(src);
       v.appendChild(c);
     });
@@ -117,7 +127,7 @@
     s.hadith.forEach(function (h) {
       var c = mk('div', 'rh-card');
       c.appendChild(mk('div', 'rh-ar h', h.ar));
-      c.appendChild(mk('div', 'rh-es', h.es));
+      if (es) c.appendChild(mk('div', 'rh-es', h.es));
       var src = mk('div', 'rh-src'); src.appendChild(mk('span', '', es ? h.res : h.rar)); src.appendChild(mk('span', 'rh-g', es ? h.ges : h.gar)); c.appendChild(src);
       v.appendChild(c);
     });
@@ -193,14 +203,14 @@
       var base = document.querySelector('#homeView button[onclick="showFavorites()"]');
       card = mk('button', (base ? base.className : '').replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim());
       card.id = 'rhHomeCard'; card.type = 'button';
-      card.style.background = 'linear-gradient(135deg,#0284c7,#0c4a6e)';
+      card.style.cssText = 'background: linear-gradient(135deg, #0e7490, #0c4a6e) !important;';
       card.onclick = function () { showRihla(null, true); };
       anchor.parentNode.insertBefore(card, anchor);
     }
     var es = isEs();
-    card.innerHTML = '<span class="home-icon-wrap"><span style="font-size:2rem;line-height:1">🧭</span></span>' +
-      '<span class="block"><span class="block text-base sm:text-lg font-bold"></span><span class="block text-sky-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1"></span></span>';
-    var sp = card.querySelectorAll('.block span');
+    card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Rihla.webp" alt="رحلة القلب" class="home-category-icon" loading="lazy" decoding="async"></span>' +
+      '<span class="block"><span class="block text-lg sm:text-xl font-bold" id="btnRihlaTitle"></span><span class="block text-sky-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1" id="btnRihlaSub"></span></span>';
+    var sp = [card.querySelector('#btnRihlaTitle'), card.querySelector('#btnRihlaSub')];
     sp[0].textContent = es ? 'El viaje del corazón' : 'رحلة القلب';
     sp[1].textContent = es ? 'Gratitud, paciencia, sinceridad…' : 'الشكر، الصبر، الإخلاص…';
   }
