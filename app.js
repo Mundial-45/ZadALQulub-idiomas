@@ -953,7 +953,7 @@ function goHome(skipPushState = false) {
 
 // Carga de secciones bajo demanda: cada archivo de datos se carga con un <script> dinámico
 // (no con fetch(), que falla en file:///android_asset) la primera vez que se necesita.
-const SECTION_FILES = { azkar: 'azkar.js', adya: 'adya.js', munajat: 'munajat.js', ruqyah: 'ruqya.js', asma: 'asma.js', glosario: 'glosario.js' };
+const SECTION_FILES = { azkar: 'azkar.js', adya: 'adya.js', munajat: 'munajat.js', ruqyah: 'ruqya.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js' };
 const sectionLoadPromises = {};
 
 function isSectionLoaded(sec) {

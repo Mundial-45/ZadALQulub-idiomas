@@ -1,0 +1,1609 @@
+// qalb.js — «رحلة القلب · El viaje del corazón». Sección con las mismas tarjetas que Súplicas y Ruqya.
+// Ayat: texto uzmaní (Quran API) y traducción de Isa García; audio de cada aya: Mishari Alafasy (everyayah.com).
+// Hadices: texto árabe con fuente y grado. Traducciones de hadices y reflexiones: redacción propia (sentido), pendientes de revisión.
+const qalbData = [
+ {
+  "id": "qalb_intro",
+  "titleAr": "مُقَدِّمَةٌ",
+  "titleEs": "Introducción",
+  "descAr": "",
+  "descEs": "",
+  "duas": [],
+  "items": [
+   {
+    "isInfo": true,
+    "text": "رِحْلَةُ الْقَلْبِ إِلَى اللَّهِ",
+    "explanationAr": "• الْقَلْبُ مَحَلُّ نَظَرِ اللَّهِ، قَالَ النَّبِيُّ ﷺ: «إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ» (مسلم 2564).\n• وَقَالَ ﷺ: «أَلَا وَإِنَّ فِي الْجَسَدِ مُضْغَةً إِذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ، وَإِذَا فَسَدَتْ فَسَدَ الْجَسَدُ كُلُّهُ، أَلَا وَهِيَ الْقَلْبُ» (البخاري 52 ومسلم 1599).\n• هَذِهِ الرِّحْلَةُ مَحَطَّاتٌ يَسِيرُ فِيهَا الْقَلْبُ إِلَى رَبِّهِ: الشُّكْرُ، ثُمَّ الصَّبْرُ، ثُمَّ التَّوْبَةُ، وَهَكَذَا إِلَى الرِّضَا وَالْيَقِينِ وَحُسْنِ الظَّنِّ بِاللَّهِ.\n• فِي كُلِّ مَحَطَّةٍ: آيَاتٌ بِالرَّسْمِ الْعُثْمَانِيِّ مَعَ تِلَاوَتِهَا، وَأَحَادِيثُ مَعَ مَصَادِرِهَا وَدَرَجَاتِهَا، وَتَأَمُّلَاتٌ، وَتَطْبِيقٌ عَمَلِيٌّ، ثُمَّ أَدْعِيَةٌ مُنَاسِبَةٌ بِصَوْتِهَا.\n• يُسْتَحَبُّ أَنْ تَبْقَى فِي كُلِّ مَحَطَّةٍ يَوْمًا أَوْ أُسْبُوعًا، وَتَعْمَلَ بِالتَّطْبِيقِ الْعَمَلِيِّ قَبْلَ الِانْتِقَالِ إِلَى الَّتِي بَعْدَهَا.",
+    "explanationEs": "• El corazón es el lugar donde Allah mira. Dijo el Profeta ﷺ: «Allah no mira sus cuerpos ni sus riquezas, sino sus corazones y sus obras» (Muslim 2564).\n• Y dijo ﷺ: «En el cuerpo hay un trozo de carne que, si está sano, todo el cuerpo está sano, y si se corrompe, todo el cuerpo se corrompe: es el corazón» (Bujari 52 y Muslim 1599).\n• Este viaje son etapas por las que el corazón avanza hacia su Señor: gratitud, paciencia, arrepentimiento… hasta la satisfacción, la certeza y la buena opinión de Allah.\n• En cada etapa: ayat en grafía uzmaní con su recitación, hadices con su fuente y grado, reflexiones, una práctica diaria y súplicas relacionadas con su audio.\n• Se recomienda detenerse en cada etapa un día o una semana y poner en práctica el ejercicio antes de pasar a la siguiente.\n• Fuentes: ayat (Quran API, traducción de Isa García; recitación de Mishari Alafasy); hadices (colecciones de Bujari, Muslim y Tirmidhi). Las traducciones de los hadices y las reflexiones son un resumen del sentido; ante cualquier duda, consulta a una persona de conocimiento."
+   }
+  ]
+ },
+ {
+  "id": "qalb_shukr",
+  "titleAr": "🌸 الشُّكْرُ",
+  "titleEs": "🌸 Gratitud",
+  "stage": "shukr",
+  "descAr": "معرفة النعمة، وحمد المنعم، واستعمالها في طاعته",
+  "descEs": "Reconocer la bendición, alabar a Quien la da y usarla en Su obediencia",
+  "duas": [
+   [
+    "munajat",
+    "alabanza"
+   ],
+   [
+    "azkar",
+    "sabah"
+   ],
+   [
+    "azkar",
+    "masaa"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٌ ﴾",
+    "explanationEs": "Y cuando su Señor anunció: \"Si Le agradecen, Él incrementará su sustento; y sepan que si lo rechazan, Su castigo será severo",
+    "note": "سُورَةُ إِبْرَاهِيمَ (14:7)",
+    "noteEs": "Sura Ibrahim (14:7)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/014007.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 1,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ فَٱذۡكُرُونِيۤ أَذۡكُرۡكُمۡ وَٱشۡكُرُوا۟ لِي وَلَا تَكۡفُرُونِ ﴾",
+    "explanationEs": "Recuérdenme que Yo los recordaré; agradézcanme y no sean ingratos",
+    "note": "سُورَةُ الْبَقَرَةِ (2:152)",
+    "noteEs": "Sura Al-Baqara (2:152)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002152.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 2
+   },
+   {
+    "text": "﴿ وَلَقَدۡ ءَاتَيۡنَا لُقۡمَـٰنَ ٱلۡحِكۡمَةَ أَنِ ٱشۡكُرۡ لِلَّهِۚ وَمَن يَشۡكُرۡ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ حَمِيدٌ ﴾",
+    "explanationEs": "Agracié a Luqmán con la sabiduría [y le dije]: \"Sé agradecido con Dios, pues quien agradece lo hace en beneficio propio, mientras que el ingrato debe saber que Dios no precisa del agradecimiento [de las personas] y es digno de toda alabanza",
+    "note": "سُورَةُ لُقْمَانَ (31:12)",
+    "noteEs": "Sura Luqman (31:12)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/031012.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 3
+   },
+   {
+    "text": "عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ",
+    "explanationEs": "¡Qué asombroso es el asunto del creyente! Todo su asunto es un bien para él, y eso no ocurre con nadie salvo con el creyente: si le sucede algo agradable, agradece y eso es un bien para él; y si le sucede algo dañino, tiene paciencia y eso es un bien para él.",
+    "note": "صحيح مسلم (2999) · صحيح",
+    "noteEs": "Sahih Muslim 2999 · Sahih",
+    "itemNumber": 4,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "أَفَلاَ أَكُونُ عَبْدًا شَكُورًا",
+    "explanationEs": "(El Profeta ﷺ rezaba de noche hasta que se le hinchaban los pies; cuando le decían algo al respecto, respondía:) «¿Acaso no he de ser un siervo agradecido?»",
+    "note": "صحيح البخاري (1130) · صحيح",
+    "noteEs": "Sahih al-Bujari 1130 · Sahih",
+    "itemNumber": 5
+   },
+   {
+    "text": "انْظُرُوا إِلَى مَنْ أَسْفَلَ مِنْكُمْ وَلاَ تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ فَهُوَ أَجْدَرُ أَنْ لاَ تَزْدَرُوا نِعْمَةَ اللَّهِ",
+    "explanationEs": "Miren a quien está por debajo de ustedes y no miren a quien está por encima de ustedes; eso es lo más adecuado para que no menosprecien la bendición de Allah.",
+    "note": "صحيح مسلم (2963) · صحيح",
+    "noteEs": "Sahih Muslim 2963 · Sahih",
+    "itemNumber": 6
+   },
+   {
+    "text": "قال ابن القيم: الشكر يقوم على ثلاثة أركان: اعتراف القلب بالنعمة، والثناء على المنعم باللسان، واستعمال النعمة في طاعته.",
+    "explanationEs": "Ibn al-Qayyim explica que la gratitud se apoya en tres pilares: reconocer la bendición con el corazón, alabar a Quien la concede con la lengua y usarla en Su obediencia con el cuerpo.",
+    "note": "مدارج السالكين، منزلة الشكر (بالمعنى)",
+    "noteEs": "Madarij as-Salikin, estación de la gratitud (resumen del sentido)",
+    "itemNumber": 7,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "اسأل نفسك الليلة: ما ثلاث نعم لم أشكرها بعد؟ ثم قل: «اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك فلك الحمد ولك الشكر».",
+    "explanationEs": "Pregúntate esta noche: ¿cuáles son tres bendiciones que aún no he agradecido? Y luego di la súplica de la gratitud de la mañana.",
+    "note": "تأمل",
+    "noteEs": "Para reflexionar",
+    "itemNumber": 8
+   },
+   {
+    "text": "اكْتُبْ ثَلَاثَ نِعَمٍ لَمْ تَشْكُرْهَا بَعْدُ، وَاشْكُرِ اللهَ عَلَيْهَا بِلِسَانِكَ وَبِعَمَلٍ صَالِحٍ.",
+    "explanationEs": "Escribe tres bendiciones que aún no has agradecido y agradécelas a Allah con la lengua y con una buena obra.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 9,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_sabr",
+  "titleAr": "⛰️ الصَّبْرُ",
+  "titleEs": "⛰️ Paciencia",
+  "stage": "sabr",
+  "descAr": "حبس النفس على طاعة الله وعن معصيته وعلى أقداره",
+  "descEs": "Sostener el alma en la obediencia, lejos del pecado y ante los decretos de Allah",
+  "duas": [
+   [
+    "adya",
+    "adya_karb_shidda"
+   ],
+   [
+    "azkar",
+    "amr_yakrahuh"
+   ],
+   [
+    "munajat",
+    "confianza"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ وَلَنَبۡلُوَنَّكُم بِشَيۡءٍ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٍ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّـٰبِرِينَ ٱلَّذِينَ إِذَاۤ أَصَـٰبَتۡهُم مُّصِيبَةٌ قَالُوۤا۟ إِنَّا لِلَّهِ وَإِنَّاۤ إِلَيۡهِ رَٰجِعُونَ ﴾",
+    "explanationEs": "Los pondremos a prueba con algo de temor, hambre, pérdida de bienes materiales, vidas y frutos, pero albricia a los pacientes Aquellos que cuando les alcanza una desgracia dicen: \"De Dios provenimos, y a Él retornaremos [para que nos juzgue por nuestras acciones]",
+    "note": "سُورَةُ الْبَقَرَةِ (2:155-156)",
+    "noteEs": "Sura Al-Baqara (2:155-156)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002155.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/002156.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 10,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ قُلۡ يَـٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُوا۟ فِي هَـٰذِهِ ٱلدُّنۡيَا حَسَنَةٌۗ وَأَرۡضُ ٱللَّهِ وَٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّـٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابٍ ﴾",
+    "explanationEs": "Diles: \"¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite",
+    "note": "سُورَةُ الزُّمَرِ (39:10)",
+    "noteEs": "Sura Az-Zumar (39:10)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/039010.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 11
+   },
+   {
+    "text": "﴿ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسۡتَعِينُوا۟ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ ﴾",
+    "explanationEs": "¡Oh, creyentes! Busquen ayuda en la paciencia y la oración; que Dios está con los pacientes",
+    "note": "سُورَةُ الْبَقَرَةِ (2:153)",
+    "noteEs": "Sura Al-Baqara (2:153)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002153.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 12
+   },
+   {
+    "text": "مَا يَكُونُ عِنْدِي مِنْ خَيْرٍ فَلَنْ أَدَّخِرَهُ عَنْكُمْ، وَمَنْ يَسْتَعْفِفْ يُعِفَّهُ اللَّهُ، وَمَنْ يَسْتَغْنِ يُغْنِهِ اللَّهُ، وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+    "explanationEs": "Lo que tenga de bien no se lo ocultaré. Quien se abstenga [de pedir], Allah lo preservará; quien se baste a sí mismo, Allah lo enriquecerá; y quien procure la paciencia, Allah le dará paciencia. Y a nadie se le ha dado una dádiva mejor ni más amplia que la paciencia.",
+    "note": "صحيح البخاري (1469) · صحيح",
+    "noteEs": "Sahih al-Bujari 1469 · Sahih",
+    "itemNumber": 13,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الأُولَى",
+    "explanationEs": "«La verdadera paciencia es la del primer golpe [de la desgracia].»",
+    "note": "صحيح البخاري (1283) · صحيح",
+    "noteEs": "Sahih al-Bujari 1283 · Sahih",
+    "itemNumber": 14
+   },
+   {
+    "text": "مَا يُصِيبُ الْمُؤْمِنَ مِنْ وَصَبٍ وَلاَ نَصَبٍ وَلاَ سَقَمٍ وَلاَ حَزَنٍ حَتَّى الْهَمِّ يُهَمُّهُ إِلاَّ كُفِّرَ بِهِ مِنْ سَيِّئَاتِهِ",
+    "explanationEs": "No le alcanza al creyente fatiga, enfermedad, tristeza ni aflicción —hasta la preocupación que le inquieta— sin que Allah le borre con ello algunas de sus faltas.",
+    "note": "صحيح مسلم (2573) · صحيح",
+    "noteEs": "Sahih Muslim 2573 · Sahih",
+    "itemNumber": 15
+   },
+   {
+    "text": "قال ابن القيم: الصبر ثلاثة أنواع: صبر على الطاعة، وصبر عن المعصية، وصبر على البلاء والأقدار المؤلمة.",
+    "explanationEs": "Ibn al-Qayyim distingue tres clases de paciencia: en la obediencia, para abandonar el pecado y ante las pruebas dolorosas del decreto.",
+    "note": "مدارج السالكين، منزلة الصبر (بالمعنى)",
+    "noteEs": "Madarij as-Salikin, estación de la paciencia (resumen del sentido)",
+    "itemNumber": 16,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "الصبر الجميل لا شكوى فيه إلى الخلق، أما الشكوى إلى الله فمحمودة كما قال يعقوب عليه السلام: ﴿إنما أشكو بثي وحزني إلى الله﴾ [يوسف: 86].",
+    "explanationEs": "La paciencia hermosa no se queja ante las criaturas; quejarse ante Allah es loable, como hizo Yaqub (la paz sea con él): «Solo me quejo ante Allah de mi aflicción y mi tristeza» (12:86).",
+    "note": "تأمل",
+    "noteEs": "Para reflexionar",
+    "itemNumber": 17
+   },
+   {
+    "text": "إِذَا غَضِبْتَ أَوْ ضِقْتَ الْيَوْمَ فَقُلْ: «إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ» وَأَمْسِكْ لِسَانَكَ دَقِيقَةً.",
+    "explanationEs": "Si hoy te enfadas o te agobias, di «Innā lillāhi wa innā ilayhi rāŷiʿūn» y contén la lengua un minuto.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 18,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_tawba",
+  "titleAr": "💧 التَّوْبَةُ",
+  "titleEs": "💧 Arrepentimiento",
+  "stage": "tawba",
+  "descAr": "الرجوع إلى الله بالندم والإقلاع والعزم على ألا يعود",
+  "descEs": "Volver a Allah con remordimiento, abandono del pecado y propósito de no repetirlo",
+  "duas": [
+   [
+    "azkar",
+    "istighfar_tawbah"
+   ],
+   [
+    "adya",
+    "adya_tawba_maghfirah"
+   ],
+   [
+    "munajat",
+    "arrepentimiento"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ قُلۡ يَـٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُوا۟ عَلَىٰۤ أَنفُسِهِمۡ لَا تَقۡنَطُوا۟ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ﴾",
+    "explanationEs": "Di: \"¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso",
+    "note": "سُورَةُ الزُّمَرِ (39:53)",
+    "noteEs": "Sura Az-Zumar (39:53)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/039053.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 19,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوۤا۟ إِلَى ٱللَّهِ تَوۡبَةً نَّصُوحًا عَسَىٰ رَبُّكُمۡ أَن يُكَفِّرَ عَنكُمۡ سَيِّءَاتِكُمۡ وَيُدۡخِلَكُمۡ جَنَّـٰتٍ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَـٰرُ يَوۡمَ لَا يُخۡزِي ٱللَّهُ ٱلنَّبِيَّ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥۖ نُورُهُمۡ يَسۡعَىٰ بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَـٰنِهِمۡ يَقُولُونَ رَبَّنَاۤ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَاۤۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٍ قَدِيرٌ ﴾",
+    "explanationEs": "¡Creyentes! Arrepiéntanse sinceramente ante Dios, puede que así su Señor borre sus faltas y los introduzca en jardines del Paraíso por donde corren ríos. Ese día Dios no avergonzará al Profeta ni a los que creyeron junto a él. Una luz se extenderá delante de ellos y a su derecha, y ellos dirán: \"¡Señor nuestro! Auméntanos nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso",
+    "note": "سُورَةُ التَّحْرِيمِ (66:8)",
+    "noteEs": "Sura At-Tahrim (66:8)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/066008.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 20
+   },
+   {
+    "text": "﴿ إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلًا صَـٰلِحًا فَأُو۟لَـٰۤئِكَ يُبَدِّلُ ٱللَّهُ سَيِّءَاتِهِمۡ حَسَنَـٰتٍۗ وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًا ﴾",
+    "explanationEs": "salvo quienes se arrepientan, crean y hagan obras de bien. A estos Dios les perdonará sus pecados, y en su lugar les registrará buenas obras. Dios es Absolvedor, Misericordioso",
+    "note": "سُورَةُ الْفُرْقَانِ (25:70)",
+    "noteEs": "Sura Al-Furqan (25:70)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/025070.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 21
+   },
+   {
+    "text": "إِنَّ اللَّهَ يَقْبَلُ تَوْبَةَ الْعَبْدِ مَا لَمْ يُغَرْغِرْ",
+    "explanationEs": "Allah acepta el arrepentimiento del siervo mientras no llegue al estertor de la muerte.",
+    "note": "سنن الترمذي (3537) · حسن",
+    "noteEs": "Sunan at-Tirmidhi 3537 · Hasan",
+    "itemNumber": 22,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ الْمُؤْمِنِ مِنْ رَجُلٍ فِي أَرْضٍ دَوِيَّةٍ مَهْلَكَةٍ مَعَهُ رَاحِلَتُهُ عَلَيْهَا طَعَامُهُ وَشَرَابُهُ فَنَامَ فَاسْتَيْقَظَ وَقَدْ ذَهَبَتْ فَطَلَبَهَا حَتَّى أَدْرَكَهُ الْعَطَشُ ثُمَّ قَالَ أَرْجِعُ إِلَى مَكَانِي الَّذِي كُنْتُ فِيهِ فَأَنَامُ حَتَّى أَمُوتَ . فَوَضَعَ رَأْسَهُ عَلَى سَاعِدِهِ لِيَمُوتَ فَاسْتَيْقَظَ وَعِنْدَهُ رَاحِلَتُهُ وَعَلَيْهَا زَادُهُ وَطَعَامُهُ وَشَرَابُهُ فَاللَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ الْعَبْدِ الْمُؤْمِنِ مِنْ هَذَا بِرَاحِلَتِهِ وَزَادِهِ",
+    "explanationEs": "Allah se alegra más por el arrepentimiento de Su siervo creyente que un hombre en una tierra desierta y mortal, con su montura cargada de comida y bebida: se duerme, despierta y la montura se ha ido; la busca hasta que le alcanza la sed y se dice: “Volveré a mi lugar y dormiré hasta morir”. Apoya la cabeza en el brazo para morir, pero despierta y su montura está a su lado con su provisión, su comida y su bebida. Allah se alegra más del arrepentimiento del siervo creyente que este hombre por su montura y su provisión.",
+    "note": "صحيح مسلم (2744) · صحيح",
+    "noteEs": "Sahih Muslim 2744 · Sahih",
+    "itemNumber": 23
+   },
+   {
+    "text": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+    "explanationEs": "El señor de las súplicas de perdón es decir: «Oh Allah, Tú eres mi Señor, no hay más dios que Tú; me creaste y yo soy Tu siervo, y mantengo Tu pacto y Tu promesa en la medida de mi capacidad. Me refugio en Ti del mal que he hecho. Reconozco ante Ti Tu bendición sobre mí y reconozco mi pecado; perdóname, pues nadie perdona los pecados sino Tú.»",
+    "note": "صحيح البخاري (6306) · صحيح",
+    "noteEs": "Sahih al-Bujari 6306 · Sahih",
+    "itemNumber": 24
+   },
+   {
+    "text": "شروط التوبة: الإقلاع عن المعصية، والندم على فعلها، والعزم ألا يعود إليها، فإن كانت متعلقة بحق آدمي فرابعها رد الحق إلى صاحبه أو استحلاله.",
+    "explanationEs": "Las condiciones del arrepentimiento: abandonar el pecado, arrepentirse de haberlo cometido, resolver no volver a él y, si implica el derecho de una persona, devolvérselo o pedirle que te perdone.",
+    "note": "رياض الصالحين للنووي، باب التوبة (بالمعنى)",
+    "noteEs": "Riyad as-Salihin de an-Nawawi, capítulo del arrepentimiento (resumen del sentido)",
+    "itemNumber": 25,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "لا تؤخر التوبة لأن الباب مفتوح: فلا يأس مع رحمة الله، ولا أمان مع الغفلة عن الموت.",
+    "explanationEs": "No pospongas el arrepentimiento: la puerta está abierta, no hay desesperación con la misericordia de Allah ni seguridad si olvidas la muerte.",
+    "note": "تأمل",
+    "noteEs": "Para reflexionar",
+    "itemNumber": 26
+   },
+   {
+    "text": "اكْتُبْ ذَنْبًا تُرِيدُ تَرْكَهُ، وَاسْتَغْفِرِ اللهَ مِنْهُ مِائَةَ مَرَّةٍ، وَاعْزِمْ عَلَى عَدَمِ الْعَوْدَةِ.",
+    "explanationEs": "Anota un pecado que quieras dejar, pide perdón a Allah cien veces por él y resuelve no volver a él.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 27,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_tawakkul",
+  "titleAr": "🕊️ التَّوَكُّلُ عَلَى اللهِ",
+  "titleEs": "🕊️ Confianza en Allah",
+  "stage": "tawakkul",
+  "descAr": "صدق الاعتماد على الله مع الأخذ بالأسباب",
+  "descEs": "Apoyar el corazón en Allah con sinceridad, tomando a la vez los medios",
+  "duas": [
+   [
+    "munajat",
+    "confianza"
+   ],
+   [
+    "azkar",
+    "sabah"
+   ],
+   [
+    "azkar",
+    "ind_faza"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥۤۚ إِنَّ ٱللَّهَ بَـٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٍ قَدۡرًا ﴾",
+    "explanationEs": "y le dará sustento de donde no lo esperaba. Quien deposite su confianza en Dios, sepa que Él le será suficiente. Dios hará que el designio se cumpla, y ha establecido para cada cosa un término y una medida",
+    "note": "سُورَةُ الطَّلَاقِ (65:3)",
+    "noteEs": "Sura At-Talaq (65:3)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/065003.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 28,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُوا۟ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَـٰنًا وَقَالُوا۟ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ ﴾",
+    "explanationEs": "A ellos les fue dicho: \"Los enemigos se han agrupado contra ustedes, no podrán con ellos\". Pero esto solo les aumentó la fe y dijeron: \"Dios es suficiente para nosotros, porque Él es el mejor protector",
+    "note": "سُورَةُ آلِ عِمْرَانَ (3:173)",
+    "noteEs": "Sura Aal Imran (3:173)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/003173.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 29
+   },
+   {
+    "text": "﴿ وَمَا لَنَاۤ أَلَّا نَتَوَكَّلَ عَلَى ٱللَّهِ وَقَدۡ هَدَىٰنَا سُبُلَنَاۚ وَلَنَصۡبِرَنَّ عَلَىٰ مَاۤ ءَاذَيۡتُمُونَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُتَوَكِّلُونَ ﴾",
+    "explanationEs": "Nosotros nos encomendamos a Dios, pues Él nos ha guiado por Su camino, y seremos pacientes ante sus hostilidades. A Dios se encomiendan quienes en Él confían",
+    "note": "سُورَةُ إِبْرَاهِيمَ (14:12)",
+    "noteEs": "Sura Ibrahim (14:12)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/014012.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 30
+   },
+   {
+    "text": "لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا",
+    "explanationEs": "Si confiaran en Allah como se debe confiar en Él, los sustentaría como sustenta a las aves: salen por la mañana con el buche vacío y regresan por la tarde repletas.",
+    "note": "سنن الترمذي (2344) · صحيح (الألباني)",
+    "noteEs": "Sunan at-Tirmidhi 2344 · Sahih (al-Albani)",
+    "itemNumber": 31,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلاَمُ حِينَ أُلْقِيَ فِي النَّارِ، وَقَالَهَا مُحَمَّدٌ ﷺ حِينَ قَالُوا إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ",
+    "explanationEs": "Dijo Ibn Abbas: «“Nos basta Allah, ¡qué excelente Garante!” lo dijo Ibrahim (la paz sea con él) cuando fue arrojado al fuego, y lo dijo Muhammad ﷺ cuando le dijeron: “La gente se ha reunido contra ustedes…”».",
+    "note": "صحيح البخاري (4563) · صحيح",
+    "noteEs": "Sahih al-Bujari 4563 · Sahih",
+    "itemNumber": 32
+   },
+   {
+    "text": "هُمُ الَّذِينَ لاَ يَسْتَرْقُونَ، وَلاَ يَتَطَيَّرُونَ، وَلاَ يَكْتَوُونَ وَعَلَى رَبِّهِمْ يَتَوَكَّلُونَ",
+    "explanationEs": "[Son] aquellos que no piden ruqya, no se guían por presagios de aves, no se cauterizan y se encomiendan a su Señor.",
+    "note": "صحيح البخاري (5705) · صحيح",
+    "noteEs": "Sahih al-Bujari 5705 · Sahih",
+    "itemNumber": 33
+   },
+   {
+    "text": "التوكل لا ينافي الأسباب: فقد قال ﷺ للأعرابي: «اعقلها وتوكل» (الترمذي 2517)، فالقلب متعلق بالله والجوارح تعمل.",
+    "explanationEs": "La confianza en Allah no se opone a tomar los medios: el Profeta ﷺ dijo al beduino «Átala y confía en Allah» (at-Tirmidhi 2517). El corazón se apoya en Allah y los miembros trabajan.",
+    "note": "تأمل",
+    "noteEs": "Para reflexionar",
+    "itemNumber": 34,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "اخْتَرْ أَمْرًا يَشْغَلُكَ، وَاعْمَلْ مَا تَسْتَطِيعُ فِيهِ ثُمَّ قُلْ: «حَسْبُنَا اللهُ وَنِعْمَ الْوَكِيلُ» وَسَلِّمْهُ لِلَّهِ.",
+    "explanationEs": "Elige un asunto que te ocupe, haz lo que puedas y luego di «Hasbunā Allāh wa niʿma-l-wakīl» y entrégaselo a Allah.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 35,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_ikhlas",
+  "titleAr": "✨ الْإِخْلَاصُ",
+  "titleEs": "✨ Sinceridad",
+  "stage": "ikhlas",
+  "descAr": "تصفية العمل من كل شائبة، قصدًا لوجه الله وحده",
+  "descEs": "Purificar la obra de toda mezcla, buscando solo el rostro de Allah",
+  "duas": [
+   [
+    "munajat",
+    "guia"
+   ],
+   [
+    "adya",
+    "adya_quraniya"
+   ],
+   [
+    "azkar",
+    "sabah"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ وَمَاۤ أُمِرُوۤا۟ إِلَّا لِيَعۡبُدُوا۟ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَاۤءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤۡتُوا۟ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ ﴾",
+    "explanationEs": "en la que únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad, que realizaran la oración y pagaran el zakat, pues esa es la verdadera religión",
+    "note": "سُورَةُ الْبَيِّنَةِ (98:5)",
+    "noteEs": "Sura Al-Bayyina (98:5)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/098005.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 36,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَـٰلَمِينَ لَا شَرِيكَ لَهُۥۖ وَبِذَٰلِكَ أُمِرۡتُ وَأَنَا۠ أَوَّلُ ٱلۡمُسۡلِمِينَ ﴾",
+    "explanationEs": "Diles: \"Mi oración, mi ofrenda, mi vida y mi muerte pertenecen a Dios, Señor del universo Quien no tiene iguales. Esto es lo que se me ha ordenado creer, y soy el primero en someterse a Dios",
+    "note": "سُورَةُ الْأَنْعَامِ (6:162-163)",
+    "noteEs": "Sura Al-Anam (6:162-163)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/006162.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/006163.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 37
+   },
+   {
+    "text": "﴿ إِنَّاۤ أَنزَلۡنَاۤ إِلَيۡكَ ٱلۡكِتَـٰبَ بِٱلۡحَقِّ فَٱعۡبُدِ ٱللَّهَ مُخۡلِصًا لَّهُ ٱلدِّينَ أَلَا لِلَّهِ ٱلدِّينُ ٱلۡخَالِصُۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦۤ أَوۡلِيَاۤءَ مَا نَعۡبُدُهُمۡ إِلَّا لِيُقَرِّبُونَاۤ إِلَى ٱللَّهِ زُلۡفَىٰۤ إِنَّ ٱللَّهَ يَحۡكُمُ بَيۡنَهُمۡ فِي مَا هُمۡ فِيهِ يَخۡتَلِفُونَۗ إِنَّ ٱللَّهَ لَا يَهۡدِي مَنۡ هُوَ كَـٰذِبٌ كَفَّارٌ ﴾",
+    "explanationEs": "Te he revelado el Libro [¡oh, Mujámmad!] con la Verdad; adora solo a Dios rindiéndole culto sincero ¿Acaso no se le debe rendir culto sincero a Dios? Aquellos que toman a otros como protectores [y objeto de adoración] fuera de Él, dicen: \"Solo los adoramos para que nos acerquen a Dios [e intercedan por nosotros]\". Dios juzgará entre ellos [y los creyentes] acerca de lo que discrepan. Dios no guía a quien es mentiroso y niega la verdad",
+    "note": "سُورَةُ الزُّمَرِ (39:2-3)",
+    "noteEs": "Sura Az-Zumar (39:2-3)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/039002.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/039003.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 38
+   },
+   {
+    "text": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
+    "explanationEs": "Las obras valen por las intenciones, y cada persona obtendrá lo que se propuso. Quien emigró hacia Allah y Su Mensajero, su emigración es hacia Allah y Su Mensajero; y quien emigró por un beneficio mundano o por casarse con una mujer, su emigración es hacia aquello por lo que emigró.",
+    "note": "صحيح البخاري (1) · صحيح",
+    "noteEs": "Sahih al-Bujari 1 · Sahih",
+    "itemNumber": 39,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "قَالَ اللَّهُ تَبَارَكَ وَتَعَالَى أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ مَنْ عَمِلَ عَمَلاً أَشْرَكَ فِيهِ مَعِي غَيْرِي تَرَكْتُهُ وَشِرْكَهُ",
+    "explanationEs": "Dijo Allah, Bendito y Altísimo: «Yo soy el más autosuficiente de los asociados respecto a la asociación. Quien realice una obra en la que me asocie a otro, lo dejo a él y a su asociación.»",
+    "note": "صحيح مسلم (2985) · صحيح",
+    "noteEs": "Sahih Muslim 2985 · Sahih",
+    "itemNumber": 40
+   },
+   {
+    "text": "قال الفضيل بن عياض: ترك العمل من أجل الناس رياء، والعمل من أجل الناس شرك، والإخلاص أن يعافيك الله منهما.",
+    "explanationEs": "Al-Fudayl ibn Iyad dijo, en sentido: dejar una obra por la gente es ostentación, hacerla por la gente es asociación, y la sinceridad es que Allah te libre de ambas.",
+    "note": "ينسب إلى الفضيل بن عياض، ونقله النووي في الأذكار (بالمعنى)",
+    "noteEs": "Atribuido a al-Fudayl ibn Iyad y citado por an-Nawawi en al-Adhkar (sentido)",
+    "itemNumber": 41,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "اعْمَلْ عَمَلًا صَالِحًا فِي السِّرِّ لَا يَعْلَمُهُ أَحَدٌ الْيَوْمَ، وَجَدِّدِ النِّيَّةَ قَبْلَ كُلِّ عَمَلٍ.",
+    "explanationEs": "Haz hoy una buena obra en secreto que nadie sepa y renueva la intención antes de cada obra.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 42,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_mahabba",
+  "titleAr": "❤️ مَحَبَّةُ اللهِ",
+  "titleEs": "❤️ Amor a Allah",
+  "stage": "mahabba",
+  "descAr": "ميل القلب إلى الله تعظيمًا وتعلقًا واتباعًا لرسوله",
+  "descEs": "La inclinación del corazón hacia Allah, con veneración, apego y seguimiento de Su Mensajero",
+  "duas": [
+   [
+    "munajat",
+    "amor"
+   ],
+   [
+    "munajat",
+    "atributos"
+   ],
+   [
+    "azkar",
+    "sabah"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ مَن يَرۡتَدَّ مِنكُمۡ عَن دِينِهِۦ فَسَوۡفَ يَأۡتِي ٱللَّهُ بِقَوۡمٍ يُحِبُّهُمۡ وَيُحِبُّونَهُۥۤ أَذِلَّةٍ عَلَى ٱلۡمُؤۡمِنِينَ أَعِزَّةٍ عَلَى ٱلۡكَـٰفِرِينَ يُجَـٰهِدُونَ فِي سَبِيلِ ٱللَّهِ وَلَا يَخَافُونَ لَوۡمَةَ لَاۤئِمٍۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَاۤءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ ﴾",
+    "explanationEs": "¡Oh, creyentes! Si apostatan de su religión, Dios los suplantará por otros a quienes amará y ellos Lo amarán, que serán compasivos con los creyentes, severos con los que niegan la verdad, y combatirán por la causa de Dios sin temor a los reproches. Esas son las cualidades de quienes Dios ha bendecido. Dios es Vasto, todo lo sabe",
+    "note": "سُورَةُ الْمَائِدَةِ (5:54)",
+    "noteEs": "Sura Al-Maida (5:54)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/005054.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 43,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ قُلۡ إِن كُنتُمۡ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِي يُحۡبِبۡكُمُ ٱللَّهُ وَيَغۡفِرۡ لَكُمۡ ذُنُوبَكُمۡۚ وَٱللَّهُ غَفُورٌ رَّحِيمٌ ﴾",
+    "explanationEs": "Di: \"Si verdaderamente aman a Dios, ¡síganme!, que Dios los amará y perdonará sus pecados\". Dios es Absolvedor, Misericordioso",
+    "note": "سُورَةُ آلِ عِمْرَانَ (3:31)",
+    "noteEs": "Sura Aal Imran (3:31)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/003031.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 44
+   },
+   {
+    "text": "﴿ وَمِنَ ٱلنَّاسِ مَن يَتَّخِذُ مِن دُونِ ٱللَّهِ أَندَادًا يُحِبُّونَهُمۡ كَحُبِّ ٱللَّهِۖ وَٱلَّذِينَ ءَامَنُوۤا۟ أَشَدُّ حُبًّا لِّلَّهِۗ وَلَوۡ يَرَى ٱلَّذِينَ ظَلَمُوۤا۟ إِذۡ يَرَوۡنَ ٱلۡعَذَابَ أَنَّ ٱلۡقُوَّةَ لِلَّهِ جَمِيعًا وَأَنَّ ٱللَّهَ شَدِيدُ ٱلۡعَذَابِ ﴾",
+    "explanationEs": "Existen personas que toman en lugar de Dios a otros que consideran iguales [a Dios], y los aman como solo debe amarse a Dios; pero los creyentes aman más a Dios [de lo que éstos aman a sus divinidades]. Ya sabrán los injustos cuando vean el suplicio que les espera, que a Dios pertenece el poder absoluto y que Dios es severo en el castigo",
+    "note": "سُورَةُ الْبَقَرَةِ (2:165)",
+    "noteEs": "Sura Al-Baqara (2:165)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002165.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 45
+   },
+   {
+    "text": "ثَلاَثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلاَوَةَ الإِيمَانِ أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا، وَأَنْ يُحِبَّ الْمَرْءَ لاَ يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ",
+    "explanationEs": "Quien tenga tres cosas encontrará la dulzura de la fe: que Allah y Su Mensajero le sean más queridos que todo lo demás; que ame a una persona solo por Allah; y que deteste volver a la incredulidad como detesta ser arrojado al fuego.",
+    "note": "صحيح البخاري (16) · صحيح",
+    "noteEs": "Sahih al-Bujari 16 · Sahih",
+    "itemNumber": 46,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "إِنَّ اللَّهَ قَالَ مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إِلَىَّ عَبْدِي بِشَىْءٍ أَحَبَّ إِلَىَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْتُ سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطُشُ بِهَا وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَإِنْ سَأَلَنِي لأُعْطِيَنَّهُ، وَلَئِنِ اسْتَعَاذَنِي لأُعِيذَنَّهُ، وَمَا تَرَدَّدْتُ عَنْ شَىْءٍ أَنَا فَاعِلُهُ تَرَدُّدِي عَنْ نَفْسِ الْمُؤْمِنِ، يَكْرَهُ الْمَوْتَ وَأَنَا أَكْرَهُ مَسَاءَتَهُ",
+    "explanationEs": "Allah dijo: «Quien se enemiste con un amigo Mío, Yo le declaro la guerra. Mi siervo no se acerca a Mí con nada más querido que lo que le he obligado; y Mi siervo sigue acercándose a Mí con obras voluntarias hasta que Yo lo amo. Y cuando lo amo, soy su oído con el que oye, su vista con la que ve, su mano con la que golpea y su pie con el que camina. Si Me pide, se lo concedo; y si busca refugio en Mí, lo protejo.»",
+    "note": "صحيح البخاري (6502) · صحيح",
+    "noteEs": "Sahih al-Bujari 6502 · Sahih",
+    "itemNumber": 47
+   },
+   {
+    "text": "مَنْ أَحَبَّ لِقَاءَ اللَّهِ أَحَبَّ اللَّهُ لِقَاءَهُ، وَمَنْ كَرِهَ لِقَاءَ اللَّهِ كَرِهَ اللَّهُ لِقَاءَهُ",
+    "explanationEs": "Quien ama encontrarse con Allah, Allah ama encontrarse con él; y quien detesta encontrarse con Allah, Allah detesta encontrarse con él.",
+    "note": "صحيح البخاري (6507) · صحيح",
+    "noteEs": "Sahih al-Bujari 6507 · Sahih",
+    "itemNumber": 48
+   },
+   {
+    "text": "علامة محبة الله اتباع رسوله ﷺ كما في آية آل عمران 31: ﴿قل إن كنتم تحبون الله فاتبعوني يحببكم الله﴾.",
+    "explanationEs": "La señal del amor a Allah es seguir a Su Mensajero ﷺ, como indica el versículo 3:31.",
+    "note": "تأمل",
+    "noteEs": "Para reflexionar",
+    "itemNumber": 49,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "ذكر ابن القيم في مدارج السالكين أن المحبة هي المنزلة التي فيها تنافس المتنافسون وإليها شخص العاملون.",
+    "explanationEs": "Ibn al-Qayyim, en Madarij as-Salikin, la describe como la estación por la que compiten los que compiten y hacia la que se dirigen los que obran (sentido).",
+    "note": "مدارج السالكين، منزلة المحبة (بالمعنى)",
+    "noteEs": "Madarij as-Salikin, estación del amor (sentido)",
+    "itemNumber": 50
+   },
+   {
+    "text": "أَكْثِرْ مِنَ الصَّلَاةِ عَلَى النَّبِيِّ ﷺ الْيَوْمَ، وَصَلِّ رَكْعَتَيْنِ نَافِلَةً قُرْبَةً لِلَّهِ.",
+    "explanationEs": "Multiplica hoy las bendiciones sobre el Profeta ﷺ y reza dos rakaas voluntarias para acercarte a Allah.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 51,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_rasul",
+  "titleAr": "🌹 مَحَبَّةُ الرَّسُولِ ﷺ",
+  "titleEs": "🌹 Amor al Mensajero ﷺ",
+  "stage": "rasul",
+  "descAr": "محبة تُترجَم اتباعًا وصلاةً عليه وإحياءً لسنّته",
+  "descEs": "Un amor que se traduce en seguirlo, bendecirlo y mantener viva su sunna",
+  "duas": [
+   [
+    "azkar",
+    "fadl_salah_ala_nabi"
+   ],
+   [
+    "adya",
+    "adya_nabawiya"
+   ],
+   [
+    "munajat",
+    "comunidad"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ لَقَدۡ جَاۤءَكُمۡ رَسُولٌ مِّنۡ أَنفُسِكُمۡ عَزِيزٌ عَلَيۡهِ مَا عَنِتُّمۡ حَرِيصٌ عَلَيۡكُم بِٱلۡمُؤۡمِنِينَ رَءُوفٌ رَّحِيمٌ ﴾",
+    "explanationEs": "Se les ha presentado un Mensajero de entre ustedes mismos que se apena por sus adversidades, se preocupa y desea que alcancen el bien [e ingresen al Paraíso]; es compasivo y misericordioso con los creyentes",
+    "note": "سُورَةُ التَّوْبَةِ (9:128)",
+    "noteEs": "Sura At-Tawba (9:128)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/009128.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 52,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ إِنَّ ٱللَّهَ وَمَلَـٰۤئِكَتَهُۥ يُصَلُّونَ عَلَى ٱلنَّبِيِّۚ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ صَلُّوا۟ عَلَيۡهِ وَسَلِّمُوا۟ تَسۡلِيمًا ﴾",
+    "explanationEs": "Dios bendice al Profeta y Sus ángeles piden [a Dios] que lo bendiga. ¡Oh, creyentes! Pidan bendiciones y paz por él",
+    "note": "سُورَةُ الْأَحْزَابِ (33:56)",
+    "noteEs": "Sura Al-Ahzab (33:56)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/033056.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 53
+   },
+   {
+    "text": "﴿ وَمَاۤ أَرۡسَلۡنَـٰكَ إِلَّا رَحۡمَةً لِّلۡعَـٰلَمِينَ ﴾",
+    "explanationEs": "No te he enviado [¡oh, Mujámmad!] sino como misericordia para todos los seres",
+    "note": "سُورَةُ الْأَنْبِيَاءِ (21:107)",
+    "noteEs": "Sura Al-Anbiya (21:107)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/021107.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 54
+   },
+   {
+    "text": "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+    "explanationEs": "¡Por Aquel en Cuya mano está mi alma! Ninguno de ustedes creerá [plenamente] hasta que yo le sea más querido que su padre y su hijo.",
+    "note": "صحيح البخاري (14) · صحيح",
+    "noteEs": "Sahih al-Bujari 14 · Sahih",
+    "itemNumber": 55,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "يَا رَسُولَ اللَّهِ لأَنْتَ أَحَبُّ إِلَىَّ مِنْ كُلِّ شَىْءٍ إِلاَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ \" لاَ وَالَّذِي نَفْسِي بِيَدِهِ حَتَّى أَكُونَ أَحَبَّ إِلَيْكَ مِنْ نَفْسِكَ \". فَقَالَ لَهُ عُمَرُ فَإِنَّهُ الآنَ وَاللَّهِ لأَنْتَ أَحَبُّ إِلَىَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ \" الآنَ يَا عُمَرُ",
+    "explanationEs": "Umar dijo: «Oh Mensajero de Allah, me eres más querido que todo, salvo que mi propia alma». El Profeta ﷺ dijo: «No, por Aquel en Cuya mano está mi alma, hasta que te sea más querido que tu propia alma». Umar dijo: «Ahora, por Allah, me eres más querido que mi propia alma». El Profeta ﷺ dijo: «Ahora sí, Umar.»",
+    "note": "صحيح البخاري (6632) · صحيح",
+    "noteEs": "Sahih al-Bujari 6632 · Sahih",
+    "itemNumber": 56
+   },
+   {
+    "text": "إِذَا سَمِعْتُمُ الْمُؤَذِّنَ فَقُولُوا مِثْلَ مَا يَقُولُ ثُمَّ صَلُّوا عَلَىَّ فَإِنَّهُ مَنْ صَلَّى عَلَىَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْرًا ثُمَّ سَلُوا اللَّهَ لِيَ الْوَسِيلَةَ فَإِنَّهَا مَنْزِلَةٌ فِي الْجَنَّةِ لاَ تَنْبَغِي إِلاَّ لِعَبْدٍ مِنْ عِبَادِ اللَّهِ وَأَرْجُو أَنْ أَكُونَ أَنَا هُوَ فَمَنْ سَأَلَ لِيَ الْوَسِيلَةَ حَلَّتْ لَهُ الشَّفَاعَةُ",
+    "explanationEs": "Cuando oigan al muédano, digan lo mismo que dice; luego pidan bendiciones sobre mí, pues quien pide una bendición sobre mí, Allah lo bendice por ello diez veces. Luego pidan a Allah para mí la wasila, que es un rango en el Paraíso que solo corresponde a un siervo de los siervos de Allah, y espero ser yo; y quien pida para mí la wasila, merece mi intercesión.",
+    "note": "صحيح مسلم (384) · صحيح",
+    "noteEs": "Sahih Muslim 384 · Sahih",
+    "itemNumber": 57
+   },
+   {
+    "text": "الْمَرْءُ مَعَ مَنْ أَحَبَّ",
+    "explanationEs": "El hombre estará con quien ama.",
+    "note": "صحيح البخاري (6168) · صحيح",
+    "noteEs": "Sahih al-Bujari 6168 · Sahih",
+    "itemNumber": 58
+   },
+   {
+    "text": "عَلَامَةُ مَحَبَّتِهِ ﷺ اتِّبَاعُ سُنَّتِهِ، وَالْإِكْثَارُ مِنَ الصَّلَاةِ عَلَيْهِ، وَمَحَبَّةُ أَصْحَابِهِ وَآلِ بَيْتِهِ، وَنَشْرُ هَدْيِهِ.",
+    "explanationEs": "La señal de amarlo ﷺ es seguir su sunna, multiplicar las bendiciones sobre él, amar a sus compañeros y a su familia y difundir su guía.",
+    "note": "من كلام أهل العلم (بالمعنى)",
+    "noteEs": "De la enseñanza de los sabios (sentido)",
+    "itemNumber": 59,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "صَلِّ عَلَيْهِ ﷺ مِائَةَ مَرَّةٍ الْيَوْمَ، وَاقْرَأْ صَفْحَةً مِنْ سِيرَتِهِ.",
+    "explanationEs": "Bendícelo ﷺ cien veces hoy y lee una página de su biografía.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 60,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_khawf",
+  "titleAr": "⚖️ الْخَوْفُ وَالرَّجَاءُ",
+  "titleEs": "⚖️ Temor y esperanza",
+  "stage": "khawf",
+  "descAr": "جناحا القلب إلى الله: خوف يمنع من المعصية ورجاء يبعث على الطاعة",
+  "descEs": "Las dos alas del corazón: temor que frena el pecado y esperanza que impulsa la obediencia",
+  "duas": [
+   [
+    "munajat",
+    "esperanza"
+   ],
+   [
+    "munajat",
+    "refugio"
+   ],
+   [
+    "adya",
+    "adya_tawba_maghfirah"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفًا وَطَمَعًا وَمِمَّا رَزَقۡنَـٰهُمۡ يُنفِقُونَ ﴾",
+    "explanationEs": "se levantan de sus lechos para invocar a su Señor con temor y anhelo [de Su respuesta], y dan en caridad parte de lo que les he proveído",
+    "note": "سُورَةُ السَّجْدَةِ (32:16)",
+    "noteEs": "Sura As-Sajda (32:16)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/032016.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 61,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ أَمَّنۡ هُوَ قَـٰنِتٌ ءَانَاۤءَ ٱلَّيۡلِ سَاجِدًا وَقَاۤئِمًا يَحۡذَرُ ٱلۡءَاخِرَةَ وَيَرۡجُوا۟ رَحۡمَةَ رَبِّهِۦۗ قُلۡ هَلۡ يَسۡتَوِي ٱلَّذِينَ يَعۡلَمُونَ وَٱلَّذِينَ لَا يَعۡلَمُونَۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلۡأَلۡبَـٰبِ ﴾",
+    "explanationEs": "¿Acaso se puede comparar a [ese incrédulo] con quien se prosterna e inclina [en oración] consagrándose en la noche, está consciente de la otra vida y anhela la misericordia de su Señor? Dile: \"¿Acaso son iguales los que tienen conocimiento y los que no tienen conocimiento?\" Solo reflexionan los dotados de entendimiento",
+    "note": "سُورَةُ الزُّمَرِ (39:9)",
+    "noteEs": "Sura Az-Zumar (39:9)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/039009.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 62
+   },
+   {
+    "text": "﴿ نَبِّئۡ عِبَادِيۤ أَنِّيۤ أَنَا ٱلۡغَفُورُ ٱلرَّحِيمُ وَأَنَّ عَذَابِي هُوَ ٱلۡعَذَابُ ٱلۡأَلِيمُ ﴾",
+    "explanationEs": "Anúnciales a Mis siervos [oh, Mujámmad] que soy el Absolvedor, el Misericordioso y que Mi castigo es el verdadero castigo doloroso",
+    "note": "سُورَةُ الْحِجْرِ (15:49-50)",
+    "noteEs": "Sura Al-Hijr (15:49-50)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/015049.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/015050.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 63
+   },
+   {
+    "text": "لَوْ يَعْلَمُ الْمُؤْمِنُ مَا عِنْدَ اللَّهِ مِنَ الْعُقُوبَةِ مَا طَمِعَ بِجَنَّتِهِ أَحَدٌ وَلَوْ يَعْلَمُ الْكَافِرُ مَا عِنْدَ اللَّهِ مِنَ الرَّحْمَةِ مَا قَنِطَ مِنْ جَنَّتِهِ أَحَدٌ",
+    "explanationEs": "Si el creyente supiera el castigo que hay junto a Allah, nadie anhelaría Su Paraíso; y si el incrédulo supiera la misericordia que hay junto a Allah, nadie desesperaría de Su Paraíso.",
+    "note": "صحيح مسلم (2755) · صحيح",
+    "noteEs": "Sahih Muslim 2755 · Sahih",
+    "itemNumber": 64,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "يَقُولُ اللَّهُ تَعَالَى أَنَا عِنْدَ ظَنِّ عَبْدِي بِي، وَأَنَا مَعَهُ إِذَا ذَكَرَنِي، فَإِنْ ذَكَرَنِي فِي نَفْسِهِ ذَكَرْتُهُ فِي نَفْسِي، وَإِنْ ذَكَرَنِي فِي مَلأٍ ذَكَرْتُهُ فِي مَلأٍ خَيْرٍ مِنْهُمْ، وَإِنْ تَقَرَّبَ إِلَىَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا، وَإِنْ تَقَرَّبَ إِلَىَّ ذِرَاعًا تَقَرَّبْتُ إِلَيْهِ بَاعًا، وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً",
+    "explanationEs": "Allah, el Altísimo, dice: «Yo estoy según la opinión que Mi siervo tiene de Mí, y estoy con él cuando Me recuerda. Si Me recuerda en su interior, lo recuerdo en Mí; si Me recuerda en un grupo, lo recuerdo en un grupo mejor. Si se acerca a Mí un palmo, me acerco a él un codo; si se acerca un codo, me acerco una braza; y si viene a Mí caminando, voy a él corriendo.»",
+    "note": "صحيح البخاري (7405) · صحيح",
+    "noteEs": "Sahih al-Bujari 7405 · Sahih",
+    "itemNumber": 65
+   },
+   {
+    "text": "جَعَلَ اللَّهُ الرَّحْمَةَ مِائَةَ جُزْءٍ، فَأَمْسَكَ عِنْدَهُ تِسْعَةً وَتِسْعِينَ جُزْءًا، وَأَنْزَلَ فِي الأَرْضِ جُزْءًا وَاحِدًا، فَمِنْ ذَلِكَ الْجُزْءِ يَتَرَاحَمُ الْخَلْقُ، حَتَّى تَرْفَعَ الْفَرَسُ حَافِرَهَا عَنْ وَلَدِهَا خَشْيَةَ أَنْ تُصِيبَهُ",
+    "explanationEs": "Allah dividió la misericordia en cien partes; retuvo noventa y nueve junto a Él y envió una sola parte a la tierra; de esa parte se compadecen las criaturas, hasta el punto de que la yegua levanta su pezuña de su cría por temor a lastimarla.",
+    "note": "صحيح البخاري (6000) · صحيح",
+    "noteEs": "Sahih al-Bujari 6000 · Sahih",
+    "itemNumber": 66
+   },
+   {
+    "text": "يُنسب إلى أهل العلم، ومنهم ابن القيم، تشبيه القلب في سيره إلى الله بطائر: المحبة رأسه، والخوف والرجاء جناحاه.",
+    "explanationEs": "Se atribuye a los sabios, entre ellos Ibn al-Qayyim, la imagen del corazón en su viaje hacia Allah como un ave: el amor es su cabeza, y el temor y la esperanza son sus dos alas.",
+    "note": "مدارج السالكين (بالمعنى)",
+    "noteEs": "Madarij as-Salikin (sentido)",
+    "itemNumber": 67,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "اذْكُرْ ذَنْبَكَ فَيَخَافَ قَلْبُكَ، ثُمَّ اذْكُرْ رَحْمَةَ اللهِ فَيَرْجُوَ، وَقُلْ: «يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ».",
+    "explanationEs": "Recuerda tu pecado para que tu corazón tema, luego recuerda la misericordia de Allah para que espere, y di: «Oh Transformador de los corazones, afirma mi corazón en Tu religión».",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 68,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_rida",
+  "titleAr": "🌙 الرِّضَا",
+  "titleEs": "🌙 Satisfacción con Allah",
+  "stage": "rida",
+  "descAr": "طمأنينة القلب بقضاء الله وقدره وبما قسم له",
+  "descEs": "La serenidad del corazón ante el decreto de Allah y lo que Él ha repartido",
+  "duas": [
+   [
+    "munajat",
+    "confianza"
+   ],
+   [
+    "munajat",
+    "guia"
+   ],
+   [
+    "munajat",
+    "final"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ جَزَاۤؤُهُمۡ عِندَ رَبِّهِمۡ جَنَّـٰتُ عَدۡنٍ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَـٰرُ خَـٰلِدِينَ فِيهَاۤ أَبَدًاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُوا۟ عَنۡهُۚ ذَٰلِكَ لِمَنۡ خَشِيَ رَبَّهُۥ ﴾",
+    "explanationEs": "Ellos recibirán como recompensa de su Señor Jardines del Edén por donde corren ríos, en los que estarán eternamente. Dios estará complacido con ellos y ellos lo estarán con Él. Esto es lo que aguarda a quienes hayan tenido temor de Dios",
+    "note": "سُورَةُ الْبَيِّنَةِ (98:8)",
+    "noteEs": "Sura Al-Bayyina (98:8)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/098008.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 69,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ يَـٰۤأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ٱرۡجِعِيۤ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرۡضِيَّةً ﴾",
+    "explanationEs": "[Le será dicho al creyente:] \"¡Oh, alma que estás en paz con tu Señor Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo",
+    "note": "سُورَةُ الْفَجْرِ (89:27-28)",
+    "noteEs": "Sura Al-Fajr (89:27-28)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/089027.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/089028.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 70
+   },
+   {
+    "text": "﴿ قَالَ ٱللَّهُ هَـٰذَا يَوۡمُ يَنفَعُ ٱلصَّـٰدِقِينَ صِدۡقُهُمۡۚ لَهُمۡ جَنَّـٰتٌ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَـٰرُ خَـٰلِدِينَ فِيهَاۤ أَبَدًاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُوا۟ عَنۡهُۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ ﴾",
+    "explanationEs": "Dios dirá [el Día del Juicio]: \"Este es el día en que los sinceros disfrutarán su sinceridad. Tendrán jardines por donde corren ríos, en los que estarán por toda la eternidad. Dios estará complacido de ellos y ellos con Él. Esa será la bienaventuranza",
+    "note": "سُورَةُ الْمَائِدَةِ (5:119)",
+    "noteEs": "Sura Al-Maida (5:119)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/005119.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 71
+   },
+   {
+    "text": "ذَاقَ طَعْمَ الإِيمَانِ مَنْ رَضِيَ بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ رَسُولاً",
+    "explanationEs": "Ha probado el sabor de la fe quien se complace con Allah como Señor, con el Islam como religión y con Muhammad como Mensajero.",
+    "note": "صحيح مسلم (34) · صحيح",
+    "noteEs": "Sahih Muslim 34 · Sahih",
+    "itemNumber": 72,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "إِنَّ عِظَمَ الْجَزَاءِ مَعَ عِظَمِ الْبَلاَءِ وَإِنَّ اللَّهَ إِذَا أَحَبَّ قَوْمًا ابْتَلاَهُمْ فَمَنْ رَضِيَ فَلَهُ الرِّضَا وَمَنْ سَخِطَ فَلَهُ السَّخَطُ",
+    "explanationEs": "La gran recompensa viene con la gran prueba; y cuando Allah ama a un pueblo, lo pone a prueba. Quien se complace, obtiene la complacencia; y quien se disgusta, obtiene el disgusto.",
+    "note": "سنن الترمذي (2396) · حسن (الترمذي)",
+    "noteEs": "Sunan at-Tirmidhi 2396 · Hasan (at-Tirmidhi)",
+    "itemNumber": 73
+   },
+   {
+    "text": "الرضا سكون القلب تحت مجاري الأحكام، وهو غير الصبر: فالصابر يكره ما نزل به ويثبت، والراضي تطمئن نفسه.",
+    "explanationEs": "La satisfacción es la calma del corazón ante los decretos; se distingue de la paciencia: el paciente soporta lo que le disgusta, el satisfecho encuentra paz (sentido).",
+    "note": "من كلام أهل العلم (بالمعنى)",
+    "noteEs": "De la enseñanza de los sabios (sentido)",
+    "itemNumber": 74,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "عِنْدَ أَوَّلِ مَا يُكَدِّرُكَ الْيَوْمَ قُلْ: «قَدَّرَ اللهُ وَمَا شَاءَ فَعَلَ» وَاسْأَلْهُ الرِّضَا.",
+    "explanationEs": "Ante lo primero que te contrarie hoy, di «Qaddara Allāhu wa mā shāʾa faʿal» y pídele la satisfacción.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 75,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_yaqin",
+  "titleAr": "💎 الْيَقِينُ",
+  "titleEs": "💎 Certeza",
+  "stage": "yaqin",
+  "descAr": "العلم الراسخ الذي لا يخالطه شك، فتطمئن به القلوب",
+  "descEs": "El conocimiento firme sin sombra de duda, que da serenidad al corazón",
+  "duas": [
+   [
+    "munajat",
+    "guia"
+   ],
+   [
+    "azkar",
+    "sabah"
+   ],
+   [
+    "azkar",
+    "masaa"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ وَفِي ٱلۡأَرۡضِ ءَايَـٰتٌ لِّلۡمُوقِنِينَ وَفِيۤ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ ﴾",
+    "explanationEs": "En la Tierra hay signos para quienes tienen certeza interior También en ustedes mismos. ¿Es que no ven",
+    "note": "سُورَةُ الذَّارِيَاتِ (51:20-21)",
+    "noteEs": "Sura Adh-Dhariyat (51:20-21)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/051020.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/051021.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 76,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ وَجَعَلۡنَا مِنۡهُمۡ أَئِمَّةً يَهۡدُونَ بِأَمۡرِنَا لَمَّا صَبَرُوا۟ۖ وَكَانُوا۟ بِءَايَـٰتِنَا يُوقِنُونَ ﴾",
+    "explanationEs": "Hice de algunos de ellos líderes ejemplares para guiar [a la gente] por Mi voluntad, siempre que sean pacientes y tengan certeza de Mis signos",
+    "note": "سُورَةُ السَّجْدَةِ (32:24)",
+    "noteEs": "Sura As-Sajda (32:24)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/032024.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 77
+   },
+   {
+    "text": "﴿ وَكَذَٰلِكَ نُرِيۤ إِبۡرَٰهِيمَ مَلَكُوتَ ٱلسَّمَـٰوَٰتِ وَٱلۡأَرۡضِ وَلِيَكُونَ مِنَ ٱلۡمُوقِنِينَ ﴾",
+    "explanationEs": "Así fue que le mostré a Abraham los milagros de los cielos y de la Tierra, para que fuera de los que creen con certeza",
+    "note": "سُورَةُ الْأَنْعَامِ (6:75)",
+    "noteEs": "Sura Al-Anam (6:75)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/006075.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 78
+   },
+   {
+    "text": "سَلُوا اللَّهَ الْعَفْوَ وَالْعَافِيَةَ فَإِنَّ أَحَدًا لَمْ يُعْطَ بَعْدَ الْيَقِينِ خَيْرًا مِنَ الْعَافِيَةِ",
+    "explanationEs": "Pidan a Allah el perdón y el bienestar, pues a nadie se le ha dado, después de la certeza, nada mejor que el bienestar.",
+    "note": "سنن الترمذي (3558) · حسن صحيح (الألباني)",
+    "noteEs": "Sunan at-Tirmidhi 3558 · Hasan sahih (al-Albani)",
+    "itemNumber": 79,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "اذْهَبْ بِنَعْلَىَّ هَاتَيْنِ فَمَنْ لَقِيتَ مِنْ وَرَاءِ هَذَا الْحَائِطِ يَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ مُسْتَيْقِنًا بِهَا قَلْبُهُ فَبَشِّرْهُ بِالْجَنَّةِ",
+    "explanationEs": "Ve con estas dos sandalias mías: a quien encuentres detrás de este muro atestiguando que no hay más dios que Allah con certeza en su corazón, anúnciale el Paraíso.",
+    "note": "صحيح مسلم (31) · صحيح",
+    "noteEs": "Sahih Muslim 31 · Sahih",
+    "itemNumber": 80
+   },
+   {
+    "text": "مَا مِنْ أَحَدٍ يَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ صِدْقًا مِنْ قَلْبِهِ إِلاَّ حَرَّمَهُ اللَّهُ عَلَى النَّارِ",
+    "explanationEs": "No hay nadie que atestigüe que no hay más dios que Allah y que Muhammad es el Mensajero de Allah, sinceramente desde su corazón, sin que Allah le prohíba el Fuego.",
+    "note": "صحيح البخاري (128) · صحيح",
+    "noteEs": "Sahih al-Bujari 128 · Sahih",
+    "itemNumber": 81
+   },
+   {
+    "text": "رُوِيَ عَنِ ابْنِ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: الصَّبْرُ نِصْفُ الْإِيمَانِ وَالْيَقِينُ الْإِيمَانُ كُلُّهُ.",
+    "explanationEs": "Se transmite de Ibn Masud (que Allah esté complacido con él): la paciencia es la mitad de la fe y la certeza es la fe entera (sentido).",
+    "note": "أثر عن ابن مسعود، رواه البيهقي والطبراني (بالمعنى)",
+    "noteEs": "Atribuido a Ibn Masud; citado por al-Bayhaqi y at-Tabarani (sentido)",
+    "itemNumber": 82,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "خُذْ دَقِيقَةً اللَّيْلَةَ وَاذْكُرْ مَوْقِفًا نَصَرَكَ اللهُ فِيهِ أَوْ لَطَفَ بِكَ، وَقُلْ: «رَضِيتُ بِاللهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ رَسُولًا».",
+    "explanationEs": "Dedica un minuto esta noche a recordar una situación en la que Allah te ayudó o fue amable contigo, y di: «Me complazco con Allah como Señor, con el Islam como religión y con Muhammad como Mensajero».",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 83,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_dhikr",
+  "titleAr": "📿 الذِّكْرُ",
+  "titleEs": "📿 Recuerdo de Allah",
+  "stage": "dhikr",
+  "descAr": "حياة القلب بدوام الاتصال بالله لسانًا وقلبًا",
+  "descEs": "La vida del corazón: mantener el vínculo con Allah con la lengua y el corazón",
+  "duas": [
+   [
+    "azkar",
+    "sabah"
+   ],
+   [
+    "azkar",
+    "masaa"
+   ],
+   [
+    "munajat",
+    "alabanza"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ ٱلَّذِينَ ءَامَنُوا۟ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ ﴾",
+    "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones",
+    "note": "سُورَةُ الرَّعْدِ (13:28)",
+    "noteEs": "Sura Ar-Raad (13:28)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/013028.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 84,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذۡكُرُوا۟ ٱللَّهَ ذِكۡرًا كَثِيرًا وَسَبِّحُوهُ بُكۡرَةً وَأَصِيلًا ﴾",
+    "explanationEs": "¡Oh, creyentes! Tengan presente a Dios en todo momento y glorifíquenlo por la mañana y por la tarde",
+    "note": "سُورَةُ الْأَحْزَابِ (33:41-42)",
+    "noteEs": "Sura Al-Ahzab (33:41-42)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/033041.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/033042.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 85
+   },
+   {
+    "text": "﴿ ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَـٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَـٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَـٰذَا بَـٰطِلًا سُبۡحَـٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ﴾",
+    "explanationEs": "que invocan a Dios de pie, sentados o recostados, que meditan en la creación de los cielos y la Tierra y dicen: \"¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego",
+    "note": "سُورَةُ آلِ عِمْرَانَ (3:191)",
+    "noteEs": "Sura Aal Imran (3:191)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/003191.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 86
+   },
+   {
+    "text": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لاَ يَذْكُرُ مَثَلُ الْحَىِّ وَالْمَيِّتِ",
+    "explanationEs": "El ejemplo de quien recuerda a su Señor y de quien no Lo recuerda es como el del vivo y el muerto.",
+    "note": "صحيح البخاري (6407) · صحيح",
+    "noteEs": "Sahih al-Bujari 6407 · Sahih",
+    "itemNumber": 87,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "لاَ يَقْعُدُ قَوْمٌ يَذْكُرُونَ اللَّهَ عَزَّ وَجَلَّ إِلاَّ حَفَّتْهُمُ الْمَلاَئِكَةُ وَغَشِيَتْهُمُ الرَّحْمَةُ وَنَزَلَتْ عَلَيْهِمُ السَّكِينَةُ وَذَكَرَهُمُ اللَّهُ فِيمَنْ عِنْدَهُ",
+    "explanationEs": "No se sienta un grupo de personas a recordar a Allah, el Poderoso y Majestuoso, sin que los ángeles los rodeen, los cubra la misericordia, descienda sobre ellos la serenidad y Allah los mencione ante quienes están junto a Él.",
+    "note": "صحيح مسلم (2700) · صحيح",
+    "noteEs": "Sahih Muslim 2700 · Sahih",
+    "itemNumber": 88
+   },
+   {
+    "text": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ، سُبْحَانَ اللَّهِ الْعَظِيمِ، سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+    "explanationEs": "Dos palabras ligeras para la lengua, pesadas en la balanza y amadas por el Misericordioso: «Subhan Allahi-l-Azim, Subhan Allahi wa bihamdihi».",
+    "note": "صحيح البخاري (6406) · صحيح",
+    "noteEs": "Sahih al-Bujari 6406 · Sahih",
+    "itemNumber": 89
+   },
+   {
+    "text": "شَبَّهَ ابْنُ الْقَيِّمِ حَاجَةَ الْقَلْبِ إِلَى الذِّكْرِ بِحَاجَةِ السَّمَكِ إِلَى الْمَاءِ.",
+    "explanationEs": "Ibn al-Qayyim comparó la necesidad que el corazón tiene del recuerdo de Allah con la necesidad del pez por el agua (sentido).",
+    "note": "الوابل الصيب (بالمعنى)",
+    "noteEs": "Al-Wabil as-Sayyib (sentido)",
+    "itemNumber": 90,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "اخْتَرْ ذِكْرًا قَصِيرًا وَالْزَمْهُ ثَلَاثَةَ أَيَّامٍ بَعْدَ كُلِّ صَلَاةٍ، ثُمَّ زِدْ عَلَيْهِ شَيْئًا يَسِيرًا.",
+    "explanationEs": "Elige un dhikr corto y mantenlo tres días después de cada oración; luego añade algo pequeño.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 91,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_muraqaba",
+  "titleAr": "👁️ الْمُرَاقَبَةُ",
+  "titleEs": "👁️ Consciencia de Allah (muraqaba)",
+  "stage": "muraqaba",
+  "descAr": "استحضار أن الله يراك ويعلم سرّك وعلانيتك",
+  "descEs": "Tener presente que Allah te ve y conoce tu intimidad y tu manifiesto",
+  "duas": [
+   [
+    "munajat",
+    "guia"
+   ],
+   [
+    "munajat",
+    "refugio"
+   ],
+   [
+    "azkar",
+    "masaa"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَـٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ ﴾",
+    "explanationEs": "Creé al ser humano y sé cuáles son sus debilidades. Estoy más cerca de él que su propia vena yugular",
+    "note": "سُورَةُ ق (50:16)",
+    "noteEs": "Sura Qaf (50:16)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/050016.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 92,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ هُوَ ٱلَّذِي خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامٍ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَاۤءِ وَمَا يَعۡرُجُ فِيهَاۖ وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ ﴾",
+    "explanationEs": "Él es Quien creó los cielos y la Tierra en seis eras. Luego, se estableció sobre el Trono. Sabe lo que ingresa en la tierra y cuanto sale de ella, lo que desciende del cielo y lo que asciende a él. Está con ustedes dondequiera que estén. Dios bien ve cuanto hacen",
+    "note": "سُورَةُ الْحَدِيدِ (57:4)",
+    "noteEs": "Sura Al-Hadid (57:4)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/057004.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 93
+   },
+   {
+    "text": "﴿ ٱلَّذِي يَرَىٰكَ حِينَ تَقُومُ وَتَقَلُّبَكَ فِي ٱلسَّـٰجِدِينَ ﴾",
+    "explanationEs": "El que te ve cuando te pones de pie [para orar en soledad] y cuando realizas tus movimientos entre los que se prosternan [durante la oración comunitaria]",
+    "note": "سُورَةُ الشُّعَرَاءِ (26:218-219)",
+    "noteEs": "Sura Ash-Shuara (26:218-219)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/026218.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/026219.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 94
+   },
+   {
+    "text": "أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ",
+    "explanationEs": "[El ihsan es] que adores a Allah como si Lo vieras; y si tú no Lo ves, Él ciertamente te ve.",
+    "note": "صحيح مسلم (8) · صحيح",
+    "noteEs": "Sahih Muslim 8 · Sahih",
+    "itemNumber": 95,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "يَا غُلاَمُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ وَاعْلَمْ أَنَّ الأُمَّةَ لَوِ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوكَ بِشَيْءٍ لَمْ يَنْفَعُوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَكَ وَلَوِ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوكَ بِشَيْءٍ لَمْ يَضُرُّوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْكَ رُفِعَتِ الأَقْلاَمُ وَجَفَّتِ الصُّحُفُ",
+    "explanationEs": "Muchacho, te enseñaré unas palabras: guarda a Allah y Él te guardará; guarda a Allah y Lo encontrarás ante ti. Si pides, pide a Allah; si buscas ayuda, busca la ayuda de Allah. Y sabe que si la comunidad entera se reuniera para beneficiarte con algo, solo te beneficiaría con lo que Allah ya escribió para ti; y si se reunieran para perjudicarte, solo te perjudicarían con lo que Allah ya escribió contra ti. Se levantaron las plumas y se secaron las páginas.",
+    "note": "سنن الترمذي (2516) · صحيح (الألباني)",
+    "noteEs": "Sunan at-Tirmidhi 2516 · Sahih (al-Albani)",
+    "itemNumber": 96
+   },
+   {
+    "text": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ",
+    "explanationEs": "Teme a Allah dondequiera que estés, haz seguir a la mala acción una buena que la borre, y trata a la gente con buen carácter.",
+    "note": "سنن الترمذي (1987) · حسن",
+    "noteEs": "Sunan at-Tirmidhi 1987 · Hasan",
+    "itemNumber": 97
+   },
+   {
+    "text": "عَرَّفَ ابْنُ الْقَيِّمِ الْمُرَاقَبَةَ بِدَوَامِ عِلْمِ الْعَبْدِ بِاطِّلَاعِ اللهِ عَلَى ظَاهِرِهِ وَبَاطِنِهِ.",
+    "explanationEs": "Ibn al-Qayyim define la muraqaba como la constancia del siervo en saber que Allah está al tanto de su exterior y su interior (sentido).",
+    "note": "مدارج السالكين (بالمعنى)",
+    "noteEs": "Madarij as-Salikin (sentido)",
+    "itemNumber": 98,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "قَبْلَ أَنْ تَبْدَأَ عَمَلًا الْيَوْمَ قُلْ فِي نَفْسِكَ: «اللهُ يَرَانِي»، وَانْظُرْ كَيْفَ يَتَغَيَّرُ إِتْقَانُكَ لَهُ.",
+    "explanationEs": "Antes de empezar una tarea hoy, di para ti: «Allah me ve», y observa cómo cambia tu esmero al hacerla.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 99,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_zuhd",
+  "titleAr": "🍃 الزُّهْدُ",
+  "titleEs": "🍃 Desapego del mundo (zuhd)",
+  "stage": "zuhd",
+  "descAr": "خروج حب الدنيا من القلب مع بقائها في اليد",
+  "descEs": "Sacar el apego al mundo del corazón, aunque se tenga en la mano",
+  "duas": [
+   [
+    "munajat",
+    "final"
+   ],
+   [
+    "munajat",
+    "sustento"
+   ],
+   [
+    "munajat",
+    "guia"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ ٱعۡلَمُوۤا۟ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٌ وَلَهۡوٌ وَزِينَةٌ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٌ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَـٰدِۖ كَمَثَلِ غَيۡثٍ أَعۡجَبَ ٱلۡكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرًّا ثُمَّ يَكُونُ حُطَـٰمًاۖ وَفِي ٱلۡءَاخِرَةِ عَذَابٌ شَدِيدٌ وَمَغۡفِرَةٌ مِّنَ ٱللَّهِ وَرِضۡوَٰنٌۚ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَاۤ إِلَّا مَتَـٰعُ ٱلۡغُرُورِ ﴾",
+    "explanationEs": "Sepan que la vida mundanal es juego, diversión, encanto, ostentación y rivalidad en riqueza e hijos. Es como la lluvia que genera plantas que alegran a los sembradores con su verdor, pero luego las ven amarillearse hasta convertirse en heno. En la otra vida, ustedes recibirán un castigo severo o el perdón de Dios y Su complacencia. La vida mundanal no es más que un disfrute ilusorio",
+    "note": "سُورَةُ الْحَدِيدِ (57:20)",
+    "noteEs": "Sura Al-Hadid (57:20)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/057020.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 100,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ وَٱبۡتَغِ فِيمَاۤ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡءَاخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَاۤ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ ﴾",
+    "explanationEs": "Gánate el Paraíso con lo que Dios te ha concedido, y no te olvides que también puedes disfrutar de lo que Dios ha hecho lícito en esta vida. Sé generoso [con tu prójimo] como Dios lo es contigo, y no contamines la tierra; Dios no ama a los que contaminan [a sabiendas]",
+    "note": "سُورَةُ الْقَصَصِ (28:77)",
+    "noteEs": "Sura Al-Qasas (28:77)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/028077.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 101
+   },
+   {
+    "text": "﴿ بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا وَٱلۡءَاخِرَةُ خَيۡرٌ وَأَبۡقَىٰۤ ﴾",
+    "explanationEs": "Pero [muchos] prefieren la vida mundanal aunque deben saber que la vida del más allá es superior y eterna",
+    "note": "سُورَةُ الْأَعْلَى (87:16-17)",
+    "noteEs": "Sura Al-Ala (87:16-17)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/087016.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/087017.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 102
+   },
+   {
+    "text": "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ عَابِرُ سَبِيلٍ",
+    "explanationEs": "Sé en este mundo como si fueras un extraño o un viajero de paso.",
+    "note": "صحيح البخاري (6416) · صحيح",
+    "noteEs": "Sahih al-Bujari 6416 · Sahih",
+    "itemNumber": 103,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ",
+    "explanationEs": "La riqueza no está en la abundancia de bienes; la verdadera riqueza es la riqueza del alma.",
+    "note": "صحيح البخاري (6446) · صحيح",
+    "noteEs": "Sahih al-Bujari 6446 · Sahih",
+    "itemNumber": 104
+   },
+   {
+    "text": "الدُّنْيَا سِجْنُ الْمُؤْمِنِ وَجَنَّةُ الْكَافِرِ",
+    "explanationEs": "El mundo es la prisión del creyente y el paraíso del incrédulo.",
+    "note": "صحيح مسلم (2956) · صحيح",
+    "noteEs": "Sahih Muslim 2956 · Sahih",
+    "itemNumber": 105
+   },
+   {
+    "text": "يُنْسَبُ إِلَى ابْنِ تَيْمِيَّةَ تَعْرِيفُ الزُّهْدِ بِأَنَّهُ تَرْكُ مَا لَا يَنْفَعُ فِي الْآخِرَةِ.",
+    "explanationEs": "Se atribuye a Ibn Taymiyya la definición del zuhd como abandonar lo que no beneficia en la otra vida (sentido).",
+    "note": "مجموع الفتاوى (بالمعنى)",
+    "noteEs": "Maymu al-Fatawa (sentido)",
+    "itemNumber": 106,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "تَصَدَّقْ بِشَيْءٍ تُحِبُّهُ، وَلَوْ يَسِيرًا، وَانْتَبِهْ لِمَا يَحْدُثُ فِي قَلْبِكَ.",
+    "explanationEs": "Da en caridad algo que te guste, aunque sea poco, y observa lo que sucede en tu corazón.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 107,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_haya",
+  "titleAr": "🌷 الْحَيَاءُ",
+  "titleEs": "🌷 Pudor (haya)",
+  "stage": "haya",
+  "descAr": "خُلُق يمنع من القبيح ويبعث على الجميل",
+  "descEs": "Un carácter que aparta de lo reprobable y mueve hacia lo bello",
+  "duas": [
+   [
+    "munajat",
+    "guia"
+   ],
+   [
+    "munajat",
+    "familia"
+   ],
+   [
+    "azkar",
+    "sabah"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ ﴾",
+    "explanationEs": "¿Acaso no sabe que Dios lo ve",
+    "note": "سُورَةُ الْعَلَقِ (96:14)",
+    "noteEs": "Sura Al-Alaq (96:14)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/096014.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 108,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ فَجَاۤءَتۡهُ إِحۡدَىٰهُمَا تَمۡشِي عَلَى ٱسۡتِحۡيَاۤءٍ قَالَتۡ إِنَّ أَبِي يَدۡعُوكَ لِيَجۡزِيَكَ أَجۡرَ مَا سَقَيۡتَ لَنَاۚ فَلَمَّا جَاۤءَهُۥ وَقَصَّ عَلَيۡهِ ٱلۡقَصَصَ قَالَ لَا تَخَفۡۖ نَجَوۡتَ مِنَ ٱلۡقَوۡمِ ٱلظَّـٰلِمِينَ ﴾",
+    "explanationEs": "[Más tarde,] una de ellas regresó y acercándose a él con recato le dijo: \"Mi padre te envía una invitación para retribuirte por haber abrevado nuestro rebaño\". Y cuando se presentó ante él, le relató su historia, y [el padre de las dos mujeres] le dijo: \"No temas, [aquí] estás a salvo de los opresores",
+    "note": "سُورَةُ الْقَصَصِ (28:25)",
+    "noteEs": "Sura Al-Qasas (28:25)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/028025.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 109
+   },
+   {
+    "text": "﴿ يَـٰبَنِيۤ ءَادَمَ قَدۡ أَنزَلۡنَا عَلَيۡكُمۡ لِبَاسًا يُوَٰرِي سَوۡءَٰتِكُمۡ وَرِيشًاۖ وَلِبَاسُ ٱلتَّقۡوَىٰ ذَٰلِكَ خَيۡرٌۚ ذَٰلِكَ مِنۡ ءَايَـٰتِ ٱللَّهِ لَعَلَّهُمۡ يَذَّكَّرُونَ ﴾",
+    "explanationEs": "¡Oh, hijos de Adán! Los he provisto con vestimentas para que cubran sus vergüenzas y para que se vistan con elegancia. Pero vestirse con la piedad es la mejor [vestimenta]. Eso es un signo de Dios para que puedan recapacitar",
+    "note": "سُورَةُ الْأَعْرَافِ (7:26)",
+    "noteEs": "Sura Al-Araf (7:26)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/007026.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 110
+   },
+   {
+    "text": "دَعْهُ فَإِنَّ الْحَيَاءَ مِنَ الإِيمَانِ",
+    "explanationEs": "Déjalo, pues el pudor forma parte de la fe.",
+    "note": "صحيح البخاري (24) · صحيح",
+    "noteEs": "Sahih al-Bujari 24 · Sahih",
+    "itemNumber": 111,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "الإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+    "explanationEs": "La fe tiene más de setenta ramas, y el pudor es una rama de la fe.",
+    "note": "صحيح مسلم (35) · صحيح",
+    "noteEs": "Sahih Muslim 35 · Sahih",
+    "itemNumber": 112
+   },
+   {
+    "text": "إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلاَمِ النُّبُوَّةِ، إِذَا لَمْ تَسْتَحِي فَافْعَلْ مَا شِئْتَ",
+    "explanationEs": "De lo que la gente ha recibido de las palabras de la profecía anterior: si no tienes pudor, haz lo que quieras.",
+    "note": "صحيح البخاري (3483) · صحيح",
+    "noteEs": "Sahih al-Bujari 3483 · Sahih",
+    "itemNumber": 113
+   },
+   {
+    "text": "قَالَ ابْنُ الْقَيِّمِ إِنَّ الْحَيَاءَ مِنْ حَيَاةِ الْقَلْبِ، فَكُلَّمَا كَانَ الْقَلْبُ أَحْيَا كَانَ الْحَيَاءُ أَتَمَّ.",
+    "explanationEs": "Ibn al-Qayyim señaló que el pudor procede de la vida del corazón: cuanto más vivo está el corazón, más completo es el pudor (sentido).",
+    "note": "مدارج السالكين (بالمعنى)",
+    "noteEs": "Madarij as-Salikin (sentido)",
+    "itemNumber": 114,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "اسْتَحِ مِنَ اللهِ أَنْ يَرَاكَ عَلَى مَا يَكْرَهُ، وَاتْرُكِ الْيَوْمَ كَلِمَةً أَوْ نَظْرَةً لَا تَلِيقُ.",
+    "explanationEs": "Ten pudor ante Allah de que te vea en lo que Él detesta; hoy deja una palabra o una mirada que no corresponda.",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 115,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ },
+ {
+  "id": "qalb_husn",
+  "titleAr": "🌅 حُسْنُ الظَّنِّ بِاللهِ",
+  "titleEs": "🌅 Buena opinión de Allah",
+  "stage": "husn",
+  "descAr": "أن تنتظر من ربك الخير والرحمة مع حسن العمل",
+  "descEs": "Esperar de tu Señor el bien y la misericordia, acompañado de buenas obras",
+  "duas": [
+   [
+    "munajat",
+    "esperanza"
+   ],
+   [
+    "munajat",
+    "confianza"
+   ],
+   [
+    "adya",
+    "adya_tawba_maghfirah"
+   ]
+  ],
+  "items": [
+   {
+    "text": "﴿ يَـٰبَنِيَّ ٱذۡهَبُوا۟ فَتَحَسَّسُوا۟ مِن يُوسُفَ وَأَخِيهِ وَلَا تَا۟يۡءَسُوا۟ مِن رَّوۡحِ ٱللَّهِۖ إِنَّهُۥ لَا يَا۟يۡءَسُ مِن رَّوۡحِ ٱللَّهِ إِلَّا ٱلۡقَوۡمُ ٱلۡكَـٰفِرُونَ ﴾",
+    "explanationEs": "¡Hijos míos! Vuelvan [a Egipto], averigüen sobre José y su hermano, y no desesperen de la bondad de Dios, pues no desesperan de la bondad de Dios sino los incrédulos",
+    "note": "سُورَةُ يُوسُفَ (12:87)",
+    "noteEs": "Sura Yusuf (12:87)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/012087.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 116,
+    "subtitleAr": "آيَاتٌ",
+    "subtitleEs": "Ayat"
+   },
+   {
+    "text": "﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُوا۟ لِي وَلۡيُؤۡمِنُوا۟ بِي لَعَلَّهُمۡ يَرۡشُدُونَ ﴾",
+    "explanationEs": "Y si Mis siervos te preguntan por Mí [¡oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán",
+    "note": "سُورَةُ الْبَقَرَةِ (2:186)",
+    "noteEs": "Sura Al-Baqara (2:186)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002186.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 117
+   },
+   {
+    "text": "﴿ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ وَلَلۡءَاخِرَةُ خَيۡرٌ لَّكَ مِنَ ٱلۡأُولَىٰ وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰۤ ﴾",
+    "explanationEs": "que tu Señor no te ha abandonado ni aborrecido [oh, Mujámmad] La vida del más allá será mejor para ti que esta Tu Señor te agraciará y te complacerás",
+    "note": "سُورَةُ الضُّحَى (93:3-5)",
+    "noteEs": "Sura Ad-Duha (93:3-5)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/093003.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/093004.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/093005.mp3"
+    ],
+    "isAyah": true,
+    "itemNumber": 118
+   },
+   {
+    "text": "لاَ يَمُوتَنَّ أَحَدُكُمْ إِلاَّ وَهُوَ يُحْسِنُ الظَّنَّ بِاللَّهِ عَزَّ وَجَلَّ",
+    "explanationEs": "Que ninguno de ustedes muera sin tener buena opinión de Allah, Poderoso y Majestuoso.",
+    "note": "صحيح مسلم (2877) · صحيح",
+    "noteEs": "Sahih Muslim 2877 · Sahih",
+    "itemNumber": 119,
+    "subtitleAr": "أَحَادِيثُ",
+    "subtitleEs": "Hadices"
+   },
+   {
+    "text": "قَالَ اللَّهُ يَا ابْنَ آدَمَ إِنَّكَ مَا دَعَوْتَنِي وَرَجَوْتَنِي غَفَرْتُ لَكَ عَلَى مَا كَانَ فِيكَ وَلاَ أُبَالِي يَا ابْنَ آدَمَ لَوْ بَلَغَتْ ذُنُوبُكَ عَنَانَ السَّمَاءِ ثُمَّ اسْتَغْفَرْتَنِي غَفَرْتُ لَكَ وَلاَ أُبَالِي يَا ابْنَ آدَمَ إِنَّكَ لَوْ أَتَيْتَنِي بِقُرَابِ الأَرْضِ خَطَايَا ثُمَّ لَقِيتَنِي لاَ تُشْرِكُ بِي شَيْئًا لأَتَيْتُكَ بِقُرَابِهَا مَغْفِرَةً",
+    "explanationEs": "Allah dijo: «¡Hijo de Adán! Mientras Me invoques y esperes en Mí, te perdonaré lo que haya en ti sin importarme. ¡Hijo de Adán! Aunque tus pecados alcanzaran las nubes del cielo y Me pidieras perdón, te perdonaría sin importarme. ¡Hijo de Adán! Si vinieras a Mí con pecados casi del tamaño de la tierra y Me encontraras sin asociarme nada, te traería un perdón casi del tamaño de ella.»",
+    "note": "سنن الترمذي (3540) · حسن (الترمذي)",
+    "noteEs": "Sunan at-Tirmidhi 3540 · Hasan (at-Tirmidhi)",
+    "itemNumber": 120
+   },
+   {
+    "text": "رُوِيَ عَنِ الْحَسَنِ الْبَصْرِيِّ أَنَّ الْمُؤْمِنَ أَحْسَنَ الظَّنَّ بِرَبِّهِ فَأَحْسَنَ الْعَمَلَ، وَأَنَّ الْفَاجِرَ أَسَاءَ الظَّنَّ بِرَبِّهِ فَأَسَاءَ الْعَمَلَ.",
+    "explanationEs": "Se transmite de al-Hasan al-Basri que el creyente tiene buena opinión de su Señor y por eso obra bien, mientras que el pecador piensa mal de su Señor y por eso obra mal (sentido).",
+    "note": "أثر عن الحسن البصري (بالمعنى)",
+    "noteEs": "Atribuido a al-Hasan al-Basri (sentido)",
+    "itemNumber": 121,
+    "subtitleAr": "تَأَمُّلَاتٌ",
+    "subtitleEs": "Reflexiones"
+   },
+   {
+    "text": "اكْتُبْ أَمْرًا يُقْلِقُكَ وَاكْتُبْ تَحْتَهُ: «اللَّهُمَّ إِنِّي أُحْسِنُ الظَّنَّ بِكَ فَأَحْسِنْ لِي».",
+    "explanationEs": "Escribe algo que te preocupe y debajo escribe: «Oh Allah, tengo buena opinión de Ti; haz lo mejor para mí».",
+    "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
+    "noteEs": "Recuérdatelo hoy",
+    "itemNumber": 122,
+    "subtitleAr": "تَطْبِيقٌ عَمَلِيٌّ",
+    "subtitleEs": "Para practicar"
+   }
+  ]
+ }
+];
+const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6": "hd", "7": "rf", "8": "rf", "9": "pr", "10": "ay", "11": "ay", "12": "ay", "13": "hd", "14": "hd", "15": "hd", "16": "rf", "17": "rf", "18": "pr", "19": "ay", "20": "ay", "21": "ay", "22": "hd", "23": "hd", "24": "hd", "25": "rf", "26": "rf", "27": "pr", "28": "ay", "29": "ay", "30": "ay", "31": "hd", "32": "hd", "33": "hd", "34": "rf", "35": "pr", "36": "ay", "37": "ay", "38": "ay", "39": "hd", "40": "hd", "41": "rf", "42": "pr", "43": "ay", "44": "ay", "45": "ay", "46": "hd", "47": "hd", "48": "hd", "49": "rf", "50": "rf", "51": "pr", "52": "ay", "53": "ay", "54": "ay", "55": "hd", "56": "hd", "57": "hd", "58": "hd", "59": "rf", "60": "pr", "61": "ay", "62": "ay", "63": "ay", "64": "hd", "65": "hd", "66": "hd", "67": "rf", "68": "pr", "69": "ay", "70": "ay", "71": "ay", "72": "hd", "73": "hd", "74": "rf", "75": "pr", "76": "ay", "77": "ay", "78": "ay", "79": "hd", "80": "hd", "81": "hd", "82": "rf", "83": "pr", "84": "ay", "85": "ay", "86": "ay", "87": "hd", "88": "hd", "89": "hd", "90": "rf", "91": "pr", "92": "ay", "93": "ay", "94": "ay", "95": "hd", "96": "hd", "97": "hd", "98": "rf", "99": "pr", "100": "ay", "101": "ay", "102": "ay", "103": "hd", "104": "hd", "105": "hd", "106": "rf", "107": "pr", "108": "ay", "109": "ay", "110": "ay", "111": "hd", "112": "hd", "113": "hd", "114": "rf", "115": "pr", "116": "ay", "117": "ay", "118": "ay", "119": "hd", "120": "hd", "121": "rf", "122": "pr"};
+
+(function (global) {
+  const groups = qalbData;
+  const sectionModule = {
+    id: 'qalb',
+    getGroups: function () { return groups; },
+    findGroup: function (groupId) { return groups.find(function (g) { return g.id === groupId; }) || null; },
+    getTitle: function () { return (typeof currentLang !== 'undefined' && currentLang === 'es') ? 'El viaje del corazón' : 'رِحْلَةُ الْقَلْبِ'; },
+    isDevotional: true,
+    isQuranItem: function (item) { return !!(item && item.isAyah); },
+    getCountUnit: function (isEs) { return isEs ? 'elementos' : 'عناصر'; },
+    getItemLabel: function (isEs, n) {
+      var k = QALB_LABELS[n];
+      var ar = { ay: 'آية', hd: 'حديث', rf: 'تأمل', pr: 'تطبيق' }, es = { ay: 'Aya', hd: 'Hadiz', rf: 'Reflexión', pr: 'Práctica' };
+      return isEs ? (es[k] || 'Elemento') : (ar[k] || 'عنصر');
+    },
+    open: function (skipPushState) { if (typeof global.showSection === 'function') global.showSection('qalb', !!skipPushState); }
+  };
+  global.ZadSectionModules = global.ZadSectionModules || {};
+  global.ZadSectionModules['qalb'] = sectionModule;
+  global.openQalbSection = function (s) { sectionModule.open(!!s); };
+
+  /* Al final de cada etapa: súplicas relacionadas (con audio) y paso a la etapa siguiente. */
+  function isEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
+  function mk(tag, text, css) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (css) e.style.cssText = css; return e; }
+  function modGroup(sec, id) { try { var m = global.getSectionModule(sec); return m && m.findGroup ? m.findGroup(id) : null; } catch (e) { return null; } }
+  var orig = global.renderGroupItems;
+  if (typeof orig === 'function') {
+    global.renderGroupItems = function () {
+      var r = orig.apply(this, arguments);
+      try {
+        var cg = (typeof currentGroup !== 'undefined') ? currentGroup : null;
+        var box = document.getElementById('itemsContainer');
+        if (!box || !cg || (typeof currentSection === 'undefined' || currentSection !== 'qalb')) return r;
+        var old = box.querySelector('.qalb-extra'); if (old) old.remove();
+        var es = isEs(), wrap = mk('div', null, 'display:flex;flex-direction:column;gap:.6rem;margin-top:.6rem');
+        wrap.className = 'qalb-extra';
+        var sub = mk('div', es ? 'Súplicas relacionadas' : 'أَدْعِيَةٌ مُنَاسِبَةٌ', 'text-align:center;font-weight:800;font-size:1.1rem;padding:.8rem 1rem;border-radius:1rem;border:1px solid #a7f3d0;background:rgba(255,255,255,.9);color:#065f46');
+        wrap.appendChild(sub);
+        (cg.duas || []).forEach(function (p) {
+          var g = modGroup(p[0], p[1]); if (!g) return;
+          var b = mk('button', null, 'width:100%;display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.9rem 1rem;border-radius:1rem;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#0d9488,#065f46);color:#fff;font-weight:700;cursor:pointer;text-align:start;font-family:inherit');
+          b.type = 'button';
+          var l = mk('div'); l.appendChild(mk('div', es ? (g.titleEs || g.titleAr) : g.titleAr));
+          l.appendChild(mk('small', (g.items ? g.items.length : 0) + (es ? ' elementos' : ' عناصر'), 'display:block;font-weight:500;opacity:.8;font-size:.72rem;margin-top:.12rem'));
+          b.appendChild(l); b.appendChild(mk('span', es ? '→' : '←'));
+          b.onclick = function () { global.openGroup(p[1], false, p[0]); };
+          wrap.appendChild(b);
+        });
+        var i = groups.indexOf(cg), nx = groups[i + 1];
+        if (nx) {
+          var nb = mk('button', (es ? 'Siguiente etapa: ' : 'المحطة التالية: ') + (es ? nx.titleEs : nx.titleAr), 'width:100%;margin-top:.4rem;padding:.95rem;border-radius:1rem;border:0;background:linear-gradient(135deg,#0284c7,#0c4a6e);color:#fff;font-weight:800;cursor:pointer;font-family:inherit');
+          nb.type = 'button';
+          nb.onclick = function () { global.openGroup(nx.id, false, 'qalb'); window.scrollTo({ top: 0, behavior: 'instant' }); };
+          wrap.appendChild(nb);
+        }
+        box.appendChild(wrap);
+      } catch (e) {}
+      return r;
+    };
+  }
+})(window);

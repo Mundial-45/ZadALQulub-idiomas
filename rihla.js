@@ -1,226 +1,30 @@
-/*
- * رحلة القلب · El viaje del corazón (Zad al-Qulub)
- * Recorrido por 8 etapas del corazón. Cada etapa: ayat (texto uzmaní: Tanzil/Quran API; traducción: Isa García),
- * hadices (Bujari, Muslim, Tirmidhi: texto árabe de la edición hadith-api con número y grado),
- * súplicas (enlaza con los grupos ya existentes de la app, con sus audios) y reflexiones atribuidas.
- * Las traducciones de los hadices y las reflexiones son de redacción propia: conviene revisarlas.
- */
+/* Tarjeta de inicio de «رحلة القلب» (la sección en sí está en qalb.js y se carga al abrirla). */
 (function () {
   'use strict';
-  var STAGES = [{"id":"shukr","emo":"🌸","ar":"الشُّكْرُ","es":"Gratitud","da":"معرفة النعمة، وحمد المنعم، واستعمالها في طاعته","de":"Reconocer la bendición, alabar a Quien la da y usarla en Su obediencia","ayat":[{"ar":"وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٌ","es":"Y cuando su Señor anunció: \"Si Le agradecen, Él incrementará su sustento; y sepan que si lo rechazan, Su castigo será severo","rar":"سُورَةُ إِبْرَاهِيمَ (14:7)","res":"Sura Ibrahim (14:7)"},{"ar":"فَٱذۡكُرُونِيۤ أَذۡكُرۡكُمۡ وَٱشۡكُرُوا۟ لِي وَلَا تَكۡفُرُونِ","es":"Recuérdenme que Yo los recordaré; agradézcanme y no sean ingratos","rar":"سُورَةُ الْبَقَرَةِ (2:152)","res":"Sura Al-Baqara (2:152)"},{"ar":"وَلَقَدۡ ءَاتَيۡنَا لُقۡمَـٰنَ ٱلۡحِكۡمَةَ أَنِ ٱشۡكُرۡ لِلَّهِۚ وَمَن يَشۡكُرۡ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ حَمِيدٌ","es":"Agracié a Luqmán con la sabiduría [y le dije]: \"Sé agradecido con Dios, pues quien agradece lo hace en beneficio propio, mientras que el ingrato debe saber que Dios no precisa del agradecimiento [de las personas] y es digno de toda alabanza","rar":"سُورَةُ لُقْمَانَ (31:12)","res":"Sura Luqman (31:12)"}],"hadith":[{"ar":"عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ","es":"¡Qué asombroso es el asunto del creyente! Todo su asunto es un bien para él, y eso no ocurre con nadie salvo con el creyente: si le sucede algo agradable, agradece y eso es un bien para él; y si le sucede algo dañino, tiene paciencia y eso es un bien para él.","rar":"صحيح مسلم (2999)","res":"Sahih Muslim 2999","gar":"صحيح","ges":"Sahih"},{"ar":"أَفَلاَ أَكُونُ عَبْدًا شَكُورًا","es":"(El Profeta ﷺ rezaba de noche hasta que se le hinchaban los pies; cuando le decían algo al respecto, respondía:) «¿Acaso no he de ser un siervo agradecido?»","rar":"صحيح البخاري (1130)","res":"Sahih al-Bujari 1130","gar":"صحيح","ges":"Sahih"},{"ar":"انْظُرُوا إِلَى مَنْ أَسْفَلَ مِنْكُمْ وَلاَ تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ فَهُوَ أَجْدَرُ أَنْ لاَ تَزْدَرُوا نِعْمَةَ اللَّهِ","es":"Miren a quien está por debajo de ustedes y no miren a quien está por encima de ustedes; eso es lo más adecuado para que no menosprecien la bendición de Allah.","rar":"صحيح مسلم (2963)","res":"Sahih Muslim 2963","gar":"صحيح","ges":"Sahih"}],"duas":[["munajat","alabanza"],["azkar","sabah"],["azkar","masaa"]],"reflect":[{"ar":"قال ابن القيم: الشكر يقوم على ثلاثة أركان: اعتراف القلب بالنعمة، والثناء على المنعم باللسان، واستعمال النعمة في طاعته.","es":"Ibn al-Qayyim explica que la gratitud se apoya en tres pilares: reconocer la bendición con el corazón, alabar a Quien la concede con la lengua y usarla en Su obediencia con el cuerpo.","sar":"مدارج السالكين، منزلة الشكر (بالمعنى)","ses":"Madarij as-Salikin, estación de la gratitud (resumen del sentido)"},{"ar":"اسأل نفسك الليلة: ما ثلاث نعم لم أشكرها بعد؟ ثم قل: «اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك فلك الحمد ولك الشكر».","es":"Pregúntate esta noche: ¿cuáles son tres bendiciones que aún no he agradecido? Y luego di la súplica de la gratitud de la mañana.","sar":"تأمل","ses":"Para reflexionar"}]},{"id":"sabr","emo":"⛰️","ar":"الصَّبْرُ","es":"Paciencia","da":"حبس النفس على طاعة الله وعن معصيته وعلى أقداره","de":"Sostener el alma en la obediencia, lejos del pecado y ante los decretos de Allah","ayat":[{"ar":"وَلَنَبۡلُوَنَّكُم بِشَيۡءٍ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٍ مِّنَ ٱلۡأَمۡوَ ٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَ ٰتِۗ وَبَشِّرِ ٱلصَّـٰبِرِينَ ٱلَّذِينَ إِذَاۤ أَصَـٰبَتۡهُم مُّصِيبَةٌ قَالُوۤا۟ إِنَّا لِلَّهِ وَإِنَّاۤ إِلَيۡهِ رَ ٰجِعُونَ","es":"Los pondremos a prueba con algo de temor, hambre, pérdida de bienes materiales, vidas y frutos, pero albricia a los pacientes Aquellos que cuando les alcanza una desgracia dicen: \"De Dios provenimos, y a Él retornaremos [para que nos juzgue por nuestras acciones]","rar":"سُورَةُ الْبَقَرَةِ (2:155-156)","res":"Sura Al-Baqara (2:155-156)"},{"ar":"قُلۡ يَـٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُوا۟ فِي هَـٰذِهِ ٱلدُّنۡيَا حَسَنَةٌۗ وَأَرۡضُ ٱللَّهِ وَ ٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّـٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابٍ","es":"Diles: \"¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite","rar":"سُورَةُ الزُّمَرِ (39:10)","res":"Sura Az-Zumar (39:10)"},{"ar":"يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسۡتَعِينُوا۟ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ","es":"¡Oh, creyentes! Busquen ayuda en la paciencia y la oración; que Dios está con los pacientes","rar":"سُورَةُ الْبَقَرَةِ (2:153)","res":"Sura Al-Baqara (2:153)"}],"hadith":[{"ar":"مَا يَكُونُ عِنْدِي مِنْ خَيْرٍ فَلَنْ أَدَّخِرَهُ عَنْكُمْ، وَمَنْ يَسْتَعْفِفْ يُعِفَّهُ اللَّهُ، وَمَنْ يَسْتَغْنِ يُغْنِهِ اللَّهُ، وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ","es":"Lo que tenga de bien no se lo ocultaré. Quien se abstenga [de pedir], Allah lo preservará; quien se baste a sí mismo, Allah lo enriquecerá; y quien procure la paciencia, Allah le dará paciencia. Y a nadie se le ha dado una dádiva mejor ni más amplia que la paciencia.","rar":"صحيح البخاري (1469)","res":"Sahih al-Bujari 1469","gar":"صحيح","ges":"Sahih"},{"ar":"إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الأُولَى","es":"«La verdadera paciencia es la del primer golpe [de la desgracia].»","rar":"صحيح البخاري (1283)","res":"Sahih al-Bujari 1283","gar":"صحيح","ges":"Sahih"},{"ar":"مَا يُصِيبُ الْمُؤْمِنَ مِنْ وَصَبٍ وَلاَ نَصَبٍ وَلاَ سَقَمٍ وَلاَ حَزَنٍ حَتَّى الْهَمِّ يُهَمُّهُ إِلاَّ كُفِّرَ بِهِ مِنْ سَيِّئَاتِهِ","es":"No le alcanza al creyente fatiga, enfermedad, tristeza ni aflicción —hasta la preocupación que le inquieta— sin que Allah le borre con ello algunas de sus faltas.","rar":"صحيح مسلم (2573)","res":"Sahih Muslim 2573","gar":"صحيح","ges":"Sahih"}],"duas":[["adya","adya_karb_shidda"],["azkar","amr_yakrahuh"],["munajat","confianza"]],"reflect":[{"ar":"قال ابن القيم: الصبر ثلاثة أنواع: صبر على الطاعة، وصبر عن المعصية، وصبر على البلاء والأقدار المؤلمة.","es":"Ibn al-Qayyim distingue tres clases de paciencia: en la obediencia, para abandonar el pecado y ante las pruebas dolorosas del decreto.","sar":"مدارج السالكين، منزلة الصبر (بالمعنى)","ses":"Madarij as-Salikin, estación de la paciencia (resumen del sentido)"},{"ar":"الصبر الجميل لا شكوى فيه إلى الخلق، أما الشكوى إلى الله فمحمودة كما قال يعقوب عليه السلام: ﴿إنما أشكو بثي وحزني إلى الله﴾ [يوسف: 86].","es":"La paciencia hermosa no se queja ante las criaturas; quejarse ante Allah es loable, como hizo Yaqub (la paz sea con él): «Solo me quejo ante Allah de mi aflicción y mi tristeza» (12:86).","sar":"تأمل","ses":"Para reflexionar"}]},{"id":"tawba","emo":"💧","ar":"التَّوْبَةُ","es":"Arrepentimiento","da":"الرجوع إلى الله بالندم والإقلاع والعزم على ألا يعود","de":"Volver a Allah con remordimiento, abandono del pecado y propósito de no repetirlo","ayat":[{"ar":"قُلۡ يَـٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُوا۟ عَلَىٰۤ أَنفُسِهِمۡ لَا تَقۡنَطُوا۟ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ","es":"Di: \"¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso","rar":"سُورَةُ الزُّمَرِ (39:53)","res":"Sura Az-Zumar (39:53)"},{"ar":"يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوۤا۟ إِلَى ٱللَّهِ تَوۡبَةً نَّصُوحًا عَسَىٰ رَبُّكُمۡ أَن يُكَفِّرَ عَنكُمۡ سَيِّءَاتِكُمۡ وَيُدۡخِلَكُمۡ جَنَّـٰتٍ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَـٰرُ يَوۡمَ لَا يُخۡزِي ٱللَّهُ ٱلنَّبِيَّ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥۖ نُورُهُمۡ يَسۡعَىٰ بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَـٰنِهِمۡ يَقُولُونَ رَبَّنَاۤ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَاۤۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٍ قَدِيرٌ","es":"¡Creyentes! Arrepiéntanse sinceramente ante Dios, puede que así su Señor borre sus faltas y los introduzca en jardines del Paraíso por donde corren ríos. Ese día Dios no avergonzará al Profeta ni a los que creyeron junto a él. Una luz se extenderá delante de ellos y a su derecha, y ellos dirán: \"¡Señor nuestro! Auméntanos nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso","rar":"سُورَةُ التَّحْرِيمِ (66:8)","res":"Sura At-Tahrim (66:8)"},{"ar":"إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلًا صَـٰلِحًا فَأُو۟لَـٰۤئِكَ يُبَدِّلُ ٱللَّهُ سَيِّءَاتِهِمۡ حَسَنَـٰتٍۗ وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًا","es":"salvo quienes se arrepientan, crean y hagan obras de bien. A estos Dios les perdonará sus pecados, y en su lugar les registrará buenas obras. Dios es Absolvedor, Misericordioso","rar":"سُورَةُ الْفُرْقَانِ (25:70)","res":"Sura Al-Furqan (25:70)"}],"hadith":[{"ar":"إِنَّ اللَّهَ يَقْبَلُ تَوْبَةَ الْعَبْدِ مَا لَمْ يُغَرْغِرْ","es":"Allah acepta el arrepentimiento del siervo mientras no llegue al estertor de la muerte.","rar":"سنن الترمذي (3537)","res":"Sunan at-Tirmidhi 3537","gar":"حسن","ges":"Hasan"},{"ar":"لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ الْمُؤْمِنِ مِنْ رَجُلٍ فِي أَرْضٍ دَوِيَّةٍ مَهْلَكَةٍ مَعَهُ رَاحِلَتُهُ عَلَيْهَا طَعَامُهُ وَشَرَابُهُ فَنَامَ فَاسْتَيْقَظَ وَقَدْ ذَهَبَتْ فَطَلَبَهَا حَتَّى أَدْرَكَهُ الْعَطَشُ ثُمَّ قَالَ أَرْجِعُ إِلَى مَكَانِي الَّذِي كُنْتُ فِيهِ فَأَنَامُ حَتَّى أَمُوتَ . فَوَضَعَ رَأْسَهُ عَلَى سَاعِدِهِ لِيَمُوتَ فَاسْتَيْقَظَ وَعِنْدَهُ رَاحِلَتُهُ وَعَلَيْهَا زَادُهُ وَطَعَامُهُ وَشَرَابُهُ فَاللَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ الْعَبْدِ الْمُؤْمِنِ مِنْ هَذَا بِرَاحِلَتِهِ وَزَادِهِ","es":"Allah se alegra más por el arrepentimiento de Su siervo creyente que un hombre en una tierra desierta y mortal, con su montura cargada de comida y bebida: se duerme, despierta y la montura se ha ido; la busca hasta que le alcanza la sed y se dice: “Volveré a mi lugar y dormiré hasta morir”. Apoya la cabeza en el brazo para morir, pero despierta y su montura está a su lado con su provisión, su comida y su bebida. Allah se alegra más del arrepentimiento del siervo creyente que este hombre por su montura y su provisión.","rar":"صحيح مسلم (2744)","res":"Sahih Muslim 2744","gar":"صحيح","ges":"Sahih"},{"ar":"اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ","es":"El señor de las súplicas de perdón es decir: «Oh Allah, Tú eres mi Señor, no hay más dios que Tú; me creaste y yo soy Tu siervo, y mantengo Tu pacto y Tu promesa en la medida de mi capacidad. Me refugio en Ti del mal que he hecho. Reconozco ante Ti Tu bendición sobre mí y reconozco mi pecado; perdóname, pues nadie perdona los pecados sino Tú.»","rar":"صحيح البخاري (6306)","res":"Sahih al-Bujari 6306","gar":"صحيح","ges":"Sahih"}],"duas":[["azkar","istighfar_tawbah"],["adya","adya_tawba_maghfirah"],["munajat","arrepentimiento"]],"reflect":[{"ar":"شروط التوبة: الإقلاع عن المعصية، والندم على فعلها، والعزم ألا يعود إليها، فإن كانت متعلقة بحق آدمي فرابعها رد الحق إلى صاحبه أو استحلاله.","es":"Las condiciones del arrepentimiento: abandonar el pecado, arrepentirse de haberlo cometido, resolver no volver a él y, si implica el derecho de una persona, devolvérselo o pedirle que te perdone.","sar":"رياض الصالحين للنووي، باب التوبة (بالمعنى)","ses":"Riyad as-Salihin de an-Nawawi, capítulo del arrepentimiento (resumen del sentido)"},{"ar":"لا تؤخر التوبة لأن الباب مفتوح: فلا يأس مع رحمة الله، ولا أمان مع الغفلة عن الموت.","es":"No pospongas el arrepentimiento: la puerta está abierta, no hay desesperación con la misericordia de Allah ni seguridad si olvidas la muerte.","sar":"تأمل","ses":"Para reflexionar"}]},{"id":"tawakkul","emo":"🕊️","ar":"التَّوَكُّلُ عَلَى اللهِ","es":"Confianza en Allah","da":"صدق الاعتماد على الله مع الأخذ بالأسباب","de":"Apoyar el corazón en Allah con sinceridad, tomando a la vez los medios","ayat":[{"ar":"وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥۤۚ إِنَّ ٱللَّهَ بَـٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٍ قَدۡرًا","es":"y le dará sustento de donde no lo esperaba. Quien deposite su confianza en Dios, sepa que Él le será suficiente. Dios hará que el designio se cumpla, y ha establecido para cada cosa un término y una medida","rar":"سُورَةُ الطَّلَاقِ (65:3)","res":"Sura At-Talaq (65:3)"},{"ar":"ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُوا۟ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَـٰنًا وَقَالُوا۟ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ","es":"A ellos les fue dicho: \"Los enemigos se han agrupado contra ustedes, no podrán con ellos\". Pero esto solo les aumentó la fe y dijeron: \"Dios es suficiente para nosotros, porque Él es el mejor protector","rar":"سُورَةُ آلِ عِمْرَانَ (3:173)","res":"Sura Aal Imran (3:173)"},{"ar":"وَمَا لَنَاۤ أَلَّا نَتَوَكَّلَ عَلَى ٱللَّهِ وَقَدۡ هَدَىٰنَا سُبُلَنَاۚ وَلَنَصۡبِرَنَّ عَلَىٰ مَاۤ ءَاذَيۡتُمُونَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُتَوَكِّلُونَ","es":"Nosotros nos encomendamos a Dios, pues Él nos ha guiado por Su camino, y seremos pacientes ante sus hostilidades. A Dios se encomiendan quienes en Él confían","rar":"سُورَةُ إِبْرَاهِيمَ (14:12)","res":"Sura Ibrahim (14:12)"}],"hadith":[{"ar":"لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا","es":"Si confiaran en Allah como se debe confiar en Él, los sustentaría como sustenta a las aves: salen por la mañana con el buche vacío y regresan por la tarde repletas.","rar":"سنن الترمذي (2344)","res":"Sunan at-Tirmidhi 2344","gar":"صحيح (الألباني)","ges":"Sahih (al-Albani)"},{"ar":"حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلاَمُ حِينَ أُلْقِيَ فِي النَّارِ، وَقَالَهَا مُحَمَّدٌ صلى الله عليه وسلم حِينَ قَالُوا إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ","es":"Dijo Ibn Abbas: «“Nos basta Allah, ¡qué excelente Garante!” lo dijo Ibrahim (la paz sea con él) cuando fue arrojado al fuego, y lo dijo Muhammad ﷺ cuando le dijeron: “La gente se ha reunido contra ustedes…”».","rar":"صحيح البخاري (4563)","res":"Sahih al-Bujari 4563","gar":"صحيح","ges":"Sahih"},{"ar":"هُمُ الَّذِينَ لاَ يَسْتَرْقُونَ، وَلاَ يَتَطَيَّرُونَ، وَلاَ يَكْتَوُونَ وَعَلَى رَبِّهِمْ يَتَوَكَّلُونَ","es":"[Son] aquellos que no piden ruqya, no se guían por presagios de aves, no se cauterizan y se encomiendan a su Señor.","rar":"صحيح البخاري (5705)","res":"Sahih al-Bujari 5705","gar":"صحيح","ges":"Sahih"}],"duas":[["munajat","confianza"],["azkar","sabah"],["azkar","ind_faza"]],"reflect":[{"ar":"التوكل لا ينافي الأسباب: فقد قال ﷺ للأعرابي: «اعقلها وتوكل» (الترمذي 2517)، فالقلب متعلق بالله والجوارح تعمل.","es":"La confianza en Allah no se opone a tomar los medios: el Profeta ﷺ dijo al beduino «Átala y confía en Allah» (at-Tirmidhi 2517). El corazón se apoya en Allah y los miembros trabajan.","sar":"تأمل","ses":"Para reflexionar"}]},{"id":"ikhlas","emo":"✨","ar":"الْإِخْلَاصُ","es":"Sinceridad","da":"تصفية العمل من كل شائبة، قصدًا لوجه الله وحده","de":"Purificar la obra de toda mezcla, buscando solo el rostro de Allah","ayat":[{"ar":"وَمَاۤ أُمِرُوۤا۟ إِلَّا لِيَعۡبُدُوا۟ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَاۤءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤۡتُوا۟ ٱلزَّكَوٰةَۚ وَذَ ٰلِكَ دِينُ ٱلۡقَيِّمَةِ","es":"en la que únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad, que realizaran la oración y pagaran el zakat, pues esa es la verdadera religión","rar":"سُورَةُ الْبَيِّنَةِ (98:5)","res":"Sura Al-Bayyina (98:5)"},{"ar":"قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَـٰلَمِينَ لَا شَرِيكَ لَهُۥۖ وَبِذَ ٰلِكَ أُمِرۡتُ وَأَنَا۠ أَوَّلُ ٱلۡمُسۡلِمِينَ","es":"Diles: \"Mi oración, mi ofrenda, mi vida y mi muerte pertenecen a Dios, Señor del universo Quien no tiene iguales. Esto es lo que se me ha ordenado creer, y soy el primero en someterse a Dios","rar":"سُورَةُ الْأَنْعَامِ (6:162-163)","res":"Sura Al-Anam (6:162-163)"},{"ar":"إِنَّاۤ أَنزَلۡنَاۤ إِلَيۡكَ ٱلۡكِتَـٰبَ بِٱلۡحَقِّ فَٱعۡبُدِ ٱللَّهَ مُخۡلِصًا لَّهُ ٱلدِّينَ أَلَا لِلَّهِ ٱلدِّينُ ٱلۡخَالِصُۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦۤ أَوۡلِيَاۤءَ مَا نَعۡبُدُهُمۡ إِلَّا لِيُقَرِّبُونَاۤ إِلَى ٱللَّهِ زُلۡفَىٰۤ إِنَّ ٱللَّهَ يَحۡكُمُ بَيۡنَهُمۡ فِي مَا هُمۡ فِيهِ يَخۡتَلِفُونَۗ إِنَّ ٱللَّهَ لَا يَهۡدِي مَنۡ هُوَ كَـٰذِبٌ كَفَّارٌ","es":"Te he revelado el Libro [¡oh, Mujámmad!] con la Verdad; adora solo a Dios rindiéndole culto sincero ¿Acaso no se le debe rendir culto sincero a Dios? Aquellos que toman a otros como protectores [y objeto de adoración] fuera de Él, dicen: \"Solo los adoramos para que nos acerquen a Dios [e intercedan por nosotros]\". Dios juzgará entre ellos [y los creyentes] acerca de lo que discrepan. Dios no guía a quien es mentiroso y niega la verdad","rar":"سُورَةُ الزُّمَرِ (39:2-3)","res":"Sura Az-Zumar (39:2-3)"}],"hadith":[{"ar":"إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ","es":"Las obras valen por las intenciones, y cada persona obtendrá lo que se propuso. Quien emigró hacia Allah y Su Mensajero, su emigración es hacia Allah y Su Mensajero; y quien emigró por un beneficio mundano o por casarse con una mujer, su emigración es hacia aquello por lo que emigró.","rar":"صحيح البخاري (1)","res":"Sahih al-Bujari 1","gar":"صحيح","ges":"Sahih"},{"ar":"قَالَ اللَّهُ تَبَارَكَ وَتَعَالَى أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ مَنْ عَمِلَ عَمَلاً أَشْرَكَ فِيهِ مَعِي غَيْرِي تَرَكْتُهُ وَشِرْكَهُ","es":"Dijo Allah, Bendito y Altísimo: «Yo soy el más autosuficiente de los asociados respecto a la asociación. Quien realice una obra en la que me asocie a otro, lo dejo a él y a su asociación.»","rar":"صحيح مسلم (2985)","res":"Sahih Muslim 2985","gar":"صحيح","ges":"Sahih"}],"duas":[["munajat","guia"],["adya","adya_quraniya"],["azkar","sabah"]],"reflect":[{"ar":"قال الفضيل بن عياض: ترك العمل من أجل الناس رياء، والعمل من أجل الناس شرك، والإخلاص أن يعافيك الله منهما.","es":"Al-Fudayl ibn Iyad dijo, en sentido: dejar una obra por la gente es ostentación, hacerla por la gente es asociación, y la sinceridad es que Allah te libre de ambas.","sar":"ينسب إلى الفضيل بن عياض، ونقله النووي في الأذكار (بالمعنى)","ses":"Atribuido a al-Fudayl ibn Iyad y citado por an-Nawawi en al-Adhkar (sentido)"}]},{"id":"mahabba","emo":"❤️","ar":"مَحَبَّةُ اللهِ","es":"Amor a Allah","da":"ميل القلب إلى الله تعظيمًا وتعلقًا واتباعًا لرسوله","de":"La inclinación del corazón hacia Allah, con veneración, apego y seguimiento de Su Mensajero","ayat":[{"ar":"يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ مَن يَرۡتَدَّ مِنكُمۡ عَن دِينِهِۦ فَسَوۡفَ يَأۡتِي ٱللَّهُ بِقَوۡمٍ يُحِبُّهُمۡ وَيُحِبُّونَهُۥۤ أَذِلَّةٍ عَلَى ٱلۡمُؤۡمِنِينَ أَعِزَّةٍ عَلَى ٱلۡكَـٰفِرِينَ يُجَـٰهِدُونَ فِي سَبِيلِ ٱللَّهِ وَلَا يَخَافُونَ لَوۡمَةَ لَاۤئِمٍۚ ذَ ٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَاۤءُۚ وَٱللَّهُ وَ ٰسِعٌ عَلِيمٌ","es":"¡Oh, creyentes! Si apostatan de su religión, Dios los suplantará por otros a quienes amará y ellos Lo amarán, que serán compasivos con los creyentes, severos con los que niegan la verdad, y combatirán por la causa de Dios sin temor a los reproches. Esas son las cualidades de quienes Dios ha bendecido. Dios es Vasto, todo lo sabe","rar":"سُورَةُ الْمَائِدَةِ (5:54)","res":"Sura Al-Maida (5:54)"},{"ar":"قُلۡ إِن كُنتُمۡ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِي يُحۡبِبۡكُمُ ٱللَّهُ وَيَغۡفِرۡ لَكُمۡ ذُنُوبَكُمۡۚ وَٱللَّهُ غَفُورٌ رَّحِيمٌ","es":"Di: \"Si verdaderamente aman a Dios, ¡síganme!, que Dios los amará y perdonará sus pecados\". Dios es Absolvedor, Misericordioso","rar":"سُورَةُ آلِ عِمْرَانَ (3:31)","res":"Sura Aal Imran (3:31)"},{"ar":"وَمِنَ ٱلنَّاسِ مَن يَتَّخِذُ مِن دُونِ ٱللَّهِ أَندَادًا يُحِبُّونَهُمۡ كَحُبِّ ٱللَّهِۖ وَٱلَّذِينَ ءَامَنُوۤا۟ أَشَدُّ حُبًّا لِّلَّهِۗ وَلَوۡ يَرَى ٱلَّذِينَ ظَلَمُوۤا۟ إِذۡ يَرَوۡنَ ٱلۡعَذَابَ أَنَّ ٱلۡقُوَّةَ لِلَّهِ جَمِيعًا وَأَنَّ ٱللَّهَ شَدِيدُ ٱلۡعَذَابِ","es":"Existen personas que toman en lugar de Dios a otros que consideran iguales [a Dios], y los aman como solo debe amarse a Dios; pero los creyentes aman más a Dios [de lo que éstos aman a sus divinidades]. Ya sabrán los injustos cuando vean el suplicio que les espera, que a Dios pertenece el poder absoluto y que Dios es severo en el castigo","rar":"سُورَةُ الْبَقَرَةِ (2:165)","res":"Sura Al-Baqara (2:165)"}],"hadith":[{"ar":"ثَلاَثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلاَوَةَ الإِيمَانِ أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا، وَأَنْ يُحِبَّ الْمَرْءَ لاَ يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ","es":"Quien tenga tres cosas encontrará la dulzura de la fe: que Allah y Su Mensajero le sean más queridos que todo lo demás; que ame a una persona solo por Allah; y que deteste volver a la incredulidad como detesta ser arrojado al fuego.","rar":"صحيح البخاري (16)","res":"Sahih al-Bujari 16","gar":"صحيح","ges":"Sahih"},{"ar":"إِنَّ اللَّهَ قَالَ مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إِلَىَّ عَبْدِي بِشَىْءٍ أَحَبَّ إِلَىَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْتُ سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطُشُ بِهَا وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَإِنْ سَأَلَنِي لأُعْطِيَنَّهُ، وَلَئِنِ اسْتَعَاذَنِي لأُعِيذَنَّهُ، وَمَا تَرَدَّدْتُ عَنْ شَىْءٍ أَنَا فَاعِلُهُ تَرَدُّدِي عَنْ نَفْسِ الْمُؤْمِنِ، يَكْرَهُ الْمَوْتَ وَأَنَا أَكْرَهُ مَسَاءَتَهُ","es":"Allah dijo: «Quien se enemiste con un amigo Mío, Yo le declaro la guerra. Mi siervo no se acerca a Mí con nada más querido que lo que le he obligado; y Mi siervo sigue acercándose a Mí con obras voluntarias hasta que Yo lo amo. Y cuando lo amo, soy su oído con el que oye, su vista con la que ve, su mano con la que golpea y su pie con el que camina. Si Me pide, se lo concedo; y si busca refugio en Mí, lo protejo.»","rar":"صحيح البخاري (6502)","res":"Sahih al-Bujari 6502","gar":"صحيح","ges":"Sahih"},{"ar":"مَنْ أَحَبَّ لِقَاءَ اللَّهِ أَحَبَّ اللَّهُ لِقَاءَهُ، وَمَنْ كَرِهَ لِقَاءَ اللَّهِ كَرِهَ اللَّهُ لِقَاءَهُ","es":"Quien ama encontrarse con Allah, Allah ama encontrarse con él; y quien detesta encontrarse con Allah, Allah detesta encontrarse con él.","rar":"صحيح البخاري (6507)","res":"Sahih al-Bujari 6507","gar":"صحيح","ges":"Sahih"}],"duas":[["munajat","amor"],["munajat","atributos"],["azkar","sabah"]],"reflect":[{"ar":"علامة محبة الله اتباع رسوله ﷺ كما في آية آل عمران 31: ﴿قل إن كنتم تحبون الله فاتبعوني يحببكم الله﴾.","es":"La señal del amor a Allah es seguir a Su Mensajero ﷺ, como indica el versículo 3:31.","sar":"تأمل","ses":"Para reflexionar"},{"ar":"ذكر ابن القيم في مدارج السالكين أن المحبة هي المنزلة التي فيها تنافس المتنافسون وإليها شخص العاملون.","es":"Ibn al-Qayyim, en Madarij as-Salikin, la describe como la estación por la que compiten los que compiten y hacia la que se dirigen los que obran (sentido).","sar":"مدارج السالكين، منزلة المحبة (بالمعنى)","ses":"Madarij as-Salikin, estación del amor (sentido)"}]},{"id":"khawf","emo":"⚖️","ar":"الْخَوْفُ وَالرَّجَاءُ","es":"Temor y esperanza","da":"جناحا القلب إلى الله: خوف يمنع من المعصية ورجاء يبعث على الطاعة","de":"Las dos alas del corazón: temor que frena el pecado y esperanza que impulsa la obediencia","ayat":[{"ar":"تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفًا وَطَمَعًا وَمِمَّا رَزَقۡنَـٰهُمۡ يُنفِقُونَ","es":"se levantan de sus lechos para invocar a su Señor con temor y anhelo [de Su respuesta], y dan en caridad parte de lo que les he proveído","rar":"سُورَةُ السَّجْدَةِ (32:16)","res":"Sura As-Sajda (32:16)"},{"ar":"أَمَّنۡ هُوَ قَـٰنِتٌ ءَانَاۤءَ ٱلَّيۡلِ سَاجِدًا وَقَاۤئِمًا يَحۡذَرُ ٱلۡءَاخِرَةَ وَيَرۡجُوا۟ رَحۡمَةَ رَبِّهِۦۗ قُلۡ هَلۡ يَسۡتَوِي ٱلَّذِينَ يَعۡلَمُونَ وَٱلَّذِينَ لَا يَعۡلَمُونَۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلۡأَلۡبَـٰبِ","es":"¿Acaso se puede comparar a [ese incrédulo] con quien se prosterna e inclina [en oración] consagrándose en la noche, está consciente de la otra vida y anhela la misericordia de su Señor? Dile: \"¿Acaso son iguales los que tienen conocimiento y los que no tienen conocimiento?\" Solo reflexionan los dotados de entendimiento","rar":"سُورَةُ الزُّمَرِ (39:9)","res":"Sura Az-Zumar (39:9)"},{"ar":"نَبِّئۡ عِبَادِيۤ أَنِّيۤ أَنَا ٱلۡغَفُورُ ٱلرَّحِيمُ وَأَنَّ عَذَابِي هُوَ ٱلۡعَذَابُ ٱلۡأَلِيمُ","es":"Anúnciales a Mis siervos [oh, Mujámmad] que soy el Absolvedor, el Misericordioso y que Mi castigo es el verdadero castigo doloroso","rar":"سُورَةُ الْحِجْرِ (15:49-50)","res":"Sura Al-Hijr (15:49-50)"}],"hadith":[{"ar":"لَوْ يَعْلَمُ الْمُؤْمِنُ مَا عِنْدَ اللَّهِ مِنَ الْعُقُوبَةِ مَا طَمِعَ بِجَنَّتِهِ أَحَدٌ وَلَوْ يَعْلَمُ الْكَافِرُ مَا عِنْدَ اللَّهِ مِنَ الرَّحْمَةِ مَا قَنِطَ مِنْ جَنَّتِهِ أَحَدٌ","es":"Si el creyente supiera el castigo que hay junto a Allah, nadie anhelaría Su Paraíso; y si el incrédulo supiera la misericordia que hay junto a Allah, nadie desesperaría de Su Paraíso.","rar":"صحيح مسلم (2755)","res":"Sahih Muslim 2755","gar":"صحيح","ges":"Sahih"},{"ar":"يَقُولُ اللَّهُ تَعَالَى أَنَا عِنْدَ ظَنِّ عَبْدِي بِي، وَأَنَا مَعَهُ إِذَا ذَكَرَنِي، فَإِنْ ذَكَرَنِي فِي نَفْسِهِ ذَكَرْتُهُ فِي نَفْسِي، وَإِنْ ذَكَرَنِي فِي مَلأٍ ذَكَرْتُهُ فِي مَلأٍ خَيْرٍ مِنْهُمْ، وَإِنْ تَقَرَّبَ إِلَىَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا، وَإِنْ تَقَرَّبَ إِلَىَّ ذِرَاعًا تَقَرَّبْتُ إِلَيْهِ بَاعًا، وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً","es":"Allah, el Altísimo, dice: «Yo estoy según la opinión que Mi siervo tiene de Mí, y estoy con él cuando Me recuerda. Si Me recuerda en su interior, lo recuerdo en Mí; si Me recuerda en un grupo, lo recuerdo en un grupo mejor. Si se acerca a Mí un palmo, me acerco a él un codo; si se acerca un codo, me acerco una braza; y si viene a Mí caminando, voy a él corriendo.»","rar":"صحيح البخاري (7405)","res":"Sahih al-Bujari 7405","gar":"صحيح","ges":"Sahih"},{"ar":"جَعَلَ اللَّهُ الرَّحْمَةَ مِائَةَ جُزْءٍ، فَأَمْسَكَ عِنْدَهُ تِسْعَةً وَتِسْعِينَ جُزْءًا، وَأَنْزَلَ فِي الأَرْضِ جُزْءًا وَاحِدًا، فَمِنْ ذَلِكَ الْجُزْءِ يَتَرَاحَمُ الْخَلْقُ، حَتَّى تَرْفَعَ الْفَرَسُ حَافِرَهَا عَنْ وَلَدِهَا خَشْيَةَ أَنْ تُصِيبَهُ","es":"Allah dividió la misericordia en cien partes; retuvo noventa y nueve junto a Él y envió una sola parte a la tierra; de esa parte se compadecen las criaturas, hasta el punto de que la yegua levanta su pezuña de su cría por temor a lastimarla.","rar":"صحيح البخاري (6000)","res":"Sahih al-Bujari 6000","gar":"صحيح","ges":"Sahih"}],"duas":[["munajat","esperanza"],["munajat","refugio"],["adya","adya_tawba_maghfirah"]],"reflect":[{"ar":"يُنسب إلى أهل العلم، ومنهم ابن القيم، تشبيه القلب في سيره إلى الله بطائر: المحبة رأسه، والخوف والرجاء جناحاه.","es":"Se atribuye a los sabios, entre ellos Ibn al-Qayyim, la imagen del corazón en su viaje hacia Allah como un ave: el amor es su cabeza, y el temor y la esperanza son sus dos alas.","sar":"مدارج السالكين (بالمعنى)","ses":"Madarij as-Salikin (sentido)"}]},{"id":"rida","emo":"🌙","ar":"الرِّضَا","es":"Satisfacción con Allah","da":"طمأنينة القلب بقضاء الله وقدره وبما قسم له","de":"La serenidad del corazón ante el decreto de Allah y lo que Él ha repartido","ayat":[{"ar":"جَزَاۤؤُهُمۡ عِندَ رَبِّهِمۡ جَنَّـٰتُ عَدۡنٍ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَـٰرُ خَـٰلِدِينَ فِيهَاۤ أَبَدًاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُوا۟ عَنۡهُۚ ذَ ٰلِكَ لِمَنۡ خَشِيَ رَبَّهُۥ","es":"Ellos recibirán como recompensa de su Señor Jardines del Edén por donde corren ríos, en los que estarán eternamente. Dios estará complacido con ellos y ellos lo estarán con Él. Esto es lo que aguarda a quienes hayan tenido temor de Dios","rar":"سُورَةُ الْبَيِّنَةِ (98:8)","res":"Sura Al-Bayyina (98:8)"},{"ar":"يَـٰۤأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ٱرۡجِعِيۤ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرۡضِيَّةً","es":"[Le será dicho al creyente:] \"¡Oh, alma que estás en paz con tu Señor Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo","rar":"سُورَةُ الْفَجْرِ (89:27-28)","res":"Sura Al-Fajr (89:27-28)"},{"ar":"قَالَ ٱللَّهُ هَـٰذَا يَوۡمُ يَنفَعُ ٱلصَّـٰدِقِينَ صِدۡقُهُمۡۚ لَهُمۡ جَنَّـٰتٌ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَـٰرُ خَـٰلِدِينَ فِيهَاۤ أَبَدًاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُوا۟ عَنۡهُۚ ذَ ٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ","es":"Dios dirá [el Día del Juicio]: \"Este es el día en que los sinceros disfrutarán su sinceridad. Tendrán jardines por donde corren ríos, en los que estarán por toda la eternidad. Dios estará complacido de ellos y ellos con Él. Esa será la bienaventuranza","rar":"سُورَةُ الْمَائِدَةِ (5:119)","res":"Sura Al-Maida (5:119)"}],"hadith":[{"ar":"ذَاقَ طَعْمَ الإِيمَانِ مَنْ رَضِيَ بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ رَسُولاً","es":"Ha probado el sabor de la fe quien se complace con Allah como Señor, con el Islam como religión y con Muhammad como Mensajero.","rar":"صحيح مسلم (34)","res":"Sahih Muslim 34","gar":"صحيح","ges":"Sahih"},{"ar":"إِنَّ عِظَمَ الْجَزَاءِ مَعَ عِظَمِ الْبَلاَءِ وَإِنَّ اللَّهَ إِذَا أَحَبَّ قَوْمًا ابْتَلاَهُمْ فَمَنْ رَضِيَ فَلَهُ الرِّضَا وَمَنْ سَخِطَ فَلَهُ السَّخَطُ","es":"La gran recompensa viene con la gran prueba; y cuando Allah ama a un pueblo, lo pone a prueba. Quien se complace, obtiene la complacencia; y quien se disgusta, obtiene el disgusto.","rar":"سنن الترمذي (2396)","res":"Sunan at-Tirmidhi 2396","gar":"حسن (الترمذي)","ges":"Hasan (at-Tirmidhi)"}],"duas":[["munajat","confianza"],["munajat","guia"],["munajat","final"]],"reflect":[{"ar":"الرضا سكون القلب تحت مجاري الأحكام، وهو غير الصبر: فالصابر يكره ما نزل به ويثبت، والراضي تطمئن نفسه.","es":"La satisfacción es la calma del corazón ante los decretos; se distingue de la paciencia: el paciente soporta lo que le disgusta, el satisfecho encuentra paz (sentido).","sar":"من كلام أهل العلم (بالمعنى)","ses":"De la enseñanza de los sabios (sentido)"}]}];
   function isEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
-  function mk(tag, cls, text) { var el = document.createElement(tag); if (cls) el.className = cls; if (text != null) el.textContent = text; return el; }
-  function modGroup(sec, id) { try { var m = getSectionModule(sec); return m && typeof m.findGroup === 'function' ? m.findGroup(id) : null; } catch (e) { return null; } }
-  var SEC = { azkar: ['أذكار', 'Azkar'], adya: ['أدعية', 'Súplicas'], munajat: ['مناجاة', 'Munayat'] };
-  var GRAD = ['linear-gradient(135deg,#059669,#115e59)', 'linear-gradient(135deg,#0284c7,#0f766e)', 'linear-gradient(135deg,#0d9488,#065f46)', 'linear-gradient(135deg,#0891b2,#0369a1)', 'linear-gradient(135deg,#047857,#164e63)', 'linear-gradient(135deg,#14b8a6,#0369a1)'];
-  var KEY = 'zad_rihla_done_v1';
-  function done() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
-  function setDone(id, v) { var d = done(); if (v) d[id] = 1; else delete d[id]; try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
-
-  var CSS = [
-    '.rh-view{display:block}.rh-view.hidden{display:none}',
-    '.rh-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-bottom:.75rem;border-bottom:1px solid #e2e8f0;margin-bottom:1rem}',
-    'html.dark .rh-head{border-color:#1e293b}',
-    '.rh-back{font-size:.875rem;font-weight:600;color:#047857;background:#ecfdf5;border:1px solid #a7f3d0;padding:.375rem .75rem;border-radius:.75rem;cursor:pointer}',
-    'html.dark .rh-back{color:#34d399;background:rgba(2,44,34,.5);border-color:#065f46}',
-    '.rh-title{flex:1;text-align:center;font-weight:800;font-size:1.15rem;line-height:1.5;color:#1e293b}',
-    'html.dark .rh-title{color:#f1f5f9}',
-    '.rh-hint{font-size:.85rem;color:#64748b;text-align:center;margin-bottom:.9rem;line-height:1.7}',
-    '.rh-list{display:flex;flex-direction:column;gap:.7rem}',
-    '.rh-stage{width:100%;display:flex;align-items:center;gap:.8rem;padding:.9rem 1rem;border-radius:1rem;border:1px solid #bae6fd;background:linear-gradient(135deg,#f0f9ff,#e0f2fe);color:#0c4a6e;text-align:start;cursor:pointer}',
-    'html.dark .rh-stage{background:linear-gradient(135deg,#0c2a43,#082f49);border-color:#075985;color:#e0f2fe}',
-    '.rh-num{flex:none;width:2.1rem;height:2.1rem;border-radius:999px;background:#0284c7;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}',
-    '.rh-num.ok{background:#059669}',
-    '.rh-stage b{display:block;font-size:1.02rem}.rh-stage small{display:block;opacity:.8;font-size:.74rem;margin-top:.15rem;line-height:1.5}',
-    '.rh-emo{flex:none;font-size:1.6rem}',
-    '.rh-sec{font-weight:800;font-size:.95rem;color:#0369a1;margin:1.1rem 0 .5rem;display:flex;align-items:center;gap:.4rem}',
-    'html.dark .rh-sec{color:#7dd3fc}',
-    '.rh-card{border-radius:1rem;border:1px solid #e2e8f0;background:#fff;padding:1rem;margin-bottom:.7rem;box-shadow:0 1px 2px rgba(0,0,0,.05)}',
-    'html.dark .rh-card{background:#1e293b;border-color:#334155}',
-    '.rh-ar{direction:rtl;text-align:center;line-height:2.3;font-size:1.35rem;color:#0f172a}',
-    'html.dark .rh-ar{color:#f1f5f9}',
-    '.rh-ar.h{font-family:"Scheherazade New","Amiri",serif;font-size:1.3rem}',
-    '.rh-es{margin-top:.6rem;font-size:.92rem;line-height:1.7;color:#334155;text-align:start}',
-    'html.dark .rh-es{color:#cbd5e1}',
-    '.rh-src{margin-top:.55rem;font-size:.74rem;font-weight:700;color:#0369a1;display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap}',
-    'html.dark .rh-src{color:#7dd3fc}',
-    '.rh-g{background:#ecfdf5;color:#047857;border-radius:.5rem;padding:0 .45rem}',
-    'html.dark .rh-g{background:rgba(2,44,34,.6);color:#34d399}',
-    '.rh-dua{width:100%;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.8rem 1rem;border-radius:1rem;border:1px solid #fde68a;background:linear-gradient(135deg,#fffbeb,#fef3c7);color:#78350f;font-weight:700;cursor:pointer;text-align:start;margin-bottom:.5rem}',
-    'html.dark .rh-dua{background:linear-gradient(135deg,#451a03,#78350f);border-color:#92400e;color:#fef3c7}',
-    '.rh-dua small{display:block;font-weight:500;opacity:.75;font-size:.72rem;margin-top:.12rem}',
-    '.rh-ref{border-inline-start:4px solid #38bdf8;background:#f0f9ff;border-radius:.75rem;padding:.8rem 1rem;margin-bottom:.6rem;line-height:1.85;color:#0c4a6e;font-size:.93rem}',
-    'html.dark .rh-ref{background:rgba(8,47,73,.5);color:#e0f2fe}',
-    '.rh-ref .a{direction:rtl;font-size:1.05rem;display:block;margin-bottom:.3rem}',
-    '.rh-ref small{display:block;opacity:.75;margin-top:.3rem;font-size:.72rem}',
-    '.rh-nav{display:flex;gap:.6rem;margin-top:1.1rem}',
-    '.rh-btn{flex:1;padding:.75rem;border-radius:.9rem;border:1px solid #bae6fd;background:#e0f2fe;color:#075985;font-weight:800;cursor:pointer}',
-    '.rh-btn.p{background:#059669;color:#fff;border-color:#059669}',
-    'html.dark .rh-btn{background:#0c4a6e;color:#e0f2fe;border-color:#075985}',
-    '.rh-stage,.rh-dua,.rh-btn,.rh-back{font-family:inherit}',
-    '.rh-stage{border:1px solid rgba(255,255,255,.1)!important;color:#fff!important;border-radius:1rem;box-shadow:0 4px 6px rgba(0,0,0,.12)}',
-    '.rh-stage b{font-weight:700;font-size:.95rem;line-height:1.4;color:#fff}.rh-stage small{color:#d1fae5!important;opacity:1}',
-    '.rh-num{background:rgba(255,255,255,.22)!important}.rh-num.ok{background:#10b981!important}',
-    '.rh-emo{background:rgba(255,255,255,.2);border-radius:.75rem;padding:.5rem .6rem;font-size:1.3rem;line-height:1}',
-    '.rh-dua{background:linear-gradient(135deg,#0d9488,#065f46)!important;color:#fff!important;border:1px solid rgba(255,255,255,.1)!important}',
-    '.rh-dua small{color:#d1fae5}',
-    '.rh-title{font-size:1.25rem}',
-    '.rh-back{background-color:#d1fae5;color:#065f46;border-color:#6ee7b7}html.dark .rh-back{background-color:#064e3b;color:#d1fae5;border-color:#047857}',
-    '.rh-note{font-size:.72rem;color:#94a3b8;text-align:center;margin-top:1.2rem;line-height:1.7}'
-  ].join('');
-  (function () { var s = document.createElement('style'); s.textContent = CSS; document.head.appendChild(s); })();
-
-  var view = null;
-  function ensureView() {
-    if (view) return view;
-    var main = document.querySelector('main'); if (!main) return null;
-    view = mk('div', 'rh-view hidden'); view.id = 'rihlaView'; main.appendChild(view); return view;
-  }
-  function stage(id) { for (var i = 0; i < STAGES.length; i++) if (STAGES[i].id === id) return STAGES[i]; return null; }
-  function head(title) {
-    var es = isEs(), h = mk('div', 'rh-head');
-    var b = mk('button', 'rh-back', es ? 'Volver' : 'رجوع'); b.type = 'button';
-    b.onclick = function () { if (window.history.length > 1) window.history.back(); else if (typeof showHome === 'function') showHome(); };
-    h.appendChild(b); h.appendChild(mk('h2', 'rh-title', title)); var sp = mk('div'); sp.style.width = '4rem'; h.appendChild(sp);
-    return h;
-  }
-
-  function renderIndex() {
-    var es = isEs(), v = ensureView(), d = done(); v.innerHTML = '';
-    v.appendChild(head(es ? 'El viaje del corazón' : 'رِحْلَةُ الْقَلْبِ'));
-    v.appendChild(mk('p', 'rh-hint', es
-      ? 'Un recorrido espiritual por las estaciones del corazón. Cada etapa reúne ayat, hadices auténticos, súplicas y reflexiones.'
-      : 'رحلة روحية بين منازل القلب. في كل محطة آيات وأحاديث صحيحة وأدعية وتأملات.'));
-    var n = Object.keys(d).length;
-    var prog = mk('p', 'rh-hint', (es ? 'Etapas completadas: ' : 'المحطات المنجزة: ') + n + ' / ' + STAGES.length); prog.style.fontWeight = '700';
-    v.appendChild(prog);
-    var list = mk('div', 'rh-list');
-    STAGES.forEach(function (s, i) {
-      var b = mk('button', 'rh-stage'); b.type = 'button'; b.style.background = GRAD[i % GRAD.length];
-      b.appendChild(mk('span', 'rh-num' + (d[s.id] ? ' ok' : ''), d[s.id] ? '✓' : String(i + 1)));
-      b.appendChild(mk('span', 'rh-emo', s.emo));
-      var t = mk('div'); t.style.flex = '1';
-      t.appendChild(mk('b', '', es ? s.es : s.ar)); t.appendChild(mk('small', '', es ? s.de : s.da));
-      b.appendChild(t);
-      b.onclick = function () { showStage(s.id, true); };
-      list.appendChild(b);
-    });
-    v.appendChild(list);
-  }
-
-  function renderStage(s) {
-    var es = isEs(), v = ensureView(); v.innerHTML = '';
-    var idx = STAGES.indexOf(s);
-    v.appendChild(head(s.emo + ' ' + (es ? s.es : s.ar)));
-    v.appendChild(mk('p', 'rh-hint', (es ? 'Etapa ' : 'المحطة ') + (idx + 1) + ' / ' + STAGES.length + ' — ' + (es ? s.de : s.da)));
-
-    v.appendChild(mk('div', 'rh-sec', es ? '📖 Ayat' : '📖 آيات'));
-    s.ayat.forEach(function (a) {
-      var c = mk('div', 'rh-card');
-      c.appendChild(mk('div', 'rh-ar quran-font', '﴿ ' + a.ar + ' ﴾'));
-      if (es) c.appendChild(mk('div', 'rh-es', a.es));
-      var src = mk('div', 'rh-src'); src.appendChild(mk('span', '', es ? a.res : a.rar)); c.appendChild(src);
-      v.appendChild(c);
-    });
-
-    v.appendChild(mk('div', 'rh-sec', es ? '📜 Hadices' : '📜 أحاديث'));
-    s.hadith.forEach(function (h) {
-      var c = mk('div', 'rh-card');
-      c.appendChild(mk('div', 'rh-ar h', h.ar));
-      if (es) c.appendChild(mk('div', 'rh-es', h.es));
-      var src = mk('div', 'rh-src'); src.appendChild(mk('span', '', es ? h.res : h.rar)); src.appendChild(mk('span', 'rh-g', es ? h.ges : h.gar)); c.appendChild(src);
-      v.appendChild(c);
-    });
-
-    var gl = (s.duas || []).filter(function (p) { return modGroup(p[0], p[1]); });
-    if (gl.length) {
-      v.appendChild(mk('div', 'rh-sec', es ? '🤲 Súplicas (con audio)' : '🤲 أدعية'));
-      gl.forEach(function (p) {
-        var g = modGroup(p[0], p[1]);
-        var b = mk('button', 'rh-dua'); b.type = 'button';
-        var l = mk('div'); l.appendChild(mk('span', '', es ? (g.titleEs || g.titleAr) : g.titleAr));
-        l.appendChild(mk('small', '', (SEC[p[0]] ? SEC[p[0]][es ? 1 : 0] : p[0]) + ' · ' + (g.items ? g.items.length : 0) + (es ? ' elementos' : '')));
-        b.appendChild(l); b.appendChild(mk('span', '', es ? '→' : '←'));
-        b.onclick = function () { openGroup(p[1], false, p[0]); };
-        v.appendChild(b);
-      });
-    }
-
-    v.appendChild(mk('div', 'rh-sec', es ? '💡 Reflexiones' : '💡 تأملات'));
-    s.reflect.forEach(function (r) {
-      var c = mk('div', 'rh-ref');
-      if (!es) c.appendChild(mk('span', 'a', r.ar));
-      else { c.appendChild(mk('span', '', r.es)); c.appendChild(mk('span', 'a', r.ar)); c.lastChild.style.marginTop = '.4rem'; }
-      c.appendChild(mk('small', '', es ? r.ses : r.sar));
-      v.appendChild(c);
-    });
-
-    var nav = mk('div', 'rh-nav');
-    var dn = done()[s.id];
-    var bd = mk('button', 'rh-btn p', dn ? (es ? '✓ Completada' : '✓ تمت') : (es ? 'Marcar como completada' : 'تمت هذه المحطة')); bd.type = 'button';
-    bd.onclick = function () { setDone(s.id, !done()[s.id]); renderStage(s); };
-    nav.appendChild(bd);
-    if (STAGES[idx + 1]) {
-      var bn = mk('button', 'rh-btn', es ? 'Siguiente etapa' : 'المحطة التالية'); bn.type = 'button';
-      bn.onclick = function () { showStage(STAGES[idx + 1].id, true); };
-      nav.appendChild(bn);
-    }
-    v.appendChild(nav);
-    v.appendChild(mk('p', 'rh-note', es
-      ? 'Ayat: texto uzmaní y traducción de Isa García. Hadices: texto árabe con su fuente y grado. Las traducciones de los hadices y las reflexiones son un resumen del sentido; ante cualquier duda, consulta a una persona de conocimiento.'
-      : 'الآيات بالرسم العثماني. الأحاديث بنصها مع مصدرها ودرجتها. الترجمة والتأملات بيان للمعنى.'));
-  }
-
-  function showRihla(id, push) {
-    var v = ensureView(); if (!v) return;
-    var s = id ? stage(id) : null;
-    var go = function () {
-      hideAllViews();
-      if (s) renderStage(s); else renderIndex();
-      v.classList.remove('hidden');
-      window.scrollTo({ top: 0, behavior: 'instant' });
-      if (push && window.history && window.history.pushState) {
-        try { window.history.pushState({ view: 'rihla', st: s ? s.id : null }, '', '#rihla' + (s ? '-' + s.id : '')); } catch (e) {}
-      }
-    };
-    if (s && typeof allSectionsLoaded === 'function' && !allSectionsLoaded()) loadAllSections().then(go); else go();
-  }
-  function showStage(id, push) { showRihla(id, push); }
-  window.showRihla = function () { showRihla(null, true); };
-
-  var origHide = window.hideAllViews;
-  window.hideAllViews = function () { origHide.apply(this, arguments); if (view) view.classList.add('hidden'); };
-  window.addEventListener('popstate', function (e) {
-    var st = e.state;
-    if (st && st.view === 'rihla') { e.stopImmediatePropagation(); showRihla(st.st || null, false); }
-  }, true);
-
   function ensureHomeCard() {
-    var anchor = document.getElementById('zxHomeCard') || document.querySelector('#homeView button[onclick="showFavorites()"]');
+    var base = document.querySelector('#homeView button[onclick="showFavorites()"]');
+    var anchor = document.getElementById('zxHomeCard') || base;
     if (!anchor || !anchor.parentNode) return;
     var card = document.getElementById('rhHomeCard');
     if (!card) {
-      var base = document.querySelector('#homeView button[onclick="showFavorites()"]');
-      card = mk('button', (base ? base.className : '').replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim());
+      card = document.createElement('button');
+      card.className = (base ? base.className : '').replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim();
       card.id = 'rhHomeCard'; card.type = 'button';
       card.style.cssText = 'background: linear-gradient(135deg, #0e7490, #0c4a6e) !important;';
-      card.onclick = function () { showRihla(null, true); };
+      card.onclick = function () { if (typeof openQalbSection === 'function') openQalbSection(); else showSection('qalb'); };
       anchor.parentNode.insertBefore(card, anchor);
     }
     var es = isEs();
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Rihla.webp" alt="رحلة القلب" class="home-category-icon" loading="lazy" decoding="async"></span>' +
       '<span class="block"><span class="block text-lg sm:text-xl font-bold" id="btnRihlaTitle"></span><span class="block text-sky-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1" id="btnRihlaSub"></span></span>';
-    var sp = [card.querySelector('#btnRihlaTitle'), card.querySelector('#btnRihlaSub')];
-    sp[0].textContent = es ? 'El viaje del corazón' : 'رحلة القلب';
-    sp[1].textContent = es ? 'Gratitud, paciencia, sinceridad…' : 'الشكر، الصبر، الإخلاص…';
+    card.querySelector('#btnRihlaTitle').textContent = es ? 'El viaje del corazón' : 'رحلة القلب';
+    card.querySelector('#btnRihlaSub').textContent = es ? 'Gratitud, paciencia, sinceridad…' : 'الشكر، الصبر، الإخلاص…';
   }
   var origLang = window.applyLanguageUI;
   window.applyLanguageUI = function () {
     var r = origLang.apply(this, arguments);
-    try {
-      ensureHomeCard();
-      if (view && !view.classList.contains('hidden')) { var st = window.history.state || {}; var s = st.st ? stage(st.st) : null; if (s) renderStage(s); else renderIndex(); }
-    } catch (e) {}
+    try { ensureHomeCard(); } catch (e) {}
     return r;
   };
   function init() { ensureHomeCard(); }
