@@ -1,0 +1,292 @@
+/*
+ * Extras de Zad al-Qulub (se carga después de app.js y adab.js):
+ *  1) Favoritos de SECCIONES completas (por ejemplo «Azkar de la mañana»): estrella en la cabecera del grupo
+ *     y bloque «Secciones guardadas» arriba en Favoritos.
+ *  2) «Súplicas según la situación»: elige cómo te sientes y la app te lleva a los grupos de súplicas relacionados
+ *     (con sus fuentes y audios, que son los de siempre).
+ */
+(function () {
+  'use strict';
+
+  function isEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
+  function mk(tag, cls, text) {
+    var el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text != null) el.textContent = text;
+    return el;
+  }
+  function store(key, val) {
+    try {
+      if (val === undefined) return localStorage.getItem(key);
+      localStorage.setItem(key, val);
+    } catch (e) { return null; }
+  }
+  function modGroup(sec, id) {
+    try {
+      var m = getSectionModule(sec);
+      return m && typeof m.findGroup === 'function' ? m.findGroup(id) : null;
+    } catch (e) { return null; }
+  }
+  var SEC_NAMES = {
+    azkar: ['أذكار', 'Azkar'], adya: ['أدعية', 'Súplicas'], munajat: ['مناجاة', 'Munayat'],
+    ruqyah: ['رقية', 'Ruqya'], asma: ['الأسماء الحسنى', 'Nombres de Allah'], glosario: ['معجم', 'Glosario']
+  };
+
+  var CSS = [
+    '.zx-star{flex:none;font-size:1.25rem;line-height:1;padding:.35rem .6rem;border-radius:.75rem;border:1px solid #fecdd3;background:#fff1f2;color:#e11d48;cursor:pointer}',
+    'html.dark .zx-star{background:rgba(76,5,25,.5);border-color:#9f1239;color:#fb7185}',
+    '.zx-block-title{font-weight:800;font-size:.95rem;color:#475569;margin:.2rem 0 .1rem}',
+    'html.dark .zx-block-title{color:#cbd5e1}',
+    '.zx-row{display:flex;align-items:center;gap:.5rem;width:100%}',
+    '.zx-card{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.85rem 1rem;border-radius:1rem;border:1px solid #e2e8f0;background:#fff;color:#0f172a;font-weight:700;cursor:pointer;text-align:start;box-shadow:0 1px 2px rgba(0,0,0,.05)}',
+    'html.dark .zx-card{background:#1e293b;border-color:#334155;color:#f1f5f9}',
+    '.zx-card small{display:block;font-weight:500;opacity:.75;margin-top:.15rem;font-size:.72rem}',
+    '.zx-x{flex:none;border:0;background:#fff1f2;color:#e11d48;border-radius:.75rem;padding:.55rem .7rem;font-size:.9rem;cursor:pointer}',
+    'html.dark .zx-x{background:rgba(76,5,25,.5);color:#fb7185}',
+    '.zx-chip{width:100%;padding:1rem;border-radius:1rem;border:1px solid #fde68a;background:linear-gradient(135deg,#fffbeb,#fef3c7);color:#78350f;font-weight:800;font-size:1.02rem;cursor:pointer;display:flex;align-items:center;gap:.7rem}',
+    'html.dark .zx-chip{background:linear-gradient(135deg,#451a03,#78350f);border-color:#92400e;color:#fef3c7}',
+    '.zx-chip .zx-emo{font-size:1.5rem}',
+    '.zx-view{display:block}.zx-view.hidden{display:none}',
+    '.zx-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-bottom:.75rem;border-bottom:1px solid #e2e8f0;margin-bottom:1rem}',
+    'html.dark .zx-head{border-color:#1e293b}',
+    '.zx-back{font-size:.875rem;font-weight:600;color:#047857;background:#ecfdf5;border:1px solid #a7f3d0;padding:.375rem .75rem;border-radius:.75rem;cursor:pointer}',
+    'html.dark .zx-back{color:#34d399;background:rgba(2,44,34,.5);border-color:#065f46}',
+    '.zx-title{flex:1;text-align:center;font-weight:700;font-size:1.1rem;line-height:1.5;color:#1e293b}',
+    'html.dark .zx-title{color:#f1f5f9}',
+    '.zx-list{display:flex;flex-direction:column;gap:.7rem}',
+    '.zx-hint{font-size:.85rem;color:#64748b;text-align:center;margin-bottom:.8rem}'
+  ].join('');
+  (function () { var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st); })();
+
+  /* ───────────── 1) Favoritos de secciones ───────────── */
+  var GFAV_KEY = 'zad_fav_groups_v1';
+  function gfavs() { try { var a = JSON.parse(store(GFAV_KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  function saveG(a) { store(GFAV_KEY, JSON.stringify(a)); }
+  function gkey(sec, id) { return sec + '|' + id; }
+
+  function toggleGroupFav() {
+    if (typeof currentGroup === 'undefined' || !currentGroup || typeof currentSection === 'undefined' || !currentSection) return;
+    var k = gkey(currentSection, currentGroup.id), a = gfavs(), i = a.indexOf(k);
+    if (i >= 0) { a.splice(i, 1); toast(isEs() ? 'Sección quitada de favoritos' : 'تمت إزالة القسم من المفضلة'); }
+    else { a.push(k); toast(isEs() ? 'Sección añadida a favoritos' : 'تمت إضافة القسم إلى المفضلة'); }
+    saveG(a);
+    updateStar();
+  }
+  function toast(m) { try { showToast(m); } catch (e) {} }
+
+  function ensureStar() {
+    var btn = document.getElementById('zxGroupStar');
+    if (btn) return btn;
+    var reset = document.getElementById('resetAllBtn');
+    if (!reset || !reset.parentNode) return null;
+    btn = mk('button', 'zx-star');
+    btn.id = 'zxGroupStar';
+    btn.type = 'button';
+    btn.onclick = toggleGroupFav;
+    reset.parentNode.insertBefore(btn, reset);
+    return btn;
+  }
+  function updateStar() {
+    var btn = ensureStar();
+    if (!btn) return;
+    var on = typeof currentGroup !== 'undefined' && currentGroup && typeof currentSection !== 'undefined' &&
+      gfavs().indexOf(gkey(currentSection, currentGroup.id)) >= 0;
+    btn.textContent = on ? '★' : '☆';
+    var label = on ? (isEs() ? 'Quitar sección de favoritos' : 'إزالة القسم من المفضلة') : (isEs() ? 'Guardar esta sección en favoritos' : 'حفظ هذا القسم في المفضلة');
+    btn.setAttribute('aria-label', label);
+    btn.title = label;
+  }
+
+  var origItems = window.renderGroupItems;
+  if (typeof origItems === 'function') {
+    window.renderGroupItems = function () {
+      var r = origItems.apply(this, arguments);
+      try { updateStar(); } catch (e) {}
+      return r;
+    };
+  }
+
+  function renderFavGroups() {
+    var view = document.getElementById('favoritesView');
+    var container = document.getElementById('favoritesContainer');
+    if (!view || !container || view.classList.contains('hidden')) return;
+    var old = document.getElementById('zxFavGroups');
+    if (old) old.remove();
+    var a = gfavs().filter(function (k) { var p = k.split('|'); return modGroup(p[0], p[1]); });
+    if (!a.length) return;
+    var es = isEs();
+    var wrap = mk('div', 'zx-list');
+    wrap.id = 'zxFavGroups';
+    wrap.appendChild(mk('div', 'zx-block-title', es ? 'Secciones guardadas' : 'الأقسام المحفوظة'));
+    a.forEach(function (k) {
+      var p = k.split('|'), g = modGroup(p[0], p[1]);
+      var row = mk('div', 'zx-row');
+      var card = mk('button', 'zx-card');
+      card.type = 'button';
+      var left = mk('div');
+      left.appendChild(mk('span', '', es ? (g.titleEs || g.titleAr) : g.titleAr));
+      left.appendChild(mk('small', '', (SEC_NAMES[p[0]] ? SEC_NAMES[p[0]][es ? 1 : 0] : p[0]) + ' · ' + (g.items ? g.items.length : 0) + (es ? ' elementos' : '')));
+      card.appendChild(left);
+      card.appendChild(mk('span', '', es ? '→' : '←'));
+      card.onclick = function () { openGroup(p[1], false, p[0]); };
+      var x = mk('button', 'zx-x', '✕');
+      x.type = 'button';
+      x.setAttribute('aria-label', es ? 'Quitar de favoritos' : 'إزالة من المفضلة');
+      x.onclick = function () { var b = gfavs(); var i = b.indexOf(k); if (i >= 0) b.splice(i, 1); saveG(b); renderFavGroups(); fixEmptyFav(); };
+      row.appendChild(card); row.appendChild(x);
+      wrap.appendChild(row);
+    });
+    container.insertBefore(wrap, container.firstChild);
+    fixEmptyFav();
+  }
+  // Si solo hay secciones guardadas, el aviso «no hay invocaciones guardadas» sobra.
+  function fixEmptyFav() {
+    var container = document.getElementById('favoritesContainer');
+    if (!container) return;
+    var has = !!document.getElementById('zxFavGroups');
+    Array.prototype.forEach.call(container.children, function (c) {
+      if (c.id !== 'zxFavGroups' && !c.querySelector('button') && c.querySelector('p')) c.style.display = has ? 'none' : '';
+    });
+  }
+  var origShowFav = window.showFavorites;
+  if (typeof origShowFav === 'function') {
+    window.showFavorites = function () {
+      var r = origShowFav.apply(this, arguments);
+      try {
+        if (typeof allSectionsLoaded === 'function' && allSectionsLoaded()) renderFavGroups();
+      } catch (e) {}
+      return r;
+    };
+  }
+
+  /* ───────────── 2) Súplicas según la situación ───────────── */
+  var SITUATIONS = [
+    { id: 'worry', emo: '😟', ar: 'أَنَا قَلِقٌ', es: 'Estoy preocupado',
+      groups: [['azkar', 'karb_khawf'], ['adya', 'adya_hamm_huzn'], ['adya', 'adya_karb_shidda'], ['munajat', 'alivio'], ['azkar', 'amr_yakrahuh']] },
+    { id: 'fear', emo: '😨', ar: 'أَنَا خَائِفٌ', es: 'Tengo miedo',
+      groups: [['azkar', 'karb_khawf'], ['azkar', 'ind_faza'], ['munajat', 'refugio'], ['adya', 'adya_karb_shidda']] },
+    { id: 'ill', emo: '🤒', ar: 'أَنَا مَرِيضٌ', es: 'Estoy enfermo',
+      groups: [['azkar', 'marid'], ['azkar', 'waja_fi_jasad'], ['munajat', 'salud'], ['ruqyah', 'ruqyah_shariyah_healing']] },
+    { id: 'patience', emo: '🌿', ar: 'أَحْتَاجُ إِلَى الصَّبْرِ', es: 'Necesito paciencia',
+      groups: [['azkar', 'amr_yakrahuh'], ['azkar', 'janaiz'], ['adya', 'adya_karb_shidda'], ['munajat', 'confianza']] },
+    { id: 'rizq', emo: '🤲', ar: 'أَطْلُبُ الرِّزْقَ', es: 'Busco sustento',
+      groups: [['adya', 'adya_rizq'], ['munajat', 'sustento'], ['azkar', 'shadaid']] },
+    { id: 'tawba', emo: '💧', ar: 'أُرِيدُ أَنْ أَتُوبَ', es: 'Quiero arrepentirme',
+      groups: [['azkar', 'istighfar_tawbah'], ['adya', 'adya_tawba_maghfirah'], ['munajat', 'perdon'], ['munajat', 'arrepentimiento']] },
+    { id: 'protect', emo: '🛡️', ar: 'أَحْتَاجُ إِلَى الْحِمَايَةِ', es: 'Necesito protección',
+      groups: [['azkar', 'sabah'], ['azkar', 'masaa'], ['azkar', 'waswasa'], ['azkar', 'radd_kayd_shayatin'], ['azkar', 'himayat_din'], ['munajat', 'refugio'], ['ruqyah', 'ruqyah_shariyah_complete_healing'], ['ruqyah', 'ruqyah_bayt']] }
+  ];
+  var TITLE = ['دُعَاءٌ حَسَبَ الْحَالَةِ', 'Súplicas según la situación'];
+  var SUB = ['اختر حالتك لتظهر لك الأدعية المناسبة', 'Elige cómo te sientes y verás las súplicas relacionadas'];
+
+  var view = null;
+  function ensureView() {
+    if (view) return view;
+    var main = document.querySelector('main');
+    if (!main) return null;
+    view = mk('div', 'zx-view hidden');
+    view.id = 'situationsView';
+    main.appendChild(view);
+    return view;
+  }
+  function hideMine() { if (view) view.classList.add('hidden'); }
+
+  function renderSituation(sit) {
+    var es = isEs(), v = ensureView();
+    v.innerHTML = '';
+    var head = mk('div', 'zx-head');
+    var back = mk('button', 'zx-back', es ? 'Volver' : 'رجوع');
+    back.type = 'button';
+    back.onclick = function () { if (window.history.length > 1) window.history.back(); else goHome(); };
+    head.appendChild(back);
+    head.appendChild(mk('h2', 'zx-title', sit ? (es ? sit.es : sit.ar) : (es ? TITLE[1] : TITLE[0])));
+    head.appendChild(mk('div')); head.lastChild.style.width = '4rem';
+    v.appendChild(head);
+    var list = mk('div', 'zx-list');
+    if (!sit) {
+      v.appendChild(mk('p', 'zx-hint', es ? SUB[1] : SUB[0]));
+      SITUATIONS.forEach(function (s) {
+        var b = mk('button', 'zx-chip');
+        b.type = 'button';
+        b.appendChild(mk('span', 'zx-emo', s.emo));
+        b.appendChild(mk('span', '', es ? s.es : s.ar));
+        b.onclick = function () { showSituation(s.id, true); };
+        list.appendChild(b);
+      });
+    } else {
+      v.appendChild(mk('p', 'zx-hint', es ? 'Súplicas relacionadas (con sus fuentes y audios):' : 'الأدعية المناسبة (بمصادرها وصوتياتها):'));
+      sit.groups.forEach(function (gp) {
+        var g = modGroup(gp[0], gp[1]);
+        if (!g) return;
+        var card = mk('button', 'zx-card');
+        card.type = 'button';
+        var left = mk('div');
+        left.appendChild(mk('span', '', es ? (g.titleEs || g.titleAr) : g.titleAr));
+        left.appendChild(mk('small', '', (SEC_NAMES[gp[0]] ? SEC_NAMES[gp[0]][es ? 1 : 0] : gp[0]) + ' · ' + (g.items ? g.items.length : 0) + (es ? ' elementos' : '')));
+        card.appendChild(left);
+        card.appendChild(mk('span', '', es ? '→' : '←'));
+        card.onclick = function () { openGroup(gp[1], false, gp[0]); };
+        list.appendChild(card);
+      });
+    }
+    v.appendChild(list);
+  }
+
+  function showSituation(id, push) {
+    var v = ensureView();
+    if (!v) return;
+    var sit = id ? SITUATIONS.filter(function (s) { return s.id === id; })[0] : null;
+    var go = function () {
+      hideAllViews();
+      renderSituation(sit);
+      v.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      if (push && window.history && window.history.pushState) {
+        try { window.history.pushState({ view: 'situations', sit: id || null }, '', '#situations' + (id ? '-' + id : '')); } catch (e) {}
+      }
+    };
+    if (sit && typeof allSectionsLoaded === 'function' && !allSectionsLoaded()) loadAllSections().then(go); else go();
+  }
+  window.showSituations = function () { showSituation(null, true); };
+
+  var origHide = window.hideAllViews;
+  window.hideAllViews = function () { origHide.apply(this, arguments); hideMine(); };
+
+  window.addEventListener('popstate', function (e) {
+    var st = e.state;
+    if (st && st.view === 'situations') {
+      e.stopImmediatePropagation();
+      showSituation(st.sit || null, false);
+    }
+  }, true);
+
+  // Tarjeta en la pantalla principal (justo antes de «Favoritos»).
+  function ensureHomeCard() {
+    var fav = document.querySelector('#homeView button[onclick="showFavorites()"]');
+    if (!fav || !fav.parentNode) return;
+    var card = document.getElementById('zxHomeCard');
+    if (!card) {
+      card = mk('button', fav.className.replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim());
+      card.id = 'zxHomeCard';
+      card.style.background = 'linear-gradient(135deg,#d97706,#9a3412)';
+      card.type = 'button';
+      card.onclick = function () { showSituation(null, true); };
+      fav.parentNode.insertBefore(card, fav);
+    }
+    var es = isEs();
+    card.innerHTML = '<span class="home-icon-wrap"><span style="font-size:2rem;line-height:1">🤲</span></span>' +
+      '<span class="block"><span class="block text-base sm:text-lg font-bold"></span>' +
+      '<span class="block text-amber-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1"></span></span>';
+    var sp = card.querySelectorAll('.block span');
+    sp[0].textContent = es ? 'Súplicas según la situación' : 'دعاء حسب الحالة';
+    sp[1].textContent = es ? 'Elige cómo te sientes' : 'اختر حالتك';
+  }
+  var origLang = window.applyLanguageUI;
+  window.applyLanguageUI = function () {
+    var r = origLang.apply(this, arguments);
+    try { ensureHomeCard(); updateStar(); renderFavGroups(); if (view && !view.classList.contains('hidden')) { var st = window.history.state || {}; renderSituation(st.sit ? SITUATIONS.filter(function (s) { return s.id === st.sit; })[0] : null); } } catch (e) {}
+    return r;
+  };
+  function init() { ensureHomeCard(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
