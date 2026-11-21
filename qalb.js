@@ -85,37 +85,37 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "أَفَلاَ أَكُونُ عَبْدًا شَكُورًا",
+    "text": "أَفَلَا أَكُونُ عَبْدًا شَكُورًا",
     "explanationEs": "(El Profeta ﷺ rezaba de noche hasta que se le hinchaban los pies; cuando le decían algo al respecto, respondía:) «¿Acaso no he de ser un siervo agradecido?»",
     "note": "صحيح البخاري (1130) · صحيح",
     "noteEs": "Sahih al-Bujari 1130 · Sahih",
     "itemNumber": 5
    },
    {
-    "text": "انْظُرُوا إِلَى مَنْ أَسْفَلَ مِنْكُمْ وَلاَ تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ فَهُوَ أَجْدَرُ أَنْ لاَ تَزْدَرُوا نِعْمَةَ اللَّهِ",
+    "text": "انْظُرُوا إِلَى مَنْ أَسْفَلَ مِنْكُمْ وَلَا تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ فَهُوَ أَجْدَرُ أَنْ لَا تَزْدَرُوا نِعْمَةَ اللَّهِ",
     "explanationEs": "Miren a quien está por debajo de ustedes y no miren a quien está por encima de ustedes; eso es lo más adecuado para que no menosprecien la bendición de Allah.",
     "note": "صحيح مسلم (2963) · صحيح",
     "noteEs": "Sahih Muslim 2963 · Sahih",
     "itemNumber": 6
    },
    {
-    "text": "قال ابن القيم: الشكر يقوم على ثلاثة أركان: اعتراف القلب بالنعمة، والثناء على المنعم باللسان، واستعمال النعمة في طاعته.",
-    "explanationEs": "Ibn al-Qayyim explica que la gratitud se apoya en tres pilares: reconocer la bendición con el corazón, alabar a Quien la concede con la lengua y usarla en Su obediencia con el cuerpo.",
-    "note": "مدارج السالكين، منزلة الشكر (بالمعنى)",
-    "noteEs": "Madarij as-Salikin, estación de la gratitud (resumen del sentido)",
+    "text": "قَالَ ابْنُ الْقَيِّمِ: «الشُّكْرُ ظُهُورُ أَثَرِ نِعْمَةِ اللَّهِ عَلَى لِسَانِ عَبْدِهِ ثَنَاءً وَاعْتِرَافًا، وَعَلَى قَلْبِهِ شُهُودًا وَمَحَبَّةً، وَعَلَى جَوَارِحِهِ انْقِيَادًا وَطَاعَةً».",
+    "explanationEs": "Ibn al-Qayyim dijo: «La gratitud es que aparezca el rastro de la bendición de Allah en la lengua de Su siervo, como alabanza y reconocimiento; en su corazón, como testimonio y amor; y en sus miembros, como sumisión y obediencia».",
+    "note": "مَدَارِجُ السَّالِكِينَ، مَنْزِلَةُ الشُّكْرِ",
+    "noteEs": "Madarij as-Salikin, estación de la gratitud",
     "itemNumber": 7,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "اسأل نفسك الليلة: ما ثلاث نعم لم أشكرها بعد؟ ثم قل: «اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك فلك الحمد ولك الشكر».",
-    "explanationEs": "Pregúntate esta noche: ¿cuáles son tres bendiciones que aún no he agradecido? Y luego di la súplica de la gratitud de la mañana.",
-    "note": "تأمل",
-    "noteEs": "Para reflexionar",
+    "text": "اسْأَلْ نَفْسَكَ اللَّيْلَةَ: مَا ثَلَاثُ نِعَمٍ لَمْ أَشْكُرْهَا بَعْدُ؟ ثُمَّ اشْكُرِ اللَّهَ عَلَيْهَا.",
+    "explanationEs": "Pregúntate esta noche: ¿cuáles son tres bendiciones que aún no he agradecido? Y luego agradécelas a Allah.",
+    "note": "تَأَمُّلٌ (صِيَاغَةٌ خَاصَّةٌ)",
+    "noteEs": "Reflexión (redacción propia)",
     "itemNumber": 8
    },
    {
-    "text": "اكْتُبْ ثَلَاثَ نِعَمٍ لَمْ تَشْكُرْهَا بَعْدُ، وَاشْكُرِ اللهَ عَلَيْهَا بِلِسَانِكَ وَبِعَمَلٍ صَالِحٍ.",
+    "text": "اكْتُبْ ثَلَاثَ نِعَمٍ لَمْ تَشْكُرْهَا بَعْدُ، وَاشْكُرِ اللَّهَ عَلَيْهَا بِلِسَانِكَ وَبِعَمَلٍ صَالِحٍ.",
     "explanationEs": "Escribe tres bendiciones que aún no has agradecido y agradécelas a Allah con la lengua y con una buena obra.",
     "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
     "noteEs": "Recuérdatelo hoy",
@@ -200,26 +200,26 @@ const qalbData = [
     "itemNumber": 14
    },
    {
-    "text": "مَا يُصِيبُ الْمُؤْمِنَ مِنْ وَصَبٍ وَلاَ نَصَبٍ وَلاَ سَقَمٍ وَلاَ حَزَنٍ حَتَّى الْهَمِّ يُهَمُّهُ إِلاَّ كُفِّرَ بِهِ مِنْ سَيِّئَاتِهِ",
+    "text": "مَا يُصِيبُ الْمُؤْمِنَ مِنْ وَصَبٍ وَلَا نَصَبٍ وَلَا سَقَمٍ وَلَا حَزَنٍ حَتَّى الْهَمِّ يُهَمُّهُ إِلاَّ كُفِّرَ بِهِ مِنْ سَيِّئَاتِهِ",
     "explanationEs": "No le alcanza al creyente fatiga, enfermedad, tristeza ni aflicción —hasta la preocupación que le inquieta— sin que Allah le borre con ello algunas de sus faltas.",
     "note": "صحيح مسلم (2573) · صحيح",
     "noteEs": "Sahih Muslim 2573 · Sahih",
     "itemNumber": 15
    },
    {
-    "text": "قال ابن القيم: الصبر ثلاثة أنواع: صبر على الطاعة، وصبر عن المعصية، وصبر على البلاء والأقدار المؤلمة.",
-    "explanationEs": "Ibn al-Qayyim distingue tres clases de paciencia: en la obediencia, para abandonar el pecado y ante las pruebas dolorosas del decreto.",
-    "note": "مدارج السالكين، منزلة الصبر (بالمعنى)",
-    "noteEs": "Madarij as-Salikin, estación de la paciencia (resumen del sentido)",
+    "text": "ذَكَرَ ابْنُ الْقَيِّمِ أَنَّ الصَّبْرَ ثَلَاثَةُ أَنْوَاعٍ: صَبْرٌ عَلَى الطَّاعَةِ، وَصَبْرٌ عَنِ الْمَعْصِيَةِ، وَصَبْرٌ عَلَى الْأَقْدَارِ الْمُؤْلِمَةِ.",
+    "explanationEs": "Ibn al-Qayyim menciona tres clases de paciencia: en la obediencia, para abandonar el pecado y ante los decretos dolorosos.",
+    "note": "عُدَّةُ الصَّابِرِينَ وَمَدَارِجُ السَّالِكِينَ (بِالْمَعْنَى)",
+    "noteEs": "ʿUddat as-Sābirīn y Madarij as-Salikin (resumen del sentido)",
     "itemNumber": 16,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "الصبر الجميل لا شكوى فيه إلى الخلق، أما الشكوى إلى الله فمحمودة كما قال يعقوب عليه السلام: ﴿إنما أشكو بثي وحزني إلى الله﴾ [يوسف: 86].",
-    "explanationEs": "La paciencia hermosa no se queja ante las criaturas; quejarse ante Allah es loable, como hizo Yaqub (la paz sea con él): «Solo me quejo ante Allah de mi aflicción y mi tristeza» (12:86).",
-    "note": "تأمل",
-    "noteEs": "Para reflexionar",
+    "text": "الصَّبْرُ الْجَمِيلُ لَا شَكْوَى فِيهِ إِلَى الْخَلْقِ، أَمَّا الشَّكْوَى إِلَى اللَّهِ فَلَا تُنَافِيهِ، كَمَا قَالَ يَعْقُوبُ عَلَيْهِ السَّلَامُ: ﴿إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ﴾ [يُوسُفُ: ٨٦].",
+    "explanationEs": "La paciencia hermosa no se queja ante las criaturas; quejarse ante Allah no la contradice, como hizo Yaqub (la paz sea con él): «Solo me quejo ante Allah de mi aflicción y mi tristeza» (12:86).",
+    "note": "تَأَمُّلٌ (صِيَاغَةٌ خَاصَّةٌ)",
+    "noteEs": "Reflexión (redacción propia)",
     "itemNumber": 17
    },
    {
@@ -307,30 +307,30 @@ const qalbData = [
     "itemNumber": 23
    },
    {
-    "text": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+    "text": "اللَّهُمَّ أَنْتَ رَبِّي، لَا إِلَهَ إِلَاّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَاّ أَنْتَ",
     "explanationEs": "El señor de las súplicas de perdón es decir: «Oh Allah, Tú eres mi Señor, no hay más dios que Tú; me creaste y yo soy Tu siervo, y mantengo Tu pacto y Tu promesa en la medida de mi capacidad. Me refugio en Ti del mal que he hecho. Reconozco ante Ti Tu bendición sobre mí y reconozco mi pecado; perdóname, pues nadie perdona los pecados sino Tú.»",
     "note": "صحيح البخاري (6306) · صحيح",
     "noteEs": "Sahih al-Bujari 6306 · Sahih",
     "itemNumber": 24
    },
    {
-    "text": "شروط التوبة: الإقلاع عن المعصية، والندم على فعلها، والعزم ألا يعود إليها، فإن كانت متعلقة بحق آدمي فرابعها رد الحق إلى صاحبه أو استحلاله.",
-    "explanationEs": "Las condiciones del arrepentimiento: abandonar el pecado, arrepentirse de haberlo cometido, resolver no volver a él y, si implica el derecho de una persona, devolvérselo o pedirle que te perdone.",
-    "note": "رياض الصالحين للنووي، باب التوبة (بالمعنى)",
-    "noteEs": "Riyad as-Salihin de an-Nawawi, capítulo del arrepentimiento (resumen del sentido)",
+    "text": "ذَكَرَ النَّوَوِيُّ أَنَّ لِلتَّوْبَةِ شُرُوطًا: الْإِقْلَاعَ عَنِ الْمَعْصِيَةِ، وَالنَّدَمَ عَلَى فِعْلِهَا، وَالْعَزْمَ أَلَّا يَعُودَ إِلَيْهَا، وَإِنْ كَانَتْ تَتَعَلَّقُ بِحَقِّ آدَمِيٍّ فَرَدُّ الْحَقِّ إِلَى صَاحِبِهِ أَوِ اسْتِحْلَالُهُ.",
+    "explanationEs": "An-Nawawi menciona las condiciones del arrepentimiento: abandonar el pecado, arrepentirse de haberlo cometido, resolver no volver a él y, si implica el derecho de una persona, devolvérselo o pedirle que te perdone.",
+    "note": "رِيَاضُ الصَّالِحِينَ، بَابُ التَّوْبَةِ (بِالْمَعْنَى)",
+    "noteEs": "Riyad as-Salihin, capítulo del arrepentimiento (resumen del sentido)",
     "itemNumber": 25,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "لا تؤخر التوبة لأن الباب مفتوح: فلا يأس مع رحمة الله، ولا أمان مع الغفلة عن الموت.",
+    "text": "لَا تُؤَخِّرِ التَّوْبَةَ؛ فَالْبَابُ مَفْتُوحٌ، وَلَا يَأْسَ مَعَ رَحْمَةِ اللَّهِ، وَلَا أَمَانَ مَعَ الْغَفْلَةِ عَنِ الْمَوْتِ.",
     "explanationEs": "No pospongas el arrepentimiento: la puerta está abierta, no hay desesperación con la misericordia de Allah ni seguridad si olvidas la muerte.",
-    "note": "تأمل",
-    "noteEs": "Para reflexionar",
+    "note": "تَأَمُّلٌ (صِيَاغَةٌ خَاصَّةٌ)",
+    "noteEs": "Reflexión (redacción propia)",
     "itemNumber": 26
    },
    {
-    "text": "اكْتُبْ ذَنْبًا تُرِيدُ تَرْكَهُ، وَاسْتَغْفِرِ اللهَ مِنْهُ مِائَةَ مَرَّةٍ، وَاعْزِمْ عَلَى عَدَمِ الْعَوْدَةِ.",
+    "text": "اكْتُبْ ذَنْبًا تُرِيدُ تَرْكَهُ، وَاسْتَغْفِرِ اللَّهَ مِنْهُ مِائَةَ مَرَّةٍ، وَاعْزِمْ عَلَى عَدَمِ الْعَوْدَةِ.",
     "explanationEs": "Anota un pecado que quieras dejar, pide perdón a Allah cien veces por él y resuelve no volver a él.",
     "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
     "noteEs": "Recuérdatelo hoy",
@@ -342,7 +342,7 @@ const qalbData = [
  },
  {
   "id": "qalb_tawakkul",
-  "titleAr": "🕊️ التَّوَكُّلُ عَلَى اللهِ",
+  "titleAr": "🕊️ التَّوَكُّلُ عَلَى اللَّهِ",
   "titleEs": "🕊️ Confianza en Allah",
   "stage": "tawakkul",
   "descAr": "صدق الاعتماد على الله مع الأخذ بالأسباب",
@@ -407,30 +407,30 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلاَمُ حِينَ أُلْقِيَ فِي النَّارِ، وَقَالَهَا مُحَمَّدٌ ﷺ حِينَ قَالُوا إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ",
+    "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ حِينَ أُلْقِيَ فِي النَّارِ، وَقَالَهَا مُحَمَّدٌ ﷺ حِينَ قَالُوا إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ",
     "explanationEs": "Dijo Ibn Abbas: «“Nos basta Allah, ¡qué excelente Garante!” lo dijo Ibrahim (la paz sea con él) cuando fue arrojado al fuego, y lo dijo Muhammad ﷺ cuando le dijeron: “La gente se ha reunido contra ustedes…”».",
     "note": "صحيح البخاري (4563) · صحيح",
     "noteEs": "Sahih al-Bujari 4563 · Sahih",
     "itemNumber": 32
    },
    {
-    "text": "هُمُ الَّذِينَ لاَ يَسْتَرْقُونَ، وَلاَ يَتَطَيَّرُونَ، وَلاَ يَكْتَوُونَ وَعَلَى رَبِّهِمْ يَتَوَكَّلُونَ",
+    "text": "هُمُ الَّذِينَ لَا يَسْتَرْقُونَ، وَلَا يَتَطَيَّرُونَ، وَلَا يَكْتَوُونَ وَعَلَى رَبِّهِمْ يَتَوَكَّلُونَ",
     "explanationEs": "[Son] aquellos que no piden ruqya, no se guían por presagios de aves, no se cauterizan y se encomiendan a su Señor.",
     "note": "صحيح البخاري (5705) · صحيح",
     "noteEs": "Sahih al-Bujari 5705 · Sahih",
     "itemNumber": 33
    },
    {
-    "text": "التوكل لا ينافي الأسباب: فقد قال ﷺ للأعرابي: «اعقلها وتوكل» (الترمذي 2517)، فالقلب متعلق بالله والجوارح تعمل.",
-    "explanationEs": "La confianza en Allah no se opone a tomar los medios: el Profeta ﷺ dijo al beduino «Átala y confía en Allah» (at-Tirmidhi 2517). El corazón se apoya en Allah y los miembros trabajan.",
-    "note": "تأمل",
-    "noteEs": "Para reflexionar",
+    "text": "قَالَ ﷺ لِلرَّجُلِ الَّذِي سَأَلَهُ عَنْ نَاقَتِهِ: «اعْقِلْهَا وَتَوَكَّلْ»؛ فَالتَّوَكُّلُ لَا يُنَافِي الْأَخْذَ بِالْأَسْبَابِ.",
+    "explanationEs": "El Profeta ﷺ dijo al hombre que le preguntó por su camella: «Átala y confía en Allah». La confianza en Allah no se opone a tomar los medios.",
+    "note": "رَوَاهُ التِّرْمِذِيُّ (٢٥١٧) وَقَالَ: غَرِيبٌ، وَحَسَّنَهُ الْأَلْبَانِيُّ",
+    "noteEs": "Lo transmite at-Tirmidhi (2517), que lo considera garib; al-Albani lo declara hasan",
     "itemNumber": 34,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "اخْتَرْ أَمْرًا يَشْغَلُكَ، وَاعْمَلْ مَا تَسْتَطِيعُ فِيهِ ثُمَّ قُلْ: «حَسْبُنَا اللهُ وَنِعْمَ الْوَكِيلُ» وَسَلِّمْهُ لِلَّهِ.",
+    "text": "اخْتَرْ أَمْرًا يَشْغَلُكَ، وَاعْمَلْ مَا تَسْتَطِيعُ فِيهِ ثُمَّ قُلْ: «حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ» وَسَلِّمْهُ لِلَّهِ.",
     "explanationEs": "Elige un asunto que te ocupe, haz lo que puedas y luego di «Hasbunā Allāh wa niʿma-l-wakīl» y entrégaselo a Allah.",
     "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
     "noteEs": "Recuérdatelo hoy",
@@ -516,10 +516,10 @@ const qalbData = [
     "itemNumber": 40
    },
    {
-    "text": "قال الفضيل بن عياض: ترك العمل من أجل الناس رياء، والعمل من أجل الناس شرك، والإخلاص أن يعافيك الله منهما.",
-    "explanationEs": "Al-Fudayl ibn Iyad dijo, en sentido: dejar una obra por la gente es ostentación, hacerla por la gente es asociación, y la sinceridad es que Allah te libre de ambas.",
-    "note": "ينسب إلى الفضيل بن عياض، ونقله النووي في الأذكار (بالمعنى)",
-    "noteEs": "Atribuido a al-Fudayl ibn Iyad y citado por an-Nawawi en al-Adhkar (sentido)",
+    "text": "قَالَ الْفُضَيْلُ بْنُ عِيَاضٍ: «تَرْكُ الْعَمَلِ مِنْ أَجْلِ النَّاسِ رِيَاءٌ، وَالْعَمَلُ مِنْ أَجْلِ النَّاسِ شِرْكٌ، وَالْإِخْلَاصُ أَنْ يُعَافِيَكَ اللَّهُ مِنْهُمَا».",
+    "explanationEs": "Al-Fudayl ibn Iyad dijo: «Dejar una obra por la gente es ostentación, hacerla por la gente es asociación, y la sinceridad es que Allah te libre de ambas».",
+    "note": "سِيَرُ أَعْلَامِ النُّبَلَاءِ (تَرْجَمَةُ الْفُضَيْلِ)، وَقِيلَ: هُوَ لِلْقَاضِي عِيَاضٍ",
+    "noteEs": "Siyar Aʿlām an-Nubalāʾ (biografía de al-Fudayl); algunos lo atribuyen al juez Iyad",
     "itemNumber": 41,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
@@ -537,7 +537,7 @@ const qalbData = [
  },
  {
   "id": "qalb_mahabba",
-  "titleAr": "❤️ مَحَبَّةُ اللهِ",
+  "titleAr": "❤️ مَحَبَّةُ اللَّهِ",
   "titleEs": "❤️ Amor a Allah",
   "stage": "mahabba",
   "descAr": "ميل القلب إلى الله تعظيمًا وتعلقًا واتباعًا لرسوله",
@@ -593,7 +593,7 @@ const qalbData = [
     "itemNumber": 45
    },
    {
-    "text": "ثَلاَثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلاَوَةَ الإِيمَانِ أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا، وَأَنْ يُحِبَّ الْمَرْءَ لاَ يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ",
+    "text": "ثَلَاثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلَاوَةَ الإِيمَانِ أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا، وَأَنْ يُحِبَّ الْمَرْءَ لَا يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ",
     "explanationEs": "Quien tenga tres cosas encontrará la dulzura de la fe: que Allah y Su Mensajero le sean más queridos que todo lo demás; que ame a una persona solo por Allah; y que deteste volver a la incredulidad como detesta ser arrojado al fuego.",
     "note": "صحيح البخاري (16) · صحيح",
     "noteEs": "Sahih al-Bujari 16 · Sahih",
@@ -602,7 +602,7 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "إِنَّ اللَّهَ قَالَ مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إِلَىَّ عَبْدِي بِشَىْءٍ أَحَبَّ إِلَىَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْتُ سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطُشُ بِهَا وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَإِنْ سَأَلَنِي لأُعْطِيَنَّهُ، وَلَئِنِ اسْتَعَاذَنِي لأُعِيذَنَّهُ، وَمَا تَرَدَّدْتُ عَنْ شَىْءٍ أَنَا فَاعِلُهُ تَرَدُّدِي عَنْ نَفْسِ الْمُؤْمِنِ، يَكْرَهُ الْمَوْتَ وَأَنَا أَكْرَهُ مَسَاءَتَهُ",
+    "text": "إِنَّ اللَّهَ قَالَ مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إِلَىَّ عَبْدِي بِشَيْءٍ أَحَبَّ إِلَىَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْتُ سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطُشُ بِهَا وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَإِنْ سَأَلَنِي لأُعْطِيَنَّهُ، وَلَئِنِ اسْتَعَاذَنِي لأُعِيذَنَّهُ، وَمَا تَرَدَّدْتُ عَنْ شَيْءٍ أَنَا فَاعِلُهُ تَرَدُّدِي عَنْ نَفْسِ الْمُؤْمِنِ، يَكْرَهُ الْمَوْتَ وَأَنَا أَكْرَهُ مَسَاءَتَهُ",
     "explanationEs": "Allah dijo: «Quien se enemiste con un amigo Mío, Yo le declaro la guerra. Mi siervo no se acerca a Mí con nada más querido que lo que le he obligado; y Mi siervo sigue acercándose a Mí con obras voluntarias hasta que Yo lo amo. Y cuando lo amo, soy su oído con el que oye, su vista con la que ve, su mano con la que golpea y su pie con el que camina. Si Me pide, se lo concedo; y si busca refugio en Mí, lo protejo.»",
     "note": "صحيح البخاري (6502) · صحيح",
     "noteEs": "Sahih al-Bujari 6502 · Sahih",
@@ -616,18 +616,18 @@ const qalbData = [
     "itemNumber": 48
    },
    {
-    "text": "علامة محبة الله اتباع رسوله ﷺ كما في آية آل عمران 31: ﴿قل إن كنتم تحبون الله فاتبعوني يحببكم الله﴾.",
-    "explanationEs": "La señal del amor a Allah es seguir a Su Mensajero ﷺ, como indica el versículo 3:31.",
-    "note": "تأمل",
-    "noteEs": "Para reflexionar",
+    "text": "قَالَ تَعَالَى: ﴿قُلْ إِن كُنتُمْ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِى يُحْبِبْكُمُ ٱللَّهُ﴾ [آلِ عِمْرَانَ: ٣١]؛ فَعَلَامَةُ مَحَبَّةِ اللَّهِ اتِّبَاعُ رَسُولِهِ ﷺ.",
+    "explanationEs": "Dice el Altísimo: «Di: Si aman a Allah, síganme y Allah los amará» (3:31). La señal del amor a Allah es seguir a Su Mensajero ﷺ.",
+    "note": "تَأَمُّلٌ (صِيَاغَةٌ خَاصَّةٌ)",
+    "noteEs": "Reflexión (redacción propia)",
     "itemNumber": 49,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "ذكر ابن القيم في مدارج السالكين أن المحبة هي المنزلة التي فيها تنافس المتنافسون وإليها شخص العاملون.",
-    "explanationEs": "Ibn al-Qayyim, en Madarij as-Salikin, la describe como la estación por la que compiten los que compiten y hacia la que se dirigen los que obran (sentido).",
-    "note": "مدارج السالكين، منزلة المحبة (بالمعنى)",
+    "text": "وَصَفَ ابْنُ الْقَيِّمِ الْمَحَبَّةَ بِأَنَّهَا الْمَنْزِلَةُ الَّتِي فِيهَا تَنَافَسَ الْمُتَنَافِسُونَ، وَإِلَيْهَا شَخَصَ الْعَامِلُونَ.",
+    "explanationEs": "Ibn al-Qayyim describe el amor como la estación en la que compiten los que compiten y hacia la que se dirigen los que obran.",
+    "note": "مَدَارِجُ السَّالِكِينَ، مَنْزِلَةُ الْمَحَبَّةِ (بِالْمَعْنَى)",
     "noteEs": "Madarij as-Salikin, estación del amor (sentido)",
     "itemNumber": 50
    },
@@ -700,7 +700,7 @@ const qalbData = [
     "itemNumber": 54
    },
    {
-    "text": "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+    "text": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
     "explanationEs": "¡Por Aquel en Cuya mano está mi alma! Ninguno de ustedes creerá [plenamente] hasta que yo le sea más querido que su padre y su hijo.",
     "note": "صحيح البخاري (14) · صحيح",
     "noteEs": "Sahih al-Bujari 14 · Sahih",
@@ -709,14 +709,14 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "يَا رَسُولَ اللَّهِ لأَنْتَ أَحَبُّ إِلَىَّ مِنْ كُلِّ شَىْءٍ إِلاَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ \" لاَ وَالَّذِي نَفْسِي بِيَدِهِ حَتَّى أَكُونَ أَحَبَّ إِلَيْكَ مِنْ نَفْسِكَ \". فَقَالَ لَهُ عُمَرُ فَإِنَّهُ الآنَ وَاللَّهِ لأَنْتَ أَحَبُّ إِلَىَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ \" الآنَ يَا عُمَرُ",
+    "text": "يَا رَسُولَ اللَّهِ لأَنْتَ أَحَبُّ إِلَىَّ مِنْ كُلِّ شَيْءٍ إِلاَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ \" لَا وَالَّذِي نَفْسِي بِيَدِهِ حَتَّى أَكُونَ أَحَبَّ إِلَيْكَ مِنْ نَفْسِكَ \". فَقَالَ لَهُ عُمَرُ فَإِنَّهُ الآنَ وَاللَّهِ لأَنْتَ أَحَبُّ إِلَىَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ \" الآنَ يَا عُمَرُ",
     "explanationEs": "Umar dijo: «Oh Mensajero de Allah, me eres más querido que todo, salvo que mi propia alma». El Profeta ﷺ dijo: «No, por Aquel en Cuya mano está mi alma, hasta que te sea más querido que tu propia alma». Umar dijo: «Ahora, por Allah, me eres más querido que mi propia alma». El Profeta ﷺ dijo: «Ahora sí, Umar.»",
     "note": "صحيح البخاري (6632) · صحيح",
     "noteEs": "Sahih al-Bujari 6632 · Sahih",
     "itemNumber": 56
    },
    {
-    "text": "إِذَا سَمِعْتُمُ الْمُؤَذِّنَ فَقُولُوا مِثْلَ مَا يَقُولُ ثُمَّ صَلُّوا عَلَىَّ فَإِنَّهُ مَنْ صَلَّى عَلَىَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْرًا ثُمَّ سَلُوا اللَّهَ لِيَ الْوَسِيلَةَ فَإِنَّهَا مَنْزِلَةٌ فِي الْجَنَّةِ لاَ تَنْبَغِي إِلاَّ لِعَبْدٍ مِنْ عِبَادِ اللَّهِ وَأَرْجُو أَنْ أَكُونَ أَنَا هُوَ فَمَنْ سَأَلَ لِيَ الْوَسِيلَةَ حَلَّتْ لَهُ الشَّفَاعَةُ",
+    "text": "إِذَا سَمِعْتُمُ الْمُؤَذِّنَ فَقُولُوا مِثْلَ مَا يَقُولُ ثُمَّ صَلُّوا عَلَىَّ فَإِنَّهُ مَنْ صَلَّى عَلَىَّ صَلَاةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْرًا ثُمَّ سَلُوا اللَّهَ لِيَ الْوَسِيلَةَ فَإِنَّهَا مَنْزِلَةٌ فِي الْجَنَّةِ لَا تَنْبَغِي إِلاَّ لِعَبْدٍ مِنْ عِبَادِ اللَّهِ وَأَرْجُو أَنْ أَكُونَ أَنَا هُوَ فَمَنْ سَأَلَ لِيَ الْوَسِيلَةَ حَلَّتْ لَهُ الشَّفَاعَةُ",
     "explanationEs": "Cuando oigan al muédano, digan lo mismo que dice; luego pidan bendiciones sobre mí, pues quien pide una bendición sobre mí, Allah lo bendice por ello diez veces. Luego pidan a Allah para mí la wasila, que es un rango en el Paraíso que solo corresponde a un siervo de los siervos de Allah, y espero ser yo; y quien pida para mí la wasila, merece mi intercesión.",
     "note": "صحيح مسلم (384) · صحيح",
     "noteEs": "Sahih Muslim 384 · Sahih",
@@ -732,8 +732,8 @@ const qalbData = [
    {
     "text": "عَلَامَةُ مَحَبَّتِهِ ﷺ اتِّبَاعُ سُنَّتِهِ، وَالْإِكْثَارُ مِنَ الصَّلَاةِ عَلَيْهِ، وَمَحَبَّةُ أَصْحَابِهِ وَآلِ بَيْتِهِ، وَنَشْرُ هَدْيِهِ.",
     "explanationEs": "La señal de amarlo ﷺ es seguir su sunna, multiplicar las bendiciones sobre él, amar a sus compañeros y a su familia y difundir su guía.",
-    "note": "من كلام أهل العلم (بالمعنى)",
-    "noteEs": "De la enseñanza de los sabios (sentido)",
+    "note": "تَأَمُّلٌ (صِيَاغَةٌ خَاصَّةٌ)",
+    "noteEs": "Reflexión (redacción propia)",
     "itemNumber": 59,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
@@ -831,16 +831,16 @@ const qalbData = [
     "itemNumber": 66
    },
    {
-    "text": "يُنسب إلى أهل العلم، ومنهم ابن القيم، تشبيه القلب في سيره إلى الله بطائر: المحبة رأسه، والخوف والرجاء جناحاه.",
-    "explanationEs": "Se atribuye a los sabios, entre ellos Ibn al-Qayyim, la imagen del corazón en su viaje hacia Allah como un ave: el amor es su cabeza, y el temor y la esperanza son sus dos alas.",
-    "note": "مدارج السالكين (بالمعنى)",
-    "noteEs": "Madarij as-Salikin (sentido)",
+    "text": "قَالَ ابْنُ الْقَيِّمِ: «الْقَلْبُ فِي سَيْرِهِ إِلَى اللَّهِ عَزَّ وَجَلَّ بِمَنْزِلَةِ الطَّائِرِ، فَالْمَحَبَّةُ رَأْسُهُ، وَالْخَوْفُ وَالرَّجَاءُ جَنَاحَاهُ».",
+    "explanationEs": "Ibn al-Qayyim dijo: «El corazón, en su viaje hacia Allah, es como un ave: el amor es su cabeza, y el temor y la esperanza son sus dos alas».",
+    "note": "مَدَارِجُ السَّالِكِينَ (بِالْمَعْنَى)",
+    "noteEs": "Madarij as-Salikin (sentido, imagen citada con ligera adaptación)",
     "itemNumber": 67,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "اذْكُرْ ذَنْبَكَ فَيَخَافَ قَلْبُكَ، ثُمَّ اذْكُرْ رَحْمَةَ اللهِ فَيَرْجُوَ، وَقُلْ: «يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ».",
+    "text": "اذْكُرْ ذَنْبَكَ فَيَخَافَ قَلْبُكَ، ثُمَّ اذْكُرْ رَحْمَةَ اللَّهِ فَيَرْجُوَ، وَقُلْ: «يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ».",
     "explanationEs": "Recuerda tu pecado para que tu corazón tema, luego recuerda la misericordia de Allah para que espere, y di: «Oh Transformador de los corazones, afirma mi corazón en Tu religión».",
     "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
     "noteEs": "Recuérdatelo hoy",
@@ -909,7 +909,7 @@ const qalbData = [
     "itemNumber": 71
    },
    {
-    "text": "ذَاقَ طَعْمَ الإِيمَانِ مَنْ رَضِيَ بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ رَسُولاً",
+    "text": "ذَاقَ طَعْمَ الإِيمَانِ مَنْ رَضِيَ بِاللَّهِ رَبًّا وَبِالإِسْلَامِ دِينًا وَبِمُحَمَّدٍ رَسُولاً",
     "explanationEs": "Ha probado el sabor de la fe quien se complace con Allah como Señor, con el Islam como religión y con Muhammad como Mensajero.",
     "note": "صحيح مسلم (34) · صحيح",
     "noteEs": "Sahih Muslim 34 · Sahih",
@@ -918,23 +918,23 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "إِنَّ عِظَمَ الْجَزَاءِ مَعَ عِظَمِ الْبَلاَءِ وَإِنَّ اللَّهَ إِذَا أَحَبَّ قَوْمًا ابْتَلاَهُمْ فَمَنْ رَضِيَ فَلَهُ الرِّضَا وَمَنْ سَخِطَ فَلَهُ السَّخَطُ",
+    "text": "إِنَّ عِظَمَ الْجَزَاءِ مَعَ عِظَمِ الْبَلَاءِ وَإِنَّ اللَّهَ إِذَا أَحَبَّ قَوْمًا ابْتَلَاهُمْ فَمَنْ رَضِيَ فَلَهُ الرِّضَا وَمَنْ سَخِطَ فَلَهُ السَّخَطُ",
     "explanationEs": "La gran recompensa viene con la gran prueba; y cuando Allah ama a un pueblo, lo pone a prueba. Quien se complace, obtiene la complacencia; y quien se disgusta, obtiene el disgusto.",
-    "note": "سنن الترمذي (2396) · حسن (الترمذي)",
-    "noteEs": "Sunan at-Tirmidhi 2396 · Hasan (at-Tirmidhi)",
+    "note": "سنن الترمذي (2396) · حسن (الترمذي والألباني)",
+    "noteEs": "Sunan at-Tirmidhi 2396 · Hasan (at-Tirmidhi y al-Albani)",
     "itemNumber": 73
    },
    {
-    "text": "الرضا سكون القلب تحت مجاري الأحكام، وهو غير الصبر: فالصابر يكره ما نزل به ويثبت، والراضي تطمئن نفسه.",
-    "explanationEs": "La satisfacción es la calma del corazón ante los decretos; se distingue de la paciencia: el paciente soporta lo que le disgusta, el satisfecho encuentra paz (sentido).",
-    "note": "من كلام أهل العلم (بالمعنى)",
-    "noteEs": "De la enseñanza de los sabios (sentido)",
+    "text": "الرِّضَا سُكُونُ الْقَلْبِ تَحْتَ مَجَارِي الْأَقْدَارِ، وَهُوَ أَعْلَى مِنَ الصَّبْرِ؛ فَالصَّابِرُ يَكْرَهُ مَا نَزَلَ بِهِ وَيَثْبُتُ، وَالرَّاضِي تَطْمَئِنُّ نَفْسُهُ.",
+    "explanationEs": "La satisfacción es la calma del corazón ante los decretos; va más allá de la paciencia: el paciente soporta lo que le disgusta, el satisfecho encuentra paz.",
+    "note": "تَأَمُّلٌ (صِيَاغَةٌ خَاصَّةٌ)",
+    "noteEs": "Reflexión (redacción propia)",
     "itemNumber": 74,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "عِنْدَ أَوَّلِ مَا يُكَدِّرُكَ الْيَوْمَ قُلْ: «قَدَّرَ اللهُ وَمَا شَاءَ فَعَلَ» وَاسْأَلْهُ الرِّضَا.",
+    "text": "عِنْدَ أَوَّلِ مَا يُكَدِّرُكَ الْيَوْمَ قُلْ: «قَدَّرَ اللَّهُ وَمَا شَاءَ فَعَلَ» وَاسْأَلْهُ الرِّضَا.",
     "explanationEs": "Ante lo primero que te contrarie hoy, di «Qaddara Allāhu wa mā shāʾa faʿal» y pídele la satisfacción.",
     "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
     "noteEs": "Recuérdatelo hoy",
@@ -1012,30 +1012,30 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "اذْهَبْ بِنَعْلَىَّ هَاتَيْنِ فَمَنْ لَقِيتَ مِنْ وَرَاءِ هَذَا الْحَائِطِ يَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ مُسْتَيْقِنًا بِهَا قَلْبُهُ فَبَشِّرْهُ بِالْجَنَّةِ",
+    "text": "اذْهَبْ بِنَعْلَىَّ هَاتَيْنِ فَمَنْ لَقِيتَ مِنْ وَرَاءِ هَذَا الْحَائِطِ يَشْهَدُ أَنْ لَا إِلَهَ إِلاَّ اللَّهُ مُسْتَيْقِنًا بِهَا قَلْبُهُ فَبَشِّرْهُ بِالْجَنَّةِ",
     "explanationEs": "Ve con estas dos sandalias mías: a quien encuentres detrás de este muro atestiguando que no hay más dios que Allah con certeza en su corazón, anúnciale el Paraíso.",
     "note": "صحيح مسلم (31) · صحيح",
     "noteEs": "Sahih Muslim 31 · Sahih",
     "itemNumber": 80
    },
    {
-    "text": "مَا مِنْ أَحَدٍ يَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ صِدْقًا مِنْ قَلْبِهِ إِلاَّ حَرَّمَهُ اللَّهُ عَلَى النَّارِ",
+    "text": "مَا مِنْ أَحَدٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ صِدْقًا مِنْ قَلْبِهِ إِلاَّ حَرَّمَهُ اللَّهُ عَلَى النَّارِ",
     "explanationEs": "No hay nadie que atestigüe que no hay más dios que Allah y que Muhammad es el Mensajero de Allah, sinceramente desde su corazón, sin que Allah le prohíba el Fuego.",
     "note": "صحيح البخاري (128) · صحيح",
     "noteEs": "Sahih al-Bujari 128 · Sahih",
     "itemNumber": 81
    },
    {
-    "text": "رُوِيَ عَنِ ابْنِ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: الصَّبْرُ نِصْفُ الْإِيمَانِ وَالْيَقِينُ الْإِيمَانُ كُلُّهُ.",
-    "explanationEs": "Se transmite de Ibn Masud (que Allah esté complacido con él): la paciencia es la mitad de la fe y la certeza es la fe entera (sentido).",
-    "note": "أثر عن ابن مسعود، رواه البيهقي والطبراني (بالمعنى)",
-    "noteEs": "Atribuido a Ibn Masud; citado por al-Bayhaqi y at-Tabarani (sentido)",
+    "text": "قَالَ ابْنُ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُ: «الصَّبْرُ نِصْفُ الْإِيمَانِ، وَالْيَقِينُ الْإِيمَانُ كُلُّهُ».",
+    "explanationEs": "Ibn Masud (que Allah esté complacido con él) dijo: «La paciencia es la mitad de la fe, y la certeza es la fe entera».",
+    "note": "أَثَرٌ مَوْقُوفٌ صَحِيحٌ: زُهْدُ وَكِيعٍ (٢٠٣)، وَعَلَّقَهُ الْبُخَارِيُّ",
+    "noteEs": "Dicho de Ibn Masud (mawquf), sahih: Zuhd de Waki (203); lo cita al-Bujari sin cadena completa",
     "itemNumber": 82,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "خُذْ دَقِيقَةً اللَّيْلَةَ وَاذْكُرْ مَوْقِفًا نَصَرَكَ اللهُ فِيهِ أَوْ لَطَفَ بِكَ، وَقُلْ: «رَضِيتُ بِاللهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ رَسُولًا».",
+    "text": "خُذْ دَقِيقَةً اللَّيْلَةَ وَاذْكُرْ مَوْقِفًا نَصَرَكَ اللَّهُ فِيهِ أَوْ لَطَفَ بِكَ، وَقُلْ: «رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ رَسُولًا».",
     "explanationEs": "Dedica un minuto esta noche a recordar una situación en la que Allah te ayudó o fue amable contigo, y di: «Me complazco con Allah como Señor, con el Islam como religión y con Muhammad como Mensajero».",
     "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
     "noteEs": "Recuérdatelo hoy",
@@ -1104,7 +1104,7 @@ const qalbData = [
     "itemNumber": 86
    },
    {
-    "text": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لاَ يَذْكُرُ مَثَلُ الْحَىِّ وَالْمَيِّتِ",
+    "text": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ مَثَلُ الْحَىِّ وَالْمَيِّتِ",
     "explanationEs": "El ejemplo de quien recuerda a su Señor y de quien no Lo recuerda es como el del vivo y el muerto.",
     "note": "صحيح البخاري (6407) · صحيح",
     "noteEs": "Sahih al-Bujari 6407 · Sahih",
@@ -1113,7 +1113,7 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "لاَ يَقْعُدُ قَوْمٌ يَذْكُرُونَ اللَّهَ عَزَّ وَجَلَّ إِلاَّ حَفَّتْهُمُ الْمَلاَئِكَةُ وَغَشِيَتْهُمُ الرَّحْمَةُ وَنَزَلَتْ عَلَيْهِمُ السَّكِينَةُ وَذَكَرَهُمُ اللَّهُ فِيمَنْ عِنْدَهُ",
+    "text": "لَا يَقْعُدُ قَوْمٌ يَذْكُرُونَ اللَّهَ عَزَّ وَجَلَّ إِلاَّ حَفَّتْهُمُ الْمَلَائِكَةُ وَغَشِيَتْهُمُ الرَّحْمَةُ وَنَزَلَتْ عَلَيْهِمُ السَّكِينَةُ وَذَكَرَهُمُ اللَّهُ فِيمَنْ عِنْدَهُ",
     "explanationEs": "No se sienta un grupo de personas a recordar a Allah, el Poderoso y Majestuoso, sin que los ángeles los rodeen, los cubra la misericordia, descienda sobre ellos la serenidad y Allah los mencione ante quienes están junto a Él.",
     "note": "صحيح مسلم (2700) · صحيح",
     "noteEs": "Sahih Muslim 2700 · Sahih",
@@ -1127,10 +1127,10 @@ const qalbData = [
     "itemNumber": 89
    },
    {
-    "text": "شَبَّهَ ابْنُ الْقَيِّمِ حَاجَةَ الْقَلْبِ إِلَى الذِّكْرِ بِحَاجَةِ السَّمَكِ إِلَى الْمَاءِ.",
-    "explanationEs": "Ibn al-Qayyim comparó la necesidad que el corazón tiene del recuerdo de Allah con la necesidad del pez por el agua (sentido).",
-    "note": "الوابل الصيب (بالمعنى)",
-    "noteEs": "Al-Wabil as-Sayyib (sentido)",
+    "text": "قَالَ ابْنُ تَيْمِيَّةَ: «الذِّكْرُ لِلْقَلْبِ مِثْلُ الْمَاءِ لِلسَّمَكِ، فَكَيْفَ يَكُونُ حَالُ السَّمَكِ إِذَا فَارَقَ الْمَاءَ؟»",
+    "explanationEs": "Ibn Taymiyya dijo: «El recuerdo de Allah es para el corazón como el agua para el pez; ¿cómo estará el pez si se aparta del agua?»",
+    "note": "نَقَلَهُ ابْنُ الْقَيِّمِ فِي الْوَابِلِ الصَّيِّبِ",
+    "noteEs": "Lo cita Ibn al-Qayyim en al-Wabil as-Sayyib",
     "itemNumber": 90,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
@@ -1214,7 +1214,7 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "يَا غُلاَمُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ وَاعْلَمْ أَنَّ الأُمَّةَ لَوِ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوكَ بِشَيْءٍ لَمْ يَنْفَعُوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَكَ وَلَوِ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوكَ بِشَيْءٍ لَمْ يَضُرُّوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْكَ رُفِعَتِ الأَقْلاَمُ وَجَفَّتِ الصُّحُفُ",
+    "text": "يَا غُلَامُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ وَاعْلَمْ أَنَّ الأُمَّةَ لَوِ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوكَ بِشَيْءٍ لَمْ يَنْفَعُوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَكَ وَلَوِ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوكَ بِشَيْءٍ لَمْ يَضُرُّوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْكَ رُفِعَتِ الأَقْلَامُ وَجَفَّتِ الصُّحُفُ",
     "explanationEs": "Muchacho, te enseñaré unas palabras: guarda a Allah y Él te guardará; guarda a Allah y Lo encontrarás ante ti. Si pides, pide a Allah; si buscas ayuda, busca la ayuda de Allah. Y sabe que si la comunidad entera se reuniera para beneficiarte con algo, solo te beneficiaría con lo que Allah ya escribió para ti; y si se reunieran para perjudicarte, solo te perjudicarían con lo que Allah ya escribió contra ti. Se levantaron las plumas y se secaron las páginas.",
     "note": "سنن الترمذي (2516) · صحيح (الألباني)",
     "noteEs": "Sunan at-Tirmidhi 2516 · Sahih (al-Albani)",
@@ -1228,16 +1228,16 @@ const qalbData = [
     "itemNumber": 97
    },
    {
-    "text": "عَرَّفَ ابْنُ الْقَيِّمِ الْمُرَاقَبَةَ بِدَوَامِ عِلْمِ الْعَبْدِ بِاطِّلَاعِ اللهِ عَلَى ظَاهِرِهِ وَبَاطِنِهِ.",
-    "explanationEs": "Ibn al-Qayyim define la muraqaba como la constancia del siervo en saber que Allah está al tanto de su exterior y su interior (sentido).",
-    "note": "مدارج السالكين (بالمعنى)",
-    "noteEs": "Madarij as-Salikin (sentido)",
+    "text": "قَالَ ابْنُ الْقَيِّمِ: الْمُرَاقَبَةُ «دَوَامُ عِلْمِ الْعَبْدِ وَتَيَقُّنُهُ بِاطِّلَاعِ الْحَقِّ سُبْحَانَهُ عَلَى ظَاهِرِهِ وَبَاطِنِهِ».",
+    "explanationEs": "Ibn al-Qayyim dijo que la muraqaba es: «La constancia del siervo en saber y tener certeza de que Allah está al tanto de su exterior y su interior».",
+    "note": "مَدَارِجُ السَّالِكِينَ (٢/٦٥-٦٧)",
+    "noteEs": "Madarij as-Salikin (2/65-67)",
     "itemNumber": 98,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "قَبْلَ أَنْ تَبْدَأَ عَمَلًا الْيَوْمَ قُلْ فِي نَفْسِكَ: «اللهُ يَرَانِي»، وَانْظُرْ كَيْفَ يَتَغَيَّرُ إِتْقَانُكَ لَهُ.",
+    "text": "قَبْلَ أَنْ تَبْدَأَ عَمَلًا الْيَوْمَ قُلْ فِي نَفْسِكَ: «اللَّهُ يَرَانِي»، وَانْظُرْ كَيْفَ يَتَغَيَّرُ إِتْقَانُكَ لَهُ.",
     "explanationEs": "Antes de empezar una tarea hoy, di para ti: «Allah me ve», y observa cómo cambia tu esmero al hacerla.",
     "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
     "noteEs": "Recuérdatelo hoy",
@@ -1329,10 +1329,10 @@ const qalbData = [
     "itemNumber": 105
    },
    {
-    "text": "يُنْسَبُ إِلَى ابْنِ تَيْمِيَّةَ تَعْرِيفُ الزُّهْدِ بِأَنَّهُ تَرْكُ مَا لَا يَنْفَعُ فِي الْآخِرَةِ.",
-    "explanationEs": "Se atribuye a Ibn Taymiyya la definición del zuhd como abandonar lo que no beneficia en la otra vida (sentido).",
-    "note": "مجموع الفتاوى (بالمعنى)",
-    "noteEs": "Maymu al-Fatawa (sentido)",
+    "text": "قَالَ ابْنُ تَيْمِيَّةَ: «الزُّهْدُ: تَرْكُ مَا لَا يَنْفَعُ فِي الْآخِرَةِ».",
+    "explanationEs": "Ibn Taymiyya dijo: «El zuhd es abandonar lo que no beneficia en la otra vida».",
+    "note": "مَجْمُوعُ الْفَتَاوَى، وَنَقَلَهُ ابْنُ الْقَيِّمِ فِي الْمَدَارِجِ",
+    "noteEs": "Maymuʿ al-Fatāwā; lo cita Ibn al-Qayyim en Madarij",
     "itemNumber": 106,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
@@ -1422,23 +1422,23 @@ const qalbData = [
     "itemNumber": 112
    },
    {
-    "text": "إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلاَمِ النُّبُوَّةِ، إِذَا لَمْ تَسْتَحِي فَافْعَلْ مَا شِئْتَ",
+    "text": "إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلَامِ النُّبُوَّةِ، إِذَا لَمْ تَسْتَحِي فَافْعَلْ مَا شِئْتَ",
     "explanationEs": "De lo que la gente ha recibido de las palabras de la profecía anterior: si no tienes pudor, haz lo que quieras.",
     "note": "صحيح البخاري (3483) · صحيح",
     "noteEs": "Sahih al-Bujari 3483 · Sahih",
     "itemNumber": 113
    },
    {
-    "text": "قَالَ ابْنُ الْقَيِّمِ إِنَّ الْحَيَاءَ مِنْ حَيَاةِ الْقَلْبِ، فَكُلَّمَا كَانَ الْقَلْبُ أَحْيَا كَانَ الْحَيَاءُ أَتَمَّ.",
-    "explanationEs": "Ibn al-Qayyim señaló que el pudor procede de la vida del corazón: cuanto más vivo está el corazón, más completo es el pudor (sentido).",
-    "note": "مدارج السالكين (بالمعنى)",
-    "noteEs": "Madarij as-Salikin (sentido)",
+    "text": "الْحَيَاءُ مِنْ حَيَاةِ الْقَلْبِ؛ فَكُلَّمَا كَانَ الْقَلْبُ أَحْيَا كَانَ الْحَيَاءُ أَتَمَّ.",
+    "explanationEs": "El pudor nace de la vida del corazón: cuanto más vivo está, más completo es el pudor.",
+    "note": "تَأَمُّلٌ (صِيَاغَةٌ خَاصَّةٌ)",
+    "noteEs": "Reflexión (redacción propia)",
     "itemNumber": 114,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
    },
    {
-    "text": "اسْتَحِ مِنَ اللهِ أَنْ يَرَاكَ عَلَى مَا يَكْرَهُ، وَاتْرُكِ الْيَوْمَ كَلِمَةً أَوْ نَظْرَةً لَا تَلِيقُ.",
+    "text": "اسْتَحِ مِنَ اللَّهِ أَنْ يَرَاكَ عَلَى مَا يَكْرَهُ، وَاتْرُكِ الْيَوْمَ كَلِمَةً أَوْ نَظْرَةً لَا تَلِيقُ.",
     "explanationEs": "Ten pudor ante Allah de que te vea en lo que Él detesta; hoy deja una palabra o una mirada que no corresponda.",
     "note": "ذَكِّرْ نَفْسَكَ بِهَذَا الْيَوْمَ",
     "noteEs": "Recuérdatelo hoy",
@@ -1450,7 +1450,7 @@ const qalbData = [
  },
  {
   "id": "qalb_husn",
-  "titleAr": "🌅 حُسْنُ الظَّنِّ بِاللهِ",
+  "titleAr": "🌅 حُسْنُ الظَّنِّ بِاللَّهِ",
   "titleEs": "🌅 Buena opinión de Allah",
   "stage": "husn",
   "descAr": "أن تنتظر من ربك الخير والرحمة مع حسن العمل",
@@ -1508,7 +1508,7 @@ const qalbData = [
     "itemNumber": 118
    },
    {
-    "text": "لاَ يَمُوتَنَّ أَحَدُكُمْ إِلاَّ وَهُوَ يُحْسِنُ الظَّنَّ بِاللَّهِ عَزَّ وَجَلَّ",
+    "text": "لَا يَمُوتَنَّ أَحَدُكُمْ إِلاَّ وَهُوَ يُحْسِنُ الظَّنَّ بِاللَّهِ عَزَّ وَجَلَّ",
     "explanationEs": "Que ninguno de ustedes muera sin tener buena opinión de Allah, Poderoso y Majestuoso.",
     "note": "صحيح مسلم (2877) · صحيح",
     "noteEs": "Sahih Muslim 2877 · Sahih",
@@ -1517,17 +1517,17 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "قَالَ اللَّهُ يَا ابْنَ آدَمَ إِنَّكَ مَا دَعَوْتَنِي وَرَجَوْتَنِي غَفَرْتُ لَكَ عَلَى مَا كَانَ فِيكَ وَلاَ أُبَالِي يَا ابْنَ آدَمَ لَوْ بَلَغَتْ ذُنُوبُكَ عَنَانَ السَّمَاءِ ثُمَّ اسْتَغْفَرْتَنِي غَفَرْتُ لَكَ وَلاَ أُبَالِي يَا ابْنَ آدَمَ إِنَّكَ لَوْ أَتَيْتَنِي بِقُرَابِ الأَرْضِ خَطَايَا ثُمَّ لَقِيتَنِي لاَ تُشْرِكُ بِي شَيْئًا لأَتَيْتُكَ بِقُرَابِهَا مَغْفِرَةً",
+    "text": "قَالَ اللَّهُ يَا ابْنَ آدَمَ إِنَّكَ مَا دَعَوْتَنِي وَرَجَوْتَنِي غَفَرْتُ لَكَ عَلَى مَا كَانَ فِيكَ وَلَا أُبَالِي يَا ابْنَ آدَمَ لَوْ بَلَغَتْ ذُنُوبُكَ عَنَانَ السَّمَاءِ ثُمَّ اسْتَغْفَرْتَنِي غَفَرْتُ لَكَ وَلَا أُبَالِي يَا ابْنَ آدَمَ إِنَّكَ لَوْ أَتَيْتَنِي بِقُرَابِ الأَرْضِ خَطَايَا ثُمَّ لَقِيتَنِي لَا تُشْرِكُ بِي شَيْئًا لأَتَيْتُكَ بِقُرَابِهَا مَغْفِرَةً",
     "explanationEs": "Allah dijo: «¡Hijo de Adán! Mientras Me invoques y esperes en Mí, te perdonaré lo que haya en ti sin importarme. ¡Hijo de Adán! Aunque tus pecados alcanzaran las nubes del cielo y Me pidieras perdón, te perdonaría sin importarme. ¡Hijo de Adán! Si vinieras a Mí con pecados casi del tamaño de la tierra y Me encontraras sin asociarme nada, te traería un perdón casi del tamaño de ella.»",
-    "note": "سنن الترمذي (3540) · حسن (الترمذي)",
-    "noteEs": "Sunan at-Tirmidhi 3540 · Hasan (at-Tirmidhi)",
+    "note": "سنن الترمذي (3540) · حسن (الترمذي)، صحيح (الألباني)",
+    "noteEs": "Sunan at-Tirmidhi 3540 · Hasan (at-Tirmidhi); sahih (al-Albani)",
     "itemNumber": 120
    },
    {
-    "text": "رُوِيَ عَنِ الْحَسَنِ الْبَصْرِيِّ أَنَّ الْمُؤْمِنَ أَحْسَنَ الظَّنَّ بِرَبِّهِ فَأَحْسَنَ الْعَمَلَ، وَأَنَّ الْفَاجِرَ أَسَاءَ الظَّنَّ بِرَبِّهِ فَأَسَاءَ الْعَمَلَ.",
-    "explanationEs": "Se transmite de al-Hasan al-Basri que el creyente tiene buena opinión de su Señor y por eso obra bien, mientras que el pecador piensa mal de su Señor y por eso obra mal (sentido).",
-    "note": "أثر عن الحسن البصري (بالمعنى)",
-    "noteEs": "Atribuido a al-Hasan al-Basri (sentido)",
+    "text": "رُوِيَ عَنِ الْحَسَنِ الْبَصْرِيِّ قَوْلُهُ: «إِنَّ الْمُؤْمِنَ أَحْسَنَ الظَّنَّ بِرَبِّهِ فَأَحْسَنَ الْعَمَلَ، وَإِنَّ الْمُنَافِقَ أَسَاءَ الظَّنَّ بِرَبِّهِ فَأَسَاءَ الْعَمَلَ».",
+    "explanationEs": "Se transmite de al-Hasan al-Basri: «El creyente tuvo buena opinión de su Señor y obró bien; el hipócrita tuvo mala opinión de su Señor y obró mal».",
+    "note": "الزُّهْدُ لِابْنِ أَبِي شَيْبَةَ (أَثَرٌ عَنِ الْحَسَنِ)",
+    "noteEs": "Az-Zuhd / Musannaf de Ibn Abi Shayba (dicho de al-Hasan)",
     "itemNumber": 121,
     "subtitleAr": "تَأَمُّلَاتٌ",
     "subtitleEs": "Reflexiones"
@@ -1571,6 +1571,38 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
   function isEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
   function mk(tag, text, css) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (css) e.style.cssText = css; return e; }
   function modGroup(sec, id) { try { var m = global.getSectionModule(sec); return m && m.findGroup ? m.findGroup(id) : null; } catch (e) { return null; } }
+  var DKEY = 'zad_rihla_done_v1';
+  function loadDone() { try { return JSON.parse(localStorage.getItem(DKEY) || '{}') || {}; } catch (e) { return {}; } }
+  function isDone(id) { return !!loadDone()[id]; }
+  function setDone(id, v) { try { var d = loadDone(); if (v) d[id] = 1; else delete d[id]; localStorage.setItem(DKEY, JSON.stringify(d)); } catch (e) {} }
+  var origGrid = global.renderButtonsGrid;
+  if (typeof origGrid === 'function') {
+    global.renderButtonsGrid = function () {
+      var r = origGrid.apply(this, arguments);
+      try {
+        var old = document.getElementById('qalbProgress'); if (old) old.remove();
+        if (typeof currentSection === 'undefined' || currentSection !== 'qalb') return r;
+        var grid = document.getElementById('buttonsGrid'); if (!grid) return r;
+        var es = isEs(), st = groups.filter(function (g) { return g.stage; }), d = loadDone();
+        var n = st.filter(function (g) { return d[g.id]; }).length, pct = Math.round(n * 100 / st.length);
+        var box = mk('div', null, 'margin-bottom:.8rem;padding:.9rem 1rem;border-radius:1rem;border:1px solid rgba(52,211,153,.35);background:rgba(5,150,105,.12);');
+        box.id = 'qalbProgress';
+        var top = mk('div', null, 'display:flex;justify-content:space-between;align-items:center;font-weight:800;margin-bottom:.5rem');
+        top.appendChild(mk('span', es ? 'Tu avance en el viaje' : 'تَقَدُّمُكَ فِي الرِّحْلَةِ'));
+        top.appendChild(mk('span', pct + '%  (' + n + '/' + st.length + ')'));
+        var bar = mk('div', null, 'height:.6rem;border-radius:1rem;background:rgba(255,255,255,.15);overflow:hidden');
+        bar.appendChild(mk('div', null, 'height:100%;width:' + pct + '%;background:linear-gradient(90deg,#34d399,#059669);transition:width .3s'));
+        box.appendChild(top); box.appendChild(bar);
+        grid.parentNode.insertBefore(box, grid);
+        Array.prototype.forEach.call(grid.children, function (b, i) {
+          var g = groups[i]; if (!g || !g.stage || !d[g.id]) return;
+          var h = b.querySelector('h3'); if (h) h.textContent = '✓ ' + h.textContent;
+          b.style.boxShadow = '0 0 0 2px #fbbf24 inset';
+        });
+      } catch (e) {}
+      return r;
+    };
+  }
   var orig = global.renderGroupItems;
   if (typeof orig === 'function') {
     global.renderGroupItems = function () {
@@ -1594,6 +1626,20 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
           b.onclick = function () { global.openGroup(p[1], false, p[0]); };
           wrap.appendChild(b);
         });
+        if (cg.stage) {
+          var dn = isDone(cg.id);
+          var tb = mk('button', null, 'width:100%;margin-top:.4rem;padding:.95rem;border-radius:1rem;font-weight:800;font-size:1rem;cursor:pointer;border:2px solid #34d399;');
+          tb.type = 'button';
+          var paint = function () {
+            var d = isDone(cg.id);
+            tb.textContent = d ? (es ? '✓ Etapa completada' : '✓ تَمَّتْ هَذِهِ الْمَحَطَّةُ') : (es ? 'Marcar esta etapa como completada' : 'تَمَّتْ هَذِهِ الْمَحَطَّةُ');
+            tb.style.background = d ? 'linear-gradient(135deg,#059669,#115e59)' : 'transparent';
+            tb.style.color = d ? '#fff' : '#34d399';
+          };
+          paint();
+          tb.onclick = function () { setDone(cg.id, !isDone(cg.id)); paint(); };
+          wrap.appendChild(tb);
+        }
         var i = groups.indexOf(cg), nx = groups[i + 1];
         if (nx) {
           var nb = mk('button', (es ? 'Siguiente etapa: ' : 'المحطة التالية: ') + (es ? nx.titleEs : nx.titleAr), 'width:100%;margin-top:.4rem;padding:.95rem;border-radius:1rem;border:0;background:linear-gradient(135deg,#0284c7,#0c4a6e);color:#fff;font-weight:800;cursor:pointer;font-family:inherit');
