@@ -166,6 +166,30 @@
     };
   }
 
+  (function () { var st = document.createElement('style'); st.textContent = '#homeView.zx-fit{height:var(--zx-home-h,auto);min-height:440px;display:flex!important;flex-direction:column;margin-top:0!important;margin-bottom:0!important;padding-top:0!important}\n#homeView.zx-fit>h2{flex:none;margin:.1rem 0 .45rem!important;font-size:1rem}\n#homeView.zx-fit .home-category-grid{flex:1 1 auto;min-height:0;grid-auto-rows:minmax(0,1fr)!important;gap:.5rem!important}\n#homeView.zx-fit .home-category-card{min-height:0!important;height:100%;padding:.25rem .35rem!important;gap:.12rem!important;justify-content:center}\n#homeView.zx-fit .home-category-card.home-category-wide{min-height:0!important;padding:.25rem .8rem!important}\n#homeView.zx-fit .home-icon-wrap{flex:0 0 var(--zx-ic,44px)!important;width:var(--zx-ic,44px)!important;height:var(--zx-ic,44px)!important}\n#homeView.zx-fit .home-category-icon{width:var(--zx-ic,44px)!important;height:var(--zx-ic,44px)!important;max-width:var(--zx-ic,44px)!important;max-height:var(--zx-ic,44px)!important}\n#homeView.zx-fit .home-category-card [id$=Title]{font-size:var(--zx-fs,.95rem)!important;line-height:1.25!important}\n#homeView.zx-fit.zx-compact .home-category-card [id$=Sub]{display:none!important}'; document.head.appendChild(st); })();
+
+  /* Pantalla de inicio: todos los botones visibles sin desplazar, en cualquier tamaño de pantalla. */
+  function fitHome() {
+    try {
+      var hv = document.getElementById('homeView'), hd = document.querySelector('header'), ft = document.querySelector('footer'), mn = document.querySelector('main');
+      if (!hv || !hd || !ft || !mn) return;
+      hv.classList.add('zx-fit');
+      var cs = getComputedStyle(mn), pad = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      var avail = Math.max(440, vh - hd.offsetHeight - ft.offsetHeight - pad);
+      hv.style.setProperty('--zx-home-h', avail + 'px');
+      var rowH = (avail - 34) / 6;
+      var ic = Math.max(24, Math.min(54, Math.round(rowH * 0.42)));
+      hv.style.setProperty('--zx-ic', ic + 'px');
+      hv.style.setProperty('--zx-fs', (rowH < 80 ? 0.82 : rowH < 100 ? 0.9 : 1) + 'rem');
+      hv.classList.toggle('zx-compact', rowH < 96);
+    } catch (e) {}
+  }
+  window.addEventListener('resize', fitHome);
+  window.addEventListener('orientationchange', function () { setTimeout(fitHome, 250); });
+  window.addEventListener('load', fitHome);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', fitHome);
+
   /* ───────────── 2) Súplicas según la situación ───────────── */
   var SITUATIONS = [
     { id: 'worry', emo: '😟', ar: 'أَنَا قَلِقٌ', es: 'Estoy preocupado',
@@ -291,9 +315,9 @@
   var origLang = window.applyLanguageUI;
   window.applyLanguageUI = function () {
     var r = origLang.apply(this, arguments);
-    try { ensureHomeCard(); updateStar(); renderFavGroups(); if (view && !view.classList.contains('hidden')) { var st = window.history.state || {}; renderSituation(st.sit ? SITUATIONS.filter(function (s) { return s.id === st.sit; })[0] : null); } } catch (e) {}
+    try { ensureHomeCard(); fitHome(); updateStar(); renderFavGroups(); if (view && !view.classList.contains('hidden')) { var st = window.history.state || {}; renderSituation(st.sit ? SITUATIONS.filter(function (s) { return s.id === st.sit; })[0] : null); } } catch (e) {}
     return r;
   };
-  function init() { ensureHomeCard(); }
+  function init() { ensureHomeCard(); fitHome(); setTimeout(fitHome, 300); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
