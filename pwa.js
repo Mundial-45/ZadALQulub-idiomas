@@ -23,6 +23,12 @@
     });
   }
 
+  // ENLACE DE GOOGLE PLAY. Cuando se rellena (por ejemplo
+  // 'https://play.google.com/store/apps/details?id=com.zadalqulub.app'),
+  // en el navegador de Android el botón "Instalar" lleva a Play Store.
+  // Mientras esté vacío, se mantiene el comportamiento anterior (instalación PWA).
+  var PLAY_STORE_URL = '';
+
   var installPrompt = null;
   var dismissedThisVisit = false;
   var bannerId = 'zadInstallBanner';
@@ -125,7 +131,7 @@
 
     // En Android solo se muestra cuando el navegador
     // ofrece realmente la instalación nativa.
-    if (isAndroid() && installPrompt) return true;
+    if (isAndroid() && (PLAY_STORE_URL || installPrompt)) return true;
 
     return false;
   }
@@ -267,6 +273,11 @@
         return;
       }
 
+      if (isAndroid() && PLAY_STORE_URL) {
+        window.open(PLAY_STORE_URL, '_blank', 'noopener');
+        return;
+      }
+
       if (isAndroid() && installPrompt) {
         var promptEvent = installPrompt;
 
@@ -305,7 +316,7 @@
 
     if (isIOS()) {
       setTimeout(render, 1000);
-    } else if (isAndroid() && installPrompt) {
+    } else if (isAndroid() && (PLAY_STORE_URL || installPrompt)) {
       render();
     }
   }
