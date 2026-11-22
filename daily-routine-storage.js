@@ -11,15 +11,37 @@
 
   var S = R.Storage = {};
 
+  // v2: Maghrib/Isha separados, istighfar y salawat en la misbaha, tahlil ×10 tras el Fayr y el Maghrib, witr tras el Isha
+  function migrate2(d) {
+    d.routines.forEach(function (r) {
+      r.acts.forEach(function (a) {
+        if (a.groupId === 'after_maghrib_isha') a.groupId = (a.id === 'quran_night') ? 'after_maghrib' : 'after_isha';
+        if (a.id === 'witr') a.groupId = 'after_isha';
+        if (a.id === 'istighfar' && a.category === 'azkar') { a.category = 'tasbeeh'; a.contentId = 't5'; if (!(a.repetitions > 1)) a.repetitions = 100; }
+        if (a.id === 'salawat' && a.category === 'azkar') { a.category = 'tasbeeh'; a.contentId = 't7'; if (!(a.repetitions > 1)) a.repetitions = 100; }
+      });
+      if (r.tpl === 'balanced' || r.tpl === 'extended') {
+        var has = function (id) { return r.acts.some(function (a) { return a.id === id; }); };
+        if (!has('tahlil10_fajr')) r.acts.unshift(JSON.parse(JSON.stringify(R.LIB.tahlil10_fajr)));
+        if (!has('tahlil10_maghrib')) {
+          var i = -1; r.acts.forEach(function (a, k) { if (a.id === 'quran_night') i = k; });
+          r.acts.splice(i < 0 ? r.acts.length : i, 0, JSON.parse(JSON.stringify(R.LIB.tahlil10_maghrib)));
+        }
+      }
+      r.groupIdx = null;
+    });
+  }
+
   S.load = function () {
     var d = rd(K_DATA);
     if (!d || d.v !== 1 || !Array.isArray(d.routines) || !d.routines.length) {
       var id = R.uid('r');
-      d = { v: 1, active: id, updated: Date.now(), reminders: { sabah: { on: false, h: 6, m: 0 }, masaa: { on: false, h: 17, m: 30 }, lectura: { on: false, h: 20, m: 0 }, nawm: { on: false, h: 22, m: 30 }, custom: {} },
+      d = { v: 1, ver: 2, active: id, updated: Date.now(), reminders: { sabah: { on: false, h: 6, m: 0 }, masaa: { on: false, h: 17, m: 30 }, lectura: { on: false, h: 20, m: 0 }, nawm: { on: false, h: 22, m: 30 }, custom: {} },
         routines: [{ id: id, name: { ar: R.STR.defaultName[0], es: R.STR.defaultName[1] }, tpl: 'balanced', acts: R.templateActs('balanced'), updated: Date.now() }] };
       wr(K_DATA, d);
     }
     d.reminders = d.reminders || {}; d.reminders.custom = d.reminders.custom || {};
+    if (!d.ver || d.ver < 2) { migrate2(d); d.ver = 2; wr(K_DATA, d); }
     if (!d.routines.some(function (r) { return r.id === d.active; })) d.active = d.routines[0].id;
     return d;
   };

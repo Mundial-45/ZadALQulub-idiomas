@@ -308,18 +308,21 @@
     var sel = mk('select', 'rt-sel'); dlg.appendChild(sel);
     var page = mk('input', 'rt-in'); page.type = 'number'; page.min = 1; page.max = 604; page.placeholder = t('pageNo'); dlg.appendChild(page);
     function fillSel() {
-      var c = cat.value; sel.innerHTML = ''; sel.style.display = R.modules[c] ? '' : 'none'; page.style.display = c === 'quran' ? '' : 'none';
+      var c = cat.value; sel.innerHTML = ''; sel.style.display = (R.modules[c] || c === 'tasbeeh') ? '' : 'none'; page.style.display = c === 'quran' ? '' : 'none';
       if (R.modules[c]) {
         var fill = function () {
           sel.innerHTML = ''; R.listGroups(c).forEach(function (g) { var o = mk('option', '', e ? g.es : g.ar); o.value = g.id; if (g.id === w.contentId) o.selected = true; sel.appendChild(o); });
         };
         fill(); if (!sel.children.length && typeof loadAllSections === 'function') loadAllSections().then(fill);
       }
+      if (c === 'tasbeeh') { try { tasbeehItems.forEach(function (x) { var o = mk('option', '', e ? x.es : x.ar); o.value = x.id; if (x.id === w.contentId) o.selected = true; sel.appendChild(o); }); } catch (er) {} }
       if (c === 'quran') page.value = /^page:(\d+)$/.test(w.contentId || '') ? RegExp.$1 : '';
     }
     cat.onchange = function () { w.contentId = null; fillSel(); autoName(); };
     function autoName() { // propone el nombre del contenido si el nombre está vacío
-      if (ti.value.trim() || !R.modules[cat.value] || !sel.value) return;
+      if (ti.value.trim() || !sel.value) return;
+      if (cat.value === 'tasbeeh') { var tb = R.tasbeehItem(sel.value); if (tb) { ti.value = tb.ar; te.value = tb.es; } return; }
+      if (!R.modules[cat.value]) return;
       var g = R.listGroups(cat.value).filter(function (x) { return x.id === sel.value; })[0]; if (g) { ti.value = g.ar; te.value = g.es; }
     }
     var ti = mk('input', 'rt-in'); ti.value = w.title.ar || ''; field(t('titleAr'), ti); ti.setAttribute('dir', 'rtl');
@@ -340,7 +343,7 @@
     sv.onclick = function () {
       w.category = cat.value; w.groupId = gs.value; w.repetitions = Math.max(1, parseInt(rp.value, 10) || 1); w.enabled = cb.checked;
       w.title = { ar: ti.value.trim(), es: te.value.trim() };
-      if (R.modules[w.category]) w.contentId = sel.value || null; else if (w.category === 'quran') w.contentId = page.value ? 'page:' + parseInt(page.value, 10) : 'home'; else if (w.category === 'tasbeeh') w.contentId = 'home'; else w.contentId = null;
+      if (R.modules[w.category]) w.contentId = sel.value || null; else if (w.category === 'quran') w.contentId = page.value ? 'page:' + parseInt(page.value, 10) : 'home'; else if (w.category === 'tasbeeh') w.contentId = sel.value || 'home'; else w.contentId = null;
       if (!w.title.ar && !w.title.es) { R.toast(t('titleAr')); return; }
       if (!w.title.ar) w.title.ar = w.title.es; if (!w.title.es) w.title.es = w.title.ar;
       if (tcb) { if (tcb.checked) { var p = (tm.value || '09:00').split(':'); D.reminders.custom[w.id] = { on: true, h: +p[0], m: +p[1], t: w.title }; askNotif(); } else delete D.reminders.custom[w.id]; }

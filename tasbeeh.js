@@ -10,7 +10,8 @@ const tasbeehItems = [
   { id: 't7', ar: 'اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ', latin: 'Allāhumma ṣalli wa sallim ‘alā nabiyyinā Muḥammad', es: '¡Oh Allah! Bendice a nuestro Profeta Muhammad' },
   { id: 't8', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ ، سُبْحَانَ اللَّهِ الْعَظِيمِ', latin: 'Subḥān-Allāhi wa bi-ḥamdihi, Subḥān-Allāhil-‘aẓīm', es: 'Glorificado sea Allah y con Su alabanza, Glorificado sea Allah el Grandioso' },
   { id: 't9', ar: 'حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ', latin: 'Ḥasbun-Allāhu wa ni‘mal-wakīl', es: 'Allah nos basta, y Qué excelente Protector' },
-  { id: 't10', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلا إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ، اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh. Allāhumma-ghfir lī, \nwar-ḥamnī, wa ‘āfinī, wah-dinī, war-zuqnī', es: 'Glorificado sea Allah, alabado sea Allah, no hay más divinidad que Allah, Allah es el más Grande, y no hay poder ni fuerza sino en Allah. ¡Oh Allah! Perdóname, ten misericordia de mí, concédeme salud, guíame y provéeme' }
+  { id: 't10', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلا إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ، اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh. Allāhumma-ghfir lī, \nwar-ḥamnī, wa ‘āfinī, wah-dinī, war-zuqnī', es: 'Glorificado sea Allah, alabado sea Allah, no hay más divinidad que Allah, Allah es el más Grande, y no hay poder ni fuerza sino en Allah. ¡Oh Allah! Perdóname, ten misericordia de mí, concédeme salud, guíame y provéeme' },
+  { id: 't11', ar: 'لا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', latin: 'Lā ilāha illā-Allāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamdu yuḥyī wa yumītu wa huwa ‘alā kulli shay’in qadīr', es: 'No hay más divinidad que Allah, Único, sin asociado. Suyo es el dominio y Suya la alabanza; da la vida y da la muerte, y Él tiene poder sobre todas las cosas' }
 ];
 
 function showTasbeeh(skipPushState = false) {
@@ -64,6 +65,7 @@ function renderTasbeehGrid() {
   tasbeehItems.forEach(item => {
     const val = getTasbeehCount(item.id);
     const card = document.createElement('div');
+    card.id = 'tasbeeh-card-' + item.id;
     card.className = 'card-paper-bg rounded-3xl p-6 shadow-lg border border-amber-200/80 dark:border-slate-700 flex flex-col items-center justify-between space-y-4 transition-all duration-300';
     card.innerHTML = `
       <div class="text-center w-full">

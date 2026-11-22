@@ -41,6 +41,11 @@
     if (!e.n[a.id]) delete e.n[a.id];
     P.snapshot(log, key, routine);
   };
+  P.setCount = function (log, key, routine, a, n) {
+    var e = entry(log, key, routine.id, true); n = Math.max(0, Math.min(P.reps(a), n | 0));
+    if (n) e.n[a.id] = n; else delete e.n[a.id];
+    P.snapshot(log, key, routine);
+  };
   P.snapshot = function (log, key, routine) {
     var e = entry(log, key, routine.id, true), s = P.summary(log, key, routine);
     e.t = s.total; e.d = s.done; e.u = Date.now();

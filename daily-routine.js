@@ -46,7 +46,8 @@
     { id: 'duha', ar: 'الضُّحَى', es: 'Ad-Duha' },
     { id: 'after_dhuhr', ar: 'بَعْدَ الظُّهْرِ', es: 'Después del Dhuhr' },
     { id: 'after_asr', ar: 'بَعْدَ الْعَصْرِ', es: 'Después del Asr' },
-    { id: 'after_maghrib_isha', ar: 'بَعْدَ الْمَغْرِبِ وَالْعِشَاءِ', es: 'Después del Maghrib e Isha' },
+    { id: 'after_maghrib', ar: 'بَعْدَ الْمَغْرِبِ', es: 'Después del Maghrib' },
+    { id: 'after_isha', ar: 'بَعْدَ الْعِشَاءِ', es: 'Después del Isha' },
     { id: 'before_sleep', ar: 'قَبْلَ النَّوْمِ', es: 'Antes de dormir' }
   ];
 
@@ -57,17 +58,19 @@
   var LIB = {
     morning_adhkar: A('morning_adhkar', 'أَذْكَارُ الصَّبَاحِ', 'Adhkar de la mañana', 'azkar', 'sabah', 'after_fajr'),
     quran_fajr: A('quran_fajr', 'قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán', 'quran', 'home', 'after_fajr'),
-    istighfar: A('istighfar', 'الِاسْتِغْفَارُ', 'Pedir perdón (istighfar)', 'azkar', 'istighfar_tawbah', 'after_fajr'),
+    tahlil10_fajr: A('tahlil10_fajr', 'التَّهْلِيلُ عَشْرَ مَرَّاتٍ', 'Tahlil ×10 (tras el Fayr)', 'tasbeeh', 't11', 'after_fajr', 10),
+    istighfar: A('istighfar', 'الِاسْتِغْفَارُ', 'Pedir perdón (istighfar)', 'tasbeeh', 't5', 'after_fajr', 100),
     duha_prayer: A('duha_prayer', 'صَلَاةُ الضُّحَى', 'Oración de Ad-Duha', 'custom', null, 'duha'),
-    salawat: A('salawat', 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', 'Bendecir al Profeta ﷺ', 'azkar', 'fadl_salah_ala_nabi', 'duha'),
+    salawat: A('salawat', 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', 'Bendecir al Profeta ﷺ', 'tasbeeh', 't7', 'duha', 100),
     dhuhr_adhkar: A('dhuhr_adhkar', 'أَذْكَارٌ مُخْتَارَةٌ', 'Adhkar escogidos', 'azkar', 'azkar_bada_salah', 'after_dhuhr'),
     tasbih_tahlil: A('tasbih_tahlil', 'التَّسْبِيحُ وَالتَّحْمِيدُ وَالتَّهْلِيلُ', 'Tasbih, tahmid y tahlil', 'azkar', 'fadl_tasbih_tahlil', 'after_dhuhr'),
     evening_adhkar: A('evening_adhkar', 'أَذْكَارُ الْمَسَاءِ', 'Adhkar de la tarde', 'azkar', 'masaa', 'after_asr'),
-    quran_night: A('quran_night', 'قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán', 'quran', 'home', 'after_maghrib_isha'),
-    dua_quran: A('dua_quran', 'الدُّعَاءُ', 'Súplicas del Corán', 'adya', 'adya_quraniya', 'after_maghrib_isha'),
-    munajat_hamd: A('munajat_hamd', 'الْحَمْدُ وَالشُّكْرُ', 'Alabanza y gratitud', 'munajat', 'alabanza', 'after_maghrib_isha'),
+    tahlil10_maghrib: A('tahlil10_maghrib', 'التَّهْلِيلُ عَشْرَ مَرَّاتٍ', 'Tahlil ×10 (tras el Maghrib)', 'tasbeeh', 't11', 'after_maghrib', 10),
+    quran_night: A('quran_night', 'قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán', 'quran', 'home', 'after_maghrib'),
+    dua_quran: A('dua_quran', 'الدُّعَاءُ', 'Súplicas del Corán', 'adya', 'adya_quraniya', 'after_isha'),
+    munajat_hamd: A('munajat_hamd', 'الْحَمْدُ وَالشُّكْرُ', 'Alabanza y gratitud', 'munajat', 'alabanza', 'after_isha'),
     sleep_adhkar: A('sleep_adhkar', 'أَذْكَارُ النَّوْمِ', 'Adhkar antes de dormir', 'azkar', 'nawm', 'before_sleep'),
-    witr: A('witr', 'الْوِتْرُ', 'Oración de Witr', 'azkar', 'witr', 'before_sleep'),
+    witr: A('witr', 'الْوِتْرُ', 'Oración de Witr', 'azkar', 'witr', 'after_isha'),
     misbaha: A('misbaha', 'الْمِسْبَحَةُ', 'Misbaha', 'tasbeeh', 'home', 'before_sleep')
   };
   R.LIB = LIB;
@@ -75,8 +78,8 @@
 
   R.TEMPLATES = {
     brief: { id: 'brief', acts: ['morning_adhkar', 'evening_adhkar', 'sleep_adhkar'] },
-    balanced: { id: 'balanced', acts: ['morning_adhkar', 'quran_fajr', 'istighfar', 'duha_prayer', 'salawat', 'dhuhr_adhkar', 'evening_adhkar', 'quran_night', 'dua_quran', 'sleep_adhkar', 'witr'] },
-    extended: { id: 'extended', acts: ['morning_adhkar', 'quran_fajr', 'istighfar', 'duha_prayer', 'salawat', 'dhuhr_adhkar', 'tasbih_tahlil', 'evening_adhkar', 'quran_night', 'dua_quran', 'munajat_hamd', 'sleep_adhkar', 'witr', 'misbaha'] }
+    balanced: { id: 'balanced', acts: ['tahlil10_fajr', 'morning_adhkar', 'quran_fajr', 'istighfar', 'duha_prayer', 'salawat', 'dhuhr_adhkar', 'evening_adhkar', 'tahlil10_maghrib', 'quran_night', 'dua_quran', 'witr', 'sleep_adhkar'] },
+    extended: { id: 'extended', acts: ['tahlil10_fajr', 'morning_adhkar', 'quran_fajr', 'istighfar', 'duha_prayer', 'salawat', 'dhuhr_adhkar', 'tasbih_tahlil', 'evening_adhkar', 'tahlil10_maghrib', 'quran_night', 'dua_quran', 'munajat_hamd', 'witr', 'sleep_adhkar', 'misbaha'] }
   };
   R.templateActs = function (tid) { return pick(R.TEMPLATES[tid].acts); };
 
@@ -104,7 +107,7 @@
     if (!a.contentId) return a.category === 'custom';
     if (R.modules[a.category]) return !!R.findGroup(a.category, a.contentId);
     if (a.category === 'quran') return typeof showQuranView === 'function';
-    if (a.category === 'tasbeeh') return typeof showTasbeeh === 'function';
+    if (a.category === 'tasbeeh') return typeof showTasbeeh === 'function' && (a.contentId === 'home' || R.tasbeehItem(a.contentId));
     return false;
   };
   R.openContent = function (a) {
@@ -115,9 +118,77 @@
       } else if (a.category === 'quran') {
         var m = /^page:(\d+)$/.exec(a.contentId || '');
         if (m && typeof openQuranPage === 'function') openQuranPage(parseInt(m[1], 10)); else showQuranView();
-      } else if (a.category === 'tasbeeh') showTasbeeh();
+      } else if (a.category === 'tasbeeh') { showTasbeeh(); R.focusTasbeeh(a); }
     } catch (e) { R.toast(R.t('unavailable')); }
   };
+  R.tasbeehItem = function (id) { try { return tasbeehItems.filter(function (x) { return x.id === id; })[0] || null; } catch (e) { return null; } };
+
+  /* ── Marcado automático desde las secciones de contenido ── */
+  function curRoutine() { var D = R.Storage.load(); return { D: D, r: R.Storage.active(D) }; }
+  function findAct(r, pred) { return r.acts.filter(function (a) { return a.enabled !== false && pred(a); }); }
+  R.setActCount = function (r, a, n) { var L = R.Storage.log(); R.Progress.setCount(L, R.Progress.key(), r, a, n); R.Storage.saveLog(L); };
+  R.actCountToday = function (r, a) { return R.Progress.count(R.Storage.log(), R.Progress.key(), r.id, a.id); };
+  R.notify = function (a) { R.toast((R.isEs() ? '✓ Marcado en tu rutina: ' : '✓ تَمَّ التَّعْلِيمُ فِي وِرْدِكَ: ') + R.actTitle(a)); };
+  // Un grupo de azkar completado en su sección marca la actividad enlazada
+  R.autoDone = function (cat, gid) {
+    try {
+      var c = curRoutine();
+      findAct(c.r, function (a) { return a.category === cat && a.contentId === gid; }).forEach(function (a) {
+        if (R.actCountToday(c.r, a) < R.Progress.reps(a)) { R.setActCount(c.r, a, R.Progress.reps(a)); R.notify(a); }
+      });
+    } catch (e) {}
+  };
+  // Misbaha abierta desde la rutina: cada toque suma al contador de esa actividad
+  R.tasbeehCtx = null;
+  R.focusTasbeeh = function (a) {
+    R.tasbeehCtx = (a.contentId && a.contentId !== 'home') ? { actId: a.id, tid: a.contentId } : null;
+    setTimeout(function () { try { if (typeof renderTasbeehGrid === 'function') renderTasbeehGrid(); var el = R.tasbeehCtx && document.getElementById('tasbeeh-card-' + R.tasbeehCtx.tid); if (el) el.scrollIntoView({ block: 'center' }); } catch (e) {} }, 60);
+  };
+  function ctxAct() {
+    var x = R.tasbeehCtx; if (!x) return null;
+    var c = curRoutine(), a = findAct(c.r, function (q) { return q.id === x.actId; })[0];
+    return a ? { r: c.r, a: a } : null;
+  }
+  (function hook() {
+    var oi = W.incrementTasbeeh, orr = W.renderTasbeehGrid, oh = W.hideAllViews;
+    if (typeof oi === 'function') W.incrementTasbeeh = function (id) {
+      try {
+        var x = ctxAct();
+        if (x && R.tasbeehCtx.tid === id) {
+          var reps = R.Progress.reps(x.a), cur = R.actCountToday(x.r, x.a);
+          if (cur < reps) { R.setActCount(x.r, x.a, cur + 1); if (cur + 1 >= reps) R.notify(x.a); }
+        }
+      } catch (e) {}
+      return oi.apply(this, arguments);
+    };
+    if (typeof orr === 'function') W.renderTasbeehGrid = function () {
+      var r = orr.apply(this, arguments);
+      try {
+        var x = ctxAct(); if (!x) return r;
+        var el = document.getElementById('tasbeeh-card-' + R.tasbeehCtx.tid); if (!el) return r;
+        var reps = R.Progress.reps(x.a), cur = R.actCountToday(x.r, x.a);
+        el.style.boxShadow = '0 0 0 3px #fbbf24';
+        var b = document.createElement('div');
+        b.style.cssText = 'width:100%;text-align:center;font-weight:800;padding:.45rem;border-radius:.8rem;background:rgba(251,191,36,.18)';
+        b.textContent = (R.isEs() ? 'Hoy en tu rutina: ' : 'الْيَوْمَ فِي وِرْدِكَ: ') + cur + ' / ' + reps + (cur >= reps ? ' ✓' : '');
+        el.insertBefore(b, el.firstChild);
+      } catch (e) {}
+      return r;
+    };
+    if (typeof oh === 'function') W.hideAllViews = function () { R.tasbeehCtx = null; return oh.apply(this, arguments); };
+    var od = W.decrementCounter;
+    if (typeof od === 'function') W.decrementCounter = function () {
+      var r = od.apply(this, arguments);
+      try {
+        var g = (typeof currentGroup !== 'undefined') ? currentGroup : null, sec = (typeof currentSection !== 'undefined') ? currentSection : null;
+        if (g && g.items && R.modules[sec]) {
+          var counted = g.items.map(function (it, i) { return { it: it, i: i }; }).filter(function (o) { return !o.it.isInfo && !o.it.noCounter && o.it.count > 0; });
+          if (counted.length && counted.every(function (o) { return getSavedCount(g.id, o.i, o.it.count) === 0; })) R.autoDone(sec, g.id);
+        }
+      } catch (e) {}
+      return r;
+    };
+  })();
   R.toast = function (m) { try { showToast(m); } catch (e) {} };
   R.actTitle = function (a) { return (R.isEs() ? (a.title.es || a.title.ar) : (a.title.ar || a.title.es)) || ''; };
   R.groupTitle = function (g) { return R.isEs() ? g.es : g.ar; };
