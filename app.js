@@ -664,6 +664,33 @@ function formatStagedText(str, item, stage, quoted) {
   }).join('');
 }
 
+// Enlaces internos entre secciones: item.xref = {phrase, section, group, num}
+function applyXref(html, item) {
+  const x = item && item.xref;
+  const ph = (currentLang === 'es' && x && x.phraseEs) ? x.phraseEs : (x && x.phrase);
+  if (!x || !html || html.indexOf(ph) < 0) return html;
+  return html.replace(ph, `<a href="#" class="zad-xref" data-xs="${x.section}" data-xg="${x.group}" data-xn="${x.num}">${ph}</a>`);
+}
+function openXref(el) {
+  const sec = el.dataset.xs, grp = el.dataset.xg, num = parseInt(el.dataset.xn, 10);
+  openGroup(grp, false, sec);
+  let tries = 0;
+  const jump = () => {
+    const g = typeof currentGroup !== 'undefined' ? currentGroup : null;
+    if (g && g.id === grp && g.items) {
+      const idx = g.items.findIndex((it, i) => (Number(it.itemNumber) || i + 1) === num);
+      const card = idx >= 0 && document.getElementById(`zikr-card-${idx}`);
+      if (card) { card.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+    }
+    if (++tries < 12) setTimeout(jump, 250);
+  };
+  setTimeout(jump, 300);
+}
+document.addEventListener('click', function (e) {
+  const a = e.target.closest && e.target.closest('a.zad-xref');
+  if (a) { e.preventDefault(); openXref(a); }
+});
+
 function formatQuotedText(str) {
   const text = formatTextWithNewlines(str);
   if (!text) return '';
@@ -1994,7 +2021,7 @@ function renderGroupItems() {
             ${isEs ? `
         <div class="space-y-4">
           ${item.latin ? `<div class="text-sm sm:text-base md:text-lg text-slate-800 dark:text-slate-200 latin-text-style italic text-center font-semibold bg-amber-100/50 dark:bg-slate-900/70 p-4 rounded-2xl border border-amber-300/60 dark:border-slate-700 shadow-sm whitespace-pre-line">${formatStagedText(item.latin, item, stageInfo, false)}</div>` : ''}
-          ${item.explanationEs ? `<div class="text-base sm:text-lg md:text-xl text-slate-900 dark:text-slate-50 es-text-style text-center font-bold bg-emerald-50/90 dark:bg-emerald-950/60 p-4 sm:p-5 rounded-2xl border border-emerald-300/60 dark:border-emerald-800/80 leading-relaxed shadow-sm whitespace-pre-line">${formatStagedText(item.explanationEs, item, stageInfo, false)}</div>` : ''}
+          ${item.explanationEs ? `<div class="text-base sm:text-lg md:text-xl text-slate-900 dark:text-slate-50 es-text-style text-center font-bold bg-emerald-50/90 dark:bg-emerald-950/60 p-4 sm:p-5 rounded-2xl border border-emerald-300/60 dark:border-emerald-800/80 leading-relaxed shadow-sm whitespace-pre-line">${applyXref(formatStagedText(item.explanationEs, item, stageInfo, false), item)}</div>` : ''}
           <div class="leading-relaxed custom-text-size${quranFontClass} font-bold text-emerald-950 dark:text-emerald-300 text-center tracking-wide pt-3 border-t border-amber-200/60 dark:border-slate-700/60 dir-rtl whitespace-pre-line">
             ${formatStagedText(item.text, item, stageInfo, true)}
           </div>
@@ -2003,7 +2030,7 @@ function renderGroupItems() {
         <div class="leading-relaxed custom-text-size${quranFontClass} font-bold text-slate-950 dark:text-slate-50 text-center tracking-wide py-2 whitespace-pre-line">
           ${formatStagedText(item.text, item, stageInfo, true)}
         </div>
-        ${item.explanationAr ? `<div class="guide-ar-expl whitespace-pre-line" dir="rtl">${formatQuotedText(item.explanationAr)}</div>` : ''}
+        ${item.explanationAr ? `<div class="guide-ar-expl whitespace-pre-line" dir="rtl">${applyXref(formatQuotedText(item.explanationAr), item)}</div>` : ''}
       `}
       ${renderZikrNote(item.noteAfter, item.noteAfterEs, isEs, 'after')}
       ${item.sourceUrl && currentSection !== 'glosario' ? `<div class="glos-source text-xs text-center text-slate-500 dark:text-slate-400" dir="${isEs ? 'ltr' : 'rtl'}">${isEs ? 'Fuente' : 'المصدر'}: <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer" class="underline text-emerald-700 dark:text-emerald-400">${isEs ? (item.sourceNameEs || item.sourceName || item.sourceUrl) : (item.sourceName || item.sourceUrl)}</a></div>` : ''}

@@ -946,3 +946,6 @@ h1, h2, h3, #headerTitle,
   padding: 0 !important;
   gap: 0 !important;
 }
+
+.zad-xref { color: #047857; text-decoration: underline; text-underline-offset: 4px; font-weight: 800; cursor: pointer; }
+.dark .zad-xref { color: #6ee7b7; }

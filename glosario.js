@@ -1040,6 +1040,7 @@ const glosarioData = [
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
         "sourceUrl": "https://binbaz.org.sa/fatwas/4480/",
+        "xref": { "phrase": "دُعَاءِ الِاسْتِخَارَةِ الْمَأْثُورِ", "phraseEs": "la súplica transmitida por el Profeta ﷺ", "section": "azkar", "group": "istikhara", "num": 141 },
         "itemNumber": 202
       },
       {
