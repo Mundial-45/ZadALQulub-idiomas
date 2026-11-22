@@ -28,7 +28,7 @@
     days: ['أَيَّامٌ', 'días'], noData: ['لَا بَيَانَاتٍ بَعْدُ', 'Aún no hay datos'], motto: ['الْمُدَاوَمَةُ خَيْرٌ مِنَ الْكَثْرَةِ', 'La constancia vale más que la cantidad'],
     confirmDel: ['هَلْ تُرِيدُ الْحَذْفَ؟', '¿Eliminar?'], moveUp: ['أَعْلَى', 'Subir'], moveDown: ['أَسْفَلَ', 'Bajar'],
     unavailable: ['هَذَا الْمُحْتَوَى غَيْرُ مُتَوَفِّرٍ', 'Este contenido no está disponible'], pageNo: ['رَقْمُ صَفْحَةِ الْمُصْحَفِ', 'N.º de página del Mushaf'],
-    cat: { azkar: ['الْأَذْكَارُ', 'Azkar'], adya: ['الْأَدْعِيَةُ', 'Súplicas'], munajat: ['الْمُنَاجَاةُ', 'Munayat'], ruqyah: ['الرُّقْيَةُ', 'Ruqya'], quran: ['الْقُرْآنُ الْكَرِيمُ', 'Corán'], tasbeeh: ['الْمِسْبَحَةُ', 'Misbaha'], custom: ['نَشَاطٌ حُرٌّ', 'Actividad libre'] },
+    cat: { azkar: ['الْأَذْكَارُ', 'Azkar'], adya: ['الْأَدْعِيَةُ', 'Súplicas'], munajat: ['الْمُنَاجَاةُ', 'Munayat'], ruqyah: ['الرُّقْيَةُ', 'Ruqya'], quran: ['الْقُرْآنُ الْكَرِيمُ', 'Corán'], tasbeeh: ['الْمِسْبَحَةُ', 'Misbaha'], custom: ['نَشَاطٌ حُرٌّ', 'Actividad libre'], glosario: ['الْمُعْجَمُ', 'Glosario'] },
     tpl: { brief: ['مُخْتَصَرٌ', 'Rutina breve'], balanced: ['مُتَوَازِنٌ', 'Rutina equilibrada'], extended: ['مُوَسَّعٌ', 'Rutina ampliada'] },
     defaultName: ['وِرْدِي', 'Mi rutina'], saved: ['تَمَّ الْحِفْظُ', 'Guardado'], todayLbl: ['الْيَوْمُ', 'Hoy'],
     wd: [['ح', 'ن', 'ث', 'ر', 'خ', 'ج', 'س'], ['D', 'L', 'M', 'X', 'J', 'V', 'S']]
@@ -60,7 +60,7 @@
     quran_fajr: A('quran_fajr', 'قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán', 'quran', 'home', 'after_fajr'),
     tahlil10_fajr: A('tahlil10_fajr', 'التَّهْلِيلُ عَشْرَ مَرَّاتٍ', 'Tahlil ×10 (tras el Fayr)', 'tasbeeh', 't11', 'after_fajr', 10),
     istighfar: A('istighfar', 'الِاسْتِغْفَارُ', 'Pedir perdón (istighfar)', 'tasbeeh', 't5', 'after_fajr', 1),
-    duha_prayer: A('duha_prayer', 'صَلَاةُ الضُّحَى', 'Oración de Ad-Duha', 'custom', null, 'duha'),
+    duha_prayer: A('duha_prayer', 'صَلَاةُ الضُّحَى', 'Oración de Ad-Duha', 'glosario', 'glosario_salat|196', 'duha'),
     salawat: A('salawat', 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', 'Bendecir al Profeta ﷺ', 'tasbeeh', 't7', 'duha', 1),
     dhuhr_adhkar: A('dhuhr_adhkar', 'أَذْكَارٌ مُخْتَارَةٌ', 'Adhkar escogidos', 'azkar', 'azkar_bada_salah', 'after_dhuhr'),
     tasbih_tahlil: A('tasbih_tahlil', 'التَّسْبِيحُ وَالتَّحْمِيدُ وَالتَّهْلِيلُ', 'Tasbih, tahmid y tahlil', 'azkar', 'fadl_tasbih_tahlil', 'after_dhuhr'),
@@ -106,6 +106,7 @@
   };
   R.exists = function (a) {
     if (!a.contentId) return a.category === 'custom';
+    if (a.category === 'glosario') return typeof openGroup === 'function';
     if (R.modules[a.category]) return !!R.findGroup(a.category, a.contentId);
     if (a.category === 'quran') return typeof showQuranView === 'function';
     if (a.category === 'tasbeeh') return typeof showTasbeeh === 'function' && (a.contentId === 'home' || R.tasbeehItem(a.contentId));
@@ -116,6 +117,22 @@
       if (R.modules[a.category] && a.contentId) {
         var go = function () { if (R.findGroup(a.category, a.contentId)) openGroup(a.contentId, false, a.category); else R.toast(R.t('unavailable')); };
         if (!R.findGroup(a.category, a.contentId) && typeof loadAllSections === 'function') loadAllSections().then(go); else go();
+      } else if (a.category === 'glosario' && a.contentId) {
+        // contentId = «grupo|número de término»: abre el grupo del glosario y baja a ese término
+        var gp = String(a.contentId).split('|'), num = parseInt(gp[1], 10);
+        openGroup(gp[0], false, 'glosario');
+        var tries = 0, jump = function () {
+          try {
+            var g = typeof currentGroup !== 'undefined' ? currentGroup : null;
+            if (g && g.id === gp[0] && g.items) {
+              var idx = -1; g.items.forEach(function (it, i) { if ((Number(it.itemNumber) || i + 1) === num) idx = i; });
+              var el = idx >= 0 && document.getElementById('zikr-card-' + idx);
+              if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+            }
+          } catch (e) {}
+          if (++tries < 12) setTimeout(jump, 250);
+        };
+        setTimeout(jump, 300);
       } else if (a.category === 'quran') {
         var m = /^page:(\d+)$/.exec(a.contentId || '');
         if (m && typeof openQuranPage === 'function') openQuranPage(parseInt(m[1], 10)); else showQuranView();
