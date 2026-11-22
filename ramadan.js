@@ -752,7 +752,7 @@ const RAM_LABELS = {"1": "ay", "2": "ay", "3": "hd", "4": "hd", "5": "hd", "6": 
 
 (function (global) {
   const groups = ramadanData;
-  function adminOk() { return typeof isAdminMode === 'function' && isAdminMode(); }
+  function adminOk() { return typeof isRamadanVisible === 'function' && isRamadanVisible(); }
   function isEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
   function mk(tag, text, css) { var e = document.createElement(tag); if (text != null) e.textContent = text; if (css) e.style.cssText = css; return e; }
   const sectionModule = {

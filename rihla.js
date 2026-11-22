@@ -27,7 +27,7 @@
     var base = document.querySelector('#homeView button[onclick="showFavorites()"]');
     var anchor = document.getElementById('rhHomeCard') || document.getElementById('zxHomeCard') || base;
     var card = document.getElementById('rmHomeCard');
-    if (!(typeof isAdminMode === 'function' && isAdminMode())) { if (card) card.remove(); return; }
+    if (!(typeof isRamadanVisible === 'function' && isRamadanVisible())) { if (card) card.remove(); return; }
     if (!anchor || !anchor.parentNode) return;
     if (!card) {
       card = document.createElement('button');

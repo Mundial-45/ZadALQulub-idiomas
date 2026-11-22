@@ -1108,7 +1108,7 @@ function openFolder(folderId) {
 
 function showSection(sec, skipPushState = false, folderId = null) {
   if (!sec) sec = 'azkar';
-  if (sec === 'ramadan' && !isAdminMode()) sec = 'azkar';
+  if (sec === 'ramadan' && !isRamadanVisible()) sec = 'azkar';
   if (SECTION_FILES[sec] && !isSectionLoaded(sec)) {
     loadSection(sec).then(function () { if (isSectionLoaded(sec)) showSection(sec, skipPushState, folderId); });
     return;
@@ -1568,6 +1568,10 @@ function applyPendingEditsToGroup(group, section) {
 // Nunca se activa dentro de la app de Android.
 const ADMIN_MODE_KEY = 'zadAlQulubAdminMode';
 let headerTitleTaps = [];
+
+// Ramadán: oculto para todos hasta el 01-02-2027; desde ese día solo lo ve el admin.
+const RAMADAN_SHOW_FROM = new Date(2027, 1, 1);
+function isRamadanVisible() { return isAdminMode() && new Date() >= RAMADAN_SHOW_FROM; }
 
 function isAdminMode() {
   if (window.AndroidBridge) return false;
