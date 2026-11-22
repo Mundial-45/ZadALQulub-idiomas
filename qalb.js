@@ -41,6 +41,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "الشُّكْرُ سَبَبٌ لِزِيَادَةِ النِّعَمِ، وَالْكُفْرُ بِهَا سَبَبٌ لِلْعَذَابِ الشَّدِيدِ.",
+    "sharhEs": "La gratitud es causa de que aumenten las bendiciones; la ingratitud, de un castigo severo.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدࣱ ﴾",
     "explanationEs": "Y cuando su Señor anunció: \"Si Le agradecen, Él incrementará su sustento; y sepan que si lo rechazan, Su castigo será severo",
     "note": "سُورَةُ إِبْرَاهِيمَ (14:7)",
@@ -54,6 +60,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "ذِكْرُ الْعَبْدِ لِرَبِّهِ سَبَبٌ لِذِكْرِ اللَّهِ لَهُ، وَيُقْرَنُ بِهِ الشُّكْرُ وَيُنْهَى عَنِ الْكُفْرَانِ.",
+    "sharhEs": "Recordar a Allah es causa de que Él nos recuerde; se une a la gratitud y se prohíbe la ingratitud.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ وَٱشۡكُرُواْ لِي وَلَا تَكۡفُرُونِ ﴾",
     "explanationEs": "Recuérdenme que Yo los recordaré; agradézcanme y no sean ingratos",
     "note": "سُورَةُ الْبَقَرَةِ (2:152)",
@@ -65,6 +77,12 @@ const qalbData = [
     "itemNumber": 2
    },
    {
+    "sharhAr": "الشُّكْرُ نَفْعُهُ يَعُودُ عَلَى الشَّاكِرِ، وَاللَّهُ غَنِيٌّ حَمِيدٌ لَا يَحْتَاجُ إِلَى شُكْرِ أَحَدٍ.",
+    "sharhEs": "El beneficio de la gratitud vuelve al agradecido; Allah es autosuficiente y digno de alabanza, no necesita la gratitud de nadie.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَلَقَدۡ ءَاتَيۡنَا لُقۡمَٰنَ ٱلۡحِكۡمَةَ أَنِ ٱشۡكُرۡ لِلَّهِۚ وَمَن يَشۡكُرۡ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ حَمِيدࣱ ﴾",
     "explanationEs": "Agracié a Luqmán con la sabiduría [y le dije]: \"Sé agradecido con Dios, pues quien agradece lo hace en beneficio propio, mientras que el ingrato debe saber que Dios no precisa del agradecimiento [de las personas] y es digno de toda alabanza",
     "note": "سُورَةُ لُقْمَانَ (31:12)",
@@ -82,7 +100,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 2999 · Sahih",
     "sharhAr": "يَتَعَجَّبُ النَّبِيُّ ﷺ مِنْ حَالِ الْمُؤْمِنِ؛ فَهُوَ فِي السَّرَّاءِ يَشْكُرُ فَيُؤْجَرُ، وَفِي الضَّرَّاءِ يَصْبِرُ فَيُؤْجَرُ، فَلَا يَخْلُو حَالُهُ مِنْ خَيْرٍ، وَهَذَا لَا يَكُونُ إِلَّا لِلْمُؤْمِنِ.",
     "sharhEs": "El Profeta ﷺ se admira de la situación del creyente: en la bonanza agradece y es recompensado; en la adversidad es paciente y es recompensado. Así, todo su estado es un bien, algo que solo tiene el creyente.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%B9%D9%8E%D8%AC%D9%8E%D8%A8%D9%8B%D8%A7%20%D9%84%D9%90%D8%A3%D9%8E%D9%85%D9%92%D8%B1%D9%90%20%D8%A7%D9%84%D9%92%D9%85%D9%8F%D8%A4%D9%92%D9%85%D9%90%D9%86%D9%90%20%D8%A5%D9%90%D9%86%D9%91%D9%8E%20%D8%A3%D9%8E%D9%85%D9%92%D8%B1%D9%8E%D9%87%D9%8F%20%D9%83%D9%8F%D9%84%D9%91%D9%8E%D9%87%D9%8F",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 4,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -94,7 +115,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 1130 · Sahih",
     "sharhAr": "كَانَ النَّبِيُّ ﷺ يُطِيلُ الْقِيَامَ شُكْرًا لِرَبِّهِ مَعَ أَنَّهُ غُفِرَ لَهُ؛ فَالشُّكْرُ لَا يَكُونُ بِاللِّسَانِ وَحْدَهُ، بَلْ بِالْعَمَلِ وَكَثْرَةِ الْعِبَادَةِ.",
     "sharhEs": "El Profeta ﷺ prolongaba la oración nocturna como gratitud a su Señor aun habiéndole sido perdonado todo. La gratitud no es solo de lengua, sino de obras y de mucha adoración.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A3%D9%8E%D9%81%D9%8E%D9%84%D9%8E%D8%A7%20%D8%A3%D9%8E%D9%83%D9%8F%D9%88%D9%86%D9%8F%20%D8%B9%D9%8E%D8%A8%D9%92%D8%AF%D9%8B%D8%A7%20%D8%B4%D9%8E%D9%83%D9%8F%D9%88%D8%B1%D9%8B%D8%A7",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 5
    },
    {
@@ -104,7 +128,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 2963 · Sahih",
     "sharhAr": "يُرْشِدُ الْحَدِيثُ إِلَى النَّظَرِ فِي أُمُورِ الدُّنْيَا إِلَى مَنْ هُوَ دُونَكَ، فَذَلِكَ يُعِينُ عَلَى شُكْرِ النِّعْمَةِ وَيَمْنَعُ احْتِقَارَهَا، أَمَّا فِي أُمُورِ الدِّينِ فَيُنْظَرُ إِلَى مَنْ هُوَ أَعْلَى لِلتَّنَافُسِ فِي الْخَيْرِ.",
     "sharhEs": "El hadiz orienta a mirar, en los asuntos mundanos, a quien tiene menos que tú: ayuda a agradecer y evita menospreciar la bendición. En lo religioso, en cambio, se mira a quien está por encima para emularlo.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A7%D9%86%D9%92%D8%B8%D9%8F%D8%B1%D9%8F%D9%88%D8%A7%20%D8%A5%D9%90%D9%84%D9%8E%D9%89%20%D9%85%D9%8E%D9%86%D9%92%20%D8%A3%D9%8E%D8%B3%D9%92%D9%81%D9%8E%D9%84%D9%8E%20%D9%85%D9%90%D9%86%D9%92%D9%83%D9%8F%D9%85%D9%92%20%D9%88%D9%8E%D9%84%D9%8E%D8%A7",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 6
    },
    {
@@ -157,6 +184,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "الِابْتِلَاءُ سُنَّةٌ إِلَهِيَّةٌ، وَالْبِشَارَةُ لِلصَّابِرِينَ الَّذِينَ يُرْجِعُونَ الْأَمْرَ لِلَّهِ بِقَوْلِهِمْ: ﴿إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ﴾.",
+    "sharhEs": "La prueba es una norma divina; la buena noticia es para los pacientes que dicen «Somos de Allah y a Él regresaremos».",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَلَنَبۡلُوَنَّكُم بِشَيۡءࣲ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصࣲ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةࣱ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ ﴾",
     "explanationEs": "Los pondremos a prueba con algo de temor, hambre, pérdida de bienes materiales, vidas y frutos, pero albricia a los pacientes Aquellos que cuando les alcanza una desgracia dicen: \"De Dios provenimos, y a Él retornaremos [para que nos juzgue por nuestras acciones]",
     "note": "سُورَةُ الْبَقَرَةِ (2:155-156)",
@@ -171,6 +204,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "أَجْرُ الصَّابِرِينَ بِغَيْرِ حِسَابٍ، وَهُوَ أَعْظَمُ الْأُجُورِ لِعِظَمِ مَنْزِلَةِ الصَّبْرِ.",
+    "sharhEs": "La recompensa de los pacientes es sin medida; es la mayor por la grandeza de la paciencia.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ قُلۡ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُواْ فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةࣱۗ وَأَرۡضُ ٱللَّهِ وَٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابࣲ ﴾",
     "explanationEs": "Diles: \"¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite",
     "note": "سُورَةُ الزُّمَرِ (39:10)",
@@ -182,6 +221,12 @@ const qalbData = [
     "itemNumber": 11
    },
    {
+    "sharhAr": "الِاسْتِعَانَةُ بِالصَّبْرِ وَالصَّلَاةِ طَرِيقُ الْفَرَجِ، وَمَعِيَّةُ اللَّهِ الْخَاصَّةُ لِلصَّابِرِينَ.",
+    "sharhEs": "Buscar ayuda en la paciencia y la oración es camino de alivio; Allah está de manera especial con los pacientes.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ ﴾",
     "explanationEs": "¡Oh, creyentes! Busquen ayuda en la paciencia y la oración; que Dios está con los pacientes",
     "note": "سُورَةُ الْبَقَرَةِ (2:153)",
@@ -199,7 +244,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 1469 · Sahih",
     "sharhAr": "يُبَيِّنُ الْحَدِيثُ فَضْلَ الْعِفَّةِ وَالِاسْتِغْنَاءِ وَالصَّبْرِ؛ فَمَنْ جَاهَدَ نَفْسَهُ عَلَيْهَا أَعَانَهُ اللَّهُ، وَالصَّبْرُ أَوْسَعُ عَطَاءٍ يُعْطَاهُ الْعَبْدُ لِأَنَّهُ يَجْمَعُ خَيْرَ الدُّنْيَا وَالْآخِرَةِ.",
     "sharhEs": "Muestra el valor de la dignidad, la autosuficiencia y la paciencia: a quien se esfuerza en ellas Allah lo ayuda. La paciencia es la mejor dádiva porque reúne el bien de este mundo y del otro.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%85%D9%8E%D8%A7%20%D9%8A%D9%8E%D9%83%D9%8F%D9%88%D9%86%D9%8F%20%D8%B9%D9%90%D9%86%D9%92%D8%AF%D9%90%D9%8A%20%D9%85%D9%90%D9%86%D9%92%20%D8%AE%D9%8E%D9%8A%D9%92%D8%B1%D9%8D%20%D9%81%D9%8E%D9%84%D9%8E%D9%86%D9%92",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 13,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -211,7 +259,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 1283 · Sahih",
     "sharhAr": "الصَّبْرُ الَّذِي يُحْمَدُ صَاحِبُهُ وَيَعْظُمُ أَجْرُهُ هُوَ مَا كَانَ عِنْدَ بِدَايَةِ الْمُصِيبَةِ، حِينَ تَكُونُ الصَّدْمَةُ أَشَدَّ، أَمَّا بَعْدَ أَنْ تَهْدَأَ النَّفْسُ فَيَسْلُو الْإِنْسَانُ بِطَبْعِهِ.",
     "sharhEs": "La paciencia más meritoria es la de los primeros instantes de la desgracia, cuando el golpe es más fuerte; después, con el paso del tiempo, el ánimo se serena de forma natural.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A5%D9%90%D9%86%D9%91%D9%8E%D9%85%D9%8E%D8%A7%20%D8%A7%D9%84%D8%B5%D9%91%D9%8E%D8%A8%D9%92%D8%B1%D9%8F%20%D8%B9%D9%90%D9%86%D9%92%D8%AF%D9%8E%20%D8%A7%D9%84%D8%B5%D9%91%D9%8E%D8%AF%D9%92%D9%85%D9%8E%D8%A9%D9%90%20%D8%A7%D9%84%D8%A3%D9%8F%D9%88%D9%84%D9%8E%D9%89",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 14
    },
    {
@@ -221,7 +272,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 2573 · Sahih",
     "sharhAr": "كُلُّ مَا يُصِيبُ الْمُؤْمِنَ مِنْ تَعَبٍ وَمَرَضٍ وَهَمٍّ وَحُزْنٍ يَكُونُ سَبَبًا لِتَكْفِيرِ سَيِّئَاتِهِ إِذَا صَبَرَ وَاحْتَسَبَ، حَتَّى الشَّوْكَةُ يُشَاكُهَا.",
     "sharhEs": "Todo lo que alcanza al creyente —cansancio, enfermedad, preocupación, tristeza— es motivo de que se le borren faltas si es paciente y espera la recompensa de Allah, incluso una simple espina.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%85%D9%8E%D8%A7%20%D9%8A%D9%8F%D8%B5%D9%90%D9%8A%D8%A8%D9%8F%20%D8%A7%D9%84%D9%92%D9%85%D9%8F%D8%A4%D9%92%D9%85%D9%90%D9%86%D9%8E%20%D9%85%D9%90%D9%86%D9%92%20%D9%88%D9%8E%D8%B5%D9%8E%D8%A8%D9%8D%20%D9%88%D9%8E%D9%84%D9%8E%D8%A7",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 15
    },
    {
@@ -274,6 +328,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "بَابُ الرَّجَاءِ مَفْتُوحٌ لِكُلِّ مُذْنِبٍ، وَاللَّهُ يَغْفِرُ الذُّنُوبَ جَمِيعًا لِمَنْ تَابَ.",
+    "sharhEs": "La puerta de la esperanza está abierta a todo pecador; Allah perdona todos los pecados a quien se arrepiente.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ﴾",
     "explanationEs": "Di: \"¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso",
     "note": "سُورَةُ الزُّمَرِ (39:53)",
@@ -287,6 +347,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "التَّوْبَةُ النَّصُوحُ سَبَبٌ لِتَكْفِيرِ السَّيِّئَاتِ وَدُخُولِ الْجَنَّةِ.",
+    "sharhEs": "El arrepentimiento sincero es causa de que se borren las faltas y de entrar al Paraíso.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ تُوبُوٓاْ إِلَى ٱللَّهِ تَوۡبَةࣰ نَّصُوحًا عَسَىٰ رَبُّكُمۡ أَن يُكَفِّرَ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيُدۡخِلَكُمۡ جَنَّٰتࣲ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ يَوۡمَ لَا يُخۡزِي ٱللَّهُ ٱلنَّبِيَّ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥۖ نُورُهُمۡ يَسۡعَىٰ بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۡ يَقُولُونَ رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءࣲ قَدِيرࣱ ﴾",
     "explanationEs": "¡Creyentes! Arrepiéntanse sinceramente ante Dios, puede que así su Señor borre sus faltas y los introduzca en jardines del Paraíso por donde corren ríos. Ese día Dios no avergonzará al Profeta ni a los que creyeron junto a él. Una luz se extenderá delante de ellos y a su derecha, y ellos dirán: \"¡Señor nuestro! Auméntanos nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso",
     "note": "سُورَةُ التَّحْرِيمِ (66:8)",
@@ -298,6 +364,12 @@ const qalbData = [
     "itemNumber": 20
    },
    {
+    "sharhAr": "مَنْ تَابَ وَآمَنَ وَعَمِلَ صَالِحًا بَدَّلَ اللَّهُ سَيِّئَاتِهِ حَسَنَاتٍ بِفَضْلِهِ.",
+    "sharhEs": "A quien se arrepiente, cree y obra bien, Allah le cambia sus malas obras por buenas por Su favor.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلࣰ ا صَٰلِحࣰ ا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتࣲۗ وَكَانَ ٱللَّهُ غَفُورࣰ ا رَّحِيمࣰ ا ﴾",
     "explanationEs": "salvo quienes se arrepientan, crean y hagan obras de bien. A estos Dios les perdonará sus pecados, y en su lugar les registrará buenas obras. Dios es Absolvedor, Misericordioso",
     "note": "سُورَةُ الْفُرْقَانِ (25:70)",
@@ -315,7 +387,10 @@ const qalbData = [
     "noteEs": "Sunan at-Tirmidhi 3537 · Hasan",
     "sharhAr": "بَابُ التَّوْبَةِ مَفْتُوحٌ إِلَى أَنْ تَبْلُغَ الرُّوحُ الْحُلْقُومَ، فَإِذَا حَضَرَ الْمَوْتُ وَبَدَأَ الْغَرْغَرَةُ لَمْ تَنْفَعِ التَّوْبَةُ؛ فَلْيُبَادِرِ الْعَبْدُ قَبْلَ فَوَاتِ الْأَوَانِ.",
     "sharhEs": "La puerta del arrepentimiento está abierta hasta que el alma llega a la garganta; cuando comienza el estertor de la muerte ya no sirve. Por eso hay que apresurarse antes de que sea tarde.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A5%D9%90%D9%86%D9%8E%D9%91%20%D8%A7%D9%84%D9%84%D9%8E%D9%91%D9%87%D9%8E%20%D9%8A%D9%8E%D9%82%D9%92%D8%A8%D9%8E%D9%84%D9%8F%20%D8%AA%D9%8E%D9%88%D9%92%D8%A8%D9%8E%D8%A9%D9%8E%20%D8%A7%D9%84%D9%92%D8%B9%D9%8E%D8%A8%D9%92%D8%AF%D9%90%20%D9%85%D9%8E%D8%A7",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 22,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -327,7 +402,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 2744 · Sahih",
     "sharhAr": "يَضْرِبُ النَّبِيُّ ﷺ مَثَلًا يُقَرِّبُ بِهِ عِظَمَ فَرَحِ اللَّهِ بِتَوْبَةِ عَبْدِهِ، وَهُوَ فَرَحٌ يَلِيقُ بِجَلَالِهِ، وَفِيهِ بَيَانُ سَعَةِ رَحْمَتِهِ وَحَثٌّ عَلَى الرُّجُوعِ إِلَيْهِ.",
     "sharhEs": "El Profeta ﷺ pone un ejemplo para acercar a la mente cuánto se complace Allah con el arrepentimiento de Su siervo, con una complacencia digna de Su majestad. Muestra la amplitud de Su misericordia y anima a volver a Él.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%84%D9%8E%D9%84%D9%91%D9%8E%D9%87%D9%8F%20%D8%A3%D9%8E%D8%B4%D9%8E%D8%AF%D9%91%D9%8F%20%D9%81%D9%8E%D8%B1%D9%8E%D8%AD%D9%8B%D8%A7%20%D8%A8%D9%90%D8%AA%D9%8E%D9%88%D9%92%D8%A8%D9%8E%D8%A9%D9%90%20%D8%B9%D9%8E%D8%A8%D9%92%D8%AF%D9%90%D9%87%D9%90%20%D8%A7%D9%84%D9%92%D9%85%D9%8F%D8%A4%D9%92%D9%85%D9%90%D9%86%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 23
    },
    {
@@ -337,7 +415,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6306 · Sahih",
     "sharhAr": "سَمَّاهُ النَّبِيُّ ﷺ سَيِّدَ الِاسْتِغْفَارِ لِجَمْعِهِ الِاعْتِرَافَ بِرُبُوبِيَّةِ اللَّهِ وَبِنِعَمِهِ وَبِذَنْبِ الْعَبْدِ؛ وَمَنْ قَالَهُ مُوقِنًا بِهِ فَمَاتَ فِي يَوْمِهِ أَوْ لَيْلَتِهِ دَخَلَ الْجَنَّةَ.",
     "sharhEs": "El Profeta ﷺ lo llamó «el señor de las súplicas de perdón» porque reúne el reconocimiento de la soberanía de Allah, de Sus bendiciones y del propio pecado. Quien lo dice con certeza y muere ese día o esa noche entra al Paraíso.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%84%D9%8E%D9%91%D9%87%D9%8F%D9%85%D9%8E%D9%91%20%D8%A3%D9%8E%D9%86%D9%92%D8%AA%D9%8E%20%D8%B1%D9%8E%D8%A8%D9%90%D9%91%D9%8A%D8%8C%20%D9%84%D9%8E%D8%A7%20%D8%A5%D9%90%D9%84%D9%8E%D9%87%D9%8E%20%D8%A5%D9%90%D9%84%D9%8E%D9%91%D8%A7",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 24
    },
    {
@@ -390,6 +471,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "التَّوَكُّلُ عَلَى اللَّهِ سَبَبٌ لِلرِّزْقِ وَالْكِفَايَةِ، وَاللَّهُ بَالِغٌ أَمْرَهُ.",
+    "sharhEs": "Confiar en Allah es causa de sustento y suficiencia; Allah cumple Su designio.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءࣲ قَدۡرࣰ ا ﴾",
     "explanationEs": "y le dará sustento de donde no lo esperaba. Quien deposite su confianza en Dios, sepa que Él le será suficiente. Dios hará que el designio se cumpla, y ha establecido para cada cosa un término y una medida",
     "note": "سُورَةُ الطَّلَاقِ (65:3)",
@@ -403,6 +490,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "الْإِيمَانُ يَزِيدُ بِالتَّوَكُّلِ عِنْدَ الشَّدَائِدِ، وَ«حَسْبُنَا اللَّهُ» كَلِمَةُ الثَّبَاتِ.",
+    "sharhEs": "La fe crece con la confianza en las dificultades; «Nos basta Allah» es la frase de firmeza.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنࣰ ا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ ﴾",
     "explanationEs": "A ellos les fue dicho: \"Los enemigos se han agrupado contra ustedes, no podrán con ellos\". Pero esto solo les aumentó la fe y dijeron: \"Dios es suficiente para nosotros, porque Él es el mejor protector",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:173)",
@@ -414,6 +507,12 @@ const qalbData = [
     "itemNumber": 29
    },
    {
+    "sharhAr": "مِنْ لَوَازِمِ التَّوَكُّلِ الصَّبْرُ عَلَى الْأَذَى مَعَ الثِّقَةِ بِهِدَايَةِ اللَّهِ.",
+    "sharhEs": "La confianza en Allah implica paciencia ante el daño, con seguridad en Su guía.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَمَا لَنَآ أَلَّا نَتَوَكَّلَ عَلَى ٱللَّهِ وَقَدۡ هَدَىٰنَا سُبُلَنَاۚ وَلَنَصۡبِرَنَّ عَلَىٰ مَآ ءَاذَيۡتُمُونَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُتَوَكِّلُونَ ﴾",
     "explanationEs": "Nosotros nos encomendamos a Dios, pues Él nos ha guiado por Su camino, y seremos pacientes ante sus hostilidades. A Dios se encomiendan quienes en Él confían",
     "note": "سُورَةُ إِبْرَاهِيمَ (14:12)",
@@ -431,7 +530,10 @@ const qalbData = [
     "noteEs": "Sunan at-Tirmidhi 2344 · Sahih (al-Albani)",
     "sharhAr": "التَّوَكُّلُ الصَّادِقُ لَا يُنَافِي السَّعْيَ؛ فَالطَّيْرُ تَغْدُو وَتَرُوحُ طَالِبَةً رِزْقَهَا، وَهِيَ مُتَوَكِّلَةٌ عَلَى اللَّهِ، فَالْمُتَوَكِّلُ يَأْخُذُ بِالْأَسْبَابِ وَقَلْبُهُ مُعَلَّقٌ بِرَبِّهِ.",
     "sharhEs": "La verdadera confianza en Allah no es incompatible con el esfuerzo: las aves salen y regresan buscando su sustento, confiando en Él. El que confía toma los medios con el corazón apoyado en su Señor.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%84%D9%8E%D9%88%D9%92%20%D8%A3%D9%8E%D9%86%D9%91%D9%8E%D9%83%D9%8F%D9%85%D9%92%20%D9%83%D9%8F%D9%86%D9%92%D8%AA%D9%8F%D9%85%D9%92%20%D8%AA%D9%8E%D9%88%D9%8E%D9%83%D9%91%D9%8E%D9%84%D9%8F%D9%88%D9%86%D9%8E%20%D8%B9%D9%8E%D9%84%D9%8E%D9%89%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 31,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -443,7 +545,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 4563 · Sahih",
     "sharhAr": "قَوْلُ «حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ» كَلِمَةُ تَوَكُّلٍ قَالَهَا إِبْرَاهِيمُ حِينَ أُلْقِيَ فِي النَّارِ وَقَالَهَا النَّبِيُّ ﷺ حِينَ خَوَّفَهُ النَّاسُ، فَكَانَتْ سَبَبَ النَّجَاةِ وَزِيَادَةِ الْإِيمَانِ.",
     "sharhEs": "La frase «Nos basta Allah y qué excelente Garante» la dijeron Ibrahim al ser arrojado al fuego y el Profeta ﷺ cuando la gente quiso intimidarlo: fue causa de salvación y de aumento de fe.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%AD%D9%8E%D8%B3%D9%92%D8%A8%D9%8F%D9%86%D9%8E%D8%A7%20%D8%A7%D9%84%D9%84%D9%8E%D9%91%D9%87%D9%8F%20%D9%88%D9%8E%D9%86%D9%90%D8%B9%D9%92%D9%85%D9%8E%20%D8%A7%D9%84%D9%92%D9%88%D9%8E%D9%83%D9%90%D9%8A%D9%84%D9%8F%20%D9%82%D9%8E%D8%A7%D9%84%D9%8E%D9%87%D9%8E%D8%A7%20%D8%A5%D9%90%D8%A8%D9%92%D8%B1%D9%8E%D8%A7%D9%87%D9%90%D9%8A%D9%85%D9%8F",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 32
    },
    {
@@ -453,7 +558,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 5705 · Sahih",
     "sharhAr": "وَصَفَ النَّبِيُّ ﷺ الَّذِينَ يَدْخُلُونَ الْجَنَّةَ بِلَا حِسَابٍ بِكَمَالِ التَّوَكُّلِ، فَلَا يَطْلُبُونَ الرُّقْيَةَ وَلَا يَتَشَاءَمُونَ وَلَا يَكْتَوُونَ تَعَلُّقًا بِالْأَسْبَابِ، بَلْ يُفَوِّضُونَ أَمْرَهُمْ إِلَى اللَّهِ؛ وَلَا يَعْنِي ذَلِكَ تَحْرِيمَ الْعِلَاجِ.",
     "sharhEs": "El Profeta ﷺ describió a quienes entran al Paraíso sin cuentas por la plenitud de su confianza: no piden ruqya, no se guían por presagios ni se cauterizan, dejando todo en manos de Allah. Esto no significa que el tratamiento médico esté prohibido.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%87%D9%8F%D9%85%D9%8F%20%D8%A7%D9%84%D9%91%D9%8E%D8%B0%D9%90%D9%8A%D9%86%D9%8E%20%D9%84%D9%8E%D8%A7%20%D9%8A%D9%8E%D8%B3%D9%92%D8%AA%D9%8E%D8%B1%D9%92%D9%82%D9%8F%D9%88%D9%86%D9%8E%D8%8C%20%D9%88%D9%8E%D9%84%D9%8E%D8%A7%20%D9%8A%D9%8E%D8%AA%D9%8E%D8%B7%D9%8E%D9%8A%D9%91%D9%8E%D8%B1%D9%8F%D9%88%D9%86%D9%8E%D8%8C",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 33
    },
    {
@@ -499,6 +607,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "أُمِرَ النَّاسُ بِعِبَادَةِ اللَّهِ وَحْدَهُ مُخْلِصِينَ لَهُ، وَهَذَا أَصْلُ دِينِ الْحَنِيفِيَّةِ.",
+    "sharhEs": "Se ordenó adorar solo a Allah con sinceridad; es la base de la religión monoteísta.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُواْ ٱلصَّلَوٰةَ وَيُؤۡتُواْ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ ﴾",
     "explanationEs": "en la que únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad, que realizaran la oración y pagaran el zakat, pues esa es la verdadera religión",
     "note": "سُورَةُ الْبَيِّنَةِ (98:5)",
@@ -512,6 +626,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "تَكُونُ الْعِبَادَاتُ وَالْحَيَاةُ كُلُّهَا لِلَّهِ وَحْدَهُ لَا شَرِيكَ لَهُ.",
+    "sharhEs": "La adoración y la vida entera son para Allah, sin asociados.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ لَا شَرِيكَ لَهُۥۖ وَبِذَٰلِكَ أُمِرۡتُ وَأَنَا۠ أَوَّلُ ٱلۡمُسۡلِمِينَ ﴾",
     "explanationEs": "Diles: \"Mi oración, mi ofrenda, mi vida y mi muerte pertenecen a Dios, Señor del universo Quien no tiene iguales. Esto es lo que se me ha ordenado creer, y soy el primero en someterse a Dios",
     "note": "سُورَةُ الْأَنْعَامِ (6:162-163)",
@@ -524,6 +644,12 @@ const qalbData = [
     "itemNumber": 37
    },
    {
+    "sharhAr": "الدِّينُ الْخَالِصُ لِلَّهِ وَحْدَهُ، وَالْعَمَلُ لَا يُقْبَلُ إِلَّا إِذَا كَانَ خَالِصًا.",
+    "sharhEs": "La religión pura es solo de Allah, y la obra solo se acepta si es sincera.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ إِنَّآ أَنزَلۡنَآ إِلَيۡكَ ٱلۡكِتَٰبَ بِٱلۡحَقِّ فَٱعۡبُدِ ٱللَّهَ مُخۡلِصࣰ ا لَّهُ ٱلدِّينَ أَلَا لِلَّهِ ٱلدِّينُ ٱلۡخَالِصُۚ وَٱلَّذِينَ ٱتَّخَذُواْ مِن دُونِهِۦٓ أَوۡلِيَآءَ مَا نَعۡبُدُهُمۡ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلۡفَىٰٓ إِنَّ ٱللَّهَ يَحۡكُمُ بَيۡنَهُمۡ فِي مَا هُمۡ فِيهِ يَخۡتَلِفُونَۗ إِنَّ ٱللَّهَ لَا يَهۡدِي مَنۡ هُوَ كَٰذِبࣱ كَفَّارࣱ ﴾",
     "explanationEs": "Te he revelado el Libro [¡oh, Mujámmad!] con la Verdad; adora solo a Dios rindiéndole culto sincero ¿Acaso no se le debe rendir culto sincero a Dios? Aquellos que toman a otros como protectores [y objeto de adoración] fuera de Él, dicen: \"Solo los adoramos para que nos acerquen a Dios [e intercedan por nosotros]\". Dios juzgará entre ellos [y los creyentes] acerca de lo que discrepan. Dios no guía a quien es mentiroso y niega la verdad",
     "note": "سُورَةُ الزُّمَرِ (39:2-3)",
@@ -542,7 +668,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 1 · Sahih",
     "sharhAr": "هَذَا الْحَدِيثُ أَصْلٌ عَظِيمٌ فِي الدِّينِ: فَصَلَاحُ الْعَمَلِ بِصَلَاحِ النِّيَّةِ؛ فَالْهِجْرَةُ الْوَاحِدَةُ تَخْتَلِفُ قِيمَتُهَا بِاخْتِلَافِ مَقْصِدِ صَاحِبِهَا، وَمَنْ نَوَى لِلَّهِ نَالَ الْأَجْرَ.",
     "sharhEs": "Es un principio fundamental de la religión: el valor de la obra depende de la intención. Una misma emigración vale distinto según lo que busque quien la hace, y quien la hace por Allah obtiene la recompensa.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A5%D9%90%D9%86%D9%91%D9%8E%D9%85%D9%8E%D8%A7%20%D8%A7%D9%84%D9%92%D8%A3%D9%8E%D8%B9%D9%92%D9%85%D9%8E%D8%A7%D9%84%D9%8F%20%D8%A8%D9%90%D8%A7%D9%84%D9%86%D9%91%D9%90%D9%8A%D9%91%D9%8E%D8%A7%D8%AA%D9%90%D8%8C%20%D9%88%D9%8E%D8%A5%D9%90%D9%86%D9%91%D9%8E%D9%85%D9%8E%D8%A7%20%D9%84%D9%90%D9%83%D9%8F%D9%84%D9%91%D9%90%20%D8%A7%D9%85%D9%92%D8%B1%D9%90%D8%A6%D9%8D",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 39,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -554,7 +683,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 2985 · Sahih",
     "sharhAr": "يُبَيِّنُ الْحَدِيثُ أَنَّ الْعَمَلَ الَّذِي يُشْرَكُ فِيهِ غَيْرُ اللَّهِ مَرْدُودٌ عَلَى صَاحِبِهِ، فَاللَّهُ غَنِيٌّ عَنِ الشَّرِيكِ، وَلَا يَقْبَلُ إِلَّا مَا كَانَ خَالِصًا لِوَجْهِهِ.",
     "sharhEs": "Enseña que la obra en la que se asocia a otro con Allah es rechazada: Allah no necesita asociados y solo acepta lo que se hace puramente por Su rostro.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%82%D9%8E%D8%A7%D9%84%D9%8E%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%8F%20%D8%AA%D9%8E%D8%A8%D9%8E%D8%A7%D8%B1%D9%8E%D9%83%D9%8E%20%D9%88%D9%8E%D8%AA%D9%8E%D8%B9%D9%8E%D8%A7%D9%84%D9%8E%D9%89%20%D8%A3%D9%8E%D9%86%D9%8E%D8%A7%20%D8%A3%D9%8E%D8%BA%D9%92%D9%86%D9%8E%D9%89",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 40
    },
    {
@@ -600,6 +732,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "مَنْ أَحَبَّ اللَّهَ حَقًّا أَحَبَّهُ اللَّهُ، وَمِنْ صِفَاتِ الْمُحِبِّينَ الذِّلَّةُ لِلْمُؤْمِنِينَ وَالْجِهَادُ فِي سَبِيلِ اللَّهِ.",
+    "sharhEs": "Quien ama de verdad a Allah, Allah lo ama; entre los rasgos de los amantes: humildad con los creyentes y esfuerzo por Su causa.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ مَن يَرۡتَدَّ مِنكُمۡ عَن دِينِهِۦ فَسَوۡفَ يَأۡتِي ٱللَّهُ بِقَوۡمࣲ يُحِبُّهُمۡ وَيُحِبُّونَهُۥٓ أَذِلَّةٍ عَلَى ٱلۡمُؤۡمِنِينَ أَعِزَّةٍ عَلَى ٱلۡكَٰفِرِينَ يُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ وَلَا يَخَافُونَ لَوۡمَةَ لَآئِمࣲۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ ﴾",
     "explanationEs": "¡Oh, creyentes! Si apostatan de su religión, Dios los suplantará por otros a quienes amará y ellos Lo amarán, que serán compasivos con los creyentes, severos con los que niegan la verdad, y combatirán por la causa de Dios sin temor a los reproches. Esas son las cualidades de quienes Dios ha bendecido. Dios es Vasto, todo lo sabe",
     "note": "سُورَةُ الْمَائِدَةِ (5:54)",
@@ -613,6 +751,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "عَلَامَةُ مَحَبَّةِ اللَّهِ اتِّبَاعُ النَّبِيِّ ﷺ، وَثَمَرَتُهَا مَحَبَّةُ اللَّهِ وَمَغْفِرَتُهُ.",
+    "sharhEs": "La señal del amor a Allah es seguir al Profeta ﷺ; su fruto, el amor y el perdón de Allah.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ قُلۡ إِن كُنتُمۡ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِي يُحۡبِبۡكُمُ ٱللَّهُ وَيَغۡفِرۡ لَكُمۡ ذُنُوبَكُمۡۚ وَٱللَّهُ غَفُورࣱ رَّحِيمࣱ ﴾",
     "explanationEs": "Di: \"Si verdaderamente aman a Dios, ¡síganme!, que Dios los amará y perdonará sus pecados\". Dios es Absolvedor, Misericordioso",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:31)",
@@ -624,6 +768,12 @@ const qalbData = [
     "itemNumber": 44
    },
    {
+    "sharhAr": "الْمُؤْمِنُونَ أَشَدُّ حُبًّا لِلَّهِ مِنْ غَيْرِهِمْ لِمَعْبُودَاتِهِمْ، لِأَنَّ حُبَّهُمْ خَالِصٌ.",
+    "sharhEs": "Los creyentes aman a Allah más intensamente que otros a sus ídolos, porque su amor es puro.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَمِنَ ٱلنَّاسِ مَن يَتَّخِذُ مِن دُونِ ٱللَّهِ أَندَادࣰ ا يُحِبُّونَهُمۡ كَحُبِّ ٱللَّهِۖ وَٱلَّذِينَ ءَامَنُوٓاْ أَشَدُّ حُبࣰّ ا لِّلَّهِۗ وَلَوۡ يَرَى ٱلَّذِينَ ظَلَمُوٓاْ إِذۡ يَرَوۡنَ ٱلۡعَذَابَ أَنَّ ٱلۡقُوَّةَ لِلَّهِ جَمِيعࣰ ا وَأَنَّ ٱللَّهَ شَدِيدُ ٱلۡعَذَابِ ﴾",
     "explanationEs": "Existen personas que toman en lugar de Dios a otros que consideran iguales [a Dios], y los aman como solo debe amarse a Dios; pero los creyentes aman más a Dios [de lo que éstos aman a sus divinidades]. Ya sabrán los injustos cuando vean el suplicio que les espera, que a Dios pertenece el poder absoluto y que Dios es severo en el castigo",
     "note": "سُورَةُ الْبَقَرَةِ (2:165)",
@@ -641,7 +791,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 16 · Sahih",
     "sharhAr": "ذَكَرَ النَّبِيُّ ﷺ ثَلَاثَ خِصَالٍ مَنْ كَانَتْ فِيهِ ذَاقَ لَذَّةَ الْإِيمَانِ: تَقْدِيمُ مَحَبَّةِ اللَّهِ وَرَسُولِهِ، وَالْحُبُّ فِي اللَّهِ، وَكَرَاهَةُ الرُّجُوعِ إِلَى الْكُفْرِ؛ فَالْإِيمَانُ حَلَاوَةٌ يَجِدُهَا الْقَلْبُ.",
     "sharhEs": "El Profeta ﷺ mencionó tres rasgos con los que se saborea la dulzura de la fe: anteponer el amor a Allah y a Su Mensajero, amar por Allah y detestar volver a la incredulidad. La fe es una dulzura que el corazón percibe.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%AB%D9%8E%D9%84%D9%8E%D8%A7%D8%AB%D9%8C%20%D9%85%D9%8E%D9%86%D9%92%20%D9%83%D9%8F%D9%86%D9%91%D9%8E%20%D9%81%D9%90%D9%8A%D9%87%D9%90%20%D9%88%D9%8E%D8%AC%D9%8E%D8%AF%D9%8E%20%D8%AD%D9%8E%D9%84%D9%8E%D8%A7%D9%88%D9%8E%D8%A9%D9%8E",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 46,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -653,7 +806,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6502 · Sahih",
     "sharhAr": "هَذَا حَدِيثُ الْوَلِيِّ الْقُدْسِيُّ: يَتَقَرَّبُ الْعَبْدُ بِالْفَرَائِضِ ثُمَّ النَّوَافِلِ حَتَّى يُحِبَّهُ اللَّهُ، فَيُوَفِّقُهُ فِي سَمْعِهِ وَبَصَرِهِ وَيَدِهِ وَرِجْلِهِ فَلَا يَسْتَعْمِلُهَا إِلَّا فِيمَا يُرْضِيهِ، وَيُجِيبُ دُعَاءَهُ وَيُعِيذُهُ.",
     "sharhEs": "Es el hadiz qudsi sobre los aliados de Allah: el siervo se acerca con lo obligatorio y luego con lo voluntario hasta que Allah lo ama y lo encamina en su oído, vista, mano y pie, de modo que solo los use en lo que Él aprueba; Allah responde su súplica y lo protege.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A5%D9%90%D9%86%D9%91%D9%8E%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%8E%20%D9%82%D9%8E%D8%A7%D9%84%D9%8E%20%D9%85%D9%8E%D9%86%D9%92%20%D8%B9%D9%8E%D8%A7%D8%AF%D9%8E%D9%89%20%D9%84%D9%90%D9%8A",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 47
    },
    {
@@ -663,7 +819,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6507 · Sahih",
     "sharhAr": "مَنْ أَحَبَّ لِقَاءَ اللَّهِ بِصِدْقٍ وَاشْتِيَاقٍ أَحَبَّ اللَّهُ لِقَاءَهُ؛ وَلَيْسَ الْمُرَادُ كَرَاهَةَ الْمَوْتِ طَبْعًا، بَلْ مَا يَكُونُ عِنْدَ حُضُورِ الْأَجَلِ مِنْ بُشْرَى الْمُؤْمِنِ وَسُوءِ حَالِ الْكَافِرِ.",
     "sharhEs": "Quien ama encontrarse con Allah con sinceridad y anhelo, Allah ama encontrarse con él. No se refiere al temor natural a la muerte, sino a lo que ocurre al llegar el momento: la buena noticia para el creyente y lo contrario para el incrédulo.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%85%D9%8E%D9%86%D9%92%20%D8%A3%D9%8E%D8%AD%D9%8E%D8%A8%D9%8E%D9%91%20%D9%84%D9%90%D9%82%D9%8E%D8%A7%D8%A1%D9%8E%20%D8%A7%D9%84%D9%84%D9%8E%D9%91%D9%87%D9%90%20%D8%A3%D9%8E%D8%AD%D9%8E%D8%A8%D9%8E%D9%91%20%D8%A7%D9%84%D9%84%D9%8E%D9%91%D9%87%D9%8F",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 48
    },
    {
@@ -716,6 +875,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "مِنْ صِفَاتِ النَّبِيِّ ﷺ الرَّأْفَةُ وَالرَّحْمَةُ وَالْحِرْصُ عَلَى هِدَايَةِ أُمَّتِهِ.",
+    "sharhEs": "Entre los rasgos del Profeta ﷺ: ternura, misericordia y afán por la guía de su comunidad.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ لَقَدۡ جَآءَكُمۡ رَسُولࣱ مِّنۡ أَنفُسِكُمۡ عَزِيزٌ عَلَيۡهِ مَا عَنِتُّمۡ حَرِيصٌ عَلَيۡكُم بِٱلۡمُؤۡمِنِينَ رَءُوفࣱ رَّحِيمࣱ ﴾",
     "explanationEs": "Se les ha presentado un Mensajero de entre ustedes mismos que se apena por sus adversidades, se preocupa y desea que alcancen el bien [e ingresen al Paraíso]; es compasivo y misericordioso con los creyentes",
     "note": "سُورَةُ التَّوْبَةِ (9:128)",
@@ -729,6 +894,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "مَنْزِلَةُ النَّبِيِّ ﷺ عِنْدَ رَبِّهِ عَظِيمَةٌ، وَشُرِعَتِ الصَّلَاةُ عَلَيْهِ تَعْظِيمًا لَهُ.",
+    "sharhEs": "Elevada es la posición del Profeta ﷺ ante su Señor; se prescribió bendecirlo en su honor.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ إِنَّ ٱللَّهَ وَمَلَٰٓئِكَتَهُۥ يُصَلُّونَ عَلَى ٱلنَّبِيِّۚ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ صَلُّواْ عَلَيۡهِ وَسَلِّمُواْ تَسۡلِيمًا ﴾",
     "explanationEs": "Dios bendice al Profeta y Sus ángeles piden [a Dios] que lo bendiga. ¡Oh, creyentes! Pidan bendiciones y paz por él",
     "note": "سُورَةُ الْأَحْزَابِ (33:56)",
@@ -740,6 +911,12 @@ const qalbData = [
     "itemNumber": 53
    },
    {
+    "sharhAr": "رِسَالَةُ النَّبِيِّ ﷺ رَحْمَةٌ لِلْعَالَمِينَ كُلِّهِمْ.",
+    "sharhEs": "La misión del Profeta ﷺ es una misericordia para todos los mundos.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَمَآ أَرۡسَلۡنَٰكَ إِلَّا رَحۡمَةࣰ لِّلۡعَٰلَمِينَ ﴾",
     "explanationEs": "No te he enviado [¡oh, Mujámmad!] sino como misericordia para todos los seres",
     "note": "سُورَةُ الْأَنْبِيَاءِ (21:107)",
@@ -757,7 +934,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 14 · Sahih",
     "sharhAr": "كَمَالُ الْإِيمَانِ يَقْتَضِي أَنْ تَكُونَ مَحَبَّةُ النَّبِيِّ ﷺ فَوْقَ مَحَبَّةِ الْوَالِدِ وَالْوَلَدِ، وَمِنْ عَلَامَتِهَا اتِّبَاعُ سُنَّتِهِ وَتَقْدِيمُ أَمْرِهِ عَلَى هَوَى النَّفْسِ.",
     "sharhEs": "La plenitud de la fe exige que el amor al Profeta ﷺ esté por encima del amor a los padres y los hijos; una señal es seguir su sunna y anteponer su orden a los deseos propios.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%84%D9%8E%D8%A7%20%D9%8A%D9%8F%D8%A4%D9%92%D9%85%D9%90%D9%86%D9%8F%20%D8%A3%D9%8E%D8%AD%D9%8E%D8%AF%D9%8F%D9%83%D9%8F%D9%85%D9%92%20%D8%AD%D9%8E%D8%AA%D9%91%D9%8E%D9%89%20%D8%A3%D9%8E%D9%83%D9%8F%D9%88%D9%86%D9%8E%20%D8%A3%D9%8E%D8%AD%D9%8E%D8%A8%D9%91%D9%8E",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 55,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -769,7 +949,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6632 · Sahih",
     "sharhAr": "فِي هَذَا الْحَدِيثِ تَرَقَّى عُمَرُ رَضِيَ اللَّهُ عَنْهُ فِي الْمَحَبَّةِ حَتَّى جَعَلَهُ النَّبِيُّ ﷺ أَحَبَّ إِلَيْهِ مِنْ نَفْسِهِ، وَبَيَّنَ ﷺ أَنَّ الْإِيمَانَ الْكَامِلَ لَا يَتِمُّ إِلَّا بِذَلِكَ.",
     "sharhEs": "Aquí Umar (que Allah esté complacido con él) asciende en el amor hasta que el Profeta ﷺ le es más querido que su propia alma, y el Profeta ﷺ aclara que la fe plena no se completa sin ello.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%8A%D9%8E%D8%A7%20%D8%B1%D9%8E%D8%B3%D9%8F%D9%88%D9%84%D9%8E%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%90%20%D9%84%D9%90%D8%A3%D9%8E%D9%86%D9%92%D8%AA%D9%8E%20%D8%A3%D9%8E%D8%AD%D9%8E%D8%A8%D9%91%D9%8F%20%D8%A5%D9%90%D9%84%D9%8E%D9%89%D9%91%D9%8E",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 56
    },
    {
@@ -779,7 +962,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 384 · Sahih",
     "sharhAr": "مِنْ ثَمَرَاتِ الصَّلَاةِ عَلَى النَّبِيِّ ﷺ أَنَّ اللَّهَ يُصَلِّي عَلَى الْمُصَلِّي عَشْرًا، وَفِي الْحَدِيثِ كَذَلِكَ إِجَابَةُ الْمُؤَذِّنِ وَسُؤَالُ اللَّهِ لِلنَّبِيِّ ﷺ الْوَسِيلَةَ، وَهِيَ مَنْزِلَةٌ فِي الْجَنَّةِ.",
     "sharhEs": "Entre los frutos de bendecir al Profeta ﷺ está que Allah bendice diez veces a quien lo hace. El hadiz añade responder al muédano y pedir para él la wasila, un rango en el Paraíso.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A5%D9%90%D8%B0%D9%8E%D8%A7%20%D8%B3%D9%8E%D9%85%D9%90%D8%B9%D9%92%D8%AA%D9%8F%D9%85%D9%8F%20%D8%A7%D9%84%D9%92%D9%85%D9%8F%D8%A4%D9%8E%D8%B0%D9%91%D9%90%D9%86%D9%8E%20%D9%81%D9%8E%D9%82%D9%8F%D9%88%D9%84%D9%8F%D9%88%D8%A7%20%D9%85%D9%90%D8%AB%D9%92%D9%84%D9%8E%20%D9%85%D9%8E%D8%A7",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 57
    },
    {
@@ -789,7 +975,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6168 · Sahih",
     "sharhAr": "يُبَشِّرُ الْحَدِيثُ مَنْ أَحَبَّ الصَّالِحِينَ بِأَنْ يَكُونَ مَعَهُمْ، وَإِنْ قَصَّرَ عَنْ بُلُوغِ أَعْمَالِهِمْ؛ فَمَحَبَّةُ النَّبِيِّ ﷺ وَأَصْحَابِهِ سَبَبٌ لِلِاجْتِمَاعِ بِهِمْ فِي الْآخِرَةِ مَعَ الْجِدِّ فِي الِاتِّبَاعِ.",
     "sharhEs": "Da la buena noticia de que quien ama a los justos estará con ellos aunque no alcance sus obras. Amar al Profeta ﷺ y a sus compañeros es causa de reunirse con ellos en la otra vida, procurando seguirlos.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%92%D9%85%D9%8E%D8%B1%D9%92%D8%A1%D9%8F%20%D9%85%D9%8E%D8%B9%D9%8E%20%D9%85%D9%8E%D9%86%D9%92%20%D8%A3%D9%8E%D8%AD%D9%8E%D8%A8%D9%91%D9%8E",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 58
    },
    {
@@ -835,6 +1024,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "مِنْ صِفَاتِ الْمُؤْمِنِينَ قِيَامُ اللَّيْلِ وَدُعَاءُ اللَّهِ خَوْفًا وَطَمَعًا مَعَ الْإِنْفَاقِ.",
+    "sharhEs": "Rasgos de los creyentes: levantarse de noche, invocar a Allah con temor y esperanza, y dar en caridad.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفࣰ ا وَطَمَعࣰ ا وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ ﴾",
     "explanationEs": "se levantan de sus lechos para invocar a su Señor con temor y anhelo [de Su respuesta], y dan en caridad parte de lo que les he proveído",
     "note": "سُورَةُ السَّجْدَةِ (32:16)",
@@ -848,6 +1043,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "لَا يَسْتَوِي مَنْ يَقُومُ اللَّيْلَ خَائِفًا رَاجِيًا وَمَنْ لَا يَفْعَلُ، وَالْعِلْمُ يَرْفَعُ صَاحِبَهُ.",
+    "sharhEs": "No son iguales quien reza de noche con temor y esperanza y quien no lo hace; el conocimiento eleva a su dueño.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ أَمَّنۡ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيۡلِ سَاجِدࣰ ا وَقَآئِمࣰ ا يَحۡذَرُ ٱلۡأٓخِرَةَ وَيَرۡجُواْ رَحۡمَةَ رَبِّهِۦۗ قُلۡ هَلۡ يَسۡتَوِي ٱلَّذِينَ يَعۡلَمُونَ وَٱلَّذِينَ لَا يَعۡلَمُونَۗ إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلۡأَلۡبَٰبِ ﴾",
     "explanationEs": "¿Acaso se puede comparar a [ese incrédulo] con quien se prosterna e inclina [en oración] consagrándose en la noche, está consciente de la otra vida y anhela la misericordia de su Señor? Dile: \"¿Acaso son iguales los que tienen conocimiento y los que no tienen conocimiento?\" Solo reflexionan los dotados de entendimiento",
     "note": "سُورَةُ الزُّمَرِ (39:9)",
@@ -859,6 +1060,12 @@ const qalbData = [
     "itemNumber": 62
    },
    {
+    "sharhAr": "عِبَادُ اللَّهِ بَيْنَ رَجَاءٍ فِي رَحْمَتِهِ وَخَوْفٍ مِنْ عَذَابِهِ.",
+    "sharhEs": "Los siervos de Allah viven entre la esperanza en Su misericordia y el temor a Su castigo.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ نَبِّئۡ عِبَادِيٓ أَنِّيٓ أَنَا ٱلۡغَفُورُ ٱلرَّحِيمُ وَأَنَّ عَذَابِي هُوَ ٱلۡعَذَابُ ٱلۡأَلِيمُ ﴾",
     "explanationEs": "Anúnciales a Mis siervos [oh, Mujámmad] que soy el Absolvedor, el Misericordioso y que Mi castigo es el verdadero castigo doloroso",
     "note": "سُورَةُ الْحِجْرِ (15:49-50)",
@@ -877,7 +1084,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 2755 · Sahih",
     "sharhAr": "يَجْمَعُ الْحَدِيثُ بَيْنَ الْخَوْفِ وَالرَّجَاءِ: فَلَوْ عَلِمَ الْمُؤْمِنُ شِدَّةَ الْعُقُوبَةِ لَمَا اطْمَأَنَّ إِلَى عَمَلِهِ، وَلَوْ عَلِمَ الْكَافِرُ سَعَةَ الرَّحْمَةِ لَمَا يَئِسَ؛ فَيَسِيرُ الْعَبْدُ بَيْنَهُمَا.",
     "sharhEs": "Reúne temor y esperanza: si el creyente supiera lo severo del castigo no se confiaría en sus obras, y si el incrédulo supiera lo amplio de la misericordia no desesperaría. El siervo camina entre ambos.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%84%D9%8E%D9%88%D9%92%20%D9%8A%D9%8E%D8%B9%D9%92%D9%84%D9%8E%D9%85%D9%8F%20%D8%A7%D9%84%D9%92%D9%85%D9%8F%D8%A4%D9%92%D9%85%D9%90%D9%86%D9%8F%20%D9%85%D9%8E%D8%A7%20%D8%B9%D9%90%D9%86%D9%92%D8%AF%D9%8E%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 64,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -889,7 +1099,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 7405 · Sahih",
     "sharhAr": "اللَّهُ عِنْدَ ظَنِّ عَبْدِهِ بِهِ: فَمَنْ ظَنَّ بِرَبِّهِ خَيْرًا مَعَ الْعَمَلِ وَجَدَهُ، وَالْحَدِيثُ يُبَيِّنُ قُرْبَ اللَّهِ مِنْ ذَاكِرِهِ وَسُرْعَةَ إِقْبَالِهِ عَلَى مَنْ أَقْبَلَ عَلَيْهِ.",
     "sharhEs": "Allah trata al siervo según la opinión que tiene de Él: quien piensa bien de su Señor y obra en consecuencia lo encuentra así. El hadiz muestra Su cercanía a quien Lo recuerda y la rapidez con que acoge a quien se vuelve a Él.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%8A%D9%8E%D9%82%D9%8F%D9%88%D9%84%D9%8F%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%8F%20%D8%AA%D9%8E%D8%B9%D9%8E%D8%A7%D9%84%D9%8E%D9%89%20%D8%A3%D9%8E%D9%86%D9%8E%D8%A7%20%D8%B9%D9%90%D9%86%D9%92%D8%AF%D9%8E%20%D8%B8%D9%8E%D9%86%D9%91%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 65
    },
    {
@@ -899,7 +1112,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6000 · Sahih",
     "sharhAr": "جَعَلَ اللَّهُ لِلرَّحْمَةِ مِائَةَ جُزْءٍ، أَنْزَلَ مِنْهَا جُزْءًا وَاحِدًا بِهِ يَتَرَاحَمُ الْخَلْقُ، وَادَّخَرَ تِسْعَةً وَتِسْعِينَ لِعِبَادِهِ يَوْمَ الْقِيَامَةِ؛ فَيَرْجُو الْمُؤْمِنُ رَحْمَةً أَوْسَعَ مِمَّا يَرَى.",
     "sharhEs": "Allah dispuso la misericordia en cien partes y envió una sola a la tierra, con la que se compadecen las criaturas, reservando noventa y nueve para Sus siervos en el Día del Juicio. El creyente espera así una misericordia mayor de la que ve.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%AC%D9%8E%D8%B9%D9%8E%D9%84%D9%8E%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%8F%20%D8%A7%D9%84%D8%B1%D9%91%D9%8E%D8%AD%D9%92%D9%85%D9%8E%D8%A9%D9%8E%20%D9%85%D9%90%D8%A7%D8%A6%D9%8E%D8%A9%D9%8E%20%D8%AC%D9%8F%D8%B2%D9%92%D8%A1%D9%8D%D8%8C%20%D9%81%D9%8E%D8%A3%D9%8E%D9%85%D9%92%D8%B3%D9%8E%D9%83%D9%8E",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 66
    },
    {
@@ -945,6 +1161,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "جَزَاءُ الْمُؤْمِنِينَ جَنَّاتٌ خَالِدَةٌ وَرِضًا مِنَ اللَّهِ، وَذَلِكَ لِمَنْ خَشِيَ رَبَّهُ.",
+    "sharhEs": "La recompensa de los creyentes: jardines eternos y la complacencia de Allah, para quien teme a su Señor.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ جَزَآؤُهُمۡ عِندَ رَبِّهِمۡ جَنَّٰتُ عَدۡنࣲ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدࣰ اۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُۚ ذَٰلِكَ لِمَنۡ خَشِيَ رَبَّهُۥ ﴾",
     "explanationEs": "Ellos recibirán como recompensa de su Señor Jardines del Edén por donde corren ríos, en los que estarán eternamente. Dios estará complacido con ellos y ellos lo estarán con Él. Esto es lo que aguarda a quienes hayan tenido temor de Dios",
     "note": "سُورَةُ الْبَيِّنَةِ (98:8)",
@@ -958,6 +1180,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "النَّفْسُ الْمُطْمَئِنَّةُ تُبَشَّرُ بِالرِّضَا الْمُتَبَادَلِ مَعَ اللَّهِ وَدُخُولِ الْجَنَّةِ.",
+    "sharhEs": "Al alma serena se le anuncia la complacencia mutua con Allah y la entrada al Paraíso.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ يَٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةࣰ مَّرۡضِيَّةࣰ ﴾",
     "explanationEs": "[Le será dicho al creyente:] \"¡Oh, alma que estás en paz con tu Señor Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo",
     "note": "سُورَةُ الْفَجْرِ (89:27-28)",
@@ -970,6 +1198,12 @@ const qalbData = [
     "itemNumber": 70
    },
    {
+    "sharhAr": "الصِّدْقُ يَنْفَعُ أَهْلَهُ يَوْمَ الْقِيَامَةِ، وَرِضَا اللَّهِ عَنْهُمْ أَعْظَمُ النَّعِيمِ.",
+    "sharhEs": "La sinceridad beneficia a su gente el Día del Juicio, y la complacencia de Allah es la mayor dicha.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ قَالَ ٱللَّهُ هَٰذَا يَوۡمُ يَنفَعُ ٱلصَّٰدِقِينَ صِدۡقُهُمۡۚ لَهُمۡ جَنَّٰتࣱ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدࣰ اۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ ﴾",
     "explanationEs": "Dios dirá [el Día del Juicio]: \"Este es el día en que los sinceros disfrutarán su sinceridad. Tendrán jardines por donde corren ríos, en los que estarán por toda la eternidad. Dios estará complacido de ellos y ellos con Él. Esa será la bienaventuranza",
     "note": "سُورَةُ الْمَائِدَةِ (5:119)",
@@ -987,7 +1221,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 34 · Sahih",
     "sharhAr": "الرِّضَا بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ ﷺ رَسُولًا سَبَبٌ لِذَوْقِ حَلَاوَةِ الْإِيمَانِ، لِأَنَّ الْقَلْبَ إِذَا رَضِيَ وَاطْمَأَنَّ وَجَدَ لِلطَّاعَةِ لَذَّةً.",
     "sharhEs": "Complacerse con Allah como Señor, con el Islam como religión y con Muhammad ﷺ como Mensajero es causa de saborear la dulzura de la fe: cuando el corazón se complace y se sosiega, encuentra gusto en la obediencia.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%B0%D9%8E%D8%A7%D9%82%D9%8E%20%D8%B7%D9%8E%D8%B9%D9%92%D9%85%D9%8E%20%D8%A7%D9%84%D8%A5%D9%90%D9%8A%D9%85%D9%8E%D8%A7%D9%86%D9%90%20%D9%85%D9%8E%D9%86%D9%92%20%D8%B1%D9%8E%D8%B6%D9%90%D9%8A%D9%8E%20%D8%A8%D9%90%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 72,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -999,7 +1236,10 @@ const qalbData = [
     "noteEs": "Sunan at-Tirmidhi 2396 · Hasan (at-Tirmidhi y al-Albani)",
     "sharhAr": "كُلَّمَا عَظُمَ الْبَلَاءُ عَظُمَ الْأَجْرُ لِمَنْ رَضِيَ وَصَبَرَ، وَالِابْتِلَاءُ عَلَامَةُ مَحَبَّةِ اللَّهِ لِمَنْ يُصَبِّرُهُ، أَمَّا مَنْ سَخِطَ فَلَهُ السُّخْطُ وَلَا يَرُدُّ ذَلِكَ الْقَدَرَ.",
     "sharhEs": "Cuanto mayor es la prueba, mayor es la recompensa para quien se complace y es paciente. La prueba puede ser señal del amor de Allah; quien se disgusta solo obtiene disgusto y no cambia el decreto.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A5%D9%90%D9%86%D9%91%D9%8E%20%D8%B9%D9%90%D8%B8%D9%8E%D9%85%D9%8E%20%D8%A7%D9%84%D9%92%D8%AC%D9%8E%D8%B2%D9%8E%D8%A7%D8%A1%D9%90%20%D9%85%D9%8E%D8%B9%D9%8E%20%D8%B9%D9%90%D8%B8%D9%8E%D9%85%D9%90%20%D8%A7%D9%84%D9%92%D8%A8%D9%8E%D9%84%D9%8E%D8%A7%D8%A1%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 73
    },
    {
@@ -1045,6 +1285,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "فِي الْكَوْنِ وَفِي النَّفْسِ آيَاتٌ تَزِيدُ الْيَقِينَ لِمَنْ تَأَمَّلَ.",
+    "sharhEs": "En el universo y en uno mismo hay signos que aumentan la certeza a quien reflexiona.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَفِي ٱلۡأَرۡضِ ءَايَٰتࣱ لِّلۡمُوقِنِينَ وَفِيٓ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ ﴾",
     "explanationEs": "En la Tierra hay signos para quienes tienen certeza interior También en ustedes mismos. ¿Es que no ven",
     "note": "سُورَةُ الذَّارِيَاتِ (51:20-21)",
@@ -1059,6 +1305,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "الصَّبْرُ وَالْيَقِينُ طَرِيقُ الْإِمَامَةِ فِي الدِّينِ.",
+    "sharhEs": "La paciencia y la certeza son el camino para ser guía en la religión.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَجَعَلۡنَا مِنۡهُمۡ أَئِمَّةࣰ يَهۡدُونَ بِأَمۡرِنَا لَمَّا صَبَرُواْۖ وَكَانُواْ بِـَٔايَٰتِنَا يُوقِنُونَ ﴾",
     "explanationEs": "Hice de algunos de ellos líderes ejemplares para guiar [a la gente] por Mi voluntad, siempre que sean pacientes y tengan certeza de Mis signos",
     "note": "سُورَةُ السَّجْدَةِ (32:24)",
@@ -1070,6 +1322,12 @@ const qalbData = [
     "itemNumber": 77
    },
    {
+    "sharhAr": "الْيَقِينُ يَنْشَأُ مِنْ تَأَمُّلِ مَلَكُوتِ السَّمَاوَاتِ وَالْأَرْضِ.",
+    "sharhEs": "La certeza nace de contemplar el reino de los cielos y la tierra.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَكَذَٰلِكَ نُرِيٓ إِبۡرَٰهِيمَ مَلَكُوتَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلِيَكُونَ مِنَ ٱلۡمُوقِنِينَ ﴾",
     "explanationEs": "Así fue que le mostré a Abraham los milagros de los cielos y de la Tierra, para que fuera de los que creen con certeza",
     "note": "سُورَةُ الْأَنْعَامِ (6:75)",
@@ -1087,7 +1345,10 @@ const qalbData = [
     "noteEs": "Sunan at-Tirmidhi 3558 · Hasan sahih (al-Albani)",
     "sharhAr": "الْيَقِينُ أَعْظَمُ مَا يُعْطَاهُ الْعَبْدُ مِنْ نِعَمِ الْقَلْبِ، وَالْعَافِيَةُ تَأْتِي بَعْدَهُ فِي الْفَضْلِ؛ فَيَنْبَغِي سُؤَالُ اللَّهِ الْعَفْوَ وَالْعَافِيَةَ وَالْيَقِينَ.",
     "sharhEs": "La certeza es lo más grande que se concede al corazón, y el bienestar viene después en mérito; conviene pedir a Allah perdón, bienestar y certeza.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%B3%D9%8E%D9%84%D9%8F%D9%88%D8%A7%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%8E%20%D8%A7%D9%84%D9%92%D8%B9%D9%8E%D9%81%D9%92%D9%88%D9%8E%20%D9%88%D9%8E%D8%A7%D9%84%D9%92%D8%B9%D9%8E%D8%A7%D9%81%D9%90%D9%8A%D9%8E%D8%A9%D9%8E%20%D9%81%D9%8E%D8%A5%D9%90%D9%86%D9%91%D9%8E%20%D8%A3%D9%8E%D8%AD%D9%8E%D8%AF%D9%8B%D8%A7",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 79,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -1099,7 +1360,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 31 · Sahih",
     "sharhAr": "مَنْ شَهِدَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ مُوقِنًا بِهَا قَلْبُهُ بَشَّرَهُ النَّبِيُّ ﷺ بِالْجَنَّةِ؛ فَالشَّهَادَةُ لَا تَنْفَعُ بِاللِّسَانِ وَحْدَهُ، بَلْ بِالْيَقِينِ وَالْإِخْلَاصِ.",
     "sharhEs": "Quien atestigua que no hay más dios que Allah con certeza en su corazón recibe la buena noticia del Paraíso: la declaración no basta con la lengua, hace falta certeza y sinceridad.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A7%D8%B0%D9%92%D9%87%D9%8E%D8%A8%D9%92%20%D8%A8%D9%90%D9%86%D9%8E%D8%B9%D9%92%D9%84%D9%8E%D9%89%D9%91%D9%8E%20%D9%87%D9%8E%D8%A7%D8%AA%D9%8E%D9%8A%D9%92%D9%86%D9%90%20%D9%81%D9%8E%D9%85%D9%8E%D9%86%D9%92%20%D9%84%D9%8E%D9%82%D9%90%D9%8A%D8%AA%D9%8E%20%D9%85%D9%90%D9%86%D9%92",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 80
    },
    {
@@ -1109,7 +1373,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 128 · Sahih",
     "sharhAr": "يُبَيِّنُ الْحَدِيثُ أَنَّ الشَّهَادَةَ الصَّادِقَةَ مِنَ الْقَلْبِ سَبَبٌ لِتَحْرِيمِ الْخُلُودِ فِي النَّارِ، وَالصِّدْقُ فِيهَا يَقْتَضِي الْعَمَلَ بِمُقْتَضَاهَا مِنَ الْفَرَائِضِ وَتَرْكِ الْمَحَارِمِ.",
     "sharhEs": "La declaración sincera, desde el corazón, es causa de que se prohíba al creyente permanecer eternamente en el Fuego; su sinceridad exige cumplir lo obligatorio y evitar lo prohibido.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%85%D9%8E%D8%A7%20%D9%85%D9%90%D9%86%D9%92%20%D8%A3%D9%8E%D8%AD%D9%8E%D8%AF%D9%8D%20%D9%8A%D9%8E%D8%B4%D9%92%D9%87%D9%8E%D8%AF%D9%8F%20%D8%A3%D9%8E%D9%86%D9%92%20%D9%84%D9%8E%D8%A7",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 81
    },
    {
@@ -1155,6 +1422,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "ذِكْرُ اللَّهِ سَبَبُ طُمَأْنِينَةِ الْقُلُوبِ وَرَاحَتِهَا.",
+    "sharhEs": "El recuerdo de Allah es causa de la serenidad y el descanso de los corazones.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ ﴾",
     "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones",
     "note": "سُورَةُ الرَّعْدِ (13:28)",
@@ -1168,6 +1441,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "أُمِرَ الْمُؤْمِنُ بِالْإِكْثَارِ مِنْ ذِكْرِ اللَّهِ وَالتَّسْبِيحِ فِي أَوَّلِ النَّهَارِ وَآخِرِهِ.",
+    "sharhEs": "Se ordena al creyente multiplicar el recuerdo y la glorificación de Allah al comienzo y al final del día.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرࣰ ا كَثِيرࣰ ا وَسَبِّحُوهُ بُكۡرَةࣰ وَأَصِيلًا ﴾",
     "explanationEs": "¡Oh, creyentes! Tengan presente a Dios en todo momento y glorifíquenlo por la mañana y por la tarde",
     "note": "سُورَةُ الْأَحْزَابِ (33:41-42)",
@@ -1180,6 +1459,12 @@ const qalbData = [
     "itemNumber": 85
    },
    {
+    "sharhAr": "أُولُو الْأَلْبَابِ يَذْكُرُونَ اللَّهَ فِي كُلِّ أَحْوَالِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِهِ.",
+    "sharhEs": "Los de mente lúcida recuerdan a Allah en todo estado y reflexionan sobre Su creación.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمࣰ ا وَقُعُودࣰ ا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلࣰ ا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ﴾",
     "explanationEs": "que invocan a Dios de pie, sentados o recostados, que meditan en la creación de los cielos y la Tierra y dicen: \"¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:191)",
@@ -1197,7 +1482,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6407 · Sahih",
     "sharhAr": "شَبَّهَ النَّبِيُّ ﷺ الذَّاكِرَ بِالْحَيِّ وَالْغَافِلَ بِالْمَيِّتِ، فَقَلْبُ الذَّاكِرِ حَيٌّ بِذِكْرِ رَبِّهِ، وَقَلْبُ الْغَافِلِ لَا حَيَاةَ فِيهِ وَإِنْ تَحَرَّكَ جَسَدُهُ.",
     "sharhEs": "El Profeta ﷺ comparó a quien recuerda a Allah con el vivo y al distraído con el muerto: el corazón de quien recuerda vive por el recuerdo, el del distraído carece de vida aunque su cuerpo se mueva.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%85%D9%8E%D8%AB%D9%8E%D9%84%D9%8F%20%D8%A7%D9%84%D9%91%D9%8E%D8%B0%D9%90%D9%8A%20%D9%8A%D9%8E%D8%B0%D9%92%D9%83%D9%8F%D8%B1%D9%8F%20%D8%B1%D9%8E%D8%A8%D9%91%D9%8E%D9%87%D9%8F%20%D9%88%D9%8E%D8%A7%D9%84%D9%91%D9%8E%D8%B0%D9%90%D9%8A%20%D9%84%D9%8E%D8%A7",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 87,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -1209,7 +1497,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 2700 · Sahih",
     "sharhAr": "فِي الْحَدِيثِ فَضْلُ مَجَالِسِ الذِّكْرِ؛ إِذْ تَحُفُّهَا الْمَلَائِكَةُ وَتَغْشَاهَا الرَّحْمَةُ وَتَنْزِلُ عَلَيْهِمُ السَّكِينَةُ وَيَذْكُرُهُمُ اللَّهُ فِيمَنْ عِنْدَهُ.",
     "sharhEs": "El hadiz muestra el mérito de las reuniones de recuerdo de Allah: los ángeles las rodean, la misericordia las cubre, desciende la serenidad y Allah menciona a los presentes ante quienes están junto a Él.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%84%D9%8E%D8%A7%20%D9%8A%D9%8E%D9%82%D9%92%D8%B9%D9%8F%D8%AF%D9%8F%20%D9%82%D9%8E%D9%88%D9%92%D9%85%D9%8C%20%D9%8A%D9%8E%D8%B0%D9%92%D9%83%D9%8F%D8%B1%D9%8F%D9%88%D9%86%D9%8E%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%8E%20%D8%B9%D9%8E%D8%B2%D9%91%D9%8E",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 88
    },
    {
@@ -1219,7 +1510,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6406 · Sahih",
     "sharhAr": "كَلِمَتَانِ يَسِيرَتَانِ عَلَى اللِّسَانِ لَكِنَّ أَجْرَهُمَا عَظِيمٌ وَمَنْزِلَتَهُمَا عَالِيَةٌ؛ فَلَا يَسْتَقِلَّنَّ الْعَبْدُ قَلِيلَ الذِّكْرِ إِذَا دَاوَمَ عَلَيْهِ.",
     "sharhEs": "Dos frases fáciles de decir, de gran recompensa y alto rango: el siervo no debe menospreciar el poco recuerdo si lo mantiene con constancia.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%83%D9%8E%D9%84%D9%90%D9%85%D9%8E%D8%AA%D9%8E%D8%A7%D9%86%D9%90%20%D8%AE%D9%8E%D9%81%D9%90%D9%8A%D9%81%D9%8E%D8%AA%D9%8E%D8%A7%D9%86%D9%90%20%D8%B9%D9%8E%D9%84%D9%8E%D9%89%20%D8%A7%D9%84%D9%84%D9%91%D9%90%D8%B3%D9%8E%D8%A7%D9%86%D9%90%D8%8C%20%D8%AB%D9%8E%D9%82%D9%90%D9%8A%D9%84%D9%8E%D8%AA%D9%8E%D8%A7%D9%86%D9%90%20%D9%81%D9%90%D9%8A",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 89
    },
    {
@@ -1265,6 +1559,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "اللَّهُ عَالِمٌ بِمَا فِي النَّفْسِ وَأَقْرَبُ إِلَى الْإِنْسَانِ مِنْ حَبْلِ الْوَرِيدِ، وَهَذَا يُورِثُ الْمُرَاقَبَةَ.",
+    "sharhEs": "Allah conoce lo que hay en el alma y está más cerca que la vena yugular; esto genera conciencia de Su vigilancia.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ ﴾",
     "explanationEs": "Creé al ser humano y sé cuáles son sus debilidades. Estoy más cerca de él que su propia vena yugular",
     "note": "سُورَةُ ق (50:16)",
@@ -1278,6 +1578,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "اللَّهُ مَعَ عِبَادِهِ بِعِلْمِهِ وَيَرَى أَعْمَالَهُمْ حَيْثُ كَانُوا.",
+    "sharhEs": "Allah está con Sus siervos con Su conocimiento y ve sus obras donde estén.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ هُوَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامࣲ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۖ وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرࣱ ﴾",
     "explanationEs": "Él es Quien creó los cielos y la Tierra en seis eras. Luego, se estableció sobre el Trono. Sabe lo que ingresa en la tierra y cuanto sale de ella, lo que desciende del cielo y lo que asciende a él. Está con ustedes dondequiera que estén. Dios bien ve cuanto hacen",
     "note": "سُورَةُ الْحَدِيدِ (57:4)",
@@ -1289,6 +1595,12 @@ const qalbData = [
     "itemNumber": 93
    },
    {
+    "sharhAr": "اللَّهُ يَرَى عَبْدَهُ فِي خَلْوَتِهِ وَجَمَاعَتِهِ وَفِي كُلِّ تَقَلُّبَاتِهِ.",
+    "sharhEs": "Allah ve a Su siervo en la soledad y en la comunidad, y en todos sus movimientos.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ ٱلَّذِي يَرَىٰكَ حِينَ تَقُومُ وَتَقَلُّبَكَ فِي ٱلسَّٰجِدِينَ ﴾",
     "explanationEs": "El que te ve cuando te pones de pie [para orar en soledad] y cuando realizas tus movimientos entre los que se prosternan [durante la oración comunitaria]",
     "note": "سُورَةُ الشُّعَرَاءِ (26:218-219)",
@@ -1307,7 +1619,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 8 · Sahih",
     "sharhAr": "هَذَا هُوَ الْإِحْسَانُ: أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَبْلُغْ هَذِهِ الْمَرْتَبَةَ فَاسْتَحْضِرْ أَنَّهُ يَرَاكَ؛ وَهُوَ أَصْلُ الْمُرَاقَبَةِ.",
     "sharhEs": "Este es el ihsan: adorar a Allah como si Lo vieras; y si no alcanzas ese grado, ten presente que Él te ve. Es la base de la muraqaba.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A3%D9%8E%D9%86%D9%92%20%D8%AA%D9%8E%D8%B9%D9%92%D8%A8%D9%8F%D8%AF%D9%8E%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%8E%20%D9%83%D9%8E%D8%A3%D9%8E%D9%86%D9%91%D9%8E%D9%83%D9%8E%20%D8%AA%D9%8E%D8%B1%D9%8E%D8%A7%D9%87%D9%8F%20%D9%81%D9%8E%D8%A5%D9%90%D9%86%D9%92",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 95,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -1319,7 +1634,10 @@ const qalbData = [
     "noteEs": "Sunan at-Tirmidhi 2516 · Sahih (al-Albani)",
     "sharhAr": "وَصِيَّةٌ جَامِعَةٌ لِابْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا: مَنْ حَفِظَ حُدُودَ اللَّهِ حَفِظَهُ فِي دِينِهِ وَدُنْيَاهُ، وَمَنْ عَرَفَ اللَّهَ فِي الرَّخَاءِ عَرَفَهُ فِي الشِّدَّةِ، وَلَا يُسْأَلُ وَلَا يُسْتَعَانُ إِلَّا بِاللَّهِ.",
     "sharhEs": "Es un consejo amplio a Ibn Abbas: quien guarda los límites de Allah, Allah lo guarda en su religión y en su vida; quien Lo conoce en la bonanza, Él lo conoce en la dificultad; y solo a Allah se pide y de Él se busca ayuda.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%8A%D9%8E%D8%A7%20%D8%BA%D9%8F%D9%84%D9%8E%D8%A7%D9%85%D9%8F%20%D8%A5%D9%90%D9%86%D9%91%D9%90%D9%8A%20%D8%A3%D9%8F%D8%B9%D9%8E%D9%84%D9%91%D9%90%D9%85%D9%8F%D9%83%D9%8E%20%D9%83%D9%8E%D9%84%D9%90%D9%85%D9%8E%D8%A7%D8%AA%D9%8D%20%D8%A7%D8%AD%D9%92%D9%81%D9%8E%D8%B8%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 96
    },
    {
@@ -1329,7 +1647,10 @@ const qalbData = [
     "noteEs": "Sunan at-Tirmidhi 1987 · Hasan",
     "sharhAr": "أَوْصَى النَّبِيُّ ﷺ بِثَلَاثٍ: تَقْوَى اللَّهِ فِي كُلِّ مَكَانٍ وَزَمَانٍ، وَإِتْبَاعِ السَّيِّئَةِ الْحَسَنَةَ، وَحُسْنِ الْخُلُقِ مَعَ النَّاسِ؛ وَفِيهِ جَمْعٌ بَيْنَ حَقِّ اللَّهِ وَحَقِّ الْعِبَادِ.",
     "sharhEs": "El Profeta ﷺ recomendó tres cosas: temer a Allah en todo lugar y tiempo, hacer seguir la mala acción de una buena y tratar bien a la gente. Reúne el derecho de Allah y el de las criaturas.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A7%D8%AA%D9%91%D9%8E%D9%82%D9%90%20%D8%A7%D9%84%D9%84%D9%91%D9%8E%D9%87%D9%8E%20%D8%AD%D9%8E%D9%8A%D9%92%D8%AB%D9%8F%D9%85%D9%8E%D8%A7%20%D9%83%D9%8F%D9%86%D9%92%D8%AA%D9%8E%20%D9%88%D9%8E%D8%A3%D9%8E%D8%AA%D9%92%D8%A8%D9%90%D8%B9%D9%90%20%D8%A7%D9%84%D8%B3%D9%91%D9%8E%D9%8A%D9%91%D9%90%D8%A6%D9%8E%D8%A9%D9%8E",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 97
    },
    {
@@ -1375,6 +1696,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "الدُّنْيَا مَتَاعٌ زَائِلٌ يَغْتَرُّ بِهِ الْإِنْسَانُ، وَالْآخِرَةُ هِيَ دَارُ الْمَغْفِرَةِ وَالرِّضْوَانِ.",
+    "sharhEs": "Este mundo es un goce pasajero que engaña al hombre; la otra vida es la morada del perdón y la complacencia.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبࣱ وَلَهۡوࣱ وَزِينَةࣱ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرࣱ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ كَمَثَلِ غَيۡثٍ أَعۡجَبَ ٱلۡكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرࣰّ ا ثُمَّ يَكُونُ حُطَٰمࣰ اۖ وَفِي ٱلۡأٓخِرَةِ عَذَابࣱ شَدِيدࣱ وَمَغۡفِرَةࣱ مِّنَ ٱللَّهِ وَرِضۡوَٰنࣱۚ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ ﴾",
     "explanationEs": "Sepan que la vida mundanal es juego, diversión, encanto, ostentación y rivalidad en riqueza e hijos. Es como la lluvia que genera plantas que alegran a los sembradores con su verdor, pero luego las ven amarillearse hasta convertirse en heno. En la otra vida, ustedes recibirán un castigo severo o el perdón de Dios y Su complacencia. La vida mundanal no es más que un disfrute ilusorio",
     "note": "سُورَةُ الْحَدِيدِ (57:20)",
@@ -1388,6 +1715,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "يَطْلُبُ الْمُؤْمِنُ الْآخِرَةَ بِمَا آتَاهُ اللَّهُ مَعَ عَدَمِ نِسْيَانِ نَصِيبِهِ الْمُبَاحِ مِنَ الدُّنْيَا.",
+    "sharhEs": "El creyente busca la otra vida con lo que Allah le dio sin olvidar su parte lícita de este mundo.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَٱبۡتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ ﴾",
     "explanationEs": "Gánate el Paraíso con lo que Dios te ha concedido, y no te olvides que también puedes disfrutar de lo que Dios ha hecho lícito en esta vida. Sé generoso [con tu prójimo] como Dios lo es contigo, y no contamines la tierra; Dios no ama a los que contaminan [a sabiendas]",
     "note": "سُورَةُ الْقَصَصِ (28:77)",
@@ -1399,6 +1732,12 @@ const qalbData = [
     "itemNumber": 101
    },
    {
+    "sharhAr": "يُؤْثِرُ كَثِيرٌ مِنَ النَّاسِ الدُّنْيَا مَعَ أَنَّ الْآخِرَةَ خَيْرٌ وَأَبْقَى.",
+    "sharhEs": "Muchos prefieren este mundo aunque la otra vida es mejor y más duradera.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا وَٱلۡأٓخِرَةُ خَيۡرࣱ وَأَبۡقَىٰٓ ﴾",
     "explanationEs": "Pero [muchos] prefieren la vida mundanal aunque deben saber que la vida del más allá es superior y eterna",
     "note": "سُورَةُ الْأَعْلَى (87:16-17)",
@@ -1417,7 +1756,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6416 · Sahih",
     "sharhAr": "يُوصِي النَّبِيُّ ﷺ بِأَنْ يَعِيشَ الْمُؤْمِنُ فِي الدُّنْيَا عِيشَةَ الْغَرِيبِ وَعَابِرِ السَّبِيلِ، لَا يَتَعَلَّقُ قَلْبُهُ بِهَا، بَلْ يَتَزَوَّدُ لِلْآخِرَةِ.",
     "sharhEs": "El Profeta ﷺ aconseja vivir en este mundo como un extraño o un viajero de paso, sin apegar el corazón a él y preparando provisiones para la otra vida.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%83%D9%8F%D9%86%D9%92%20%D9%81%D9%90%D9%8A%20%D8%A7%D9%84%D8%AF%D9%91%D9%8F%D9%86%D9%92%D9%8A%D9%8E%D8%A7%20%D9%83%D9%8E%D8%A3%D9%8E%D9%86%D9%91%D9%8E%D9%83%D9%8E%20%D8%BA%D9%8E%D8%B1%D9%90%D9%8A%D8%A8%D9%8C%D8%8C%20%D8%A3%D9%8E%D9%88%D9%92",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 103,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -1429,7 +1771,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 6446 · Sahih",
     "sharhAr": "الْغِنَى الْحَقِيقِيُّ هُوَ غِنَى النَّفْسِ وَقَنَاعَتُهَا؛ فَقَدْ يَكُونُ كَثِيرُ الْمَالِ فَقِيرَ النَّفْسِ، وَقَلِيلُهُ غَنِيَّ الْقَلْبِ.",
     "sharhEs": "La verdadera riqueza es la del alma y su contentamiento: quien tiene mucho dinero puede ser pobre de espíritu, y quien tiene poco puede ser rico de corazón.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%84%D9%8E%D9%8A%D9%92%D8%B3%D9%8E%20%D8%A7%D9%84%D9%92%D8%BA%D9%90%D9%86%D9%8E%D9%89%20%D8%B9%D9%8E%D9%86%D9%92%20%D9%83%D9%8E%D8%AB%D9%92%D8%B1%D9%8E%D8%A9%D9%90%20%D8%A7%D9%84%D9%92%D8%B9%D9%8E%D8%B1%D9%8E%D8%B6%D9%90%D8%8C%20%D9%88%D9%8E%D9%84%D9%8E%D9%83%D9%90%D9%86%D9%91%D9%8E",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 104
    },
    {
@@ -1439,7 +1784,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 2956 · Sahih",
     "sharhAr": "الدُّنْيَا سِجْنُ الْمُؤْمِنِ لِمَا فِيهَا مِنْ قُيُودِ التَّكْلِيفِ بِالنِّسْبَةِ لِمَا أُعِدَّ لَهُ فِي الْآخِرَةِ، وَجَنَّةُ الْكَافِرِ لِأَنَّ نَعِيمَهَا هُوَ كُلُّ نَصِيبِهِ.",
     "sharhEs": "Este mundo es la prisión del creyente por las restricciones del mandato, comparado con lo que Allah le ha preparado en la otra vida, y el paraíso del incrédulo porque su goce aquí es todo su lote.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D8%AF%D9%91%D9%8F%D9%86%D9%92%D9%8A%D9%8E%D8%A7%20%D8%B3%D9%90%D8%AC%D9%92%D9%86%D9%8F%20%D8%A7%D9%84%D9%92%D9%85%D9%8F%D8%A4%D9%92%D9%85%D9%90%D9%86%D9%90%20%D9%88%D9%8E%D8%AC%D9%8E%D9%86%D9%91%D9%8E%D8%A9%D9%8F%20%D8%A7%D9%84%D9%92%D9%83%D9%8E%D8%A7%D9%81%D9%90%D8%B1%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 105
    },
    {
@@ -1485,6 +1833,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "اللَّهُ يَعْلَمُ مَا يَفْعَلُهُ الْإِنْسَانُ وَيَرَاهُ، وَفِي ذَلِكَ تَرْبِيَةٌ عَلَى الْحَيَاءِ مِنْهُ سُبْحَانَهُ.",
+    "sharhEs": "Allah conoce y ve lo que hace el ser humano; ello educa en el pudor ante Él.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ ﴾",
     "explanationEs": "¿Acaso no sabe que Dios lo ve",
     "note": "سُورَةُ الْعَلَقِ (96:14)",
@@ -1498,6 +1852,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "الْحَيَاءُ مِنْ أَخْلَاقِ الْأَنْبِيَاءِ وَالصَّالِحِينَ، وَيَظْهَرُ فِي مِشْيَةِ الْمَرْأَةِ وَكَلَامِهَا.",
+    "sharhEs": "El pudor es del carácter de los profetas y los justos, y se refleja en el andar y el habla.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ فَجَآءَتۡهُ إِحۡدَىٰهُمَا تَمۡشِي عَلَى ٱسۡتِحۡيَآءࣲ قَالَتۡ إِنَّ أَبِي يَدۡعُوكَ لِيَجۡزِيَكَ أَجۡرَ مَا سَقَيۡتَ لَنَاۚ فَلَمَّا جَآءَهُۥ وَقَصَّ عَلَيۡهِ ٱلۡقَصَصَ قَالَ لَا تَخَفۡۖ نَجَوۡتَ مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ ﴾",
     "explanationEs": "[Más tarde,] una de ellas regresó y acercándose a él con recato le dijo: \"Mi padre te envía una invitación para retribuirte por haber abrevado nuestro rebaño\". Y cuando se presentó ante él, le relató su historia, y [el padre de las dos mujeres] le dijo: \"No temas, [aquí] estás a salvo de los opresores",
     "note": "سُورَةُ الْقَصَصِ (28:25)",
@@ -1509,6 +1869,12 @@ const qalbData = [
     "itemNumber": 109
    },
    {
+    "sharhAr": "اللِّبَاسُ نِعْمَةٌ لِلسِّتْرِ وَالزِّينَةِ، وَلِبَاسُ التَّقْوَى خَيْرٌ مِنْهُ.",
+    "sharhEs": "La vestimenta es una bendición para cubrir y adornar; el ropaje de la piedad es mejor.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ يَٰبَنِيٓ ءَادَمَ قَدۡ أَنزَلۡنَا عَلَيۡكُمۡ لِبَاسࣰ ا يُوَٰرِي سَوۡءَٰتِكُمۡ وَرِيشࣰ اۖ وَلِبَاسُ ٱلتَّقۡوَىٰ ذَٰلِكَ خَيۡرࣱۚ ذَٰلِكَ مِنۡ ءَايَٰتِ ٱللَّهِ لَعَلَّهُمۡ يَذَّكَّرُونَ ﴾",
     "explanationEs": "¡Oh, hijos de Adán! Los he provisto con vestimentas para que cubran sus vergüenzas y para que se vistan con elegancia. Pero vestirse con la piedad es la mejor [vestimenta]. Eso es un signo de Dios para que puedan recapacitar",
     "note": "سُورَةُ الْأَعْرَافِ (7:26)",
@@ -1526,7 +1892,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 24 · Sahih",
     "sharhAr": "لَمْ يُنْكِرِ النَّبِيُّ ﷺ عَلَى مَنْ يَعِظُ أَخَاهُ فِي الْحَيَاءِ، بَلْ بَيَّنَ أَنَّهُ مِنَ الْإِيمَانِ، لِأَنَّهُ يَمْنَعُ صَاحِبَهُ مِنْ ارْتِكَابِ مَا يَشِينُ وَيَدْعُوهُ إِلَى الْخَيْرِ.",
     "sharhEs": "El Profeta ﷺ no reprochó al hombre que reprendía a su hermano por ser pudoroso, sino que aclaró que el pudor es parte de la fe, pues frena de lo vergonzoso e impulsa al bien.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%AF%D9%8E%D8%B9%D9%92%D9%87%D9%8F%20%D9%81%D9%8E%D8%A5%D9%90%D9%86%D9%91%D9%8E%20%D8%A7%D9%84%D9%92%D8%AD%D9%8E%D9%8A%D9%8E%D8%A7%D8%A1%D9%8E%20%D9%85%D9%90%D9%86%D9%8E%20%D8%A7%D9%84%D8%A5%D9%90%D9%8A%D9%85%D9%8E%D8%A7%D9%86%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 111,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -1538,7 +1907,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 35 · Sahih",
     "sharhAr": "شُعَبُ الْإِيمَانِ كَثِيرَةٌ، أَعْلَاهَا قَوْلُ لَا إِلَهَ إِلَّا اللَّهُ، وَأَدْنَاهَا إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ، وَالْحَيَاءُ شُعْبَةٌ عَظِيمَةٌ مِنْهَا.",
     "sharhEs": "Las ramas de la fe son numerosas: la más alta es decir «lā ilāha illā Allāh», la más baja apartar un estorbo del camino, y el pudor es una de sus ramas más importantes.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D8%A5%D9%90%D9%8A%D9%85%D9%8E%D8%A7%D9%86%D9%8F%20%D8%A8%D9%90%D8%B6%D9%92%D8%B9%D9%8C%20%D9%88%D9%8E%D8%B3%D9%8E%D8%A8%D9%92%D8%B9%D9%8F%D9%88%D9%86%D9%8E%20%D8%B4%D9%8F%D8%B9%D9%92%D8%A8%D9%8E%D8%A9%D9%8B%20%D9%88%D9%8E%D8%A7%D9%84%D9%92%D8%AD%D9%8E%D9%8A%D9%8E%D8%A7%D8%A1%D9%8F%20%D8%B4%D9%8F%D8%B9%D9%92%D8%A8%D9%8E%D8%A9%D9%8C",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 112
    },
    {
@@ -1548,7 +1920,10 @@ const qalbData = [
     "noteEs": "Sahih al-Bujari 3483 · Sahih",
     "sharhAr": "الْحَيَاءُ خُلُقٌ تَوَارَثَتْهُ النُّبُوَّاتُ؛ فَمَنْ فَقَدَهُ لَمْ يَرْدَعْهُ شَيْءٌ عَنِ الْقَبِيحِ، فَيَفْعَلُ مَا يَشَاءُ، أَوْ هُوَ أَمْرُ تَهْدِيدٍ لِمَنْ لَا حَيَاءَ لَهُ.",
     "sharhEs": "El pudor es un rasgo heredado de las profecías anteriores; quien lo pierde no tiene nada que lo frene de lo feo y hace lo que quiere. La frase puede entenderse también como una advertencia a quien carece de pudor.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D8%A5%D9%90%D9%86%D9%91%D9%8E%20%D9%85%D9%90%D9%85%D9%91%D9%8E%D8%A7%20%D8%A3%D9%8E%D8%AF%D9%92%D8%B1%D9%8E%D9%83%D9%8E%20%D8%A7%D9%84%D9%86%D9%91%D9%8E%D8%A7%D8%B3%D9%8F%20%D9%85%D9%90%D9%86%D9%92%20%D9%83%D9%8E%D9%84%D9%8E%D8%A7%D9%85%D9%90",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 113
    },
    {
@@ -1594,6 +1969,12 @@ const qalbData = [
   ],
   "items": [
    {
+    "sharhAr": "لَا يَيْأَسُ الْمُؤْمِنُ مِنْ رَوْحِ اللَّهِ مَهْمَا اشْتَدَّتِ الْمِحَنُ، فَالْيَأْسُ مِنْ صِفَاتِ الْكَافِرِينَ.",
+    "sharhEs": "El creyente no desespera de la bondad de Allah por dura que sea la prueba; la desesperación es de los incrédulos.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ يَٰبَنِيَّ ٱذۡهَبُواْ فَتَحَسَّسُواْ مِن يُوسُفَ وَأَخِيهِ وَلَا تَاْيۡـَٔسُواْ مِن رَّوۡحِ ٱللَّهِۖ إِنَّهُۥ لَا يَاْيۡـَٔسُ مِن رَّوۡحِ ٱللَّهِ إِلَّا ٱلۡقَوۡمُ ٱلۡكَٰفِرُونَ ﴾",
     "explanationEs": "¡Hijos míos! Vuelvan [a Egipto], averigüen sobre José y su hermano, y no desesperen de la bondad de Dios, pues no desesperan de la bondad de Dios sino los incrédulos",
     "note": "سُورَةُ يُوسُفَ (12:87)",
@@ -1607,6 +1988,12 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
+    "sharhAr": "اللَّهُ قَرِيبٌ مِنْ دَاعِيهِ وَيُجِيبُ دُعَاءَهُ، وَمِنْ أَسْبَابِ الْإِجَابَةِ الِاسْتِجَابَةُ لِلَّهِ وَالْإِيمَانُ.",
+    "sharhEs": "Allah está cerca de quien Lo invoca y responde; entre las causas de la respuesta: obedecerLo y tener fe.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ ﴾",
     "explanationEs": "Y si Mis siervos te preguntan por Mí [¡oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán",
     "note": "سُورَةُ الْبَقَرَةِ (2:186)",
@@ -1618,6 +2005,12 @@ const qalbData = [
     "itemNumber": 117
    },
    {
+    "sharhAr": "وَعَدَ اللَّهُ نَبِيَّهُ بِعَدَمِ التَّخَلِّي عَنْهُ وَبِحُسْنِ الْعَاقِبَةِ وَالْعَطَاءِ حَتَّى يَرْضَى.",
+    "sharhEs": "Allah prometió a Su Profeta no abandonarlo y darle un buen final y una dádiva hasta complacerlo.",
+    "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
+    "sharhLabEs": "Lecciones de la aleya",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: هِدَايَاتُ الْآيَاتِ، مَوْسُوعَةُ الْقُرْآنِ الْكَرِيمِ (quranenc)",
+    "sharhSrcEs": "Resumen propio · para ampliar: «Hidayat al-ayat», Enciclopedia del Corán (quranenc)",
     "text": "﴿ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ وَلَلۡأٓخِرَةُ خَيۡرࣱ لَّكَ مِنَ ٱلۡأُولَىٰ وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ ﴾",
     "explanationEs": "que tu Señor no te ha abandonado ni aborrecido [oh, Mujámmad] La vida del más allá será mejor para ti que esta Tu Señor te agraciará y te complacerás",
     "note": "سُورَةُ الضُّحَى (93:3-5)",
@@ -1637,7 +2030,10 @@ const qalbData = [
     "noteEs": "Sahih Muslim 2877 · Sahih",
     "sharhAr": "يَنْبَغِي لِلْمُؤْمِنِ أَنْ يَغْلِبَ عَلَيْهِ حُسْنُ الظَّنِّ بِاللَّهِ عِنْدَ الْمَوْتِ، فَيَرْجُو رَحْمَتَهُ وَيُحْسِنُ الْعَمَلَ قَبْلَ ذَلِكَ.",
     "sharhEs": "El creyente debe procurar que predomine la buena opinión de Allah al morir, esperando Su misericordia y obrando bien antes de ese momento.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%84%D9%8E%D8%A7%20%D9%8A%D9%8E%D9%85%D9%8F%D9%88%D8%AA%D9%8E%D9%86%D9%91%D9%8E%20%D8%A3%D9%8E%D8%AD%D9%8E%D8%AF%D9%8F%D9%83%D9%8F%D9%85%D9%92%20%D8%A5%D9%90%D9%84%D8%A7%D9%91%D9%8E%20%D9%88%D9%8E%D9%87%D9%8F%D9%88%D9%8E%20%D9%8A%D9%8F%D8%AD%D9%92%D8%B3%D9%90%D9%86%D9%8F",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 119,
     "subtitleAr": "أَحَادِيثُ",
     "subtitleEs": "Hadices"
@@ -1649,7 +2045,10 @@ const qalbData = [
     "noteEs": "Sunan at-Tirmidhi 3540 · Hasan (at-Tirmidhi); sahih (al-Albani)",
     "sharhAr": "هَذَا حَدِيثٌ قُدُسِيٌّ يُبَيِّنُ سَعَةَ مَغْفِرَةِ اللَّهِ؛ فَمَا دَامَ الْعَبْدُ يَدْعُوهُ وَيَرْجُوهُ غَفَرَ لَهُ عَلَى كَثْرَةِ ذُنُوبِهِ، وَلَا يُبَالِي سُبْحَانَهُ، فَلَا يَقْنَطُ أَحَدٌ مِنْ رَحْمَتِهِ.",
     "sharhEs": "Es un hadiz qudsi que muestra lo amplio del perdón de Allah: mientras el siervo Lo invoque y espere en Él, le perdona por muchos que sean sus pecados; nadie debe perder la esperanza en Su misericordia.",
-    "sharhUrl": "https://dorar.net/hadith/search?q=%D9%82%D9%8E%D8%A7%D9%84%D9%8E%20%D8%A7%D9%84%D9%84%D9%8E%D9%91%D9%87%D9%8F%20%D9%8A%D9%8E%D8%A7%20%D8%A7%D8%A8%D9%92%D9%86%D9%8E%20%D8%A2%D8%AF%D9%8E%D9%85%D9%8E%20%D8%A5%D9%90%D9%86%D9%8E%D9%91%D9%83%D9%8E",
+    "sharhLabAr": "شَرْحُ الْحَدِيثِ",
+    "sharhLabEs": "Explicación del hadiz",
+    "sharhSrcAr": "مُلَخَّصٌ بِصِيَاغَتِنَا · لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ",
+    "sharhSrcEs": "Resumen propio · para ampliar: Ad-Durar as-Saniyya (Dorar.net)",
     "itemNumber": 120
    },
    {
@@ -1751,13 +2150,13 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
           var esx = isEs(), d = document.createElement('details');
           d.className = 'qalb-sharh'; d.setAttribute('data-no-share', '');
           d.style.cssText = 'border:1px solid rgba(5,150,105,.35);border-radius:1rem;background:rgba(5,150,105,.07);padding:.2rem .9rem';
-          var sm = mk('summary', esx ? 'Explicación del hadiz' : 'شَرْحُ الْحَدِيثِ', 'cursor:pointer;font-weight:800;padding:.65rem 0;text-align:center;list-style:none');
+          var sm = mk('summary', esx ? it.sharhLabEs : it.sharhLabAr, 'cursor:pointer;font-weight:800;padding:.65rem 0;text-align:center;list-style:none');
           d.appendChild(sm);
           var p = mk('div', esx ? it.sharhEs : it.sharhAr, 'line-height:1.9;padding:.2rem 0 .6rem;text-align:' + (esx ? 'left' : 'center') + ';font-size:' + (esx ? '.95rem' : '1.08rem'));
           p.setAttribute('dir', esx ? 'ltr' : 'rtl');
           d.appendChild(p);
-          var lk = mk('a', esx ? 'Ver comentarios completos en Dorar.net ↗' : 'لِلِاسْتِزَادَةِ: الدُّرَرُ السَّنِيَّةُ ↗', 'display:block;text-align:center;font-size:.8rem;opacity:.85;padding-bottom:.7rem;text-decoration:underline');
-          lk.href = it.sharhUrl; lk.target = '_blank'; lk.rel = 'noopener';
+          var lk = mk('div', esx ? it.sharhSrcEs : it.sharhSrcAr, 'text-align:center;font-size:.78rem;opacity:.8;padding-bottom:.7rem');
+          lk.setAttribute('dir', esx ? 'ltr' : 'rtl');
           d.appendChild(lk);
           var anchor = c.querySelector('[data-no-share]');
           if (anchor) c.insertBefore(d, anchor); else c.appendChild(d);
