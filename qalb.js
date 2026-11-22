@@ -41,7 +41,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٌ ﴾",
+    "text": "﴿ وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدࣱ ﴾",
     "explanationEs": "Y cuando su Señor anunció: \"Si Le agradecen, Él incrementará su sustento; y sepan que si lo rechazan, Su castigo será severo",
     "note": "سُورَةُ إِبْرَاهِيمَ (14:7)",
     "noteEs": "Sura Ibrahim (14:7)",
@@ -54,7 +54,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ فَٱذۡكُرُونِيۤ أَذۡكُرۡكُمۡ وَٱشۡكُرُوا۟ لِي وَلَا تَكۡفُرُونِ ﴾",
+    "text": "﴿ فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ وَٱشۡكُرُواْ لِي وَلَا تَكۡفُرُونِ ﴾",
     "explanationEs": "Recuérdenme que Yo los recordaré; agradézcanme y no sean ingratos",
     "note": "سُورَةُ الْبَقَرَةِ (2:152)",
     "noteEs": "Sura Al-Baqara (2:152)",
@@ -65,7 +65,7 @@ const qalbData = [
     "itemNumber": 2
    },
    {
-    "text": "﴿ وَلَقَدۡ ءَاتَيۡنَا لُقۡمَـٰنَ ٱلۡحِكۡمَةَ أَنِ ٱشۡكُرۡ لِلَّهِۚ وَمَن يَشۡكُرۡ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ حَمِيدٌ ﴾",
+    "text": "﴿ وَلَقَدۡ ءَاتَيۡنَا لُقۡمَٰنَ ٱلۡحِكۡمَةَ أَنِ ٱشۡكُرۡ لِلَّهِۚ وَمَن يَشۡكُرۡ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ حَمِيدࣱ ﴾",
     "explanationEs": "Agracié a Luqmán con la sabiduría [y le dije]: \"Sé agradecido con Dios, pues quien agradece lo hace en beneficio propio, mientras que el ingrato debe saber que Dios no precisa del agradecimiento [de las personas] y es digno de toda alabanza",
     "note": "سُورَةُ لُقْمَانَ (31:12)",
     "noteEs": "Sura Luqman (31:12)",
@@ -148,7 +148,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ وَلَنَبۡلُوَنَّكُم بِشَيۡءٍ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٍ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّـٰبِرِينَ ٱلَّذِينَ إِذَاۤ أَصَـٰبَتۡهُم مُّصِيبَةٌ قَالُوۤا۟ إِنَّا لِلَّهِ وَإِنَّاۤ إِلَيۡهِ رَٰجِعُونَ ﴾",
+    "text": "﴿ وَلَنَبۡلُوَنَّكُم بِشَيۡءࣲ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصࣲ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةࣱ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ ﴾",
     "explanationEs": "Los pondremos a prueba con algo de temor, hambre, pérdida de bienes materiales, vidas y frutos, pero albricia a los pacientes Aquellos que cuando les alcanza una desgracia dicen: \"De Dios provenimos, y a Él retornaremos [para que nos juzgue por nuestras acciones]",
     "note": "سُورَةُ الْبَقَرَةِ (2:155-156)",
     "noteEs": "Sura Al-Baqara (2:155-156)",
@@ -162,7 +162,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ قُلۡ يَـٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُوا۟ فِي هَـٰذِهِ ٱلدُّنۡيَا حَسَنَةٌۗ وَأَرۡضُ ٱللَّهِ وَٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّـٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابٍ ﴾",
+    "text": "﴿ قُلۡ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُواْ فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةࣱۗ وَأَرۡضُ ٱللَّهِ وَٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابࣲ ﴾",
     "explanationEs": "Diles: \"¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite",
     "note": "سُورَةُ الزُّمَرِ (39:10)",
     "noteEs": "Sura Az-Zumar (39:10)",
@@ -173,7 +173,7 @@ const qalbData = [
     "itemNumber": 11
    },
    {
-    "text": "﴿ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسۡتَعِينُوا۟ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ ﴾",
+    "text": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ ﴾",
     "explanationEs": "¡Oh, creyentes! Busquen ayuda en la paciencia y la oración; que Dios está con los pacientes",
     "note": "سُورَةُ الْبَقَرَةِ (2:153)",
     "noteEs": "Sura Al-Baqara (2:153)",
@@ -256,7 +256,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ قُلۡ يَـٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُوا۟ عَلَىٰۤ أَنفُسِهِمۡ لَا تَقۡنَطُوا۟ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ﴾",
+    "text": "﴿ قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ﴾",
     "explanationEs": "Di: \"¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso",
     "note": "سُورَةُ الزُّمَرِ (39:53)",
     "noteEs": "Sura Az-Zumar (39:53)",
@@ -269,7 +269,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوۤا۟ إِلَى ٱللَّهِ تَوۡبَةً نَّصُوحًا عَسَىٰ رَبُّكُمۡ أَن يُكَفِّرَ عَنكُمۡ سَيِّءَاتِكُمۡ وَيُدۡخِلَكُمۡ جَنَّـٰتٍ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَـٰرُ يَوۡمَ لَا يُخۡزِي ٱللَّهُ ٱلنَّبِيَّ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥۖ نُورُهُمۡ يَسۡعَىٰ بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَـٰنِهِمۡ يَقُولُونَ رَبَّنَاۤ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَاۤۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٍ قَدِيرٌ ﴾",
+    "text": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ تُوبُوٓاْ إِلَى ٱللَّهِ تَوۡبَةࣰ نَّصُوحًا عَسَىٰ رَبُّكُمۡ أَن يُكَفِّرَ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيُدۡخِلَكُمۡ جَنَّٰتࣲ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ يَوۡمَ لَا يُخۡزِي ٱللَّهُ ٱلنَّبِيَّ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥۖ نُورُهُمۡ يَسۡعَىٰ بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۡ يَقُولُونَ رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءࣲ قَدِيرࣱ ﴾",
     "explanationEs": "¡Creyentes! Arrepiéntanse sinceramente ante Dios, puede que así su Señor borre sus faltas y los introduzca en jardines del Paraíso por donde corren ríos. Ese día Dios no avergonzará al Profeta ni a los que creyeron junto a él. Una luz se extenderá delante de ellos y a su derecha, y ellos dirán: \"¡Señor nuestro! Auméntanos nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso",
     "note": "سُورَةُ التَّحْرِيمِ (66:8)",
     "noteEs": "Sura At-Tahrim (66:8)",
@@ -280,7 +280,7 @@ const qalbData = [
     "itemNumber": 20
    },
    {
-    "text": "﴿ إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلًا صَـٰلِحًا فَأُو۟لَـٰۤئِكَ يُبَدِّلُ ٱللَّهُ سَيِّءَاتِهِمۡ حَسَنَـٰتٍۗ وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًا ﴾",
+    "text": "﴿ إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلࣰ ا صَٰلِحࣰ ا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتࣲۗ وَكَانَ ٱللَّهُ غَفُورࣰ ا رَّحِيمࣰ ا ﴾",
     "explanationEs": "salvo quienes se arrepientan, crean y hagan obras de bien. A estos Dios les perdonará sus pecados, y en su lugar les registrará buenas obras. Dios es Absolvedor, Misericordioso",
     "note": "سُورَةُ الْفُرْقَانِ (25:70)",
     "noteEs": "Sura Al-Furqan (25:70)",
@@ -363,7 +363,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥۤۚ إِنَّ ٱللَّهَ بَـٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٍ قَدۡرًا ﴾",
+    "text": "﴿ وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءࣲ قَدۡرࣰ ا ﴾",
     "explanationEs": "y le dará sustento de donde no lo esperaba. Quien deposite su confianza en Dios, sepa que Él le será suficiente. Dios hará que el designio se cumpla, y ha establecido para cada cosa un término y una medida",
     "note": "سُورَةُ الطَّلَاقِ (65:3)",
     "noteEs": "Sura At-Talaq (65:3)",
@@ -376,7 +376,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُوا۟ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَـٰنًا وَقَالُوا۟ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ ﴾",
+    "text": "﴿ ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنࣰ ا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ ﴾",
     "explanationEs": "A ellos les fue dicho: \"Los enemigos se han agrupado contra ustedes, no podrán con ellos\". Pero esto solo les aumentó la fe y dijeron: \"Dios es suficiente para nosotros, porque Él es el mejor protector",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:173)",
     "noteEs": "Sura Aal Imran (3:173)",
@@ -387,7 +387,7 @@ const qalbData = [
     "itemNumber": 29
    },
    {
-    "text": "﴿ وَمَا لَنَاۤ أَلَّا نَتَوَكَّلَ عَلَى ٱللَّهِ وَقَدۡ هَدَىٰنَا سُبُلَنَاۚ وَلَنَصۡبِرَنَّ عَلَىٰ مَاۤ ءَاذَيۡتُمُونَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُتَوَكِّلُونَ ﴾",
+    "text": "﴿ وَمَا لَنَآ أَلَّا نَتَوَكَّلَ عَلَى ٱللَّهِ وَقَدۡ هَدَىٰنَا سُبُلَنَاۚ وَلَنَصۡبِرَنَّ عَلَىٰ مَآ ءَاذَيۡتُمُونَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُتَوَكِّلُونَ ﴾",
     "explanationEs": "Nosotros nos encomendamos a Dios, pues Él nos ha guiado por Su camino, y seremos pacientes ante sus hostilidades. A Dios se encomiendan quienes en Él confían",
     "note": "سُورَةُ إِبْرَاهِيمَ (14:12)",
     "noteEs": "Sura Ibrahim (14:12)",
@@ -463,7 +463,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ وَمَاۤ أُمِرُوۤا۟ إِلَّا لِيَعۡبُدُوا۟ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَاۤءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤۡتُوا۟ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ ﴾",
+    "text": "﴿ وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُواْ ٱلصَّلَوٰةَ وَيُؤۡتُواْ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ ﴾",
     "explanationEs": "en la que únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad, que realizaran la oración y pagaran el zakat, pues esa es la verdadera religión",
     "note": "سُورَةُ الْبَيِّنَةِ (98:5)",
     "noteEs": "Sura Al-Bayyina (98:5)",
@@ -476,7 +476,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَـٰلَمِينَ لَا شَرِيكَ لَهُۥۖ وَبِذَٰلِكَ أُمِرۡتُ وَأَنَا۠ أَوَّلُ ٱلۡمُسۡلِمِينَ ﴾",
+    "text": "﴿ قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ لَا شَرِيكَ لَهُۥۖ وَبِذَٰلِكَ أُمِرۡتُ وَأَنَا۠ أَوَّلُ ٱلۡمُسۡلِمِينَ ﴾",
     "explanationEs": "Diles: \"Mi oración, mi ofrenda, mi vida y mi muerte pertenecen a Dios, Señor del universo Quien no tiene iguales. Esto es lo que se me ha ordenado creer, y soy el primero en someterse a Dios",
     "note": "سُورَةُ الْأَنْعَامِ (6:162-163)",
     "noteEs": "Sura Al-Anam (6:162-163)",
@@ -488,7 +488,7 @@ const qalbData = [
     "itemNumber": 37
    },
    {
-    "text": "﴿ إِنَّاۤ أَنزَلۡنَاۤ إِلَيۡكَ ٱلۡكِتَـٰبَ بِٱلۡحَقِّ فَٱعۡبُدِ ٱللَّهَ مُخۡلِصًا لَّهُ ٱلدِّينَ أَلَا لِلَّهِ ٱلدِّينُ ٱلۡخَالِصُۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦۤ أَوۡلِيَاۤءَ مَا نَعۡبُدُهُمۡ إِلَّا لِيُقَرِّبُونَاۤ إِلَى ٱللَّهِ زُلۡفَىٰۤ إِنَّ ٱللَّهَ يَحۡكُمُ بَيۡنَهُمۡ فِي مَا هُمۡ فِيهِ يَخۡتَلِفُونَۗ إِنَّ ٱللَّهَ لَا يَهۡدِي مَنۡ هُوَ كَـٰذِبٌ كَفَّارٌ ﴾",
+    "text": "﴿ إِنَّآ أَنزَلۡنَآ إِلَيۡكَ ٱلۡكِتَٰبَ بِٱلۡحَقِّ فَٱعۡبُدِ ٱللَّهَ مُخۡلِصࣰ ا لَّهُ ٱلدِّينَ أَلَا لِلَّهِ ٱلدِّينُ ٱلۡخَالِصُۚ وَٱلَّذِينَ ٱتَّخَذُواْ مِن دُونِهِۦٓ أَوۡلِيَآءَ مَا نَعۡبُدُهُمۡ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلۡفَىٰٓ إِنَّ ٱللَّهَ يَحۡكُمُ بَيۡنَهُمۡ فِي مَا هُمۡ فِيهِ يَخۡتَلِفُونَۗ إِنَّ ٱللَّهَ لَا يَهۡدِي مَنۡ هُوَ كَٰذِبࣱ كَفَّارࣱ ﴾",
     "explanationEs": "Te he revelado el Libro [¡oh, Mujámmad!] con la Verdad; adora solo a Dios rindiéndole culto sincero ¿Acaso no se le debe rendir culto sincero a Dios? Aquellos que toman a otros como protectores [y objeto de adoración] fuera de Él, dicen: \"Solo los adoramos para que nos acerquen a Dios [e intercedan por nosotros]\". Dios juzgará entre ellos [y los creyentes] acerca de lo que discrepan. Dios no guía a quien es mentiroso y niega la verdad",
     "note": "سُورَةُ الزُّمَرِ (39:2-3)",
     "noteEs": "Sura Az-Zumar (39:2-3)",
@@ -558,7 +558,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ مَن يَرۡتَدَّ مِنكُمۡ عَن دِينِهِۦ فَسَوۡفَ يَأۡتِي ٱللَّهُ بِقَوۡمٍ يُحِبُّهُمۡ وَيُحِبُّونَهُۥۤ أَذِلَّةٍ عَلَى ٱلۡمُؤۡمِنِينَ أَعِزَّةٍ عَلَى ٱلۡكَـٰفِرِينَ يُجَـٰهِدُونَ فِي سَبِيلِ ٱللَّهِ وَلَا يَخَافُونَ لَوۡمَةَ لَاۤئِمٍۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَاۤءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ ﴾",
+    "text": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ مَن يَرۡتَدَّ مِنكُمۡ عَن دِينِهِۦ فَسَوۡفَ يَأۡتِي ٱللَّهُ بِقَوۡمࣲ يُحِبُّهُمۡ وَيُحِبُّونَهُۥٓ أَذِلَّةٍ عَلَى ٱلۡمُؤۡمِنِينَ أَعِزَّةٍ عَلَى ٱلۡكَٰفِرِينَ يُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ وَلَا يَخَافُونَ لَوۡمَةَ لَآئِمࣲۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ ﴾",
     "explanationEs": "¡Oh, creyentes! Si apostatan de su religión, Dios los suplantará por otros a quienes amará y ellos Lo amarán, que serán compasivos con los creyentes, severos con los que niegan la verdad, y combatirán por la causa de Dios sin temor a los reproches. Esas son las cualidades de quienes Dios ha bendecido. Dios es Vasto, todo lo sabe",
     "note": "سُورَةُ الْمَائِدَةِ (5:54)",
     "noteEs": "Sura Al-Maida (5:54)",
@@ -571,7 +571,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ قُلۡ إِن كُنتُمۡ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِي يُحۡبِبۡكُمُ ٱللَّهُ وَيَغۡفِرۡ لَكُمۡ ذُنُوبَكُمۡۚ وَٱللَّهُ غَفُورٌ رَّحِيمٌ ﴾",
+    "text": "﴿ قُلۡ إِن كُنتُمۡ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِي يُحۡبِبۡكُمُ ٱللَّهُ وَيَغۡفِرۡ لَكُمۡ ذُنُوبَكُمۡۚ وَٱللَّهُ غَفُورࣱ رَّحِيمࣱ ﴾",
     "explanationEs": "Di: \"Si verdaderamente aman a Dios, ¡síganme!, que Dios los amará y perdonará sus pecados\". Dios es Absolvedor, Misericordioso",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:31)",
     "noteEs": "Sura Aal Imran (3:31)",
@@ -582,7 +582,7 @@ const qalbData = [
     "itemNumber": 44
    },
    {
-    "text": "﴿ وَمِنَ ٱلنَّاسِ مَن يَتَّخِذُ مِن دُونِ ٱللَّهِ أَندَادًا يُحِبُّونَهُمۡ كَحُبِّ ٱللَّهِۖ وَٱلَّذِينَ ءَامَنُوۤا۟ أَشَدُّ حُبًّا لِّلَّهِۗ وَلَوۡ يَرَى ٱلَّذِينَ ظَلَمُوۤا۟ إِذۡ يَرَوۡنَ ٱلۡعَذَابَ أَنَّ ٱلۡقُوَّةَ لِلَّهِ جَمِيعًا وَأَنَّ ٱللَّهَ شَدِيدُ ٱلۡعَذَابِ ﴾",
+    "text": "﴿ وَمِنَ ٱلنَّاسِ مَن يَتَّخِذُ مِن دُونِ ٱللَّهِ أَندَادࣰ ا يُحِبُّونَهُمۡ كَحُبِّ ٱللَّهِۖ وَٱلَّذِينَ ءَامَنُوٓاْ أَشَدُّ حُبࣰّ ا لِّلَّهِۗ وَلَوۡ يَرَى ٱلَّذِينَ ظَلَمُوٓاْ إِذۡ يَرَوۡنَ ٱلۡعَذَابَ أَنَّ ٱلۡقُوَّةَ لِلَّهِ جَمِيعࣰ ا وَأَنَّ ٱللَّهَ شَدِيدُ ٱلۡعَذَابِ ﴾",
     "explanationEs": "Existen personas que toman en lugar de Dios a otros que consideran iguales [a Dios], y los aman como solo debe amarse a Dios; pero los creyentes aman más a Dios [de lo que éstos aman a sus divinidades]. Ya sabrán los injustos cuando vean el suplicio que les espera, que a Dios pertenece el poder absoluto y que Dios es severo en el castigo",
     "note": "سُورَةُ الْبَقَرَةِ (2:165)",
     "noteEs": "Sura Al-Baqara (2:165)",
@@ -665,7 +665,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ لَقَدۡ جَاۤءَكُمۡ رَسُولٌ مِّنۡ أَنفُسِكُمۡ عَزِيزٌ عَلَيۡهِ مَا عَنِتُّمۡ حَرِيصٌ عَلَيۡكُم بِٱلۡمُؤۡمِنِينَ رَءُوفٌ رَّحِيمٌ ﴾",
+    "text": "﴿ لَقَدۡ جَآءَكُمۡ رَسُولࣱ مِّنۡ أَنفُسِكُمۡ عَزِيزٌ عَلَيۡهِ مَا عَنِتُّمۡ حَرِيصٌ عَلَيۡكُم بِٱلۡمُؤۡمِنِينَ رَءُوفࣱ رَّحِيمࣱ ﴾",
     "explanationEs": "Se les ha presentado un Mensajero de entre ustedes mismos que se apena por sus adversidades, se preocupa y desea que alcancen el bien [e ingresen al Paraíso]; es compasivo y misericordioso con los creyentes",
     "note": "سُورَةُ التَّوْبَةِ (9:128)",
     "noteEs": "Sura At-Tawba (9:128)",
@@ -678,7 +678,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ إِنَّ ٱللَّهَ وَمَلَـٰۤئِكَتَهُۥ يُصَلُّونَ عَلَى ٱلنَّبِيِّۚ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ صَلُّوا۟ عَلَيۡهِ وَسَلِّمُوا۟ تَسۡلِيمًا ﴾",
+    "text": "﴿ إِنَّ ٱللَّهَ وَمَلَٰٓئِكَتَهُۥ يُصَلُّونَ عَلَى ٱلنَّبِيِّۚ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ صَلُّواْ عَلَيۡهِ وَسَلِّمُواْ تَسۡلِيمًا ﴾",
     "explanationEs": "Dios bendice al Profeta y Sus ángeles piden [a Dios] que lo bendiga. ¡Oh, creyentes! Pidan bendiciones y paz por él",
     "note": "سُورَةُ الْأَحْزَابِ (33:56)",
     "noteEs": "Sura Al-Ahzab (33:56)",
@@ -689,7 +689,7 @@ const qalbData = [
     "itemNumber": 53
    },
    {
-    "text": "﴿ وَمَاۤ أَرۡسَلۡنَـٰكَ إِلَّا رَحۡمَةً لِّلۡعَـٰلَمِينَ ﴾",
+    "text": "﴿ وَمَآ أَرۡسَلۡنَٰكَ إِلَّا رَحۡمَةࣰ لِّلۡعَٰلَمِينَ ﴾",
     "explanationEs": "No te he enviado [¡oh, Mujámmad!] sino como misericordia para todos los seres",
     "note": "سُورَةُ الْأَنْبِيَاءِ (21:107)",
     "noteEs": "Sura Al-Anbiya (21:107)",
@@ -772,7 +772,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفًا وَطَمَعًا وَمِمَّا رَزَقۡنَـٰهُمۡ يُنفِقُونَ ﴾",
+    "text": "﴿ تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفࣰ ا وَطَمَعࣰ ا وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ ﴾",
     "explanationEs": "se levantan de sus lechos para invocar a su Señor con temor y anhelo [de Su respuesta], y dan en caridad parte de lo que les he proveído",
     "note": "سُورَةُ السَّجْدَةِ (32:16)",
     "noteEs": "Sura As-Sajda (32:16)",
@@ -785,7 +785,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ أَمَّنۡ هُوَ قَـٰنِتٌ ءَانَاۤءَ ٱلَّيۡلِ سَاجِدًا وَقَاۤئِمًا يَحۡذَرُ ٱلۡءَاخِرَةَ وَيَرۡجُوا۟ رَحۡمَةَ رَبِّهِۦۗ قُلۡ هَلۡ يَسۡتَوِي ٱلَّذِينَ يَعۡلَمُونَ وَٱلَّذِينَ لَا يَعۡلَمُونَۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلۡأَلۡبَـٰبِ ﴾",
+    "text": "﴿ أَمَّنۡ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيۡلِ سَاجِدࣰ ا وَقَآئِمࣰ ا يَحۡذَرُ ٱلۡأٓخِرَةَ وَيَرۡجُواْ رَحۡمَةَ رَبِّهِۦۗ قُلۡ هَلۡ يَسۡتَوِي ٱلَّذِينَ يَعۡلَمُونَ وَٱلَّذِينَ لَا يَعۡلَمُونَۗ إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلۡأَلۡبَٰبِ ﴾",
     "explanationEs": "¿Acaso se puede comparar a [ese incrédulo] con quien se prosterna e inclina [en oración] consagrándose en la noche, está consciente de la otra vida y anhela la misericordia de su Señor? Dile: \"¿Acaso son iguales los que tienen conocimiento y los que no tienen conocimiento?\" Solo reflexionan los dotados de entendimiento",
     "note": "سُورَةُ الزُّمَرِ (39:9)",
     "noteEs": "Sura Az-Zumar (39:9)",
@@ -796,7 +796,7 @@ const qalbData = [
     "itemNumber": 62
    },
    {
-    "text": "﴿ نَبِّئۡ عِبَادِيۤ أَنِّيۤ أَنَا ٱلۡغَفُورُ ٱلرَّحِيمُ وَأَنَّ عَذَابِي هُوَ ٱلۡعَذَابُ ٱلۡأَلِيمُ ﴾",
+    "text": "﴿ نَبِّئۡ عِبَادِيٓ أَنِّيٓ أَنَا ٱلۡغَفُورُ ٱلرَّحِيمُ وَأَنَّ عَذَابِي هُوَ ٱلۡعَذَابُ ٱلۡأَلِيمُ ﴾",
     "explanationEs": "Anúnciales a Mis siervos [oh, Mujámmad] que soy el Absolvedor, el Misericordioso y que Mi castigo es el verdadero castigo doloroso",
     "note": "سُورَةُ الْحِجْرِ (15:49-50)",
     "noteEs": "Sura Al-Hijr (15:49-50)",
@@ -873,7 +873,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ جَزَاۤؤُهُمۡ عِندَ رَبِّهِمۡ جَنَّـٰتُ عَدۡنٍ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَـٰرُ خَـٰلِدِينَ فِيهَاۤ أَبَدًاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُوا۟ عَنۡهُۚ ذَٰلِكَ لِمَنۡ خَشِيَ رَبَّهُۥ ﴾",
+    "text": "﴿ جَزَآؤُهُمۡ عِندَ رَبِّهِمۡ جَنَّٰتُ عَدۡنࣲ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدࣰ اۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُۚ ذَٰلِكَ لِمَنۡ خَشِيَ رَبَّهُۥ ﴾",
     "explanationEs": "Ellos recibirán como recompensa de su Señor Jardines del Edén por donde corren ríos, en los que estarán eternamente. Dios estará complacido con ellos y ellos lo estarán con Él. Esto es lo que aguarda a quienes hayan tenido temor de Dios",
     "note": "سُورَةُ الْبَيِّنَةِ (98:8)",
     "noteEs": "Sura Al-Bayyina (98:8)",
@@ -886,7 +886,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ يَـٰۤأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ٱرۡجِعِيۤ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرۡضِيَّةً ﴾",
+    "text": "﴿ يَٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةࣰ مَّرۡضِيَّةࣰ ﴾",
     "explanationEs": "[Le será dicho al creyente:] \"¡Oh, alma que estás en paz con tu Señor Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo",
     "note": "سُورَةُ الْفَجْرِ (89:27-28)",
     "noteEs": "Sura Al-Fajr (89:27-28)",
@@ -898,7 +898,7 @@ const qalbData = [
     "itemNumber": 70
    },
    {
-    "text": "﴿ قَالَ ٱللَّهُ هَـٰذَا يَوۡمُ يَنفَعُ ٱلصَّـٰدِقِينَ صِدۡقُهُمۡۚ لَهُمۡ جَنَّـٰتٌ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَـٰرُ خَـٰلِدِينَ فِيهَاۤ أَبَدًاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُوا۟ عَنۡهُۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ ﴾",
+    "text": "﴿ قَالَ ٱللَّهُ هَٰذَا يَوۡمُ يَنفَعُ ٱلصَّٰدِقِينَ صِدۡقُهُمۡۚ لَهُمۡ جَنَّٰتࣱ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدࣰ اۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ ﴾",
     "explanationEs": "Dios dirá [el Día del Juicio]: \"Este es el día en que los sinceros disfrutarán su sinceridad. Tendrán jardines por donde corren ríos, en los que estarán por toda la eternidad. Dios estará complacido de ellos y ellos con Él. Esa será la bienaventuranza",
     "note": "سُورَةُ الْمَائِدَةِ (5:119)",
     "noteEs": "Sura Al-Maida (5:119)",
@@ -967,7 +967,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ وَفِي ٱلۡأَرۡضِ ءَايَـٰتٌ لِّلۡمُوقِنِينَ وَفِيۤ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ ﴾",
+    "text": "﴿ وَفِي ٱلۡأَرۡضِ ءَايَٰتࣱ لِّلۡمُوقِنِينَ وَفِيٓ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ ﴾",
     "explanationEs": "En la Tierra hay signos para quienes tienen certeza interior También en ustedes mismos. ¿Es que no ven",
     "note": "سُورَةُ الذَّارِيَاتِ (51:20-21)",
     "noteEs": "Sura Adh-Dhariyat (51:20-21)",
@@ -981,7 +981,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ وَجَعَلۡنَا مِنۡهُمۡ أَئِمَّةً يَهۡدُونَ بِأَمۡرِنَا لَمَّا صَبَرُوا۟ۖ وَكَانُوا۟ بِءَايَـٰتِنَا يُوقِنُونَ ﴾",
+    "text": "﴿ وَجَعَلۡنَا مِنۡهُمۡ أَئِمَّةࣰ يَهۡدُونَ بِأَمۡرِنَا لَمَّا صَبَرُواْۖ وَكَانُواْ بِـَٔايَٰتِنَا يُوقِنُونَ ﴾",
     "explanationEs": "Hice de algunos de ellos líderes ejemplares para guiar [a la gente] por Mi voluntad, siempre que sean pacientes y tengan certeza de Mis signos",
     "note": "سُورَةُ السَّجْدَةِ (32:24)",
     "noteEs": "Sura As-Sajda (32:24)",
@@ -992,7 +992,7 @@ const qalbData = [
     "itemNumber": 77
    },
    {
-    "text": "﴿ وَكَذَٰلِكَ نُرِيۤ إِبۡرَٰهِيمَ مَلَكُوتَ ٱلسَّمَـٰوَٰتِ وَٱلۡأَرۡضِ وَلِيَكُونَ مِنَ ٱلۡمُوقِنِينَ ﴾",
+    "text": "﴿ وَكَذَٰلِكَ نُرِيٓ إِبۡرَٰهِيمَ مَلَكُوتَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلِيَكُونَ مِنَ ٱلۡمُوقِنِينَ ﴾",
     "explanationEs": "Así fue que le mostré a Abraham los milagros de los cielos y de la Tierra, para que fuera de los que creen con certeza",
     "note": "سُورَةُ الْأَنْعَامِ (6:75)",
     "noteEs": "Sura Al-Anam (6:75)",
@@ -1068,7 +1068,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ ٱلَّذِينَ ءَامَنُوا۟ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ ﴾",
+    "text": "﴿ ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ ﴾",
     "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones",
     "note": "سُورَةُ الرَّعْدِ (13:28)",
     "noteEs": "Sura Ar-Raad (13:28)",
@@ -1081,7 +1081,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ يَـٰۤأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذۡكُرُوا۟ ٱللَّهَ ذِكۡرًا كَثِيرًا وَسَبِّحُوهُ بُكۡرَةً وَأَصِيلًا ﴾",
+    "text": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرࣰ ا كَثِيرࣰ ا وَسَبِّحُوهُ بُكۡرَةࣰ وَأَصِيلًا ﴾",
     "explanationEs": "¡Oh, creyentes! Tengan presente a Dios en todo momento y glorifíquenlo por la mañana y por la tarde",
     "note": "سُورَةُ الْأَحْزَابِ (33:41-42)",
     "noteEs": "Sura Al-Ahzab (33:41-42)",
@@ -1093,7 +1093,7 @@ const qalbData = [
     "itemNumber": 85
    },
    {
-    "text": "﴿ ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَـٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَـٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَـٰذَا بَـٰطِلًا سُبۡحَـٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ﴾",
+    "text": "﴿ ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمࣰ ا وَقُعُودࣰ ا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلࣰ ا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ﴾",
     "explanationEs": "que invocan a Dios de pie, sentados o recostados, que meditan en la creación de los cielos y la Tierra y dicen: \"¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:191)",
     "noteEs": "Sura Aal Imran (3:191)",
@@ -1169,7 +1169,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَـٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ ﴾",
+    "text": "﴿ وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ ﴾",
     "explanationEs": "Creé al ser humano y sé cuáles son sus debilidades. Estoy más cerca de él que su propia vena yugular",
     "note": "سُورَةُ ق (50:16)",
     "noteEs": "Sura Qaf (50:16)",
@@ -1182,7 +1182,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ هُوَ ٱلَّذِي خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامٍ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَاۤءِ وَمَا يَعۡرُجُ فِيهَاۖ وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٌ ﴾",
+    "text": "﴿ هُوَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامࣲ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۖ وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرࣱ ﴾",
     "explanationEs": "Él es Quien creó los cielos y la Tierra en seis eras. Luego, se estableció sobre el Trono. Sabe lo que ingresa en la tierra y cuanto sale de ella, lo que desciende del cielo y lo que asciende a él. Está con ustedes dondequiera que estén. Dios bien ve cuanto hacen",
     "note": "سُورَةُ الْحَدِيدِ (57:4)",
     "noteEs": "Sura Al-Hadid (57:4)",
@@ -1193,7 +1193,7 @@ const qalbData = [
     "itemNumber": 93
    },
    {
-    "text": "﴿ ٱلَّذِي يَرَىٰكَ حِينَ تَقُومُ وَتَقَلُّبَكَ فِي ٱلسَّـٰجِدِينَ ﴾",
+    "text": "﴿ ٱلَّذِي يَرَىٰكَ حِينَ تَقُومُ وَتَقَلُّبَكَ فِي ٱلسَّٰجِدِينَ ﴾",
     "explanationEs": "El que te ve cuando te pones de pie [para orar en soledad] y cuando realizas tus movimientos entre los que se prosternan [durante la oración comunitaria]",
     "note": "سُورَةُ الشُّعَرَاءِ (26:218-219)",
     "noteEs": "Sura Ash-Shuara (26:218-219)",
@@ -1270,7 +1270,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ ٱعۡلَمُوۤا۟ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٌ وَلَهۡوٌ وَزِينَةٌ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٌ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَـٰدِۖ كَمَثَلِ غَيۡثٍ أَعۡجَبَ ٱلۡكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرًّا ثُمَّ يَكُونُ حُطَـٰمًاۖ وَفِي ٱلۡءَاخِرَةِ عَذَابٌ شَدِيدٌ وَمَغۡفِرَةٌ مِّنَ ٱللَّهِ وَرِضۡوَٰنٌۚ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَاۤ إِلَّا مَتَـٰعُ ٱلۡغُرُورِ ﴾",
+    "text": "﴿ ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبࣱ وَلَهۡوࣱ وَزِينَةࣱ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرࣱ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ كَمَثَلِ غَيۡثٍ أَعۡجَبَ ٱلۡكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرࣰّ ا ثُمَّ يَكُونُ حُطَٰمࣰ اۖ وَفِي ٱلۡأٓخِرَةِ عَذَابࣱ شَدِيدࣱ وَمَغۡفِرَةࣱ مِّنَ ٱللَّهِ وَرِضۡوَٰنࣱۚ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ ﴾",
     "explanationEs": "Sepan que la vida mundanal es juego, diversión, encanto, ostentación y rivalidad en riqueza e hijos. Es como la lluvia que genera plantas que alegran a los sembradores con su verdor, pero luego las ven amarillearse hasta convertirse en heno. En la otra vida, ustedes recibirán un castigo severo o el perdón de Dios y Su complacencia. La vida mundanal no es más que un disfrute ilusorio",
     "note": "سُورَةُ الْحَدِيدِ (57:20)",
     "noteEs": "Sura Al-Hadid (57:20)",
@@ -1283,7 +1283,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ وَٱبۡتَغِ فِيمَاۤ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡءَاخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَاۤ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ ﴾",
+    "text": "﴿ وَٱبۡتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ ﴾",
     "explanationEs": "Gánate el Paraíso con lo que Dios te ha concedido, y no te olvides que también puedes disfrutar de lo que Dios ha hecho lícito en esta vida. Sé generoso [con tu prójimo] como Dios lo es contigo, y no contamines la tierra; Dios no ama a los que contaminan [a sabiendas]",
     "note": "سُورَةُ الْقَصَصِ (28:77)",
     "noteEs": "Sura Al-Qasas (28:77)",
@@ -1294,7 +1294,7 @@ const qalbData = [
     "itemNumber": 101
    },
    {
-    "text": "﴿ بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا وَٱلۡءَاخِرَةُ خَيۡرٌ وَأَبۡقَىٰۤ ﴾",
+    "text": "﴿ بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا وَٱلۡأٓخِرَةُ خَيۡرࣱ وَأَبۡقَىٰٓ ﴾",
     "explanationEs": "Pero [muchos] prefieren la vida mundanal aunque deben saber que la vida del más allá es superior y eterna",
     "note": "سُورَةُ الْأَعْلَى (87:16-17)",
     "noteEs": "Sura Al-Ala (87:16-17)",
@@ -1371,7 +1371,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ ﴾",
+    "text": "﴿ أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ ﴾",
     "explanationEs": "¿Acaso no sabe que Dios lo ve",
     "note": "سُورَةُ الْعَلَقِ (96:14)",
     "noteEs": "Sura Al-Alaq (96:14)",
@@ -1384,7 +1384,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ فَجَاۤءَتۡهُ إِحۡدَىٰهُمَا تَمۡشِي عَلَى ٱسۡتِحۡيَاۤءٍ قَالَتۡ إِنَّ أَبِي يَدۡعُوكَ لِيَجۡزِيَكَ أَجۡرَ مَا سَقَيۡتَ لَنَاۚ فَلَمَّا جَاۤءَهُۥ وَقَصَّ عَلَيۡهِ ٱلۡقَصَصَ قَالَ لَا تَخَفۡۖ نَجَوۡتَ مِنَ ٱلۡقَوۡمِ ٱلظَّـٰلِمِينَ ﴾",
+    "text": "﴿ فَجَآءَتۡهُ إِحۡدَىٰهُمَا تَمۡشِي عَلَى ٱسۡتِحۡيَآءࣲ قَالَتۡ إِنَّ أَبِي يَدۡعُوكَ لِيَجۡزِيَكَ أَجۡرَ مَا سَقَيۡتَ لَنَاۚ فَلَمَّا جَآءَهُۥ وَقَصَّ عَلَيۡهِ ٱلۡقَصَصَ قَالَ لَا تَخَفۡۖ نَجَوۡتَ مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ ﴾",
     "explanationEs": "[Más tarde,] una de ellas regresó y acercándose a él con recato le dijo: \"Mi padre te envía una invitación para retribuirte por haber abrevado nuestro rebaño\". Y cuando se presentó ante él, le relató su historia, y [el padre de las dos mujeres] le dijo: \"No temas, [aquí] estás a salvo de los opresores",
     "note": "سُورَةُ الْقَصَصِ (28:25)",
     "noteEs": "Sura Al-Qasas (28:25)",
@@ -1395,7 +1395,7 @@ const qalbData = [
     "itemNumber": 109
    },
    {
-    "text": "﴿ يَـٰبَنِيۤ ءَادَمَ قَدۡ أَنزَلۡنَا عَلَيۡكُمۡ لِبَاسًا يُوَٰرِي سَوۡءَٰتِكُمۡ وَرِيشًاۖ وَلِبَاسُ ٱلتَّقۡوَىٰ ذَٰلِكَ خَيۡرٌۚ ذَٰلِكَ مِنۡ ءَايَـٰتِ ٱللَّهِ لَعَلَّهُمۡ يَذَّكَّرُونَ ﴾",
+    "text": "﴿ يَٰبَنِيٓ ءَادَمَ قَدۡ أَنزَلۡنَا عَلَيۡكُمۡ لِبَاسࣰ ا يُوَٰرِي سَوۡءَٰتِكُمۡ وَرِيشࣰ اۖ وَلِبَاسُ ٱلتَّقۡوَىٰ ذَٰلِكَ خَيۡرࣱۚ ذَٰلِكَ مِنۡ ءَايَٰتِ ٱللَّهِ لَعَلَّهُمۡ يَذَّكَّرُونَ ﴾",
     "explanationEs": "¡Oh, hijos de Adán! Los he provisto con vestimentas para que cubran sus vergüenzas y para que se vistan con elegancia. Pero vestirse con la piedad es la mejor [vestimenta]. Eso es un signo de Dios para que puedan recapacitar",
     "note": "سُورَةُ الْأَعْرَافِ (7:26)",
     "noteEs": "Sura Al-Araf (7:26)",
@@ -1471,7 +1471,7 @@ const qalbData = [
   ],
   "items": [
    {
-    "text": "﴿ يَـٰبَنِيَّ ٱذۡهَبُوا۟ فَتَحَسَّسُوا۟ مِن يُوسُفَ وَأَخِيهِ وَلَا تَا۟يۡءَسُوا۟ مِن رَّوۡحِ ٱللَّهِۖ إِنَّهُۥ لَا يَا۟يۡءَسُ مِن رَّوۡحِ ٱللَّهِ إِلَّا ٱلۡقَوۡمُ ٱلۡكَـٰفِرُونَ ﴾",
+    "text": "﴿ يَٰبَنِيَّ ٱذۡهَبُواْ فَتَحَسَّسُواْ مِن يُوسُفَ وَأَخِيهِ وَلَا تَاْيۡـَٔسُواْ مِن رَّوۡحِ ٱللَّهِۖ إِنَّهُۥ لَا يَاْيۡـَٔسُ مِن رَّوۡحِ ٱللَّهِ إِلَّا ٱلۡقَوۡمُ ٱلۡكَٰفِرُونَ ﴾",
     "explanationEs": "¡Hijos míos! Vuelvan [a Egipto], averigüen sobre José y su hermano, y no desesperen de la bondad de Dios, pues no desesperan de la bondad de Dios sino los incrédulos",
     "note": "سُورَةُ يُوسُفَ (12:87)",
     "noteEs": "Sura Yusuf (12:87)",
@@ -1484,7 +1484,7 @@ const qalbData = [
     "subtitleEs": "Ayat"
    },
    {
-    "text": "﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُوا۟ لِي وَلۡيُؤۡمِنُوا۟ بِي لَعَلَّهُمۡ يَرۡشُدُونَ ﴾",
+    "text": "﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ ﴾",
     "explanationEs": "Y si Mis siervos te preguntan por Mí [¡oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán",
     "note": "سُورَةُ الْبَقَرَةِ (2:186)",
     "noteEs": "Sura Al-Baqara (2:186)",
@@ -1495,7 +1495,7 @@ const qalbData = [
     "itemNumber": 117
    },
    {
-    "text": "﴿ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ وَلَلۡءَاخِرَةُ خَيۡرٌ لَّكَ مِنَ ٱلۡأُولَىٰ وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰۤ ﴾",
+    "text": "﴿ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ وَلَلۡأٓخِرَةُ خَيۡرࣱ لَّكَ مِنَ ٱلۡأُولَىٰ وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ ﴾",
     "explanationEs": "que tu Señor no te ha abandonado ni aborrecido [oh, Mujámmad] La vida del más allá será mejor para ti que esta Tu Señor te agraciará y te complacerás",
     "note": "سُورَةُ الضُّحَى (93:3-5)",
     "noteEs": "Sura Ad-Duha (93:3-5)",
@@ -1611,6 +1611,10 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
         var cg = (typeof currentGroup !== 'undefined') ? currentGroup : null;
         var box = document.getElementById('itemsContainer');
         if (!box || !cg || (typeof currentSection === 'undefined' || currentSection !== 'qalb')) return r;
+        Array.prototype.forEach.call(box.querySelectorAll('[id^="zikr-card-"]'), function (c) {
+          var h = c.firstElementChild;
+          if (h && h.classList.contains('justify-between')) { h.style.flexDirection = 'column'; h.style.alignItems = 'center'; h.style.justifyContent = 'center'; h.style.gap = '.45rem'; h.style.textAlign = 'center'; }
+        });
         var old = box.querySelector('.qalb-extra'); if (old) old.remove();
         var es = isEs(), wrap = mk('div', null, 'display:flex;flex-direction:column;gap:.6rem;margin-top:.6rem');
         wrap.className = 'qalb-extra';
