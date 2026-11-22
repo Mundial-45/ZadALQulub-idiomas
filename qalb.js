@@ -1945,6 +1945,8 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
         var bar = mk('div', null, 'height:.6rem;border-radius:1rem;background:rgba(255,255,255,.15);overflow:hidden');
         bar.appendChild(mk('div', null, 'height:100%;width:' + pct + '%;background:linear-gradient(90deg,#34d399,#059669);transition:width .3s'));
         box.appendChild(top); box.appendChild(bar);
+        var pn = st.filter(function (g) { return practiceDone(g.stage); }).length;
+        box.appendChild(mk('div', ps('count') + pn + '/' + st.length, 'margin-top:.45rem;font-size:.85rem;opacity:.85'));
         grid.parentNode.insertBefore(box, grid);
         Array.prototype.forEach.call(grid.children, function (b, i) {
           var g = groups[i]; if (!g || !g.stage || !d[g.id]) return;
@@ -1955,6 +1957,196 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
       return r;
     };
   }
+  /* ── Para practicar: ejercicios guiados (solo sección qalb) ──
+     Respuestas y estado en localStorage 'zad_qalb_practice_v1' = { [etapa]: { a:{sN:valor}, dr:{…borrador}, k:{sN:1}, done:true } }.
+     Independiente de 'zad_rihla_done_v1' (etapa completada): guardar o marcar la práctica NO completa la etapa. */
+  var PKEY = 'zad_qalb_practice_v1';
+  function pLoad() { try { return JSON.parse(localStorage.getItem(PKEY) || '{}') || {}; } catch (e) { return {}; } }
+  function pRec(st) { return pLoad()[st] || {}; }
+  function pSet(st, fn) {
+    try {
+      var d = pLoad(), r = d[st] || {}; fn(r);
+      ['a', 'dr', 'k'].forEach(function (k) { if (r[k] && !Object.keys(r[k]).length) delete r[k]; });
+      if (!r.done) delete r.done;
+      if (Object.keys(r).length) d[st] = r; else delete d[st];
+      localStorage.setItem(PKEY, JSON.stringify(d));
+    } catch (e) {}
+  }
+  function practiceDone(st) { return !!pRec(st).done; }
+  function filled(v) { return Array.isArray(v) ? v.some(function (x) { return String(x || '').trim(); }) : (typeof v === 'number' ? v >= 0 : !!String(v || '').trim()); }
+  function hasAnswers(a) { return !!a && Object.keys(a).some(function (k) { return filled(a[k]); }); }
+  function clean(v) { var o = {}; Object.keys(v || {}).forEach(function (k) { if (filled(v[k])) o[k] = v[k]; }); return o; }
+
+  var PS = {
+    title: ['تَمْرِينٌ مُوَجَّهٌ', 'Ejercicio guiado'],
+    note: ['اخْتِيَارِيٌّ، وَإِجَابَاتُكَ تُحْفَظُ فِي جِهَازِكَ فَقَطْ.', 'Opcional. Tus respuestas se guardan solo en este dispositivo.'],
+    pend: ['التَّطْبِيقُ: لَمْ يَتِمَّ بَعْدُ', 'Práctica: pendiente'], done: ['التَّطْبِيقُ: تَمَّ ✓', 'Práctica: hecha ✓'],
+    save: ['حِفْظٌ', 'Guardar'], edit: ['تَعْدِيلٌ', 'Editar'], cancel: ['إِلْغَاءٌ', 'Cancelar'], del: ['حَذْفُ الْإِجَابَةِ', 'Borrar respuesta'],
+    sure: ['هَلْ تَحْذِفُ إِجَابَاتِكَ فِي هَذَا التَّطْبِيقِ؟', '¿Borrar tus respuestas de esta práctica?'], yes: ['نَعَمْ، احْذِفْ', 'Sí, borrar'],
+    mark: ['تَمَّ هَذَا التَّطْبِيقُ', 'Marcar práctica como hecha'], unmark: ['✓ تَمَّ · إِلْغَاءُ التَّعْلِيمِ', '✓ Hecha · Desmarcar'],
+    saved: ['تَمَّ الْحِفْظُ ✓', 'Guardado ✓'], draft: ['مُسَوَّدَةٌ غَيْرُ مَحْفُوظَةٍ', 'Borrador sin guardar'], none: ['لَا إِجَابَةَ', 'Sin respuesta'],
+    pickEmpty: ['اكْتُبْ أَوَّلًا ثُمَّ اخْتَرْ', 'Escribe primero y luego elige'], nothing: ['لَا شَيْءَ لِلْحِفْظِ', 'No hay nada que guardar'], deleted: ['تَمَّ الْحَذْفُ', 'Respuestas borradas'],
+    stage: ['تَطْبِيقُ هَذِهِ الْمَحَطَّةِ: ', 'Práctica de esta etapa: '], stDone: ['تَمَّ ✓', 'terminada ✓'], stPend: ['لَمْ يَتِمَّ بَعْدُ', 'pendiente'],
+    count: ['التَّطْبِيقَاتُ الَّتِي تَمَّتْ: ', 'Prácticas hechas: ']
+  };
+  function ps(k) { return PS[k][isEs() ? 1 : 0]; }
+  // Tipos de paso: list (n campos), pick (elegir una de un paso «list»), text, do (casilla de acción)
+  function T(ar, es) { return { t: 'text', ar: ar, es: es }; }
+  function D(ar, es) { return { t: 'do', ar: ar, es: es }; }
+  var PRACTICE = {
+    shukr: [{ t: 'list', n: 3, ar: 'اكْتُبْ ثَلَاثَ نِعَمٍ لَمْ تَشْكُرْهَا بَعْدُ', es: 'Escribe tres bendiciones que aún no has agradecido' },
+      { t: 'pick', from: 0, ar: 'اخْتَرْ وَاحِدَةً مِنْهَا', es: 'Elige una de ellas' },
+      T('مَا الْعَمَلُ الصَّالِحُ الَّذِي سَتَفْعَلُهُ الْيَوْمَ شُكْرًا لِلَّهِ عَلَيْهَا؟', '¿Qué buena obra harás hoy para agradecérsela a Allah?'),
+      D('شَكَرْتُ اللَّهَ بِلِسَانِي', 'He dado las gracias a Allah con mi lengua')],
+    sabr: [D('قُلْتُ: «إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ» عِنْدَ الضِّيقِ', 'Dije «Innā lillāhi wa innā ilayhi rāŷiʿūn» al sentir agobio o enfado'),
+      D('أَمْسَكْتُ لِسَانِي دَقِيقَةً', 'Contuve la lengua un minuto'),
+      T('مَا الَّذِي ضَايَقَكَ الْيَوْمَ؟ وَكَيْفَ كَانَ شُعُورُكَ بَعْدَ أَنْ صَبَرْتَ؟', '¿Qué te contrarió hoy? ¿Cómo te sentiste después de contenerte?')],
+    tawba: [T('اكْتُبْ ذَنْبًا تُرِيدُ تَرْكَهُ (يَبْقَى فِي جِهَازِكَ فَقَطْ)', 'Anota un pecado que quieras dejar (se queda solo en tu dispositivo)'),
+      D('اسْتَغْفَرْتُ اللَّهَ مِنْهُ مِائَةَ مَرَّةٍ', 'He pedido perdón a Allah por ello cien veces'),
+      T('مَا الَّذِي سَتَفْعَلُهُ حَتَّى لَا تَعُودَ إِلَيْهِ؟', '¿Qué harás concretamente para no volver a él?')],
+    tawakkul: [T('اخْتَرْ أَمْرًا يَشْغَلُكَ', 'Elige un asunto que te ocupe'),
+      T('مَا الَّذِي تَسْتَطِيعُ أَنْ تَفْعَلَهُ فِيهِ؟', '¿Qué puedes hacer tú al respecto?'),
+      D('قُلْتُ: «حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ» وَسَلَّمْتُهُ لِلَّهِ', 'Dije «Hasbunā Allāh wa niʿma-l-wakīl» y se lo entregué a Allah')],
+    ikhlas: [T('مَا الْعَمَلُ الصَّالِحُ الَّذِي سَتَعْمَلُهُ فِي السِّرِّ الْيَوْمَ؟', '¿Qué buena obra harás hoy en secreto?'),
+      D('جَدَّدْتُ النِّيَّةَ قَبْلَ الْعَمَلِ', 'Renové la intención antes de hacerla'),
+      D('عَمِلْتُهُ لِلَّهِ وَحْدَهُ دُونَ أَنْ يَعْلَمَ أَحَدٌ', 'La hice solo para Allah, sin que nadie lo supiera')],
+    mahabba: [D('أَكْثَرْتُ مِنَ الصَّلَاةِ عَلَى النَّبِيِّ ﷺ', 'He multiplicado las bendiciones sobre el Profeta ﷺ'),
+      D('صَلَّيْتُ رَكْعَتَيْنِ نَافِلَةً قُرْبَةً لِلَّهِ', 'He rezado dos rak‘as voluntarias para acercarme a Allah'),
+      T('مَاذَا وَجَدْتَ فِي قَلْبِكَ بَعْدَ ذَلِكَ؟', '¿Qué notaste en tu corazón después?')],
+    rasul: [D('صَلَّيْتُ عَلَيْهِ ﷺ مِائَةَ مَرَّةٍ', 'Lo he bendecido ﷺ cien veces'),
+      D('قَرَأْتُ صَفْحَةً مِنْ سِيرَتِهِ', 'He leído una página de su biografía'),
+      T('مَا الَّذِي أَعْجَبَكَ أَوْ تَعَلَّمْتَهُ مِنْهَا؟', '¿Qué te llamó la atención o aprendiste de ella?')],
+    khawf: [D('ذَكَرْتُ ذَنْبِي فَخَافَ قَلْبِي', 'Recordé mi pecado y mi corazón sintió temor'),
+      D('ذَكَرْتُ رَحْمَةَ اللَّهِ فَرَجَا قَلْبِي', 'Recordé la misericordia de Allah y mi corazón sintió esperanza'),
+      D('قُلْتُ: «يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ»', 'Dije: «Oh Transformador de los corazones, afirma mi corazón en Tu religión»'),
+      T('مَاذَا تَغَيَّرَ فِي قَلْبِكَ؟', '¿Qué cambió en tu corazón?')],
+    rida: [T('مَا أَوَّلُ شَيْءٍ كَدَّرَكَ الْيَوْمَ؟', '¿Qué fue lo primero que te contrarió hoy?'),
+      D('قُلْتُ: «قَدَّرَ اللَّهُ وَمَا شَاءَ فَعَلَ»', 'Dije «Qaddara Allāhu wa mā shāʾa faʿal»'),
+      D('سَأَلْتُ اللَّهَ الرِّضَا', 'Le pedí a Allah la satisfacción')],
+    yaqin: [T('اذْكُرْ مَوْقِفًا نَصَرَكَ اللَّهُ فِيهِ أَوْ لَطَفَ بِكَ', 'Recuerda una situación en la que Allah te ayudó o fue amable contigo'),
+      D('قُلْتُ: «رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ رَسُولًا»', 'Dije: «Me complazco con Allah como Señor, con el Islam como religión y con Muhammad como Mensajero»')],
+    dhikr: [T('أَيَّ ذِكْرٍ قَصِيرٍ اخْتَرْتَ؟', '¿Qué dhikr corto eliges?'),
+      D('الْيَوْمُ الْأَوَّلُ: بَعْدَ كُلِّ صَلَاةٍ', 'Día 1: después de cada oración'),
+      D('الْيَوْمُ الثَّانِي: بَعْدَ كُلِّ صَلَاةٍ', 'Día 2: después de cada oración'),
+      D('الْيَوْمُ الثَّالِثُ: بَعْدَ كُلِّ صَلَاةٍ', 'Día 3: después de cada oración'),
+      T('مَا الشَّيْءُ الْيَسِيرُ الَّذِي سَتَزِيدُهُ؟', '¿Qué pequeña cosa añadirás después?')],
+    muraqaba: [T('أَيَّ عَمَلٍ سَتَبْدَؤُهُ الْيَوْمَ؟', '¿Qué tarea vas a empezar hoy?'),
+      D('قُلْتُ فِي نَفْسِي: «اللَّهُ يَرَانِي» قَبْلَ أَنْ أَبْدَأَ', 'Me dije «Allah me ve» antes de empezar'),
+      T('كَيْفَ تَغَيَّرَ إِتْقَانُكَ لِلْعَمَلِ؟', '¿Cómo cambió tu esmero al hacerla?')],
+    zuhd: [T('مَا الشَّيْءُ الَّذِي تُحِبُّهُ وَسَتَتَصَدَّقُ بِهِ؟', '¿Qué cosa que te guste darás en caridad?'),
+      D('تَصَدَّقْتُ بِهِ', 'Lo he dado en caridad'),
+      T('مَاذَا لَاحَظْتَ فِي قَلْبِكَ؟', '¿Qué notaste en tu corazón?')],
+    haya: [T('مَا الْكَلِمَةُ أَوِ النَّظْرَةُ الَّتِي سَتَتْرُكُهَا الْيَوْمَ؟', '¿Qué palabra o mirada dejarás hoy?'),
+      D('تَرَكْتُهَا حَيَاءً مِنَ اللَّهِ', 'La dejé por pudor ante Allah'),
+      T('كَيْفَ كَانَ شُعُورُكَ؟', '¿Cómo te sentiste?')],
+    husn: [T('اكْتُبْ أَمْرًا يُقْلِقُكَ', 'Escribe algo que te preocupe'),
+      D('كَتَبْتُ تَحْتَهُ: «اللَّهُمَّ إِنِّي أُحْسِنُ الظَّنَّ بِكَ فَأَحْسِنْ لِي»', 'Escribí debajo: «Oh Allah, tengo buena opinión de Ti; haz lo mejor para mí»'),
+      T('هَلْ تَذْكُرُ مَوْقِفًا مُشَابِهًا أَحْسَنَ اللَّهُ فِيهِ إِلَيْكَ؟', '¿Recuerdas una situación parecida en la que Allah fue bueno contigo?')]
+  };
+  var INPUT_CSS = 'width:100%;box-sizing:border-box;padding:.65rem .8rem;border-radius:.8rem;border:1px solid rgba(52,211,153,.6);background:transparent;color:inherit;font:inherit;font-size:1rem;line-height:1.7';
+  var BTN_CSS = 'min-height:44px;padding:.55rem 1rem;border-radius:.9rem;font-weight:800;font-size:.95rem;cursor:pointer;border:2px solid #34d399;font-family:inherit;';
+
+  function buildPractice(stage, steps) {
+    var root = mk('div', null, 'border:1px solid rgba(5,150,105,.4);border-radius:1rem;background:rgba(5,150,105,.07);padding:.9rem;display:flex;flex-direction:column;gap:.8rem');
+    root.className = 'qalb-practice'; root.setAttribute('data-no-share', '');
+    var ui = { edit: null, msg: '', ask: false }, vals = {}, timer = null;
+    function flush() { if (timer) { clearTimeout(timer); timer = null; pSet(stage, function (r) { var c = clean(vals); if (Object.keys(c).length) r.dr = c; else delete r.dr; }); } }
+    function draft() { if (timer) clearTimeout(timer); timer = setTimeout(function () { timer = null; pSet(stage, function (r) { var c = clean(vals); if (Object.keys(c).length) r.dr = c; else delete r.dr; }); }, 400); }
+    function btn(label, primary, fn) {
+      var b = mk('button', label, BTN_CSS + (primary ? 'background:linear-gradient(135deg,#059669,#115e59);color:#fff' : 'background:transparent;color:#34d399'));
+      b.type = 'button'; b.onclick = fn; return b;
+    }
+    function stageStat() { var el = document.querySelector('.qalb-pstat'); if (el) el.textContent = ps('stage') + (practiceDone(stage) ? ps('stDone') : ps('stPend')); }
+    function draw() {
+      root.textContent = '';
+      var es = isEs(), rec = pRec(stage), saved = rec.a || {}, has = hasAnswers(saved);
+      var editing = ui.edit === null ? !has : ui.edit;
+      if (editing) { if (!ui.inited) { vals = JSON.parse(JSON.stringify(rec.dr || saved || {})); ui.inited = true; } } else { ui.inited = false; vals = saved; }
+      root.setAttribute('dir', es ? 'ltr' : 'rtl');
+      var head = mk('div', null, 'display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem');
+      head.appendChild(mk('strong', ps('title'), 'font-size:1.05rem'));
+      var chip = mk('span', rec.done ? ps('done') : ps('pend'), 'padding:.2rem .7rem;border-radius:2rem;font-weight:800;font-size:.8rem;border:1px solid ' + (rec.done ? '#059669;background:rgba(5,150,105,.25)' : 'rgba(251,191,36,.7);background:rgba(251,191,36,.12)'));
+      head.appendChild(chip); root.appendChild(head);
+      root.appendChild(mk('div', ps('note'), 'font-size:.82rem;opacity:.8'));
+      var pickAreas = [], qn = 0;
+      steps.forEach(function (s, i) {
+        var id = 's' + i, label = es ? s.es : s.ar;
+        var row = mk('div', null, 'display:flex;flex-direction:column;gap:.4rem');
+        if (s.t === 'do') {
+          var lb = mk('label', null, 'display:flex;align-items:center;gap:.65rem;min-height:44px;cursor:pointer;font-weight:700;line-height:1.7');
+          var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = !!(rec.k && rec.k[id]);
+          cb.style.cssText = 'width:1.35rem;height:1.35rem;flex:none;accent-color:#059669';
+          cb.onchange = function () { pSet(stage, function (r) { r.k = r.k || {}; if (cb.checked) r.k[id] = 1; else delete r.k[id]; }); };
+          lb.appendChild(cb); lb.appendChild(mk('span', label)); row.appendChild(lb); root.appendChild(row); return;
+        }
+        var q = mk('div', null, 'display:flex;gap:.5rem;align-items:flex-start;font-weight:800;line-height:1.7');
+        q.appendChild(mk('span', String(++qn), 'flex:none;width:1.6rem;height:1.6rem;border-radius:50%;background:#059669;color:#fff;font-size:.8rem;display:flex;align-items:center;justify-content:center;margin-top:.15rem'));
+        var qt = mk('span', label); qt.id = 'qp-' + stage + '-' + i; q.appendChild(qt); row.appendChild(q);
+        if (s.t === 'list') {
+          var arr = Array.isArray(vals[id]) ? vals[id].slice() : [];
+          for (var j = 0; j < s.n; j++) (function (j) {
+            if (editing) {
+              var inp = document.createElement('input'); inp.type = 'text'; inp.value = arr[j] || ''; inp.style.cssText = INPUT_CSS; inp.setAttribute('dir', 'auto');
+              inp.setAttribute('aria-labelledby', qt.id); inp.setAttribute('aria-label', label + ' ' + (j + 1)); inp.maxLength = 200;
+              inp.oninput = function () { var a = Array.isArray(vals[id]) ? vals[id].slice() : []; while (a.length < s.n) a.push(''); a[j] = inp.value; vals[id] = a; draft(); pickAreas.forEach(function (p) { if (p.from === i) p.fill(); }); };
+              row.appendChild(inp);
+            } else if (String(arr[j] || '').trim()) row.appendChild(mk('div', (j + 1) + '. ' + arr[j], 'padding:.2rem .4rem;line-height:1.7;white-space:pre-wrap'));
+          })(j);
+          if (!editing && !filled(arr)) row.appendChild(mk('div', ps('none'), 'opacity:.6;font-style:italic;padding:.2rem .4rem'));
+        } else if (s.t === 'pick') {
+          var area = mk('div', null, 'display:flex;flex-direction:column;gap:.35rem'), name = 'qp-' + stage + '-' + i;
+          var src = 's' + s.from;
+          var fill = function () {
+            area.textContent = '';
+            var list = Array.isArray(vals[src]) ? vals[src] : [], any = false;
+            list.forEach(function (txt, k) {
+              if (!String(txt || '').trim()) return; any = true;
+              if (editing) {
+                var lb = mk('label', null, 'display:flex;align-items:center;gap:.6rem;min-height:44px;cursor:pointer;line-height:1.6');
+                var rd = document.createElement('input'); rd.type = 'radio'; rd.name = name; rd.checked = vals[id] === k; rd.style.cssText = 'width:1.25rem;height:1.25rem;flex:none;accent-color:#059669';
+                rd.onchange = function () { vals[id] = k; draft(); };
+                lb.appendChild(rd); lb.appendChild(mk('span', txt)); area.appendChild(lb);
+              } else if (vals[id] === k) area.appendChild(mk('div', '✓ ' + txt, 'padding:.2rem .4rem;font-weight:700;line-height:1.7'));
+            });
+            if (!any || (!editing && typeof vals[id] !== 'number')) area.appendChild(mk('div', editing ? ps('pickEmpty') : ps('none'), 'opacity:.6;font-style:italic;padding:.2rem .4rem'));
+          };
+          pickAreas.push({ from: s.from, fill: fill }); fill(); row.appendChild(area);
+        } else {
+          if (editing) {
+            var ta = document.createElement('textarea'); ta.rows = 3; ta.value = vals[id] || ''; ta.style.cssText = INPUT_CSS + ';resize:vertical;min-height:5rem';
+            ta.setAttribute('dir', 'auto'); ta.setAttribute('aria-labelledby', qt.id); ta.maxLength = 2000;
+            ta.oninput = function () { vals[id] = ta.value; draft(); };
+            row.appendChild(ta);
+          } else row.appendChild(mk('div', String(vals[id] || '').trim() || ps('none'), 'padding:.2rem .4rem;line-height:1.8;white-space:pre-wrap;' + (String(vals[id] || '').trim() ? '' : 'opacity:.6;font-style:italic')));
+        }
+        root.appendChild(row);
+      });
+      var st = mk('div', ui.msg || '', 'min-height:1.2rem;font-size:.85rem;font-weight:700;color:#34d399'); st.setAttribute('role', 'status'); st.setAttribute('aria-live', 'polite');
+      if (editing && !ui.msg && rec.dr) st.textContent = ps('draft'), st.style.color = '#fbbf24';
+      root.appendChild(st); ui.msg = '';
+      var bar = mk('div', null, 'display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center');
+      if (ui.ask) {
+        bar.appendChild(mk('div', ps('sure'), 'width:100%;text-align:center;font-weight:700'));
+        bar.appendChild(btn(ps('yes'), true, function () { if (timer) { clearTimeout(timer); timer = null; } pSet(stage, function (r) { delete r.a; delete r.dr; delete r.k; }); ui.ask = false; ui.edit = null; ui.inited = false; vals = {}; ui.msg = ps('deleted'); draw(); }));
+        bar.appendChild(btn(ps('cancel'), false, function () { ui.ask = false; draw(); }));
+      } else {
+        if (editing) {
+          bar.appendChild(btn(ps('save'), true, function () {
+            var c = clean(vals); if (timer) { clearTimeout(timer); timer = null; }
+            pSet(stage, function (r) { if (Object.keys(c).length) r.a = c; else delete r.a; delete r.dr; });
+            ui.msg = Object.keys(c).length ? ps('saved') : ps('nothing'); ui.edit = Object.keys(c).length ? false : null; ui.inited = false; draw();
+          }));
+          if (has) bar.appendChild(btn(ps('cancel'), false, function () { if (timer) { clearTimeout(timer); timer = null; } pSet(stage, function (r) { delete r.dr; }); ui.edit = false; ui.inited = false; draw(); }));
+        } else bar.appendChild(btn(ps('edit'), false, function () { ui.edit = true; ui.inited = false; draw(); }));
+        if (has || rec.dr || (rec.k && Object.keys(rec.k).length)) bar.appendChild(btn(ps('del'), false, function () { flush(); ui.ask = true; draw(); }));
+        bar.appendChild(btn(rec.done ? ps('unmark') : ps('mark'), !rec.done, function () { flush(); pSet(stage, function (r) { r.done = !r.done; }); ui.inited = editing; draw(); stageStat(); }));
+      }
+      root.appendChild(bar);
+    }
+    draw();
+    return root;
+  }
+
   var orig = global.renderGroupItems;
   if (typeof orig === 'function') {
     global.renderGroupItems = function () {
@@ -1983,6 +2175,14 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
           var anchor = c.querySelector('[data-no-share]');
           if (anchor) c.insertBefore(d, anchor); else c.appendChild(d);
         });
+        if (cg.stage && PRACTICE[cg.stage]) {
+          var pit = cg.items.findIndex(function (x) { return x.subtitleEs === 'Para practicar'; });
+          var pc = pit >= 0 && document.getElementById('zikr-card-' + pit);
+          if (pc && !pc.querySelector('.qalb-practice')) {
+            var pnl = buildPractice(cg.stage, PRACTICE[cg.stage]), pa = pc.querySelector('[data-no-share]:not(.qalb-practice)');
+            if (pa) pc.insertBefore(pnl, pa); else pc.appendChild(pnl);
+          }
+        }
         var old = box.querySelector('.qalb-extra'); if (old) old.remove();
         var es = isEs(), wrap = mk('div', null, 'display:flex;flex-direction:column;gap:.6rem;margin-top:.6rem');
         wrap.className = 'qalb-extra';
@@ -1998,6 +2198,10 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
           b.onclick = function () { global.openGroup(p[1], false, p[0]); };
           wrap.appendChild(b);
         });
+        if (cg.stage && PRACTICE[cg.stage]) {
+          var pst = mk('div', ps('stage') + (practiceDone(cg.stage) ? ps('stDone') : ps('stPend')), 'text-align:center;font-weight:700;font-size:.9rem;padding:.4rem;opacity:.9');
+          pst.className = 'qalb-pstat'; wrap.appendChild(pst);
+        }
         if (cg.stage) {
           var dn = isDone(cg.id);
           var tb = mk('button', null, 'width:100%;margin-top:.4rem;padding:.95rem;border-radius:1rem;font-weight:800;font-size:1rem;cursor:pointer;border:2px solid #34d399;');
