@@ -36,7 +36,7 @@
         src: [iw(365107)] },
       { tAr: 'الِافْتِتَاحُ بِالْحَمْدِ وَالثَّنَاءِ', tEs: 'Empezar con alabanza y glorificación',
         ar: 'يُسْتَحَبُّ أَنْ يَبْدَأَ الْعَبْدُ ذِكْرَهُ وَدُعَاءَهُ بِحَمْدِ اللَّهِ وَالثَّنَاءِ عَلَيْهِ، ثُمَّ يُصَلِّيَ عَلَى النَّبِيِّ ﷺ. وَقَدْ أَجْمَعَ الْعُلَمَاءُ عَلَى اسْتِحْبَابِ ذَلِكَ.',
-        es: 'Es recomendable comenzar alabando a Allah y glorificándole, y luego invocar la paz sobre el Profeta ﷺ. Los ulemas coinciden en que es recomendable (an-Nawawi, citado por IslamWeb).',
+        es: 'Es recomendable comenzar alabando a Allah y glorificándole, y luego invocar la bendición (ṣalāh) sobre el Profeta ﷺ. Los ulemas coinciden en que es recomendable (an-Nawawi, citado por IslamWeb).',
         src: [iw(328927), iw(40954)],
         link: 'thanaa' },
       { tAr: 'الطَّهَارَةُ', tEs: 'La pureza ritual',
@@ -71,12 +71,12 @@
         src: [iw(119608)] },
       { tAr: 'الِافْتِتَاحُ بِالْحَمْدِ وَالثَّنَاءِ', tEs: 'Empezar con alabanza y glorificación',
         ar: 'يُسْتَحَبُّ أَنْ يَبْدَأَ الدَّاعِي بِحَمْدِ اللَّهِ وَالثَّنَاءِ عَلَيْهِ، ثُمَّ يُصَلِّيَ عَلَى النَّبِيِّ ﷺ، ثُمَّ يَسْأَلَ حَاجَتَهُ، وَيَخْتِمَ بِذَلِكَ. وَهُوَ مِنْ أَسْبَابِ الْإِجَابَةِ وَلَيْسَ شَرْطًا فِي الْقَبُولِ.',
-        es: 'Es recomendable empezar alabando a Allah, luego invocar la paz sobre el Profeta ﷺ y después pedir, cerrando del mismo modo. Es causa de respuesta, aunque no una condición para que la súplica sea aceptada (Ibn Baz).',
+        es: 'Es recomendable empezar alabando a Allah, luego invocar la bendición (ṣalāh) sobre el Profeta ﷺ y después pedir, cerrando del mismo modo. Es causa de respuesta, aunque no una condición para que la súplica sea aceptada (Ibn Baz).',
         src: [iw(40954), iw(328927), bb(23045)],
         link: 'thanaa' },
       { tAr: 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', tEs: 'La bendición sobre el Profeta ﷺ',
         ar: 'أَفْضَلُ صِيَغِ الصَّلَاةِ عَلَى النَّبِيِّ ﷺ الصَّلَاةُ الْإِبْرَاهِيمِيَّةُ: «اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ…».',
-        es: 'La mejor fórmula es la oración ibrahimí («Allahumma salli ʿala Muhammad wa ʿala ali Muhammad, kama sallayta ʿala Ibrahim…»), según dijo el Sheij Ibn Baz. Se dice tras la alabanza y antes de pedir.',
+        es: 'La mejor fórmula es la fórmula ibrahimí («Allahumma salli ʿala Muhammad wa ʿala ali Muhammad, kama sallayta ʿala Ibrahim…»), según dijo el Sheij Ibn Baz. Se dice tras la alabanza y antes de pedir.',
         src: [bb(13861), iw(365107)] },
       { tAr: 'الطَّهَارَةُ وَالْقِبْلَةُ وَرَفْعُ الْيَدَيْنِ', tEs: 'Pureza, alquibla y manos alzadas',
         ar: 'مِنْ آدَابِ الدُّعَاءِ: الْوُضُوءُ، وَاسْتِقْبَالُ الْقِبْلَةِ، وَرَفْعُ الْيَدَيْنِ، وَالْخُشُوعُ، وَخَفْضُ الصَّوْتِ. وَلَيْسَتِ الطَّهَارَةُ شَرْطًا، وَكُلَّمَا كَانَ الْعَبْدُ عَلَى هَيْئَةٍ أَكْمَلَ كَانَ دُعَاؤُهُ أَرْجَى لِلْقَبُولِ.',
@@ -131,14 +131,14 @@
         es: "Se permite recitar directamente sobre el agua o sobre aceite de oliva; luego el enfermo bebe de ella o se lava con ella, y se unge con el aceite." },
       { tAr: "رُقْيَةُ الْبَيْتِ بِالْمَاءِ", tEs: "Ruqya de la casa con agua",
         ar: "يُؤْخَذُ مَاءٌ طَاهِرٌ فِي إِنَاءٍ نَظِيفٍ، وَيُقْرَأُ عَلَيْهِ مَا تَيَسَّرَ مِنَ الْآيَاتِ وَالْأَدْعِيَةِ الْآتِيَةِ مَعَ النَّفْثِ فِيهِ.\nثُمَّ يُرَشُّ فِي أَرْجَاءِ الْبَيْتِ وَزَوَايَاهُ، وَيُجْتَنَبُ رَشُّهُ فِي الْخَلَاءِ وَالْأَمَاكِنِ النَّجِسَةِ، وَلَا يُصَبُّ الْبَاقِي فِي مَجَارِي الْمِيَاهِ، بَلْ يُشْرَبُ أَوْ يُغْتَسَلُ بِهِ.\nرَشُّ الْمَاءِ الْمَقْرُوءِ فِيهِ أَجَازَهُ بَعْضُ أَهْلِ الْعِلْمِ مِنْ بَابِ الرُّقْيَةِ بِالْمَاءِ، وَلَمْ يَرِدْ فِيهِ حَدِيثٌ خَاصٌّ.\nوَأَعْظَمُ حِصْنٍ لِلْبَيْتِ قِرَاءَةُ سُورَةِ الْبَقَرَةِ فِيهِ؛ قَالَ النَّبِيُّ ﷺ: «لَا تَجْعَلُوا بُيُوتَكُمْ مَقَابِرَ، إِنَّ الشَّيْطَانَ يَنْفِرُ مِنَ الْبَيْتِ الَّذِي تُقْرَأُ فِيهِ سُورَةُ الْبَقَرَةِ» (رَوَاهُ مُسْلِمٌ)، مَعَ ذِكْرِ اللَّهِ عِنْدَ دُخُولِهِ وَعِنْدَ الطَّعَامِ.",
-        es: "Se toma agua pura en un recipiente limpio y se recita sobre ella lo que se pueda de las aleyas y súplicas siguientes, soplando suavemente sobre ella.\nDespués se rocía por las habitaciones y los rincones de la casa. Se evita rociarla en el baño y en lugares impuros, y el sobrante no se tira por el desagüe: se bebe o se usa para lavarse.\nRociar agua recitada lo permiten algunos sabios porque la ruqya con agua está permitida, pero no hay un hadiz específico sobre ello.\nLa mayor protección de la casa es recitar en ella la sura Al-Baqara. El Profeta ﷺ dijo: «No conviertan sus casas en tumbas; ciertamente, el Shaytán huye de la casa en la que se recita la sura Al-Baqara» (Muslim). Y también mencionar a Allah al entrar en casa y al comer." }
+        es: "Se toma agua pura en un recipiente limpio y se recita sobre ella lo que se pueda de las aleyas y súplicas siguientes, soplando suavemente sobre ella.\nDespués se rocía por las habitaciones y los rincones de la casa. Se evita rociarla en el baño y en lugares impuros, y el sobrante no se tira por el desagüe: se bebe o se usa para lavarse.\nRociar agua recitada lo permiten algunos sabios porque la ruqya con agua está permitida, pero no hay un hadiz específico sobre ello.\nLa mayor protección de la casa es recitar en ella la sura Al-Baqara. El Profeta ﷺ dijo: «No conviertan sus casas en tumbas; ciertamente, el Shaitán huye de la casa en la que se recita la sura Al-Baqara» (Muslim). Y también mencionar a Allah al entrar en casa y al comer." }
     ]
   };
 
   /* ───────────── Fórmulas de alabanza (ثناء) ───────────── */
   var THANAA = {
     titleAr: 'صِيَغُ الثَّنَاءِ عَلَى اللَّهِ',
-    titleEs: 'Fórmulas de alabanza a Allah (zanāʾ)',
+    titleEs: 'Fórmulas de alabanza a Allah (thanāʾ)',
     introAr: 'الثَّنَاءُ عَلَى اللَّهِ يَكُونُ بِذِكْرِ أَسْمَائِهِ الْحُسْنَى وَصِفَاتِهِ الْعُلَى وَأَفْعَالِهِ الْعُظْمَى وَنِعَمِهِ عَلَى عِبَادِهِ. وَهَذِهِ صِيَغٌ وَارِدَةٌ تُقَالُ قَبْلَ الدُّعَاءِ.',
     introEs: 'Alabar a Allah es mencionar Sus nombres hermosos, Sus atributos sublimes, Sus obras grandiosas y Sus favores. Estas son fórmulas transmitidas para decir antes de pedir.',
     cards: [
@@ -157,7 +157,7 @@
         latin: 'Allāhumma rabba s-samāwāti wa rabba l-arḍi wa rabba l-ʿarshi l-ʿaẓīm, rabbanā wa rabba kulli shayʾ, fāliqa l-ḥabbi wa n-nawā, wa munzila t-tawrāti wa l-injīli wa l-furqān. Aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta l-awwalu fa-laysa qablaka shayʾ, wa anta l-ākhiru fa-laysa baʿdaka shayʾ, wa anta ẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa anta l-bāṭinu fa-laysa dūnaka shayʾ.',
         es: 'Oh Allah, Señor de los cielos, de la tierra y del Trono inmenso, Señor nuestro y de todas las cosas, que haces brotar el grano y el hueso, que revelaste la Torá, el Evangelio y el Furqán. Busco refugio en Ti del mal de todo aquello que Tú sujetas por el copete. Tú eres el Primero, nada hay antes de Ti; el Último, nada hay después de Ti; el Manifiesto, nada hay sobre Ti; el Oculto, nada hay más cercano que Tú.',
         src: [iw(25586)] },
-      { tAr: 'حَمْدٌ كَثِيرٌ مِنَ الرَّفْعِ مِنَ الرُّكُوعِ', tEs: 'Alabanza al incorporarse del ruku‘',
+      { tAr: 'حَمْدٌ عِنْدَ الرَّفْعِ مِنَ الرُّكُوعِ', tEs: 'Alabanza al incorporarse del rukuʿ',
         ar: 'رَبَّنَا وَلَكَ الْحَمْدُ، مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ، وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ، أَهْلَ الثَّنَاءِ وَالْمَجْدِ، أَحَقُّ مَا قَالَ الْعَبْدُ، وَكُلُّنَا لَكَ عَبْدٌ، لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ.',
         latin: 'Rabbanā wa laka l-ḥamd, milʾa s-samāwāti wa milʾa l-arḍ, wa milʾa mā shiʾta min shayʾin baʿd. Ahla th-thanāʾi wa l-majd, aḥaqqu mā qāla l-ʿabd, wa kullunā laka ʿabd. Lā māniʿa limā aʿṭayta, wa lā muʿṭiya limā manaʿta, wa lā yanfaʿu dhā l-jaddi minka l-jadd.',
         es: 'Señor nuestro, Tuya es la alabanza, que llene los cielos y la tierra y cuanto quieras después. Digno de alabanza y gloria; lo más cierto que dice el siervo, y todos somos Tus siervos: nadie impide lo que Tú das ni da lo que Tú impides, y a nadie le sirve ante Ti su riqueza o rango.',
@@ -165,17 +165,17 @@
       { tAr: 'ثَنَاءٌ بِالتَّوَسُّلِ (قَبْلَ الْمَسْأَلَةِ)', tEs: 'Alabanza con tawassul (antes de pedir)',
         ar: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدَ، لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، الْمَنَّانُ، يَا بَدِيعَ السَّمَاوَاتِ وَالْأَرْضِ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ.',
         latin: 'Allāhumma innī asʾaluka bi-anna laka l-ḥamd, lā ilāha illā anta waḥdaka lā sharīka lak, al-mannān, yā badīʿa s-samāwāti wa l-arḍ, yā dhā l-jalāli wa l-ikrām.',
-        es: 'Oh Allah, Te pido por que Tuya es la alabanza; no hay más dios que Tú, único, sin asociado; el Dadivoso, Creador de los cielos y la tierra, Señor de la Majestad y la Generosidad.',
+        es: 'Oh Allah, Te pido porque Tuya es la alabanza; no hay más dios que Tú, único, sin asociado; el Dadivoso, Creador de los cielos y la tierra, Señor de la Majestad y la Generosidad.',
         src: [iw(40954)] },
       { tAr: 'صِيَغٌ قَصِيرَةٌ', tEs: 'Fórmulas breves',
         ar: 'اللَّهُمَّ لَكَ الْحَمْدُ أَنَّكَ اللَّهُ الرَّحْمَنُ الرَّحِيمُ.\nلَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَعَظِيمِ سُلْطَانِكَ.\nلَكَ الْحَمْدُ بِالْإِيمَانِ وَالْإِسْلَامِ وَالْقُرْآنِ.',
         latin: 'Allāhumma laka l-ḥamd annaka llāhu r-raḥmānu r-raḥīm.\nLaka l-ḥamdu kamā yanbaghī li-jalāli wajhika wa ʿaẓīmi sulṭānik.\nLaka l-ḥamdu bi-l-īmāni wa l-islāmi wa l-qurʾān.',
         es: 'Oh Allah, Tuya es la alabanza, pues Tú eres Allah, el Clemente, el Misericordioso.\nTuya es la alabanza como corresponde a la majestad de Tu rostro y la grandeza de Tu poder.\nTuya es la alabanza por la fe, el Islam y el Corán.\nSegún IslamWeb, quien dice algo así ya ha alabado a Allah.',
         src: [iw(25586)] },
-      { tAr: 'التَّمْجِيدُ: تَكْثِيرُ الثَّنَاءِ', tEs: 'El tamyīd: multiplicar la alabanza',
+      { tAr: 'التَّمْجِيدُ: تَكْثِيرُ الثَّنَاءِ', tEs: 'El tamjīd: multiplicar la alabanza',
         ar: 'يُقْصَدُ بِالتَّمْجِيدِ التَّوَسُّعُ فِي الثَّنَاءِ عَلَى اللَّهِ، كَأَنْ يَقُولَ الْعَبْدُ: أَنْتَ الرَّحْمَنُ الرَّحِيمُ، أَنْتَ الْجَوَادُ الْكَرِيمُ، بِيَدِكَ الْخَيْرُ.',
         latin: 'Anta r-raḥmānu r-raḥīm, anta l-jawādu l-karīm, bi-yadika l-khayr.',
-        es: 'Según el Sheij Ibn Baz, tamyīd es ampliar la alabanza: «Tú eres el Clemente, el Misericordioso, el Generoso, el Dadivoso; en Tu mano está el bien», y seguir enumerando Sus bondades.',
+        es: 'Según el Sheij Ibn Baz, tamjīd es ampliar la alabanza: «Tú eres el Clemente, el Misericordioso, el Generoso, el Dadivoso; en Tu mano está el bien», y seguir enumerando Sus bondades.',
         src: [bb(17025)] },
       { tAr: 'ثَنَاءٌ وَتَوْبَةٌ: دُعَاءُ يُونُسَ عَلَيْهِ السَّلَامُ', tEs: 'Alabanza y arrepentimiento: súplica de Yunus',
         ar: '﴿لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ﴾',
@@ -343,7 +343,7 @@
     var left = mk('div');
     left.style.textAlign = es ? 'left' : 'right';
     left.appendChild(mk('span', '', es ? data.titleEs : data.titleAr));
-    left.appendChild(mk('small', '', data.cards.length + (es ? ' consejos' : ' نَصِيحَةً')));
+    left.appendChild(mk('small', '', data.cards.length + (es ? ' consejos' : ' نَصَائِحَ')));
     btn.appendChild(left);
     btn.appendChild(mk('span', '', es ? '→' : '←'));
     btn.onclick = function () { openAdab(s); };
@@ -368,7 +368,7 @@
           var left = mk('div');
           left.style.textAlign = es ? 'left' : 'right';
           left.appendChild(mk('span', '', es ? data.titleEs : data.titleAr));
-          left.appendChild(mk('small', '', data.cards.length + (es ? ' consejos' : ' نَصِيحَةً')));
+          left.appendChild(mk('small', '', data.cards.length + (es ? ' consejos' : ' نَصَائِحَ')));
           btn.appendChild(left);
           btn.appendChild(mk('span', '', es ? '→' : '←'));
           btn.onclick = function () { openAdab('azkar'); };

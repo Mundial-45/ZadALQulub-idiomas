@@ -236,7 +236,7 @@
       }; tr.appendChild(b);
     });
     var nb = mk('button', 'rt-btn gold', '+ ' + t('newRoutine')); nb.type = 'button';
-    nb.onclick = function () { var n = { id: R.uid('r'), name: { ar: t('newRoutine'), es: R.STR.newRoutine[1] }, tpl: 'custom', acts: [], updated: Date.now() }; D.routines.push(n); D.active = n.id; persist(); render(); };
+    nb.onclick = function () { var n = { id: R.uid('r'), name: { ar: R.STR.newRoutine[0], es: R.STR.newRoutine[1] }, tpl: 'custom', acts: [], updated: Date.now() }; D.routines.push(n); D.active = n.id; persist(); render(); };
     tr.appendChild(nb); tp.appendChild(tr); view.appendChild(tp);
 
     // Actividades por momento
@@ -306,7 +306,7 @@
     var cat = mk('select', 'rt-sel'); ['azkar', 'adya', 'munajat', 'ruqyah', 'quran', 'tasbeeh', 'custom'].concat(w.category === 'glosario' || w.category === 'situations' ? [w.category] : []).forEach(function (c) { var o = mk('option', '', R.STR.cat[c][e ? 1 : 0]); o.value = c; if (c === w.category) o.selected = true; cat.appendChild(o); });
     field(t('link'), cat);
     var sel = mk('select', 'rt-sel'); dlg.appendChild(sel);
-    var page = mk('input', 'rt-in'); page.type = 'number'; page.min = 1; page.max = 604; page.placeholder = t('pageNo'); dlg.appendChild(page);
+    var page = mk('input', 'rt-in'); page.type = 'number'; page.min = 1; page.max = 638; page.placeholder = t('pageNo'); dlg.appendChild(page);
     function fillSel() {
       var c = cat.value; sel.innerHTML = ''; sel.style.display = (R.modules[c] || c === 'tasbeeh') ? '' : 'none'; page.style.display = c === 'quran' ? '' : 'none';
       if (R.modules[c]) {
@@ -345,7 +345,7 @@
       w.category = cat.value; w.groupId = gs.value; w.repetitions = Math.max(1, parseInt(rp.value, 10) || 1); w.enabled = cb.checked;
       w.title = { ar: ti.value.trim(), es: te.value.trim() };
       if (R.modules[w.category]) w.contentId = sel.value || null; else if (w.category === 'quran') w.contentId = page.value ? 'page:' + parseInt(page.value, 10) : 'home'; else if (w.category === 'tasbeeh') w.contentId = sel.value || 'home'; else if (w.category === 'glosario') w.contentId = keepId || w.contentId; else w.contentId = null; /* situations: sin contenido fijo, la persona elige su estado */
-      if (!w.title.ar && !w.title.es) { R.toast(t('titleAr')); return; }
+      if (!w.title.ar && !w.title.es) { R.toast(es() ? 'Escribe un nombre' : 'اكْتُبِ اسْمًا لِلنَّشَاطِ'); return; }
       if (!w.title.ar) w.title.ar = w.title.es; if (!w.title.es) w.title.es = w.title.ar;
       if (tcb) { if (tcb.checked) { var p = (tm.value || '09:00').split(':'); D.reminders.custom[w.id] = { on: true, h: +p[0], m: +p[1], t: w.title }; askNotif(); } else delete D.reminders.custom[w.id]; }
       if (isNew) { r.acts.push(w); } else { r.acts[r.acts.indexOf(a)] = w; }
@@ -435,7 +435,7 @@
     r.acts.forEach(function (a) { var n = st[a.id] || 0; if (!n) return; anyd = true;
       var row = mk('div', 'rt-stat'); row.appendChild(mk('span', '', R.actTitle(a))); row.firstChild.style.flex = '1.4';
       var sb = mk('div', 'rt-sb'), si = mk('i'); si.style.width = Math.round(n * 100 / 30) + '%'; sb.appendChild(si); row.appendChild(sb);
-      row.appendChild(mk('span', '', n + ' ' + t('days'))); box.appendChild(row); });
+      row.appendChild(mk('span', '', n + ' ' + (es() ? t('days') : (n === 1 ? 'يَوْمٌ' : n === 2 ? 'يَوْمَانِ' : n <= 10 ? 'أَيَّامٍ' : 'يَوْمًا')))); box.appendChild(row); });
     if (!anyd) box.appendChild(mk('div', 'rt-empty', t('noData')));
     view.appendChild(box);
   }
@@ -454,7 +454,7 @@
     }
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Wird.webp" alt="وردي اليومي" class="home-category-icon" loading="lazy" decoding="async"></span>' +
       '<span class="block"><span class="block text-lg sm:text-xl font-bold" id="btnRoutineTitle"></span><span class="block text-emerald-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1" id="btnRoutineSub"></span></span>';
-    var sp = card.querySelectorAll('span.block span.block'); sp[0].textContent = es() ? 'Mi rutina diaria' : 'وِرْدِي الْيَوْمِيُّ'; sp[1].textContent = es() ? 'Organiza tus adhkar y tu Corán, y sigue tu constancia' : 'نَظِّمْ أَذْكَارَكَ وَقِرَاءَتَكَ وَتَابِعْ مُدَاوَمَتَكَ';
+    var sp = card.querySelectorAll('span.block span.block'); sp[0].textContent = es() ? 'Mi rutina diaria' : 'وِرْدِي الْيَوْمِيُّ'; sp[1].textContent = es() ? 'Organiza tus azkar y tu lectura del Corán, y sigue tu constancia' : 'نَظِّمْ أَذْكَارَكَ وَقِرَاءَتَكَ وَتَابِعْ مُدَاوَمَتَكَ';
   }
   var origLang = W.applyLanguageUI;
   W.applyLanguageUI = function () {

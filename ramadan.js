@@ -42,7 +42,7 @@ const ramadanData = [
     "itemNumber": 1
    },
    {
-    "text": "﴿ شَهۡرُ رَمَضَانَ ٱلَّذِيٓ أُنزِلَ فِيهِ ٱلۡقُرۡءَانُ هُدࣰ ى لِّلنَّاسِ وَبَيِّنَٰتࣲ مِّنَ ٱلۡهُدَىٰ وَٱلۡفُرۡقَانِۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهۡرَ فَلۡيَصُمۡهُۖ وَمَن كَانَ مَرِيضًا أَوۡ عَلَىٰ سَفَرࣲ فَعِدَّةࣱ مِّنۡ أَيَّامٍ أُخَرَۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلۡيُسۡرَ وَلَا يُرِيدُ بِكُمُ ٱلۡعُسۡرَ وَلِتُكۡمِلُواْ ٱلۡعِدَّةَ وَلِتُكَبِّرُواْ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمۡ وَلَعَلَّكُمۡ تَشۡكُرُونَ ﴾",
+    "text": "﴿ شَهۡرُ رَمَضَانَ ٱلَّذِيٓ أُنزِلَ فِيهِ ٱلۡقُرۡءَانُ هُدࣰى لِّلنَّاسِ وَبَيِّنَٰتࣲ مِّنَ ٱلۡهُدَىٰ وَٱلۡفُرۡقَانِۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهۡرَ فَلۡيَصُمۡهُۖ وَمَن كَانَ مَرِيضًا أَوۡ عَلَىٰ سَفَرࣲ فَعِدَّةࣱ مِّنۡ أَيَّامٍ أُخَرَۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلۡيُسۡرَ وَلَا يُرِيدُ بِكُمُ ٱلۡعُسۡرَ وَلِتُكۡمِلُواْ ٱلۡعِدَّةَ وَلِتُكَبِّرُواْ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمۡ وَلَعَلَّكُمۡ تَشۡكُرُونَ ﴾",
     "explanationEs": "En el mes de Ramadán fue revelado el Corán como guía para la humanidad y evidencia de la guía y el criterio. Quien presencie la llegada de [la Luna nueva de] el mes deberá ayunar, pero quien esté enfermo o de viaje [y no ayune] deberá reponer posteriormente los días no ayunados y así completar el mes. Dios desea facilitarles las cosas y no dificultárselas; alaben y agradezcan a Dios por haberlos guiado",
     "note": "سُورَةُ الْبَقَرَةِ (2:185)",
     "noteEs": "Sura Al-Baqara (2:185)",
@@ -158,7 +158,7 @@ const ramadanData = [
     "itemNumber": 9
    },
    {
-    "text": "﴿ أَيَّامࣰ ا مَّعۡدُودَٰتࣲۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوۡ عَلَىٰ سَفَرࣲ فَعِدَّةࣱ مِّنۡ أَيَّامٍ أُخَرَۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةࣱ طَعَامُ مِسۡكِينࣲۖ فَمَن تَطَوَّعَ خَيۡرࣰ ا فَهُوَ خَيۡرࣱ لَّهُۥۚ وَأَن تَصُومُواْ خَيۡرࣱ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ ﴾",
+    "text": "﴿ أَيَّامࣰا مَّعۡدُودَٰتࣲۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوۡ عَلَىٰ سَفَرࣲ فَعِدَّةࣱ مِّنۡ أَيَّامٍ أُخَرَۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةࣱ طَعَامُ مِسۡكِينࣲۖ فَمَن تَطَوَّعَ خَيۡرࣰا فَهُوَ خَيۡرࣱ لَّهُۥۚ وَأَن تَصُومُواْ خَيۡرࣱ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ ﴾",
     "explanationEs": "Son días contados [el mes de Ramadán]. Quien esté enfermo o de viaje y no ayune, deberá reponer posteriormente los días no ayunados. Quienes puedan [pero con mucha dificultad por la vejez] y no lo hagan, deberán alimentar a un pobre [por cada día no ayunado]. Pero quien voluntariamente alimente a más de un pobre, será más beneficioso para él. Y ayunar es mejor para ustedes, si supieran",
     "note": "سُورَةُ الْبَقَرَةِ (2:184)",
     "noteEs": "Sura Al-Baqara (2:184)",
@@ -209,7 +209,7 @@ const ramadanData = [
     "isInfo": true,
     "text": "الْفَرْقُ بَيْنَ الصَّوْمِ الصَّحِيحِ وَالْفَاسِدِ",
     "explanationAr": "• يَجِبُ الصَّوْمُ عَلَى الْمُسْلِمِ الْبَالِغِ الْعَاقِلِ الْمُقِيمِ الْقَادِرِ، وَتُشْتَرَطُ النِّيَّةُ قَبْلَ الْفَجْرِ فِي الْفَرْضِ عِنْدَ الْجُمْهُورِ، وَتَكْفِي نِيَّةٌ لِلشَّهْرِ كُلِّهِ عِنْدَ بَعْضِ الْفُقَهَاءِ مَا لَمْ يَنْقَطِعِ الصَّوْمُ بِعُذْرٍ.\n• الْمُفَطِّرَاتُ الْمُتَّفَقُ عَلَيْهَا: الْأَكْلُ وَالشُّرْبُ عَمْدًا، وَالْجِمَاعُ، وَالْقَيْءُ الْمُتَعَمَّدُ، وَدَمُ الْحَيْضِ وَالنِّفَاسِ.\n• مَنْ أَفْطَرَ لِعُذْرٍ (مَرَضٌ، سَفَرٌ، حَيْضٌ) قَضَى بِعَدَدِ الْأَيَّامِ. وَمَنْ عَجَزَ عَجْزًا دَائِمًا أَطْعَمَ عَنْ كُلِّ يَوْمٍ مِسْكِينًا.\n• مَنْ جَامَعَ فِي نَهَارِ رَمَضَانَ عَمْدًا فَعَلَيْهِ الْقَضَاءُ وَالْكَفَّارَةُ الْمُغَلَّظَةُ: عِتْقُ رَقَبَةٍ، فَإِنْ لَمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ، فَإِنْ لَمْ يَسْتَطِعْ فَإِطْعَامُ سِتِّينَ مِسْكِينًا (حَدِيثُ الْبُخَارِيِّ 1936).\n• مَسَائِلُ كَالْحُقْنَةِ وَالتَّحَالِيلِ وَالْحَامِلِ وَالْمُرْضِعِ فِيهَا خِلَافٌ بَيْنَ الْعُلَمَاءِ؛ فَاسْأَلْ عَالِمًا ثِقَةً فِي بَلَدِكَ.",
-    "explanationEs": "Lo esencial: qué se necesita y qué lo rompe\n• Debe ayunar el musulmán adulto, cuerdo, residente y capaz. La intención se hace antes del alba en el ayuno obligatorio según la mayoría; algunos juristas admiten una sola intención para todo el mes mientras no se interrumpa por una excusa.\n• Rompen el ayuno, por consenso: comer y beber a propósito, la relación conyugal, el vómito provocado y la sangre de la menstruación o del posparto.\n• Quien rompe por una excusa (enfermedad, viaje, menstruación) recupera los mismos días. Quien no puede ayunar de forma permanente da de comer a un pobre por cada día.\n• Quien tiene relaciones a propósito durante el día de Ramadán debe recuperar el día y cumplir la expiación mayor: liberar un esclavo; si no puede, ayunar dos meses seguidos; si no puede, dar de comer a sesenta pobres (hadiz de al-Bujari 1936).\n• Casos como inyecciones, medicamentos, embarazo o lactancia tienen diferencias entre los sabios; consulta a un sabio de confianza de tu lugar."
+    "explanationEs": "Lo esencial: qué se necesita y qué lo rompe\n• Debe ayunar el musulmán adulto, cuerdo, residente y capaz. La intención se hace antes del alba en el ayuno obligatorio según la mayoría; algunos juristas admiten una sola intención para todo el mes mientras no se interrumpa por una excusa.\n• Rompen el ayuno, por consenso: comer y beber a propósito, la relación conyugal, el vómito provocado y la sangre de la menstruación o del posparto.\n• Quien rompe por una excusa (enfermedad, viaje, menstruación) recupera los mismos días. Quien no puede ayunar de forma permanente da de comer a un pobre por cada día.\n• Quien tiene relaciones a propósito durante el día de Ramadán debe recuperar el día y cumplir la expiación mayor: liberar un esclavo; si no puede, ayunar dos meses seguidos; si no puede, dar de comer a sesenta pobres (hadiz de al-Bujari 1936).\n• Casos como inyecciones, análisis de sangre, embarazo o lactancia tienen diferencias entre los sabios; consulta a un sabio de confianza de tu lugar."
    }
   ]
  },
@@ -348,7 +348,7 @@ const ramadanData = [
   "items": [
    {
     "text": "﴿ إِنَّآ أَنزَلۡنَٰهُ فِي لَيۡلَةِ ٱلۡقَدۡرِ وَمَآ أَدۡرَىٰكَ مَا لَيۡلَةُ ٱلۡقَدۡرِ لَيۡلَةُ ٱلۡقَدۡرِ خَيۡرࣱ مِّنۡ أَلۡفِ شَهۡرࣲ تَنَزَّلُ ٱلۡمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذۡنِ رَبِّهِم مِّن كُلِّ أَمۡرࣲ سَلَٰمٌ هِيَ حَتَّىٰ مَطۡلَعِ ٱلۡفَجۡرِ ﴾",
-    "explanationEs": "Comencé la revelación [del Corán] en la noche de la predestinación ¿Y qué te hará comprender la importancia de la noche de la predestinación [Adorar a Dios] la noche de la predestinación es superior en recompensa a hacerlo durante mil meses Esta noche descienden los ángeles y el espíritu [el ángel Gabriel] con órdenes de su Señor para todos los asuntos Es una noche de paz y seguridad hasta el comienzo del alba",
+    "explanationEs": "Comencé la revelación [del Corán] en la noche de la predestinación. ¿Y qué te hará comprender la importancia de la noche de la predestinación? [Adorar a Dios] la noche de la predestinación es superior en recompensa a hacerlo durante mil meses. Esta noche descienden los ángeles y el espíritu [el ángel Gabriel] con órdenes de su Señor para todos los asuntos. Es una noche de paz y seguridad hasta el comienzo del alba",
     "note": "سُورَةُ الْقَدْرِ (97:1-5)",
     "noteEs": "Sura Al-Qadr (97:1-5)",
     "audioUrls": [
@@ -367,7 +367,7 @@ const ramadanData = [
    },
    {
     "text": "﴿ إِنَّآ أَنزَلۡنَٰهُ فِي لَيۡلَةࣲ مُّبَٰرَكَةٍۚ إِنَّا كُنَّا مُنذِرِينَ فِيهَا يُفۡرَقُ كُلُّ أَمۡرٍ حَكِيمٍ ﴾",
-    "explanationEs": "que he revelado en una noche bendita: ¡Les he advertido En ella se decreta sabiamente cada asunto",
+    "explanationEs": "que he revelado en una noche bendita: ¡Les he advertido! En ella se decreta sabiamente cada asunto",
     "note": "سُورَةُ الدُّخَانِ (44:3-4)",
     "noteEs": "Sura Ad-Dujan (44:3-4)",
     "audioUrls": [
@@ -397,8 +397,8 @@ const ramadanData = [
     "explanationEs": "(Dijo el Profeta ﷺ:) Busquen la Noche del Decreto en las noches impares de los últimos diez días de Ramadán.",
     "note": "صَحِيحُ الْبُخَارِيِّ (2017) · صحيح",
     "noteEs": "Sahih al-Bujari 2017 · Sahih",
-    "sharhAr": "خَفَاءُ اللَّيْلَةِ حِكْمَةٌ: لِيَجْتَهِدَ الْعَبْدُ فِي الْعَشْرِ كُلِّهَا. فَالْيَوْمُ الْحَادِي وَالْعِشْرُونَ وَالثَّالِثُ وَالْعِشْرُونَ وَالْخَامِسُ وَالسَّابِعُ وَالتَّاسِعُ وَالْعِشْرُونَ أَوْلَى بِالتَّحَرِّي.",
-    "sharhEs": "Que la fecha sea oculta es una sabiduría: para que el siervo se esfuerce en toda la década. Las noches 21, 23, 25, 27 y 29 son las más indicadas para buscarla.",
+    "sharhAr": "خَفَاءُ اللَّيْلَةِ حِكْمَةٌ: لِيَجْتَهِدَ الْعَبْدُ فِي الْعَشْرِ كُلِّهَا. فَاللَّيْلَةُ الْحَادِيَةُ وَالْعِشْرُونَ وَالثَّالِثَةُ وَالْعِشْرُونَ وَالْخَامِسَةُ وَالسَّابِعَةُ وَالتَّاسِعَةُ وَالْعِشْرُونَ أَوْلَى بِالتَّحَرِّي.",
+    "sharhEs": "Que la fecha sea oculta es una sabiduría: para que el siervo se esfuerce en toda la decena. Las noches 21, 23, 25, 27 y 29 son las más indicadas para buscarla.",
     "sharhLabAr": "شَرْحُ الْحَدِيثِ",
     "sharhLabEs": "Explicación del hadiz",
     "itemNumber": 26
@@ -449,7 +449,7 @@ const ramadanData = [
    {
     "isInfo": true,
     "text": "كَيْفَ أَسْتَثْمِرُ الْعَشْرَ؟",
-    "explanationAr": "• خَصِّصْ لَيَالِيَ الْوِتْرِ لِلْقِيَامِ الطَّوِيلِ وَالدُّعَاءِ، وَأَكْثِرْ مِنْ «اللَّهُمَّ إِنَّكَ عَفُوٌّ…».\n• اجْعَلْ لَكَ خَتْمَةً أَوْ مُرَاجَعَةً لِمَا حَفِظْتَ.\n• تَصَدَّقْ بِمَا تَقْدِرُ، وَأَصْلِحْ ذَاتَ الْبَيْنِ.\n• قَلِّلْ مِنَ الْوَسَائِلِ الْمُشَتِّتَةِ، وَأَوْصِ أَهْلَكَ بِالْمُشَارَكَةِ.\n• لِلْمُعْتَكِفِ: إِذْنُ وَلِيِّ الْأَمْرِ فِي الْعَمَلِ وَالْأُسْرَةِ، وَنِيَّةٌ خَالِصَةٌ، وَمَسْجِدٌ تُقَامُ فِيهِ الْجَمَاعَةُ.",
+    "explanationAr": "• خَصِّصْ لَيَالِيَ الْوِتْرِ لِلْقِيَامِ الطَّوِيلِ وَالدُّعَاءِ، وَأَكْثِرْ مِنْ «اللَّهُمَّ إِنَّكَ عَفُوٌّ…».\n• اجْعَلْ لَكَ خَتْمَةً أَوْ مُرَاجَعَةً لِمَا حَفِظْتَ.\n• تَصَدَّقْ بِمَا تَقْدِرُ، وَأَصْلِحْ ذَاتَ الْبَيْنِ.\n• قَلِّلْ مِنَ الْوَسَائِلِ الْمُشَتِّتَةِ، وَأَوْصِ أَهْلَكَ بِالْمُشَارَكَةِ.\n• لِلْمُعْتَكِفِ: تَرْتِيبُ أُمُورِ الْعَمَلِ وَالْأُسْرَةِ، وَنِيَّةٌ خَالِصَةٌ، وَمَسْجِدٌ تُقَامُ فِيهِ الْجَمَاعَةُ.",
     "explanationEs": "Cómo aprovechar los diez últimos días\n• Reserva las noches impares para una oración larga y para suplicar; repite «Allahumma innaka afuwwun…».\n• Marca una lectura completa del Corán o repasa lo que memorizaste.\n• Da lo que puedas en sadaqa y reconcilia a quienes están enemistados.\n• Reduce las distracciones y anima a tu familia a participar.\n• Si haces itikaf: organiza antes tu trabajo y tu familia, intención sincera y una mezquita donde se haga la oración en congregación."
    }
   ]
@@ -613,7 +613,7 @@ const ramadanData = [
    {
     "isInfo": true,
     "text": "أَدَبُ الْعِيدِ",
-    "explanationAr": "• التَّكْبِيرُ مِنْ غُرُوبِ آخِرِ لَيْلَةٍ حَتَّى صَلَاةِ الْعِيدِ، وَمِنْ صِيَغِهِ الْمَشْهُورَةِ: «اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ».\n• الِاغْتِسَالُ وَالتَّطَيُّبُ وَلُبْسُ أَحْسَنِ الثِّيَابِ، وَالْخُرُوجُ إِلَى الْمُصَلَّى وَيُسْتَحَبُّ مُخَالَفَةُ الطَّرِيقِ.\n• التَّهْنِئَةُ بِقَوْلِ: «تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ»، وَقَدْ وَرَدَ نَحْوُهُ عَنِ الصَّحَابَةِ.\n• صِلَةُ الرَّحِمِ وَإِدْخَالُ السُّرُورِ عَلَى الْأَيْتَامِ وَالْمَحْرُومِينَ، وَالْحِذَرُ مِنَ الْإِسْرَافِ وَالْمَعَاصِي.",
+    "explanationAr": "• التَّكْبِيرُ مِنْ غُرُوبِ آخِرِ لَيْلَةٍ حَتَّى صَلَاةِ الْعِيدِ، وَمِنْ صِيَغِهِ الْمَشْهُورَةِ: «اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ».\n• الِاغْتِسَالُ وَالتَّطَيُّبُ وَلُبْسُ أَحْسَنِ الثِّيَابِ، وَالْخُرُوجُ إِلَى الْمُصَلَّى وَيُسْتَحَبُّ مُخَالَفَةُ الطَّرِيقِ.\n• التَّهْنِئَةُ بِقَوْلِ: «تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ»، وَقَدْ وَرَدَ نَحْوُهُ عَنِ الصَّحَابَةِ.\n• صِلَةُ الرَّحِمِ وَإِدْخَالُ السُّرُورِ عَلَى الْأَيْتَامِ وَالْمَحْرُومِينَ، وَالْحَذَرُ مِنَ الْإِسْرَافِ وَالْمَعَاصِي.",
     "explanationEs": "Etiqueta del Eid\n• Takbir desde la puesta del sol de la última noche hasta la oración del Eid; una fórmula conocida: «Allahu akbar, Allahu akbar, la ilaha illa Allah, wa Allahu akbar, Allahu akbar wa lillahi l-hamd».\n• Baño completo, perfume y la mejor ropa; salir al lugar de oración, y se recomienda volver por otro camino.\n• Felicitar con «Taqabbala Allahu minna wa minkum» (Allah acepte de nosotros y de ustedes), frase transmitida de los compañeros.\n• Visitar a los parientes y alegrar a huérfanos y necesitados; evitar el derroche y los pecados."
    }
   ]
@@ -650,7 +650,7 @@ const ramadanData = [
      "https://everyayah.com/data/Alafasy_128kbps/002127.mp3"
     ],
     "isAyah": true,
-    "sharhAr": "دُعَاءُ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَهُمَا يَبْنِيَانِ الْبَيْتَ: عَمَلٌ كَبِيرٌ ثُمَّ خَوْفٌ مِنْ عَدَمِ الْقَبُولِ. فَهَكَذَا يَصْنَعُ الْمُؤْمِنُ فِي نِهَايَةِ رَمَضَانَ: يُجْتَهِدُ ثُمَّ يَسْأَلُ الْقَبُولَ.",
+    "sharhAr": "دُعَاءُ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَهُمَا يَبْنِيَانِ الْبَيْتَ: عَمَلٌ كَبِيرٌ ثُمَّ خَوْفٌ مِنْ عَدَمِ الْقَبُولِ. فَهَكَذَا يَصْنَعُ الْمُؤْمِنُ فِي نِهَايَةِ رَمَضَانَ: يَجْتَهِدُ ثُمَّ يَسْأَلُ الْقَبُولَ.",
     "sharhEs": "Súplica de Ibrahim e Ismail mientras levantaban la Casa: una gran obra y luego el temor de que no sea aceptada. Así hace el creyente al final de Ramadán: se esfuerza y después pide aceptación.",
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
@@ -672,7 +672,7 @@ const ramadanData = [
     "itemNumber": 40
    },
    {
-    "text": "﴿ رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيࣰ ا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ﴾",
+    "text": "﴿ رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيࣰا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ﴾",
     "explanationEs": "¡Señor nuestro! Hemos oído a quien convocaba a la fe, diciendo: ‘Crean en su Señor’, y creímos. ¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:193)",
     "noteEs": "Sura Aal Imran (3:193)",
@@ -714,7 +714,7 @@ const ramadanData = [
    {
     "isInfo": true,
     "text": "هَلْ يُفْطِرُ الْمُسْتَاكُ وَمَنْ ابْتَلَعَ رِيقَهُ؟",
-    "explanationAr": "• السِّوَاكُ سُنَّةٌ فِي كُلِّ وَقْتٍ، وَالنَّبِيُّ ﷺ قَالَ: «لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَأَمَرْتُهُمْ بِالسِّوَاكِ» (الْبُخَارِيُّ 7240).\n• اسْتِعْمَالُ الْمِعْجَنِ مَعَ الْحَذَرِ مِنْ ابْتِلَاعِ شَيْءٍ جَائِزٌ عِنْدَ الْجُمْهُورِ، وَبَعْضُهُمْ يَكْرَهُهُ.\n• ابْتِلَاعُ الرِّيقِ الْمُعْتَادِ لَا يُفْسِدُ الصَّوْمَ.\n• الْمَضْمَضَةُ وَالِاسْتِنْشَاقُ جَائِزَانِ مَعَ تَجَنُّبِ الْمُبَالَغَةِ.",
+    "explanationAr": "• السِّوَاكُ سُنَّةٌ فِي كُلِّ وَقْتٍ، وَالنَّبِيُّ ﷺ قَالَ: «لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَأَمَرْتُهُمْ بِالسِّوَاكِ» (الْبُخَارِيُّ 7240).\n• اسْتِعْمَالُ مَعْجُونِ الْأَسْنَانِ مَعَ الْحَذَرِ مِنْ ابْتِلَاعِ شَيْءٍ جَائِزٌ عِنْدَ الْجُمْهُورِ، وَبَعْضُهُمْ يَكْرَهُهُ.\n• ابْتِلَاعُ الرِّيقِ الْمُعْتَادِ لَا يُفْسِدُ الصَّوْمَ.\n• الْمَضْمَضَةُ وَالِاسْتِنْشَاقُ جَائِزَانِ مَعَ تَجَنُّبِ الْمُبَالَغَةِ.",
     "explanationEs": "Siwak, cepillado y saliva\n• El siwak es sunna en todo momento; el Profeta ﷺ dijo: «Si no fuera por la carga que supondría para mi comunidad, les habría ordenado el siwak» (al-Bujari 7240).\n• Usar pasta dental con cuidado de no tragar es admitido por la mayoría; algunos lo desaconsejan.\n• Tragar la saliva habitual no rompe el ayuno.\n• Enjuagarse y aspirar agua es lícito, evitando exagerar."
    },
    {

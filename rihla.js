@@ -41,7 +41,7 @@
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Ramadan.webp" alt="رمضان" class="home-category-icon" loading="lazy" decoding="async"></span>' +
       '<span class="block"><span class="block text-lg sm:text-xl font-bold" id="btnRamadanTitle"></span><span class="block text-violet-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1" id="btnRamadanSub"></span></span>';
     card.querySelector('#btnRamadanTitle').textContent = es ? 'Ramadán' : 'رَمَضَان';
-    card.querySelector('#btnRamadanSub').textContent = es ? 'Virtudes, normas, Laylat al-Qadr, Eid y seguimiento' : 'الْفَضَائِلُ وَالْأَحْكَامُ وَلَيْلَةُ الْقَدْرِ وَالْمُتَابَعَةُ';
+    card.querySelector('#btnRamadanSub').textContent = es ? 'Virtudes, normas, Laylat al-Qadr, Eid y seguimiento' : 'الْفَضَائِلُ وَالْأَحْكَامُ وَلَيْلَةُ الْقَدْرِ وَالْعِيدُ وَالْمُتَابَعَةُ';
   }
   var origLang = window.applyLanguageUI;
   window.applyLanguageUI = function () {

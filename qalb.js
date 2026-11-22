@@ -46,7 +46,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدࣱ ﴾",
-    "explanationEs": "Y cuando su Señor anunció: \"Si Le agradecen, Él incrementará su sustento; y sepan que si lo rechazan, Su castigo será severo",
+    "explanationEs": "Y cuando su Señor anunció: \"Si Le agradecen, Él incrementará su sustento; y sepan que si lo rechazan, Su castigo será severo.\"",
     "note": "سُورَةُ إِبْرَاهِيمَ (14:7)",
     "noteEs": "Sura Ibrahim (14:7)",
     "audioUrls": [
@@ -78,7 +78,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ وَلَقَدۡ ءَاتَيۡنَا لُقۡمَٰنَ ٱلۡحِكۡمَةَ أَنِ ٱشۡكُرۡ لِلَّهِۚ وَمَن يَشۡكُرۡ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ حَمِيدࣱ ﴾",
-    "explanationEs": "Agracié a Luqmán con la sabiduría [y le dije]: \"Sé agradecido con Dios, pues quien agradece lo hace en beneficio propio, mientras que el ingrato debe saber que Dios no precisa del agradecimiento [de las personas] y es digno de toda alabanza",
+    "explanationEs": "Agraciamos a Luqmán con la sabiduría [y le dije]: \"Sé agradecido con Dios, pues quien agradece lo hace en beneficio propio, mientras que el ingrato debe saber que Dios no precisa del agradecimiento [de las personas] y es digno de toda alabanza.\"",
     "note": "سُورَةُ لُقْمَانَ (31:12)",
     "noteEs": "Sura Luqman (31:12)",
     "audioUrls": [
@@ -177,7 +177,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ وَلَنَبۡلُوَنَّكُم بِشَيۡءࣲ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصࣲ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةࣱ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ ﴾",
-    "explanationEs": "Los pondremos a prueba con algo de temor, hambre, pérdida de bienes materiales, vidas y frutos, pero albricia a los pacientes Aquellos que cuando les alcanza una desgracia dicen: \"De Dios provenimos, y a Él retornaremos [para que nos juzgue por nuestras acciones]",
+    "explanationEs": "Los pondremos a prueba con algo de temor, hambre, pérdida de bienes materiales, vidas y frutos, pero ¡albricia a los pacientes! Aquellos que cuando les alcanza una desgracia dicen: \"De Dios provenimos, y a Él retornaremos [para que nos juzgue por nuestras acciones].\"",
     "note": "سُورَةُ الْبَقَرَةِ (2:155-156)",
     "noteEs": "Sura Al-Baqara (2:155-156)",
     "audioUrls": [
@@ -195,7 +195,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ قُلۡ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُواْ فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةࣱۗ وَأَرۡضُ ٱللَّهِ وَٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابࣲ ﴾",
-    "explanationEs": "Diles: \"¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite",
+    "explanationEs": "Diles: \"¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite.\"",
     "note": "سُورَةُ الزُّمَرِ (39:10)",
     "noteEs": "Sura Az-Zumar (39:10)",
     "audioUrls": [
@@ -309,7 +309,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ﴾",
-    "explanationEs": "Di: \"¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso",
+    "explanationEs": "Di: \"¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso.\"",
     "note": "سُورَةُ الزُّمَرِ (39:53)",
     "noteEs": "Sura Az-Zumar (39:53)",
     "audioUrls": [
@@ -326,7 +326,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ تُوبُوٓاْ إِلَى ٱللَّهِ تَوۡبَةࣰ نَّصُوحًا عَسَىٰ رَبُّكُمۡ أَن يُكَفِّرَ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيُدۡخِلَكُمۡ جَنَّٰتࣲ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ يَوۡمَ لَا يُخۡزِي ٱللَّهُ ٱلنَّبِيَّ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥۖ نُورُهُمۡ يَسۡعَىٰ بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۡ يَقُولُونَ رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءࣲ قَدِيرࣱ ﴾",
-    "explanationEs": "¡Creyentes! Arrepiéntanse sinceramente ante Dios, puede que así su Señor borre sus faltas y los introduzca en jardines del Paraíso por donde corren ríos. Ese día Dios no avergonzará al Profeta ni a los que creyeron junto a él. Una luz se extenderá delante de ellos y a su derecha, y ellos dirán: \"¡Señor nuestro! Auméntanos nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso",
+    "explanationEs": "¡Creyentes! Arrepiéntanse sinceramente ante Dios, puede que así su Señor borre sus faltas y los introduzca en jardines del Paraíso por donde corren ríos. Ese día Dios no avergonzará al Profeta ni a los que creyeron junto a él. Una luz se extenderá delante de ellos y a su derecha, y ellos dirán: \"¡Señor nuestro! Auméntanos nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso.\"",
     "note": "سُورَةُ التَّحْرِيمِ (66:8)",
     "noteEs": "Sura At-Tahrim (66:8)",
     "audioUrls": [
@@ -364,8 +364,8 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ الْمُؤْمِنِ مِنْ رَجُلٍ فِي أَرْضٍ دَوِيَّةٍ مَهْلَكَةٍ مَعَهُ رَاحِلَتُهُ عَلَيْهَا طَعَامُهُ وَشَرَابُهُ فَنَامَ فَاسْتَيْقَظَ وَقَدْ ذَهَبَتْ فَطَلَبَهَا حَتَّى أَدْرَكَهُ الْعَطَشُ ثُمَّ قَالَ أَرْجِعُ إِلَى مَكَانِي الَّذِي كُنْتُ فِيهِ فَأَنَامُ حَتَّى أَمُوتَ . فَوَضَعَ رَأْسَهُ عَلَى سَاعِدِهِ لِيَمُوتَ فَاسْتَيْقَظَ وَعِنْدَهُ رَاحِلَتُهُ وَعَلَيْهَا زَادُهُ وَطَعَامُهُ وَشَرَابُهُ فَاللَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ الْعَبْدِ الْمُؤْمِنِ مِنْ هَذَا بِرَاحِلَتِهِ وَزَادِهِ",
-    "explanationEs": "Allah se alegra más por el arrepentimiento de Su siervo creyente que un hombre en una tierra desierta y mortal, con su montura cargada de comida y bebida: se duerme, despierta y la montura se ha ido; la busca hasta que le alcanza la sed y se dice: “Volveré a mi lugar y dormiré hasta morir”. Apoya la cabeza en el brazo para morir, pero despierta y su montura está a su lado con su provisión, su comida y su bebida. Allah se alegra más del arrepentimiento del siervo creyente que este hombre por su montura y su provisión.",
+    "text": "لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ الْمُؤْمِنِ مِنْ رَجُلٍ فِي أَرْضٍ دَوِّيَّةٍ مَهْلَكَةٍ مَعَهُ رَاحِلَتُهُ عَلَيْهَا طَعَامُهُ وَشَرَابُهُ فَنَامَ فَاسْتَيْقَظَ وَقَدْ ذَهَبَتْ فَطَلَبَهَا حَتَّى أَدْرَكَهُ الْعَطَشُ ثُمَّ قَالَ أَرْجِعُ إِلَى مَكَانِي الَّذِي كُنْتُ فِيهِ فَأَنَامُ حَتَّى أَمُوتَ. فَوَضَعَ رَأْسَهُ عَلَى سَاعِدِهِ لِيَمُوتَ فَاسْتَيْقَظَ وَعِنْدَهُ رَاحِلَتُهُ وَعَلَيْهَا زَادُهُ وَطَعَامُهُ وَشَرَابُهُ فَاللَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ الْعَبْدِ الْمُؤْمِنِ مِنْ هَذَا بِرَاحِلَتِهِ وَزَادِهِ",
+    "explanationEs": "Allah se alegra más por el arrepentimiento de Su siervo creyente que la alegría de un hombre en una tierra desierta y mortal, con su montura cargada de comida y bebida: se duerme, despierta y la montura se ha ido; la busca hasta que le alcanza la sed y se dice: «Volveré a mi lugar y dormiré hasta morir». Apoya la cabeza en el brazo para morir, pero despierta y su montura está a su lado con su provisión, su comida y su bebida. Allah se alegra más del arrepentimiento del siervo creyente que este hombre por su montura y su provisión.",
     "note": "صحيح مسلم (2744) · صحيح",
     "noteEs": "Sahih Muslim 2744 · Sahih",
     "sharhAr": "يَضْرِبُ النَّبِيُّ ﷺ مَثَلًا لِفَرَحِ اللَّهِ بِتَوْبَةِ عَبْدِهِ: رَجُلٌ فِي صَحْرَاءَ مُهْلِكَةٍ مَعَهُ رَاحِلَتُهُ عَلَيْهَا طَعَامُهُ وَشَرَابُهُ فَضَاعَتْ مِنْهُ، فَيَئِسَ مِنَ الْحَيَاةِ ثُمَّ وَجَدَهَا، فَكَيْفَ يَكُونُ فَرَحُهُ؟ وَاللَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ مِنْ هَذَا الرَّجُلِ. وَفَرَحُ اللَّهِ صِفَةٌ تَلِيقُ بِجَلَالِهِ وَلَا تُشْبِهُ فَرَحَ الْمَخْلُوقِينَ، وَفِي الْحَدِيثِ بَيَانٌ لِسَعَةِ رَحْمَتِهِ وَدَعْوَةٌ لِلرُّجُوعِ إِلَيْهِ.",
@@ -376,7 +376,7 @@ const qalbData = [
    },
    {
     "text": "اللَّهُمَّ أَنْتَ رَبِّي، لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
-    "explanationEs": "El señor de las súplicas de perdón es decir: «Oh Allah, Tú eres mi Señor, no hay más dios que Tú; me creaste y yo soy Tu siervo, y mantengo Tu pacto y Tu promesa en la medida de mi capacidad. Me refugio en Ti del mal que he hecho. Reconozco ante Ti Tu bendición sobre mí y reconozco mi pecado; perdóname, pues nadie perdona los pecados sino Tú.»",
+    "explanationEs": "El señor de las súplicas de perdón consiste en decir: «Oh Allah, Tú eres mi Señor, no hay más dios que Tú; me creaste y yo soy Tu siervo, y mantengo Tu pacto y Tu promesa en la medida de mi capacidad. Me refugio en Ti del mal que he hecho. Reconozco ante Ti Tu bendición sobre mí y reconozco mi pecado; perdóname, pues nadie perdona los pecados sino Tú.»",
     "note": "صحيح البخاري (6306) · صحيح",
     "noteEs": "Sahih al-Bujari 6306 · Sahih",
     "sharhAr": "سَمَّاهُ النَّبِيُّ ﷺ «سَيِّدَ الِاسْتِغْفَارِ» لِأَنَّهُ جَمَعَ مَعَانِيَ عَظِيمَةً: الِاعْتِرَافَ بِرُبُوبِيَّةِ اللَّهِ وَتَوْحِيدِهِ، وَالْإِقْرَارَ بِالْعُبُودِيَّةِ وَالْعَهْدِ وَالْوَعْدِ، وَالِاسْتِعَاذَةَ مِنْ شَرِّ مَا اقْتَرَفَ الْعَبْدُ، وَالِاعْتِرَافَ بِنِعَمِ اللَّهِ وَبِالذَّنْبِ، ثُمَّ طَلَبَ الْمَغْفِرَةِ. وَمَنْ قَالَهُ فِي الصَّبَاحِ أَوِ الْمَسَاءِ مُوقِنًا بِهِ ثُمَّ مَاتَ فِي يَوْمِهِ أَوْ لَيْلَتِهِ دَخَلَ الْجَنَّةَ.",
@@ -457,7 +457,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنࣰ ا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ ﴾",
-    "explanationEs": "A ellos les fue dicho: \"Los enemigos se han agrupado contra ustedes, no podrán con ellos\". Pero esto solo les aumentó la fe y dijeron: \"Dios es suficiente para nosotros, porque Él es el mejor protector",
+    "explanationEs": "A ellos les fue dicho: \"Los enemigos se han agrupado contra ustedes, no podrán con ellos\". Pero esto solo les aumentó la fe y dijeron: \"Dios es suficiente para nosotros, porque Él es el mejor protector.\"",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:173)",
     "noteEs": "Sura Aal Imran (3:173)",
     "audioUrls": [
@@ -495,7 +495,7 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ حِينَ أُلْقِيَ فِي النَّارِ، وَقَالَهَا مُحَمَّدٌ ﷺ حِينَ قَالُوا إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ",
+    "text": "قَالَ ابْنُ عَبَّاسٍ: حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ حِينَ أُلْقِيَ فِي النَّارِ، وَقَالَهَا مُحَمَّدٌ ﷺ حِينَ قَالُوا إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ",
     "explanationEs": "Dijo Ibn Abbas: «“Nos basta Allah, ¡qué excelente Garante!” lo dijo Ibrahim (la paz sea con él) cuando fue arrojado al fuego, y lo dijo Muhammad ﷺ cuando le dijeron: “La gente se ha reunido contra ustedes…”».",
     "note": "صحيح البخاري (4563) · صحيح",
     "noteEs": "Sahih al-Bujari 4563 · Sahih",
@@ -581,7 +581,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ لَا شَرِيكَ لَهُۥۖ وَبِذَٰلِكَ أُمِرۡتُ وَأَنَا۠ أَوَّلُ ٱلۡمُسۡلِمِينَ ﴾",
-    "explanationEs": "Diles: \"Mi oración, mi ofrenda, mi vida y mi muerte pertenecen a Dios, Señor del universo Quien no tiene iguales. Esto es lo que se me ha ordenado creer, y soy el primero en someterse a Dios",
+    "explanationEs": "Diles: \"Mi oración, mi ofrenda, mi vida y mi muerte pertenecen a Dios, Señor del universo, Quien no tiene iguales. Esto es lo que se me ha ordenado creer, y soy el primero en someterse a Dios.\"",
     "note": "سُورَةُ الْأَنْعَامِ (6:162-163)",
     "noteEs": "Sura Al-Anam (6:162-163)",
     "audioUrls": [
@@ -608,7 +608,7 @@ const qalbData = [
     "itemNumber": 38
    },
    {
-    "text": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
+    "text": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
     "explanationEs": "Las obras valen por las intenciones, y cada persona obtendrá lo que se propuso. Quien emigró hacia Allah y Su Mensajero, su emigración es hacia Allah y Su Mensajero; y quien emigró por un beneficio mundano o por casarse con una mujer, su emigración es hacia aquello por lo que emigró.",
     "note": "صحيح البخاري (1) · صحيح",
     "noteEs": "Sahih al-Bujari 1 · Sahih",
@@ -735,7 +735,7 @@ const qalbData = [
    },
    {
     "text": "إِنَّ اللَّهَ قَالَ مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إِلَىَّ عَبْدِي بِشَيْءٍ أَحَبَّ إِلَىَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْتُ سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطُشُ بِهَا وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَإِنْ سَأَلَنِي لأُعْطِيَنَّهُ، وَلَئِنِ اسْتَعَاذَنِي لأُعِيذَنَّهُ، وَمَا تَرَدَّدْتُ عَنْ شَيْءٍ أَنَا فَاعِلُهُ تَرَدُّدِي عَنْ نَفْسِ الْمُؤْمِنِ، يَكْرَهُ الْمَوْتَ وَأَنَا أَكْرَهُ مَسَاءَتَهُ",
-    "explanationEs": "Allah dijo: «Quien se enemiste con un amigo Mío, Yo le declaro la guerra. Mi siervo no se acerca a Mí con nada más querido que lo que le he obligado; y Mi siervo sigue acercándose a Mí con obras voluntarias hasta que Yo lo amo. Y cuando lo amo, soy su oído con el que oye, su vista con la que ve, su mano con la que golpea y su pie con el que camina. Si Me pide, se lo concedo; y si busca refugio en Mí, lo protejo.»",
+    "explanationEs": "Allah dijo: «Quien se enemiste con un amigo Mío, Yo le declaro la guerra. Mi siervo no se acerca a Mí con nada más querido que lo que le he obligado; y Mi siervo sigue acercándose a Mí con obras voluntarias hasta que Yo lo amo. Y cuando lo amo, soy su oído con el que oye, su vista con la que ve, su mano con la que golpea y su pie con el que camina. Si Me pide, se lo concedo; y si busca refugio en Mí, lo protejo. Y no vacilo en nada de lo que hago como vacilo al tomar el alma del creyente: él detesta la muerte y Yo detesto causarle aflicción.»",
     "note": "صحيح البخاري (6502) · صحيح",
     "noteEs": "Sahih al-Bujari 6502 · Sahih",
     "sharhAr": "هَذَا الْحَدِيثُ الْقُدُسِيُّ أَصْلٌ فِي بَيَانِ طَرِيقِ الْوِلَايَةِ: فَمَنْ عَادَى وَلِيًّا لِلَّهِ آذَنَهُ اللَّهُ بِالْحَرْبِ، وَأَحَبُّ مَا يَتَقَرَّبُ بِهِ الْعَبْدُ هُوَ أَدَاءُ الْفَرَائِضِ، ثُمَّ يَزِيدُ بِالنَّوَافِلِ حَتَّى يُحِبَّهُ اللَّهُ، فَيُوَفِّقُهُ فِي جَوَارِحِهِ فَلَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يَبْطِشُ وَلَا يَمْشِي إِلَّا فِيمَا يُرْضِي اللَّهَ، وَيُجِيبُ دُعَاءَهُ وَيُعِيذُهُ. وَلَيْسَ مَعْنَاهُ أَنَّ اللَّهَ يَحُلُّ فِي عَبْدِهِ، تَعَالَى اللَّهُ عَنْ ذَلِكَ.",
@@ -852,7 +852,7 @@ const qalbData = [
     "itemNumber": 54
    },
    {
-    "text": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+    "text": "فَوَالَّذِي نَفْسِي بِيَدِهِ لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
     "explanationEs": "¡Por Aquel en Cuya mano está mi alma! Ninguno de ustedes creerá [plenamente] hasta que yo le sea más querido que su padre y su hijo.",
     "note": "صحيح البخاري (14) · صحيح",
     "noteEs": "Sahih al-Bujari 14 · Sahih",
@@ -865,8 +865,8 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "يَا رَسُولَ اللَّهِ لِأَنْتَ أَحَبُّ إِلَىَّ مِنْ كُلِّ شَيْءٍ إِلاَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ \" لَا وَالَّذِي نَفْسِي بِيَدِهِ حَتَّى أَكُونَ أَحَبَّ إِلَيْكَ مِنْ نَفْسِكَ \". فَقَالَ لَهُ عُمَرُ فَإِنَّهُ الآنَ وَاللَّهِ لِأَنْتَ أَحَبُّ إِلَىَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ \" الآنَ يَا عُمَرُ",
-    "explanationEs": "Umar dijo: «Oh Mensajero de Allah, me eres más querido que todo, salvo que mi propia alma». El Profeta ﷺ dijo: «No, por Aquel en Cuya mano está mi alma, hasta que te sea más querido que tu propia alma». Umar dijo: «Ahora, por Allah, me eres más querido que mi propia alma». El Profeta ﷺ dijo: «Ahora sí, Umar.»",
+    "text": "يَا رَسُولَ اللَّهِ لَأَنْتَ أَحَبُّ إِلَىَّ مِنْ كُلِّ شَيْءٍ إِلاَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ: «لَا وَالَّذِي نَفْسِي بِيَدِهِ حَتَّى أَكُونَ أَحَبَّ إِلَيْكَ مِنْ نَفْسِكَ». فَقَالَ لَهُ عُمَرُ فَإِنَّهُ الآنَ وَاللَّهِ لَأَنْتَ أَحَبُّ إِلَىَّ مِنْ نَفْسِي. فَقَالَ النَّبِيُّ ﷺ: «الْآنَ يَا عُمَرُ»",
+    "explanationEs": "Umar dijo: «Oh Mensajero de Allah, me eres más querido que todo, salvo mi propia alma». El Profeta ﷺ dijo: «No, por Aquel en Cuya mano está mi alma, hasta que te sea más querido que tu propia alma». Umar dijo: «Ahora, por Allah, me eres más querido que mi propia alma». El Profeta ﷺ dijo: «Ahora sí, Umar.»",
     "note": "صحيح البخاري (6632) · صحيح",
     "noteEs": "Sahih al-Bujari 6632 · Sahih",
     "sharhAr": "فِي هَذَا الْحَدِيثِ مَوْقِفٌ تَرْبَوِيٌّ عَظِيمٌ: كَانَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ يُحِبُّ النَّبِيَّ ﷺ أَكْثَرَ مِنْ كُلِّ شَيْءٍ إِلَّا نَفْسَهُ، فَبَيَّنَ لَهُ النَّبِيُّ ﷺ أَنَّ الْإِيمَانَ الْكَامِلَ يَقْتَضِي أَنْ يَكُونَ أَحَبَّ إِلَيْهِ مِنْ نَفْسِهِ. فَتَأَمَّلَ عُمَرُ وَعَلِمَ أَنَّ النَّبِيَّ ﷺ سَبَبُ نَجَاتِهِ مِنَ الضَّلَالِ فَقَالَ: «فَإِنَّهُ الْآنَ وَاللَّهِ لَأَنْتَ أَحَبُّ إِلَيَّ مِنْ نَفْسِي». فَقَالَ ﷺ: «الْآنَ يَا عُمَرُ».",
@@ -962,7 +962,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ أَمَّنۡ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيۡلِ سَاجِدࣰ ا وَقَآئِمࣰ ا يَحۡذَرُ ٱلۡأٓخِرَةَ وَيَرۡجُواْ رَحۡمَةَ رَبِّهِۦۗ قُلۡ هَلۡ يَسۡتَوِي ٱلَّذِينَ يَعۡلَمُونَ وَٱلَّذِينَ لَا يَعۡلَمُونَۗ إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلۡأَلۡبَٰبِ ﴾",
-    "explanationEs": "¿Acaso se puede comparar a [ese incrédulo] con quien se prosterna e inclina [en oración] consagrándose en la noche, está consciente de la otra vida y anhela la misericordia de su Señor? Dile: \"¿Acaso son iguales los que tienen conocimiento y los que no tienen conocimiento?\" Solo reflexionan los dotados de entendimiento",
+    "explanationEs": "¿Acaso se puede comparar a [ese incrédulo] con quien se prosterna y se pone de pie [en oración] consagrándose en la noche, está consciente de la otra vida y anhela la misericordia de su Señor? Dile: \"¿Acaso son iguales los que tienen conocimiento y los que no tienen conocimiento?\" Solo reflexionan los dotados de entendimiento",
     "note": "سُورَةُ الزُّمَرِ (39:9)",
     "noteEs": "Sura Az-Zumar (39:9)",
     "audioUrls": [
@@ -993,7 +993,7 @@ const qalbData = [
     "note": "صحيح مسلم (2755) · صحيح",
     "noteEs": "Sahih Muslim 2755 · Sahih",
     "sharhAr": "يَجْمَعُ هَذَا الْحَدِيثُ بَيْنَ الْخَوْفِ وَالرَّجَاءِ: لَوْ عَلِمَ الْمُؤْمِنُ حَقِيقَةَ عُقُوبَةِ اللَّهِ لَمَا طَمِعَ فِي الْجَنَّةِ اعْتِمَادًا عَلَى عَمَلِهِ، وَلَوْ عَلِمَ الْكَافِرُ سَعَةَ رَحْمَةِ اللَّهِ لَمَا يَئِسَ مِنْهَا. فَيَنْبَغِي لِلْعَبْدِ أَنْ يَسِيرَ إِلَى اللَّهِ بَيْنَ الْخَوْفِ وَالرَّجَاءِ، فَلَا يَأْمَنُ مَكْرَهُ وَلَا يَقْنَطُ مِنْ رَحْمَتِهِ.",
-    "sharhEs": "El hadiz reúne temor y esperanza: si el creyente conociera la realidad del castigo de Allah no se confiaría en sus obras para el Paraíso, y si el incrédulo conociera lo amplio de la misericordia de Allah no desesperaría. Por eso el siervo debe caminar hacia Allah entre el temor y la esperanza: ni sentirse a salvo de Su plan ni perder la esperanza en Su misericordia.",
+    "sharhEs": "El hadiz reúne temor y esperanza: si el creyente conociera la realidad del castigo de Allah no confiaría en sus obras para alcanzar el Paraíso, y si el incrédulo conociera lo amplio de la misericordia de Allah no desesperaría. Por eso el siervo debe caminar hacia Allah entre el temor y la esperanza: ni sentirse a salvo de Su plan ni perder la esperanza en Su misericordia.",
     "sharhLabAr": "شَرْحُ الْحَدِيثِ",
     "sharhLabEs": "Explicación del hadiz",
     "itemNumber": 64,
@@ -1012,7 +1012,7 @@ const qalbData = [
     "itemNumber": 65
    },
    {
-    "text": "جَعَلَ اللَّهُ الرَّحْمَةَ مِائَةَ جُزْءٍ، فَأَمْسَكَ عِنْدَهُ تِسْعَةً وَتِسْعِينَ جُزْءًا، وَأَنْزَلَ فِي الِأَرْضِ جُزْءًا وَاحِدًا، فَمِنْ ذَلِكَ الْجُزْءِ يَتَرَاحَمُ الْخَلْقُ، حَتَّى تَرْفَعَ الْفَرَسُ حَافِرَهَا عَنْ وَلَدِهَا خَشْيَةَ أَنْ تُصِيبَهُ",
+    "text": "جَعَلَ اللَّهُ الرَّحْمَةَ مِائَةَ جُزْءٍ، فَأَمْسَكَ عِنْدَهُ تِسْعَةً وَتِسْعِينَ جُزْءًا، وَأَنْزَلَ فِي الْأَرْضِ جُزْءًا وَاحِدًا، فَمِنْ ذَلِكَ الْجُزْءِ يَتَرَاحَمُ الْخَلْقُ، حَتَّى تَرْفَعَ الْفَرَسُ حَافِرَهَا عَنْ وَلَدِهَا خَشْيَةَ أَنْ تُصِيبَهُ",
     "explanationEs": "Allah dividió la misericordia en cien partes; retuvo noventa y nueve junto a Él y envió una sola parte a la tierra; de esa parte se compadecen las criaturas, hasta el punto de que la yegua levanta su pezuña de su cría por temor a lastimarla.",
     "note": "صحيح البخاري (6000) · صحيح",
     "noteEs": "Sahih al-Bujari 6000 · Sahih",
@@ -1087,7 +1087,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ يَٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةࣰ مَّرۡضِيَّةࣰ ﴾",
-    "explanationEs": "[Le será dicho al creyente:] \"¡Oh, alma que estás en paz con tu Señor Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo",
+    "explanationEs": "[Le será dicho al creyente:] \"¡Oh, alma que estás en paz con tu Señor! Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo.\"",
     "note": "سُورَةُ الْفَجْرِ (89:27-28)",
     "noteEs": "Sura Al-Fajr (89:27-28)",
     "audioUrls": [
@@ -1184,7 +1184,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ وَفِي ٱلۡأَرۡضِ ءَايَٰتࣱ لِّلۡمُوقِنِينَ وَفِيٓ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ ﴾",
-    "explanationEs": "En la Tierra hay signos para quienes tienen certeza interior También en ustedes mismos. ¿Es que no ven",
+    "explanationEs": "En la Tierra hay signos para quienes tienen certeza interior. También en ustedes mismos. ¿Es que no ven?",
     "note": "سُورَةُ الذَّارِيَاتِ (51:20-21)",
     "noteEs": "Sura Adh-Dhariyat (51:20-21)",
     "audioUrls": [
@@ -1309,7 +1309,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ ﴾",
-    "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones",
+    "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones?",
     "note": "سُورَةُ الرَّعْدِ (13:28)",
     "noteEs": "Sura Ar-Raad (13:28)",
     "audioUrls": [
@@ -1357,7 +1357,7 @@ const qalbData = [
     "note": "صحيح البخاري (6407) · صحيح",
     "noteEs": "Sahih al-Bujari 6407 · Sahih",
     "sharhAr": "شَبَّهَ النَّبِيُّ ﷺ الَّذِي يَذْكُرُ رَبَّهُ بِالْحَيِّ وَالَّذِي لَا يَذْكُرُهُ بِالْمَيِّتِ، لِأَنَّ الْقَلْبَ يَحْيَا بِذِكْرِ اللَّهِ وَيَمُوتُ بِالْغَفْلَةِ عَنْهُ. فَقَدْ يَكُونُ الْجَسَدُ يَتَحَرَّكُ وَيَأْكُلُ وَيَعْمَلُ وَلَكِنَّ الْقَلْبَ مَيِّتٌ لَا يَعْرِفُ رَبَّهُ وَلَا يَسْتَشْعِرُ عَظَمَتَهُ. وَفِي الْحَدِيثِ دَعْوَةٌ لِلْمُدَاوَمَةِ عَلَى الذِّكْرِ فِي كُلِّ حَالٍ لِيَبْقَى الْقَلْبُ حَيًّا.",
-    "sharhEs": "El Profeta ﷺ comparó a quien recuerda a su Señor con el vivo y a quien no, con el muerto, porque el corazón vive con el recuerdo de Allah y muere con la distracción. El cuerpo puede moverse, comer y trabajar, pero el corazón estar muerto, sin conocer a su Señor ni sentir Su grandeza. Es una invitación a mantener el recuerdo en todo estado para que el corazón siga vivo.",
+    "sharhEs": "El Profeta ﷺ comparó a quien recuerda a su Señor con el vivo y a quien no, con el muerto, porque el corazón vive con el recuerdo de Allah y muere con la distracción. El cuerpo puede moverse, comer y trabajar, pero el corazón está muerto, sin conocer a su Señor ni sentir Su grandeza. Es una invitación a mantener el recuerdo en todo estado para que el corazón siga vivo.",
     "sharhLabAr": "شَرْحُ الْحَدِيثِ",
     "sharhLabEs": "Explicación del hadiz",
     "itemNumber": 87,
@@ -1376,8 +1376,8 @@ const qalbData = [
     "itemNumber": 88
    },
    {
-    "text": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ، سُبْحَانَ اللَّهِ الْعَظِيمِ، سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
-    "explanationEs": "Dos palabras ligeras para la lengua, pesadas en la balanza y amadas por el Misericordioso: «Subhan Allahi-l-Azim, Subhan Allahi wa bihamdihi».",
+    "text": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ، سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+    "explanationEs": "Dos palabras ligeras para la lengua, pesadas en la balanza y amadas por el Misericordioso: «Subhan Allahi wa bihamdihi, Subhan Allahi-l-Azim».",
     "note": "صحيح البخاري (6406) · صحيح",
     "noteEs": "Sahih al-Bujari 6406 · Sahih",
     "sharhAr": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ لَا تَكَلُّفَ فِي قَوْلِهِمَا، وَلَكِنَّهُمَا ثَقِيلَتَانِ فِي الْمِيزَانِ يَوْمَ الْقِيَامَةِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ، وَهُمَا: «سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ». وَفِيهِمَا تَنْزِيهٌ لِلَّهِ عَنِ النَّقَائِصِ وَثَنَاءٌ عَلَيْهِ بِالْكَمَالِ، وَفِي الْحَدِيثِ تَرْغِيبٌ فِي الذِّكْرِ الْيَسِيرِ الدَّائِمِ، فَلَا يَسْتَهِنْ بِهِ الْعَبْدُ.",
@@ -1412,7 +1412,7 @@ const qalbData = [
   "titleEs": "Consciencia de Allah (muraqaba)",
   "stage": "muraqaba",
   "descAr": "استحضار أن الله يراك ويعلم سرّك وعلانيتك",
-  "descEs": "Tener presente que Allah te ve y conoce tu intimidad y tu manifiesto",
+  "descEs": "Tener presente que Allah te ve y conoce tu intimidad y lo que haces en público",
   "duas": [
    [
     "munajat",
@@ -1430,11 +1430,11 @@ const qalbData = [
   "items": [
    {
     "sharhAr": "أَخْبَرَ اللَّهُ أَنَّهُ خَلَقَ الْإِنْسَانَ وَيَعْلَمُ مَا تُوَسْوِسُ بِهِ نَفْسُهُ، وَأَنَّهُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ الْوَرِيدِ بِعِلْمِهِ وَإِحَاطَتِهِ؛ وَمَنْ عَلِمَ ذَلِكَ رَاقَبَ رَبَّهُ فِي خَلَوَاتِهِ.",
-    "sharhEs": "Allah informa de que creó al ser humano y conoce lo que le susurra su alma, y que está más cerca de él que su vena yugular con Su conocimiento y Su dominio; quien lo sabe vigila a su Señor en la intimidad.",
+    "sharhEs": "Allah informa de que creó al ser humano y conoce lo que le susurra su alma, y que está más cerca de él que su vena yugular con Su conocimiento y Su dominio; quien lo sabe es consciente de la mirada de su Señor en la intimidad.",
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ ﴾",
-    "explanationEs": "Creé al ser humano y sé cuáles son sus debilidades. Estoy más cerca de él que su propia vena yugular",
+    "explanationEs": "Creé al ser humano y sé lo que le susurra su propia alma. Estoy más cerca de él que su propia vena yugular",
     "note": "سُورَةُ ق (50:16)",
     "noteEs": "Sura Qaf (50:16)",
     "audioUrls": [
@@ -1490,12 +1490,12 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "يَا غُلَامُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ وَاعْلَمْ أَنَّ الأُمَّةَ لَوِ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوكَ بِشَيْءٍ لَمْ يَنْفَعُوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَكَ وَلَوِ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوكَ بِشَيْءٍ لَمْ يَضُرُّوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْكَ رُفِعَتِ الِأَقْلَامُ وَجَفَّتِ الصُّحُفُ",
+    "text": "يَا غُلَامُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ وَاعْلَمْ أَنَّ الأُمَّةَ لَوِ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوكَ بِشَيْءٍ لَمْ يَنْفَعُوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَكَ وَلَوِ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوكَ بِشَيْءٍ لَمْ يَضُرُّوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْكَ رُفِعَتِ الْأَقْلَامُ وَجَفَّتِ الصُّحُفُ",
     "explanationEs": "Muchacho, te enseñaré unas palabras: guarda a Allah y Él te guardará; guarda a Allah y Lo encontrarás ante ti. Si pides, pide a Allah; si buscas ayuda, busca la ayuda de Allah. Y sabe que si la comunidad entera se reuniera para beneficiarte con algo, solo te beneficiaría con lo que Allah ya escribió para ti; y si se reunieran para perjudicarte, solo te perjudicarían con lo que Allah ya escribió contra ti. Se levantaron las plumas y se secaron las páginas.",
     "note": "سنن الترمذي (2516) · صحيح (الألباني)",
     "noteEs": "Sunan at-Tirmidhi 2516 · Sahih (al-Albani)",
     "sharhAr": "هَذِهِ وَصِيَّةٌ جَامِعَةٌ أَوْصَى بِهَا النَّبِيُّ ﷺ ابْنَ عَبَّاسٍ وَكَانَ غُلَامًا: «احْفَظِ اللَّهَ يَحْفَظْكَ»، أَيْ احْفَظْ حُدُودَهُ وَأَوَامِرَهُ يَحْفَظْكَ فِي دِينِكَ وَدُنْيَاكَ. «احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ»، وَ«تَعَرَّفْ إِلَى اللَّهِ فِي الرَّخَاءِ يَعْرِفْكَ فِي الشِّدَّةِ»، وَإِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ، وَاعْلَمْ أَنَّ مَا أَصَابَكَ لَمْ يَكُنْ لِيُخْطِئَكَ.",
-    "sharhEs": "Es un consejo amplio que el Profeta ﷺ dio a Ibn Abbas siendo muchacho: «Guarda a Allah y Él te guardará», es decir, guarda Sus límites y órdenes y Él te guardará en tu religión y tu vida; «guarda a Allah y Lo encontrarás ante ti»; «conoce a Allah en la bonanza y Él te conocerá en la dificultad»; si pides, pide a Allah, y si buscas ayuda, búscala en Allah; y sabe que lo que te alcanzó no podía errarte.",
+    "sharhEs": "Es un consejo amplio que el Profeta ﷺ dio a Ibn Abbas siendo muchacho: «Guarda a Allah y Él te guardará», es decir, guarda Sus límites y órdenes y Él te guardará en tu religión y tu vida; «guarda a Allah y Lo encontrarás ante ti»; «conoce a Allah en la bonanza y Él te conocerá en la dificultad»; si pides, pide a Allah, y si buscas ayuda, búscala en Allah; y sabe que lo que te alcanzó no podía pasarte de largo.",
     "sharhLabAr": "شَرْحُ الْحَدِيثِ",
     "sharhLabEs": "Explicación del hadiz",
     "itemNumber": 96
@@ -1576,7 +1576,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ وَٱبۡتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ ﴾",
-    "explanationEs": "Gánate el Paraíso con lo que Dios te ha concedido, y no te olvides que también puedes disfrutar de lo que Dios ha hecho lícito en esta vida. Sé generoso [con tu prójimo] como Dios lo es contigo, y no contamines la tierra; Dios no ama a los que contaminan [a sabiendas]",
+    "explanationEs": "Gánate el Paraíso con lo que Dios te ha concedido, y no te olvides de que también puedes disfrutar de lo que Dios ha hecho lícito en esta vida. Sé generoso [con tu prójimo] como Dios lo es contigo, y no contamines la tierra; Dios no ama a los que contaminan [a sabiendas]",
     "note": "سُورَةُ الْقَصَصِ (28:77)",
     "noteEs": "Sura Al-Qasas (28:77)",
     "audioUrls": [
@@ -1684,7 +1684,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ ﴾",
-    "explanationEs": "¿Acaso no sabe que Dios lo ve",
+    "explanationEs": "¿Acaso no sabe que Dios lo ve?",
     "note": "سُورَةُ الْعَلَقِ (96:14)",
     "noteEs": "Sura Al-Alaq (96:14)",
     "audioUrls": [
@@ -1731,7 +1731,7 @@ const qalbData = [
     "note": "صحيح البخاري (24) · صحيح",
     "noteEs": "Sahih al-Bujari 24 · Sahih",
     "sharhAr": "مَرَّ النَّبِيُّ ﷺ بِرَجُلٍ مِنَ الْأَنْصَارِ وَهُوَ يَعِظُ أَخَاهُ فِي الْحَيَاءِ، يَقُولُ: إِنَّكَ تَسْتَحِي، كَأَنَّهُ يَقُولُ: قَدْ أَضَرَّ بِكَ. فَقَالَ ﷺ: «دَعْهُ، فَإِنَّ الْحَيَاءَ مِنَ الْإِيمَانِ». لِأَنَّ الْحَيَاءَ يَمْنَعُ صَاحِبَهُ مِنَ الْقَبَائِحِ وَيَحُثُّهُ عَلَى الْمَحَاسِنِ، وَهُوَ خُلُقٌ يَجْمَلُ بِالْمُسْلِمِ أَنْ يَتَحَلَّى بِهِ، وَلَا يَنْبَغِي أَنْ يَكُونَ سَبَبًا لِتَرْكِ الْحَقِّ.",
-    "sharhEs": "El Profeta ﷺ pasó junto a un hombre de los ansar que reprendía a su hermano por su pudor, diciéndole como que le perjudicaba. El Profeta ﷺ dijo: «Déjalo, pues el pudor forma parte de la fe». El pudor frena de lo vergonzoso e impulsa a lo bello; es un rasgo que adorna al musulmán, aunque no debe ser pretexto para abandonar el derecho o la verdad.",
+    "sharhEs": "El Profeta ﷺ pasó junto a un hombre de los Ansar que reprendía a su hermano por su pudor, diciéndole como si le perjudicara. El Profeta ﷺ dijo: «Déjalo, pues el pudor forma parte de la fe». El pudor frena de lo vergonzoso e impulsa a lo bello; es un rasgo que adorna al musulmán, aunque no debe ser pretexto para abandonar el derecho o la verdad.",
     "sharhLabAr": "شَرْحُ الْحَدِيثِ",
     "sharhLabEs": "Explicación del hadiz",
     "itemNumber": 111,
@@ -1750,12 +1750,12 @@ const qalbData = [
     "itemNumber": 112
    },
    {
-    "text": "إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلَامِ النُّبُوَّةِ، إِذَا لَمْ تَسْتَحِي فَافْعَلْ مَا شِئْتَ",
+    "text": "إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلَامِ النُّبُوَّةِ الْأُولَى: إِذَا لَمْ تَسْتَحِ فَافْعَلْ مَا شِئْتَ",
     "explanationEs": "De lo que la gente ha recibido de las palabras de la profecía anterior: si no tienes pudor, haz lo que quieras.",
     "note": "صحيح البخاري (3483) · صحيح",
     "noteEs": "Sahih al-Bujari 3483 · Sahih",
     "sharhAr": "أَخْبَرَ النَّبِيُّ ﷺ أَنَّ مِمَّا بَلَغَ النَّاسَ مِنْ كَلَامِ النُّبُوَّاتِ الْأُولَى: «إِذَا لَمْ تَسْتَحِ فَاصْنَعْ مَا شِئْتَ». وَلِلْعُلَمَاءِ فِي مَعْنَاهَا قَوْلَانِ: أَنَّهَا أَمْرُ تَهْدِيدٍ، أَيْ افْعَلْ مَا شِئْتَ فَسَتُحَاسَبُ، أَوْ أَنَّ مَنْ لَا حَيَاءَ لَهُ لَا يَرْدَعُهُ شَيْءٌ عَنِ الْقَبِيحِ فَيَفْعَلُ مَا يَشَاءُ. وَفِي كِلَا الْمَعْنَيَيْنِ بَيَانٌ لِمَنْزِلَةِ الْحَيَاءِ حَارِسًا لِلْخُلُقِ وَالدِّينِ.",
-    "sharhEs": "El Profeta ﷺ informó de que entre lo que llegó a la gente de las palabras de las profecías anteriores está: «Si no tienes pudor, haz lo que quieras». Los sabios dieron dos explicaciones: que es una orden de advertencia (haz lo que quieras, que serás pedido cuentas), o que quien carece de pudor no tiene nada que lo frene de lo feo y hace lo que quiere. En ambas se ve el lugar del pudor como guardián del carácter y de la religión.",
+    "sharhEs": "El Profeta ﷺ informó de que entre lo que llegó a la gente de las palabras de las profecías anteriores está: «Si no tienes pudor, haz lo que quieras». Los sabios dieron dos explicaciones: que es una orden de advertencia (haz lo que quieras, que se te pedirán cuentas), o que quien carece de pudor no tiene nada que lo frene de lo feo y hace lo que quiere. En ambas se ve el lugar del pudor como guardián del carácter y de la religión.",
     "sharhLabAr": "شَرْحُ الْحَدِيثِ",
     "sharhLabEs": "Explicación del hadiz",
     "itemNumber": 113
@@ -1825,7 +1825,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ ﴾",
-    "explanationEs": "Y si Mis siervos te preguntan por Mí [¡oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán",
+    "explanationEs": "Y si Mis siervos te preguntan por Mí [¡oh, Muhammad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que Me obedezcan y crean en Mí, que así se encaminarán",
     "note": "سُورَةُ الْبَقَرَةِ (2:186)",
     "noteEs": "Sura Al-Baqara (2:186)",
     "audioUrls": [
@@ -1840,7 +1840,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ وَلَلۡأٓخِرَةُ خَيۡرࣱ لَّكَ مِنَ ٱلۡأُولَىٰ وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ ﴾",
-    "explanationEs": "que tu Señor no te ha abandonado ni aborrecido [oh, Mujámmad] La vida del más allá será mejor para ti que esta Tu Señor te agraciará y te complacerás",
+    "explanationEs": "que tu Señor no te ha abandonado ni aborrecido [oh, Muhammad]. La vida del más allá será mejor para ti que esta. Tu Señor te agraciará y te complacerás",
     "note": "سُورَةُ الضُّحَى (93:3-5)",
     "noteEs": "Sura Ad-Duha (93:3-5)",
     "audioUrls": [
@@ -1865,7 +1865,7 @@ const qalbData = [
     "subtitleEs": "Hadices"
    },
    {
-    "text": "قَالَ اللَّهُ يَا ابْنَ آدَمَ إِنَّكَ مَا دَعَوْتَنِي وَرَجَوْتَنِي غَفَرْتُ لَكَ عَلَى مَا كَانَ فِيكَ وَلَا أُبَالِي يَا ابْنَ آدَمَ لَوْ بَلَغَتْ ذُنُوبُكَ عَنَانَ السَّمَاءِ ثُمَّ اسْتَغْفَرْتَنِي غَفَرْتُ لَكَ وَلَا أُبَالِي يَا ابْنَ آدَمَ إِنَّكَ لَوْ أَتَيْتَنِي بِقُرَابِ الِأَرْضِ خَطَايَا ثُمَّ لَقِيتَنِي لَا تُشْرِكُ بِي شَيْئًا لِأَتَيْتُكَ بِقُرَابِهَا مَغْفِرَةً",
+    "text": "قَالَ اللَّهُ يَا ابْنَ آدَمَ إِنَّكَ مَا دَعَوْتَنِي وَرَجَوْتَنِي غَفَرْتُ لَكَ عَلَى مَا كَانَ فِيكَ وَلَا أُبَالِي يَا ابْنَ آدَمَ لَوْ بَلَغَتْ ذُنُوبُكَ عَنَانَ السَّمَاءِ ثُمَّ اسْتَغْفَرْتَنِي غَفَرْتُ لَكَ وَلَا أُبَالِي يَا ابْنَ آدَمَ إِنَّكَ لَوْ أَتَيْتَنِي بِقُرَابِ الْأَرْضِ خَطَايَا ثُمَّ لَقِيتَنِي لَا تُشْرِكُ بِي شَيْئًا لِأَتَيْتُكَ بِقُرَابِهَا مَغْفِرَةً",
     "explanationEs": "Allah dijo: «¡Hijo de Adán! Mientras Me invoques y esperes en Mí, te perdonaré lo que haya en ti sin importarme. ¡Hijo de Adán! Aunque tus pecados alcanzaran las nubes del cielo y Me pidieras perdón, te perdonaría sin importarme. ¡Hijo de Adán! Si vinieras a Mí con pecados casi del tamaño de la tierra y Me encontraras sin asociarme nada, te traería un perdón casi del tamaño de ella.»",
     "note": "سنن الترمذي (3540) · حسن (الترمذي)، صحيح (الألباني)",
     "noteEs": "Sunan at-Tirmidhi 3540 · Hasan (at-Tirmidhi); sahih (al-Albani)",

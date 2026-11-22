@@ -28,8 +28,8 @@
     } catch (e) { return null; }
   }
   var SEC_NAMES = {
-    azkar: ['أذكار', 'Azkar'], adya: ['أدعية', 'Súplicas'], munajat: ['مناجاة', 'Munayat'],
-    ruqyah: ['رقية', 'Ruqya'], asma: ['الأسماء الحسنى', 'Nombres de Allah'], glosario: ['معجم', 'Glosario'], qalb: ['رحلة القلب', 'Viaje del corazón']
+    azkar: ['أذكار', 'Azkar'], adya: ['أدعية', 'Súplicas'], munajat: ['مناجاة', 'Munajat'],
+    ruqyah: ['رقية', 'Ruqya'], asma: ['الأسماء الحسنى', 'Nombres de Allah'], glosario: ['معجم', 'Glosario'], qalb: ['رحلة القلب', 'El viaje del corazón']
   };
 
   var CSS = [
@@ -132,7 +132,7 @@
       card.type = 'button';
       var left = mk('div');
       left.appendChild(mk('span', '', es ? (g.titleEs || g.titleAr) : g.titleAr));
-      left.appendChild(mk('small', '', (SEC_NAMES[p[0]] ? SEC_NAMES[p[0]][es ? 1 : 0] : p[0]) + ' · ' + (g.items ? g.items.length : 0) + (es ? ' elementos' : '')));
+      left.appendChild(mk('small', '', (SEC_NAMES[p[0]] ? SEC_NAMES[p[0]][es ? 1 : 0] : p[0]) + ' · ' + (g.items ? g.items.length : 0) + (es ? ' elementos' : ' عَنَاصِر')));
       card.appendChild(left);
       card.appendChild(mk('span', '', es ? '→' : '←'));
       card.onclick = function () { openGroup(p[1], false, p[0]); };
@@ -215,7 +215,7 @@
       groups: [['azkar', 'istighfar_tawbah'], ['adya', 'adya_tawba_maghfirah'], ['munajat', 'perdon'], ['munajat', 'arrepentimiento']] },
     { id: 'protect', emo: '🛡️', ar: 'أَحْتَاجُ إِلَى الْحِمَايَةِ', es: 'Necesito protección',
       groups: [['azkar', 'sabah'], ['azkar', 'masaa'], ['azkar', 'waswasa'], ['azkar', 'radd_kayd_shayatin'], ['azkar', 'himayat_din'], ['munajat', 'refugio'], ['ruqyah', 'ruqyah_shariyah_complete_healing'], ['ruqyah', 'ruqyah_bayt']] },
-    { id: 'grief', emo: '😔', ar: 'أَنَا حَزِينٌ', es: 'Estoy triste / de duelo',
+    { id: 'grief', emo: '😔', ar: 'أَنَا حَزِينٌ أَوْ فَقَدْتُ عَزِيزًا', es: 'Estoy triste o de luto',
       groups: [['adya', 'adya_hamm_huzn'], ['azkar', 'janaiz'], ['munajat', 'alivio'], ['munajat', 'final']] },
     { id: 'anger', emo: '😡', ar: 'أَنَا غَاضِبٌ', es: 'Estoy enfadado',
       groups: [['azkar', 'waswasa'], ['munajat', 'refugio'], ['munajat', 'guia']] },
@@ -229,7 +229,7 @@
       groups: [['adya', 'adya_karb_shidda'], ['adya', 'adya_anbiya'], ['munajat', 'alivio'], ['munajat', 'confianza']] }
   ];
   var ZG = ['linear-gradient(135deg,#059669,#115e59)', 'linear-gradient(135deg,#0284c7,#0f766e)', 'linear-gradient(135deg,#0d9488,#065f46)', 'linear-gradient(135deg,#0891b2,#0369a1)', 'linear-gradient(135deg,#047857,#164e63)', 'linear-gradient(135deg,#14b8a6,#0369a1)'];
-  var TITLE = ['دُعَاءٌ حَسَبَ الْحَالَةِ', 'Súplicas según la situación'];
+  var TITLE = ['أَدْعِيَةٌ حَسَبَ الْحَالَةِ', 'Súplicas según la situación'];
   var SUB = ['اختر حالتك لتظهر لك الأدعية المناسبة', 'Elige cómo te sientes y verás las súplicas relacionadas'];
 
   var view = null;
@@ -275,7 +275,7 @@
         card.type = 'button';
         var left = mk('div');
         left.appendChild(mk('span', '', es ? (g.titleEs || g.titleAr) : g.titleAr));
-        left.appendChild(mk('small', '', (SEC_NAMES[gp[0]] ? SEC_NAMES[gp[0]][es ? 1 : 0] : gp[0]) + ' · ' + (g.items ? g.items.length : 0) + (es ? ' elementos' : '')));
+        left.appendChild(mk('small', '', (SEC_NAMES[gp[0]] ? SEC_NAMES[gp[0]][es ? 1 : 0] : gp[0]) + ' · ' + (g.items ? g.items.length : 0) + (es ? ' elementos' : ' عَنَاصِر')));
         card.appendChild(left);
         card.appendChild(mk('span', '', es ? '→' : '←'));
         card.onclick = function () { openGroup(gp[1], false, gp[0]); };
@@ -332,7 +332,7 @@
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Situaciones.webp" alt="دعاء حسب الحالة" class="home-category-icon" loading="lazy" decoding="async"></span>' +
       '<span class="block"><span class="block text-lg sm:text-xl font-bold" id="btnSitTitle"></span><span class="block text-teal-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1" id="btnSitSub"></span></span>';
     var sp = [card.querySelector('#btnSitTitle'), card.querySelector('#btnSitSub')];
-    sp[0].textContent = es ? 'Súplicas según la situación' : 'دعاء حسب الحالة';
+    sp[0].textContent = es ? 'Súplicas según la situación' : 'أَدْعِيَةٌ حَسَبَ الْحَالَةِ';
     sp[1].textContent = es ? 'Elige cómo te sientes' : 'اختر حالتك';
   }
   var origLang = window.applyLanguageUI;

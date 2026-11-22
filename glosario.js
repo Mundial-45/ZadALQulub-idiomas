@@ -9,7 +9,7 @@ const glosarioData = [
         "isInfo": true,
         "text": "مُعْجَمُ الْمُصْطَلَحَاتِ الْإِسْلَامِيَّةِ",
         "explanationAr": "• يَجْمَعُ هَذَا الْمُعْجَمُ الْمُصْطَلَحَاتِ الْإِسْلَامِيَّةَ الَّتِي يَكْثُرُ وُرُودُهَا فِي الْعَقِيدَةِ وَالْعِبَادَاتِ وَالتَّزْكِيَةِ وَالْأَحْكَامِ وَالسِّيرَةِ، مَعَ شَرْحٍ مُخْتَصَرٍ لِكُلِّ مُصْطَلَحٍ.\n• وَاعْتُمِدَ فِي شَرْحِ الْمُصْطَلَحَاتِ عَلَى: إِسْلَام وَيْب (islamweb.net)، وَمَوْقِعِ الشَّيْخِ ابْنِ بَازٍ (binbaz.org.sa)، وَالدُّرَرِ السَّنِيَّةِ (dorar.net)، وَالْإِسْلَام سُؤَال وَجَوَاب (islamqa.info)، وَقَدْ وُثِّقَ كُلُّ مُصْطَلَحٍ مِنْ مَصْدَرٍ مِنْهَا.\n• وَلَا يُكَرَّرُ رَابِطُ الْمَصْدَرِ فِي كُلِّ بِطَاقَةٍ؛ فَالْمَصَادِرُ مَذْكُورَةٌ هُنَا.",
-        "explanationEs": "• Este glosario reúne los términos islámicos más frecuentes en la creencia, la adoración, la purificación del alma, las normas y la biografía del Profeta ﷺ, con una explicación breve de cada uno.\n• Las explicaciones de los términos se basan en: IslamWeb (islamweb.net), la web del Sheij Ibn Baz (binbaz.org.sa) y Al-Durar al-Saniyya (dorar.net) e IslamQA (islamqa.info); cada término se verificó en alguna de estas fuentes.\n• El enlace de la fuente no se repite en cada tarjeta: las fuentes se indican aquí."
+        "explanationEs": "• Este glosario reúne los términos islámicos más frecuentes en la creencia, la adoración, la purificación del alma, las normas y la biografía del Profeta ﷺ, con una explicación breve de cada uno.\n• Las explicaciones de los términos se basan en: IslamWeb (islamweb.net), la web del Sheij Ibn Baz (binbaz.org.sa), Al-Durar al-Saniyya (dorar.net) e IslamQA (islamqa.info); cada término se verificó en alguna de estas fuentes.\n• El enlace de la fuente no se repite en cada tarjeta: las fuentes se indican aquí."
       }
     ]
   },
@@ -221,7 +221,7 @@ const glosarioData = [
       {
         "itemNumber": 108,
         "text": "الْبَرْزَخُ",
-        "latin": "Al-Barzaj",
+        "latin": "Al-Barzakh",
         "explanationAr": "الْمَرْحَلَةُ الَّتِي بَيْنَ مَوْتِ الْإِنْسَانِ وَبَعْثِهِ يَوْمَ الْقِيَامَةِ.",
         "explanationEs": "El Barzaj\nLa etapa entre la muerte de la persona y su resurrección el Día del Juicio. En ella se vive la vida de la tumba.",
         "sourceName": "إسلام ويب",
@@ -430,7 +430,7 @@ const glosarioData = [
         "text": "الرَّكْعَةُ",
         "latin": "Rakʿa",
         "explanationAr": "وَحْدَةٌ مِنَ الصَّلَاةِ تَشْمَلُ الْقِيَامَ وَالْقِرَاءَةَ وَالرُّكُوعَ وَالسَّجْدَتَيْنِ.",
-        "explanationEs": "Rakaa (unidad de la oración)\nCada unidad de la oración: estar de pie con la recitación, la inclinación (ruku) y las dos prosternaciones (suyud).",
+        "explanationEs": "Rak‘a (unidad de la oración)\nCada unidad de la oración: estar de pie con la recitación, la inclinación (ruku) y las dos prosternaciones (suyud).",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/40257/"
@@ -460,7 +460,7 @@ const glosarioData = [
         "text": "الْوِتْرُ",
         "latin": "Witr",
         "explanationAr": "صَلَاةٌ وِتْرٌ (رَكْعَةٌ أَوْ ثَلَاثٌ أَوْ أَكْثَرُ) تُخْتَمُ بِهَا صَلَاةُ اللَّيْلِ، وَوَقْتُهَا بَيْنَ الْعِشَاءِ وَطُلُوعِ الْفَجْرِ، وَهِيَ سُنَّةٌ مُؤَكَّدَةٌ.",
-        "explanationEs": "Witr\nOración de número impar de rakaas (una, tres o más) con la que se cierra la oración de la noche; su tiempo va del Isha al alba. Es una Sunna muy recomendada.",
+        "explanationEs": "Witr\nOración de número impar de rak‘as (una, tres o más) con la que se cierra la oración de la noche; su tiempo va de la ‘Isha al alba. Es una sunna reforzada.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/1237/"
@@ -470,7 +470,7 @@ const glosarioData = [
         "text": "الْقُنُوتُ",
         "latin": "Qunūt",
         "explanationAr": "الدُّعَاءُ فِي مَحَلٍّ مَخْصُوصٍ مِنَ الْقِيَامِ فِي الصَّلَاةِ.",
-        "explanationEs": "Qunut\nSúplica que se hace de pie en la oración, en el Witr o en el Fajr según las escuelas.",
+        "explanationEs": "Qunut\nSúplica que se hace de pie en la oración, en el Witr o en el Fayr según las escuelas.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/1255/"
@@ -600,7 +600,7 @@ const glosarioData = [
         "text": "السُّحُورُ",
         "latin": "Suḥūr",
         "explanationAr": "طَعَامُ السَّحَرِ وَشَرَابُهُ قُبَيْلَ طُلُوعِ الْفَجْرِ لِمَنْ أَرَادَ الصِّيَامَ، وَهُوَ مُسْتَحَبٌّ وَفِيهِ بَرَكَةٌ.",
-        "explanationEs": "Suhur\nComida y bebida que se toma poco antes del alba quien quiere ayunar; es recomendada y en ella hay bendición.",
+        "explanationEs": "Suhur\nComida y bebida que toma, poco antes del alba, quien quiere ayunar; es recomendada y en ella hay bendición.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2649/"
@@ -698,7 +698,7 @@ const glosarioData = [
       {
         "itemNumber": 121,
         "text": "الِاسْتِخَارَةُ",
-        "latin": "Al-istijāra",
+        "latin": "Al-istikhāra",
         "explanationAr": "طَلَبُ الْخِيَرَةِ مِنَ اللَّهِ فِي أَمْرٍ يَحَارُ فِيهِ الْعَبْدُ، بِرَكْعَتَيْنِ ثُمَّ دُعَاءٍ بَعْدَ السَّلَامِ، ثُمَّ يَسْتَشِيرُ أَهْلَ النُّصْحِ.",
         "explanationEs": "La istijara\nPedir a Allah que elija lo mejor ante una decisión dudosa: dos rakʿas y la súplica prescrita tras el saludo. Después conviene consultar a gente sincera y sabia.",
         "sourceName": "موقع ابن باز",
@@ -884,7 +884,7 @@ const glosarioData = [
     "items": [
       {
         "text": "الصَّلَوَاتُ الْخَمْسُ الْمَفْرُوضَةُ",
-        "latin": "Aṣ-ṣalawāt al-jams al-mafrūḍa",
+        "latin": "Aṣ-ṣalawāt al-khams al-mafrūḍa",
         "explanationAr": "خَمْسُ صَلَوَاتٍ فِي الْيَوْمِ وَاللَّيْلَةِ، لِكُلِّ صَلَاةٍ وَقْتٌ مَحْدُودٌ لَا تَصِحُّ قَبْلَهُ وَيَحْرُمُ تَأْخِيرُهَا عَنْهُ بِلَا عُذْرٍ، قَالَ تَعَالَى: ﴿إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا﴾ [النساء: 103]. عَدَدُ رَكَعَاتِهَا: الْفَجْرُ 2، الظُّهْرُ 4، الْعَصْرُ 4، الْمَغْرِبُ 3، الْعِشَاءُ 4. وَقَدْ بَيَّنَ النَّبِيُّ ﷺ أَوْقَاتَهَا فِي حَدِيثِ عَبْدِ اللَّهِ بْنِ عَمْرٍو (صحيح مسلم ٦١٢).",
         "explanationEs": "Las cinco oraciones obligatorias\nCinco oraciones al día y la noche, cada una con un tiempo fijado: no valen antes de que empiece y está prohibido retrasarlas sin excusa más allá de su fin (Corán 4:103). Rak‘as: Fayr 2, Dhuhr 4, ‘Asr 4, Magrib 3, ‘Isha 4. El Profeta ﷺ explicó sus horarios en el hadiz de ‘Abdullah ibn ‘Amr (Sahih Muslim 612). Las cinco siguientes tarjetas detallan el tiempo de cada una.",
         "sourceName": "إسلام ويب",
@@ -955,8 +955,8 @@ const glosarioData = [
       {
         "text": "السُّنَنُ الرَّوَاتِبُ",
         "latin": "As-sunan ar-rawātib",
-        "explanationAr": "سُنَنٌ مُؤَكَّدَةٌ حَافَظَ عَلَيْهَا النَّبِيُّ ﷺ مَعَ الْفَرَائِضِ، وَهِيَ اثْنَتَا عَشْرَةَ رَكْعَةً: أَرْبَعٌ قَبْلَ الظُّهْرِ بِتَسْلِيمَتَيْنِ وَثِنْتَانِ بَعْدَهُ، وَثِنْتَانِ بَعْدَ الْمَغْرِبِ، وَثِنْتَانِ بَعْدَ الْعِشَاءِ، وَثِنْتَانِ قَبْلَ الْفَجْرِ. قَالَ ﷺ: «مَنْ صَلَّى ثِنْتَيْ عَشْرَةَ رَكْعَةً فِي يَوْمٍ وَلَيْلَةٍ بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ» (صحيح مسلم ٧٢٨). وَقْتُ كُلِّ سُنَّةٍ قَبْلِيَّةٍ بَعْدَ دُخُولِ وَقْتِ الْفَرِيضَةِ إِلَى إِقَامَتِهَا، وَالْبَعْدِيَّةِ بَعْدَ الْفَرِيضَةِ. وَفِي السَّفَرِ الْأَفْضَلُ تَرْكُهَا إِلَّا سُنَّةَ الْفَجْرِ وَالْوِتْرَ. وَيُسْتَحَبُّ أَيْضًا أَرْبَعٌ قَبْلَ الْعَصْرِ وَهِيَ غَيْرُ رَاتِبَةٍ.",
-        "explanationEs": "Las sunan rawatib (sunnas regulares)\nSon las prácticas voluntarias reforzadas que el Profeta ﷺ mantenía junto a las obligatorias: 12 rak‘as en total — 4 antes del Dhuhr (de 2 en 2) y 2 después, 2 después del Magrib, 2 después de la ‘Isha y 2 antes del Fayr. Dijo ﷺ: «Quien haga doce rak‘as voluntarias en un día y una noche, se le construirá por ellas una casa en el Paraíso» (Sahih Muslim 728). Las de antes se hacen una vez entrado el tiempo de la obligatoria y antes de su iqama; las de después, al terminarla. De viaje lo mejor es omitirlas, salvo la sunna del Fayr y el Witr. También se recomiendan 4 rak‘as antes del ‘Asr, pero no son «rawatib».",
+        "explanationAr": "سُنَنٌ مُؤَكَّدَةٌ حَافَظَ عَلَيْهَا النَّبِيُّ ﷺ مَعَ الْفَرَائِضِ، وَهِيَ اثْنَتَا عَشْرَةَ رَكْعَةً: أَرْبَعٌ قَبْلَ الظُّهْرِ بِتَسْلِيمَتَيْنِ وَثِنْتَانِ بَعْدَهُ، وَثِنْتَانِ بَعْدَ الْمَغْرِبِ، وَثِنْتَانِ بَعْدَ الْعِشَاءِ، وَثِنْتَانِ قَبْلَ الْفَجْرِ. قَالَ ﷺ: «مَنْ صَلَّى ثِنْتَيْ عَشْرَةَ رَكْعَةً فِي يَوْمٍ وَلَيْلَةٍ بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ» (صحيح مسلم ٧٢٨، وَبِنَحْوِ هَذَا اللَّفْظِ عِنْدَ التِّرْمِذِيِّ ٤١٤). وَقْتُ كُلِّ سُنَّةٍ قَبْلِيَّةٍ بَعْدَ دُخُولِ وَقْتِ الْفَرِيضَةِ إِلَى إِقَامَتِهَا، وَالْبَعْدِيَّةِ بَعْدَ الْفَرِيضَةِ. وَفِي السَّفَرِ الْأَفْضَلُ تَرْكُهَا إِلَّا سُنَّةَ الْفَجْرِ وَالْوِتْرَ. وَيُسْتَحَبُّ أَيْضًا أَرْبَعٌ قَبْلَ الْعَصْرِ وَهِيَ غَيْرُ رَاتِبَةٍ.",
+        "explanationEs": "Las sunan rawatib (sunnas regulares)\nSon las prácticas voluntarias reforzadas que el Profeta ﷺ mantenía junto a las obligatorias: 12 rak‘as en total — 4 antes del Dhuhr (de 2 en 2) y 2 después, 2 después del Magrib, 2 después de la ‘Isha y 2 antes del Fayr. Dijo ﷺ: «Quien haga doce rak‘as voluntarias en un día y una noche, se le construirá por ellas una casa en el Paraíso» (Sahih Muslim 728, y con esta redacción en at-Tirmidhi 414). Las de antes se hacen una vez entrado el tiempo de la obligatoria y antes de su iqama; las de después, al terminarla. De viaje lo mejor es omitirlas, salvo la sunna del Fayr y el Witr. También se recomiendan 4 rak‘as antes del ‘Asr, pero no son «rawatib».",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
         "sourceUrl": "https://binbaz.org.sa/fatwas/7170/",
@@ -995,8 +995,8 @@ const glosarioData = [
       {
         "text": "قِيَامُ اللَّيْلِ وَالتَّهَجُّدُ",
         "latin": "Qiyām al-layl wa-t-tahajjud",
-        "explanationAr": "صَلَاةُ التَّطَوُّعِ فِي اللَّيْلِ، وَهِيَ أَفْضَلُ النَّوَافِلِ بَعْدَ الرَّوَاتِبِ وَأَفْضَلُ الصَّلَاةِ بَعْدَ الْفَرِيضَةِ؛ لَيْسَ لَهَا عَدَدٌ مَحْصُورٌ. وَقْتُهَا مِنْ بَعْدِ الْعِشَاءِ إِلَى الْفَجْرِ، وَأَفْضَلُهُ آخِرُ اللَّيْلِ، وَأَحَبُّ الصَّلَاةِ إِلَى اللَّهِ صَلَاةُ دَاوُدَ: يَنَامُ نِصْفَ اللَّيْلِ وَيَقُومُ ثُلُثَهُ وَيَنَامُ سُدُسَهُ (صحيح مسلم ١١٥٩). وَيُسَمِّيهَا بَعْضُهُمْ تَهَجُّدًا إِذَا كَانَتْ بَعْدَ نَوْمٍ.",
-        "explanationEs": "Oración nocturna (qiyam al-layl / tahayyud)\nOración voluntaria de la noche, la más virtuosa tras la obligatoria y las sunnas; no tiene número fijo. Va de después de la ‘Isha hasta el alba, y lo mejor es el último tercio. La oración más amada por Allah es la de Dawud: dormía la mitad de la noche, rezaba un tercio y dormía un sexto (Sahih Muslim 1159). Algunos llaman «tahayyud» a la que se hace tras haber dormido.",
+        "explanationAr": "صَلَاةُ التَّطَوُّعِ فِي اللَّيْلِ، وَهِيَ أَفْضَلُ الصَّلَاةِ بَعْدَ الْفَرِيضَةِ؛ لَيْسَ لَهَا عَدَدٌ مَحْصُورٌ. وَقْتُهَا مِنْ بَعْدِ الْعِشَاءِ إِلَى الْفَجْرِ، وَأَفْضَلُهُ آخِرُ اللَّيْلِ، وَأَحَبُّ الصَّلَاةِ إِلَى اللَّهِ صَلَاةُ دَاوُدَ: يَنَامُ نِصْفَ اللَّيْلِ وَيَقُومُ ثُلُثَهُ وَيَنَامُ سُدُسَهُ (صحيح مسلم ١١٥٩). وَيُسَمِّيهَا بَعْضُهُمْ تَهَجُّدًا إِذَا كَانَتْ بَعْدَ نَوْمٍ.",
+        "explanationEs": "Oración nocturna (qiyam al-layl / tahayyud)\nOración voluntaria de la noche, la más virtuosa tras las obligatorias; no tiene número fijo. Va de después de la ‘Isha hasta el alba, y lo mejor es el último tercio. La oración más amada por Allah es la de Dawud: dormía la mitad de la noche, rezaba un tercio y dormía un sexto (Sahih Muslim 1159). Algunos llaman «tahayyud» a la que se hace tras haber dormido.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
         "sourceUrl": "https://binbaz.org.sa/fatwas/18313/",
@@ -1025,7 +1025,7 @@ const glosarioData = [
       {
         "text": "سُنَّةُ الْوُضُوءِ",
         "latin": "Sunnat al-wuḍūʾ",
-        "explanationAr": "رَكْعَتَانِ بَعْدَ الْوُضُوءِ؛ قَالَ ﷺ: «مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا ثُمَّ صَلَّى رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ» (متفق عليه). سُنَّةٌ مُؤَكَّدَةٌ لَا إِثْمَ فِي تَرْكِهَا، وَالْأَفْضَلُ المُبَادَرَةُ بِهَا، وَتُصَلَّى فِي أَيِّ وَقْتٍ، وَتَقُومُ مَقَامَهَا تَحِيَّةُ الْمَسْجِدِ أَوِ الرَّاتِبَةُ.",
+        "explanationAr": "رَكْعَتَانِ بَعْدَ الْوُضُوءِ؛ قَالَ ﷺ: «مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا ثُمَّ صَلَّى رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ» (متفق عليه). سُنَّةٌ مُؤَكَّدَةٌ لَا إِثْمَ فِي تَرْكِهَا، وَالْأَفْضَلُ الْمُبَادَرَةُ بِهَا، وَتُصَلَّى فِي أَيِّ وَقْتٍ، وَتَقُومُ مَقَامَهَا تَحِيَّةُ الْمَسْجِدِ أَوِ الرَّاتِبَةُ.",
         "explanationEs": "La sunna del wudu\n2 rak‘as tras la ablución: «Quien haga la ablución como esta mía y luego rece dos rak‘as sin distraerse en ellas, se le perdonan sus pecados pasados» (al-Bujari y Muslim). Es sunna reforzada, no hay pecado en omitirla; lo mejor es hacerla enseguida, a cualquier hora, y el saludo a la mezquita o una rawatib la cubren.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
@@ -1037,6 +1037,9 @@ const glosarioData = [
         "latin": "Ṣalāt al-istikhāra",
         "explanationAr": "رَكْعَتَانِ مِنْ غَيْرِ الْفَرِيضَةِ لِمَنْ هَمَّ بِأَمْرٍ مُبَاحٍ وَتَرَدَّدَ فِيهِ، ثُمَّ يَدْعُو بِدُعَاءِ الِاسْتِخَارَةِ الْمَأْثُورِ؛ رَوَاهُ الْبُخَارِيُّ (١١٦٦) مِنْ حَدِيثِ جَابِرٍ. تُصَلَّى فِي أَيِّ وَقْتٍ مِنْ لَيْلٍ أَوْ نَهَارٍ عِنْدَ الْحَاجَةِ.",
         "explanationEs": "Oración de la istijara (pedir guía)\n2 rak‘as voluntarias para quien duda ante un asunto permitido, seguidas de la súplica transmitida por el Profeta ﷺ (Sahih al-Bujari 1166, hadiz de Yabir). Se hace en cualquier momento del día o de la noche cuando surge la necesidad.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/4480/",
         "itemNumber": 202
       },
       {
@@ -2046,7 +2049,7 @@ const glosarioData = [
         "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
         "latin": "Innā lillāhi wa innā ilayhi rājiʿūn",
         "explanationAr": "تُقَالُ عِنْدَ الْمُصِيبَةِ، وَمَعْنَاهَا: إِقْرَارٌ بِأَنَّا مِلْكٌ لِلَّهِ وَعَبِيدٌ لَهُ، وَأَنَّ رُجُوعَنَا إِلَيْهِ بَعْدَ الْمَوْتِ، وَهِيَ مِنْ كَلِمَاتِ الصَّابِرِينَ.",
-        "explanationEs": "Inna lillahi wa inna ilayhi rayiun\n«A Allah pertenecemos y a Él hemos de volver». Se dice ante una desgracia: es reconocer que somos propiedad y siervos de Allah y que volveremos a Él tras la muerte. Es de las palabras de los pacientes.",
+        "explanationEs": "Inna lillahi wa inna ilayhi rayiun\n«A Allah pertenecemos y a Él hemos de volver». Se dice ante una desgracia: es reconocer que somos propiedad y siervos de Allah y que volveremos a Él tras la muerte. Es de las palabras de los perseverantes (los que tienen paciencia, sabirin).",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/109553/"

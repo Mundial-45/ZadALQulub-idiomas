@@ -80,7 +80,7 @@ const ruqyahData = [
             "itemNumber": 7,
             "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ۝ مَلِكِ ٱلنَّاسِ۝ إِلَٰهِ ٱلنَّاسِ۝ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ۝ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ۝ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ۝﴾",
             "latin": "Bismillāhir-Raḥmānir-Raḥīm. Qul aʿūdhu bi-Rabbin-nās. Malikin-nās. Ilāhin-nās. Min sharril-waswāsil-khannās. Alladhī yuwaswisu fī ṣudūrin-nās. Minal-jinnati wan-nās.",
-            "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor de los seres humanos, el Soberano de los seres humanos, el Dios de los seres humanos, del mal del susurrador que huye [cada vez que Allah es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinnes y entre los seres humanos».",
+            "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor de los seres humanos, el Soberano de los seres humanos, el Dios de los seres humanos, del mal del susurrador que huye [cada vez que Allah es mencionado], que susurra en los corazones de los seres humanos, sea [el susurrador] de entre los yinn o de entre los seres humanos».",
             "count": 3,
             "maxCount": 3,
             "note": "سورة الناس",
@@ -231,10 +231,10 @@ const ruqyahData = [
             "itemNumber": 19,
             "text": "﴿وَٱتَّبَعُواْ مَا تَتۡلُواْ ٱلشَّيَٰطِينُ عَلَىٰ مُلۡكِ سُلَيۡمَٰنَۖ وَمَا كَفَرَ سُلَيۡمَٰنُ وَلَٰكِنَّ ٱلشَّيَٰطِينَ كَفَرُواْ يُعَلِّمُونَ ٱلنَّاسَ ٱلسِّحۡرَ وَمَآ أُنزِلَ عَلَى ٱلۡمَلَكَيۡنِ بِبَابِلَ هَٰرُوتَ وَمَٰرُوتَۚ وَمَا يُعَلِّمَانِ مِنۡ أَحَدٍ حَتَّىٰ يَقُولَآ إِنَّمَا نَحۡنُ فِتۡنَةٞ فَلَا تَكۡفُرۡۖ فَيَتَعَلَّمُونَ مِنۡهُمَا مَا يُفَرِّقُونَ بِهِۦ بَيۡنَ ٱلۡمَرۡءِ وَزَوۡجِهِۦۚ وَمَا هُم بِضَآرِّينَ بِهِۦ مِنۡ أَحَدٍ إِلَّا بِإِذۡنِ ٱللَّهِۚ وَيَتَعَلَّمُونَ مَا يَضُرُّهُمۡ وَلَا يَنفَعُهُمۡۚ وَلَقَدۡ عَلِمُواْ لَمَنِ ٱشۡتَرَىٰهُ مَا لَهُۥ فِي ٱلۡأٓخِرَةِ مِنۡ خَلَٰقٖۚ وَلَبِئۡسَ مَا شَرَوۡاْ بِهِۦٓ أَنفُسَهُمۡۚ لَوۡ كَانُواْ يَعۡلَمُونَ۝﴾",
             "latin": "Wattabaʿū mā tatlush-shayāṭīnu ʿalā mulki Sulaymāna, wa mā kafara Sulaymāna wa lākinnash-shayāṭīna kafarū yuʿallimūnan-nāsas-siḥra wa mā unzila ʿalal-malakayni bi-Bābila Hārūta wa Mārūta, wa mā yuʿallimāni min aḥadin ḥattā yaqūlā innamā naḥnu fitnatun falā takfur, fayataʿallamūna minhumā mā yufarriqūna bihi baynal-marʾi wa zawjihi, wa mā hum bi-ḍārrīna bihi min aḥadin illā bi-idhnillāhi, wa yataʿallamūna mā yaḍurruhum wa lā yanfaʿuhum, wa laqad ʿalimū lamanish-tarāhu mā lahu fil-ākhirati min khalāqin, wa labaʾsa mā sharaw bihi anfusahum, law kānū yaʿlamūna (102).",
-            "explanationEs": "Pero sí seguían lo que recitaban los demonios durante el reinado de Sulaiman. Sepan que Sulaiman no cayó en la incredulidad, sino que fueron los demonios quienes enseñaron a la gente la hechicería y la magia que transmitieron los ángeles Harút y Marút en Babilonia. Ellos no le enseñaban a nadie sin antes advertirle: «Nosotros somos una prueba, no caigan en la incredulidad». A pesar de la advertencia, aprendieron de ellos cómo separar a una persona de su pareja, aunque no podían perjudicar a nadie sin el permiso de Allah. Lo que aprendían los perjudicaba y no los beneficiaba. Pero sabían que quien practicara la hechicería no tendría éxito en la otra vida. ¡Qué mal vendieron sus almas! Si supieran.",
+            "explanationEs": "Y siguieron lo que los demonios recitaban durante el reinado de Sulaiman. Sepan que Sulaiman no cayó en la incredulidad, sino que fueron los demonios quienes enseñaron a la gente la hechicería y lo que fue revelado a los dos ángeles, Harút y Marút, en Babilonia. Ellos no le enseñaban a nadie sin antes advertirle: «Nosotros somos una prueba, no caigan en la incredulidad». A pesar de la advertencia, aprendieron de ellos cómo separar a una persona de su pareja, aunque no podían perjudicar a nadie sin el permiso de Allah. Lo que aprendían los perjudicaba y no los beneficiaba. Pero sabían que quien practicara la hechicería no tendría éxito en la otra vida. ¡Qué mal vendieron sus almas! Si supieran.",
             "count": 1,
             "maxCount": 1,
-            "note": "سورة البقرة الاية 102",
+            "note": "سورة البقرة الآية 102",
             "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya19.mp3"
@@ -256,11 +256,11 @@ const ruqyahData = [
           {
             "itemNumber": 21,
             "text": "﴿ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ۝ لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ۝﴾",
-            "latin": "Āmana ar-rasūlu bimā unzila ilayhi min rabbihi wal-muʾminūn, kullun āmana billāhi wa malāʾikatihi wa kutubihi wa rusulihi, lā nufarriqu bayna ahadin min rusulihi, wa qālū samiʿnā wa aṭaʿnā, ghufrānaka rabbanā wa ilaykal-maṣīr (285). Lā yukallifu-llāhu nafsan illā wusʿahā, lahā mā kasabat wa ʿalayhā mā iktasabat, rabbanā lā tuʾākhidhnā in nasīnā aw akhṭanā, rabbanā wa lā taḥmil ʿalaynā iṣran kamā ḥamaltahu ʿalal-ladhīna min qablinā, rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bihi, waʿfu ʿannā waghfir lanā warḥamnā, anta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn (286).",
+            "latin": "Āmana ar-rasūlu bimā unzila ilayhi min rabbihi wal-muʾminūn, kullun āmana billāhi wa malāʾikatihi wa kutubihi wa rusulihi, lā nufarriqu bayna aḥadin min rusulihi, wa qālū samiʿnā wa aṭaʿnā, ghufrānaka rabbanā wa ilaykal-maṣīr (285). Lā yukallifu-llāhu nafsan illā wusʿahā, lahā mā kasabat wa ʿalayhā mā iktasabat, rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā, rabbanā wa lā taḥmil ʿalaynā iṣran kamā ḥamaltahu ʿalal-ladhīna min qablinā, rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bihi, waʿfu ʿannā waghfir lanā warḥamnā, anta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn (286).",
             "explanationEs": "El Mensajero cree en lo que le ha sido revelado por su Señor, y así también los creyentes. Todos creen en Allah, en Sus ángeles, en Sus Libros y en Sus mensajeros. No hacemos diferencia entre ninguno de Sus mensajeros. Y dicen: «Oímos y obedecemos. Te pedimos perdón, Señor nuestro, y ante Ti retornaremos». Allah no exige a nadie por encima de sus posibilidades. Cada persona será recompensada según lo que haya hecho y será responsable de lo que haya cometido. «¡Señor nuestro! No nos castigues si nos olvidamos o nos equivocamos. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo que no podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, auxílianos contra la gente que rechaza la verdad».",
             "count": 1,
             "maxCount": 1,
-            "note": "سورة البقرة الايات 285-286",
+            "note": "سورة البقرة الآيات 285-286",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2053.mp3"
             ]
@@ -268,11 +268,11 @@ const ruqyahData = [
           {
             "itemNumber": 22,
             "text": "﴿۞ وَأَوۡحَيۡنَآ إِلَىٰ مُوسَىٰٓ أَنۡ أَلۡقِ عَصَاكَۖ فَإِذَا هِيَ تَلۡقَفُ مَا يَأۡفِكُونَ۝ فَوَقَعَ ٱلۡحَقُّ وَبَطَلَ مَا كَانُواْ يَعۡمَلُونَ۝ فَغُلِبُواْ هُنَالِكَ وَٱنقَلَبُواْ صَٰغِرِينَ۝ وَأُلۡقِيَ ٱلسَّحَرَةُ سَٰجِدِينَ۝ قَالُوٓاْ ءَامَنَّا بِرَبِّ ٱلۡعَٰلَمِينَ۝ رَبِّ مُوسَىٰ وَهَٰرُونَ۝﴾",
-            "latin": "Wa awḥaynā ilā Mūsā an alqi ʿaṣāka, fa-idhā hiya talqafu mā yaʾfikūn.\n\nFa-waqaʿa al-ḥaqqu wa baṭala mā kānū yaʿmalūn.\n\nFa-ghulibū hunālika wanqalabū ṣāghirīn.\n\nWa-ulqiya al-saḥaratu sājidīn.\n\nQālū āmannā bi-Rabbi al-ʿālamīn.\n\nRabbi Mūsā wa Hārūn.",
+            "latin": "Wa awḥaynā ilā Mūsā an alqi ʿaṣāka, fa-idhā hiya talqafu mā yaʾfikūn.\n\nFa-waqaʿal-ḥaqqu wa baṭala mā kānū yaʿmalūn.\n\nFa-ghulibū hunālika wanqalabū ṣāghirīn.\n\nWa ulqiyas-saḥaratu sājidīn.\n\nQālū āmannā bi-Rabbi al-ʿālamīn.\n\nRabbi Mūsā wa Hārūn.",
             "explanationEs": "«Y le revelamos a Musa: “Arroja tu vara”. Y, de pronto, esta comenzó a devorar todo lo que ellos habían falseado.\n\nAsí se impuso la verdad y quedó anulado todo lo que habían hecho.\n\nY fueron derrotados allí mismo y quedaron humillados.\n\nEntonces, los hechiceros cayeron prosternados.\n\nDijeron: “Creemos en el Señor de todos los mundos, el Señor de Musa y de Harun”».",
             "count": 1,
             "maxCount": 1,
-            "note": "سورة الاعراف الايات 117-122",
+            "note": "سورة الأعراف الآيات 117-122",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya22.mp3"
             ]
@@ -318,7 +318,7 @@ const ruqyahData = [
             "itemNumber": 26,
             "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ۝ ٱللَّهُ ٱلصَّمَدُ۝لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ۝ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ۝﴾",
             "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul Huwallāhu Aḥad (1). Allāhuṣ-Ṣamad (2). Lam yalid wa lam yūlad (3). Wa lam yakun lahū kufuwan aḥad (4).",
-            "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Él es Allah, Uno. Allah, el Absoluto [de Quien todos necesitan y Él no necesita de nadie]. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él».",
+            "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Él es Allah, Uno. Allah, el Absoluto [a Quien todos necesitan y Él no necesita de nadie]. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él».",
             "count": 3,
             "maxCount": 3,
             "note": "سورة الإخلاص",
@@ -328,8 +328,8 @@ const ruqyahData = [
           },
           {
             "itemNumber": 27,
-            "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيم\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ۝مِن شَرِّ مَا خَلَقَ۝وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ۝ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ۝وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ۝﴾",
-            "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul aʿūdhu bi-Rabbil-falaq (1). Min sharri mā khalaq (2). Wa min sharri ghāsiqin idhā waqab (3). Wa min sharri-n-naffāthāti fil-ʿuqud (4). Wa min sharri ḥāsidin idhā ḥasad (5).",
+            "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ۝مِن شَرِّ مَا خَلَقَ۝وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ۝ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ۝وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ۝﴾",
+            "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul aʿūdhu bi-Rabbil-falaq (1). Min sharri mā khalaq (2). Wa min sharri ghāsiqin idhā waqab (3). Wa min sharrin-naffāthāti fīl-ʿuqad (4). Wa min sharri ḥāsidin idhā ḥasad (5).",
             "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Me refugio en el Señor del alba, del mal de lo que ha creado, del mal de la oscuridad cuando se extiende, del mal de quienes soplan sobre los nudos [practicando hechicería] y del mal del envidioso cuando envidia».",
             "count": 3,
             "maxCount": 3,
@@ -481,10 +481,10 @@ const ruqyahData = [
             "itemNumber": 39,
             "text": "﴿وَٱتَّبَعُواْ مَا تَتۡلُواْ ٱلشَّيَٰطِينُ عَلَىٰ مُلۡكِ سُلَيۡمَٰنَۖ وَمَا كَفَرَ سُلَيۡمَٰنُ وَلَٰكِنَّ ٱلشَّيَٰطِينَ كَفَرُواْ يُعَلِّمُونَ ٱلنَّاسَ ٱلسِّحۡرَ وَمَآ أُنزِلَ عَلَى ٱلۡمَلَكَيۡنِ بِبَابِلَ هَٰرُوتَ وَمَٰرُوتَۚ وَمَا يُعَلِّمَانِ مِنۡ أَحَدٍ حَتَّىٰ يَقُولَآ إِنَّمَا نَحۡنُ فِتۡنَةٞ فَلَا تَكۡفُرۡۖ فَيَتَعَلَّمُونَ مِنۡهُمَا مَا يُفَرِّقُونَ بِهِۦ بَيۡنَ ٱلۡمَرۡءِ وَزَوۡجِهِۦۚ وَمَا هُم بِضَآرِّينَ بِهِۦ مِنۡ أَحَدٍ إِلَّا بِإِذۡنِ ٱللَّهِۚ وَيَتَعَلَّمُونَ مَا يَضُرُّهُمۡ وَلَا يَنفَعُهُمۡۚ وَلَقَدۡ عَلِمُواْ لَمَنِ ٱشۡتَرَىٰهُ مَا لَهُۥ فِي ٱلۡأٓخِرَةِ مِنۡ خَلَٰقٖۚ وَلَبِئۡسَ مَا شَرَوۡاْ بِهِۦٓ أَنفُسَهُمۡۚ لَوۡ كَانُواْ يَعۡلَمُونَ۝﴾",
             "latin": "Wattabaʿū mā tatlush-shayāṭīnu ʿalā mulki Sulaymāna, wa mā kafara Sulaymāna wa lākinnash-shayāṭīna kafarū yuʿallimūnan-nāsas-siḥra wa mā unzila ʿalal-malakayni bi-Bābila Hārūta wa Mārūta, wa mā yuʿallimāni min aḥadin ḥattā yaqūlā innamā naḥnu fitnatun falā takfur, fayataʿallamūna minhumā mā yufarriqūna bihi baynal-marʾi wa zawjihi, wa mā hum bi-ḍārrīna bihi min aḥadin illā bi-idhnillāhi, wa yataʿallamūna mā yaḍurruhum wa lā yanfaʿuhum, wa laqad ʿalimū lamanish-tarāhu mā lahu fil-ākhirati min khalāqin, wa labaʾsa mā sharaw bihi anfusahum, law kānū yaʿlamūna (102).",
-            "explanationEs": "Pero sí seguían lo que recitaban los demonios durante el reinado de Sulaiman. Sepan que Sulaiman no cayó en la incredulidad, sino que fueron los demonios quienes enseñaron a la gente la hechicería y la magia que transmitieron los ángeles Harút y Marút en Babilonia. Ellos no le enseñaban a nadie sin antes advertirle: «Nosotros somos una prueba, no caigan en la incredulidad». A pesar de la advertencia, aprendieron de ellos cómo separar a una persona de su pareja, aunque no podían perjudicar a nadie sin el permiso de Allah. Lo que aprendían los perjudicaba y no los beneficiaba. Pero sabían que quien practicara la hechicería no tendría éxito en la otra vida. ¡Qué mal vendieron sus almas! Si supieran.",
+            "explanationEs": "Y siguieron lo que los demonios recitaban durante el reinado de Sulaiman. Sepan que Sulaiman no cayó en la incredulidad, sino que fueron los demonios quienes enseñaron a la gente la hechicería y lo que fue revelado a los dos ángeles, Harút y Marút, en Babilonia. Ellos no le enseñaban a nadie sin antes advertirle: «Nosotros somos una prueba, no caigan en la incredulidad». A pesar de la advertencia, aprendieron de ellos cómo separar a una persona de su pareja, aunque no podían perjudicar a nadie sin el permiso de Allah. Lo que aprendían los perjudicaba y no los beneficiaba. Pero sabían que quien practicara la hechicería no tendría éxito en la otra vida. ¡Qué mal vendieron sus almas! Si supieran.",
             "count": 1,
             "maxCount": 1,
-            "note": "سورة البقرة الاية 102",
+            "note": "سورة البقرة الآية 102",
             "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya19.mp3"
@@ -506,11 +506,11 @@ const ruqyahData = [
           {
             "itemNumber": 41,
             "text": "﴿ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ۝ لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ۝﴾",
-            "latin": "Āmana ar-rasūlu bimā unzila ilayhi min rabbihi wal-muʾminūn, kullun āmana billāhi wa malāʾikatihi wa kutubihi wa rusulihi, lā nufarriqu bayna ahadin min rusulihi, wa qālū samiʿnā wa aṭaʿnā, ghufrānaka rabbanā wa ilaykal-maṣīr (285). Lā yukallifu-llāhu nafsan illā wusʿahā, lahā mā kasabat wa ʿalayhā mā iktasabat, rabbanā lā tuʾākhidhnā in nasīnā aw akhṭanā, rabbanā wa lā taḥmil ʿalaynā iṣran kamā ḥamaltahu ʿalal-ladhīna min qablinā, rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bihi, waʿfu ʿannā waghfir lanā warḥamnā, anta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn (286).",
+            "latin": "Āmana ar-rasūlu bimā unzila ilayhi min rabbihi wal-muʾminūn, kullun āmana billāhi wa malāʾikatihi wa kutubihi wa rusulihi, lā nufarriqu bayna aḥadin min rusulihi, wa qālū samiʿnā wa aṭaʿnā, ghufrānaka rabbanā wa ilaykal-maṣīr (285). Lā yukallifu-llāhu nafsan illā wusʿahā, lahā mā kasabat wa ʿalayhā mā iktasabat, rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā, rabbanā wa lā taḥmil ʿalaynā iṣran kamā ḥamaltahu ʿalal-ladhīna min qablinā, rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bihi, waʿfu ʿannā waghfir lanā warḥamnā, anta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn (286).",
             "explanationEs": "El Mensajero cree en lo que le ha sido revelado por su Señor, y así también los creyentes. Todos creen en Allah, en Sus ángeles, en Sus Libros y en Sus mensajeros. No hacemos diferencia entre ninguno de Sus mensajeros. Y dicen: «Oímos y obedecemos. Te pedimos perdón, Señor nuestro, y ante Ti retornaremos». Allah no exige a nadie por encima de sus posibilidades. Cada persona será recompensada según lo que haya hecho y será responsable de lo que haya cometido. «¡Señor nuestro! No nos castigues si nos olvidamos o nos equivocamos. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo que no podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, auxílianos contra la gente que rechaza la verdad».",
             "count": 1,
             "maxCount": 1,
-            "note": "سورة البقرة الايات 285-286",
+            "note": "سورة البقرة الآيات 285-286",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2053.mp3"
             ]
@@ -518,11 +518,11 @@ const ruqyahData = [
           {
             "itemNumber": 42,
             "text": "﴿۞ وَأَوۡحَيۡنَآ إِلَىٰ مُوسَىٰٓ أَنۡ أَلۡقِ عَصَاكَۖ فَإِذَا هِيَ تَلۡقَفُ مَا يَأۡفِكُونَ۝ فَوَقَعَ ٱلۡحَقُّ وَبَطَلَ مَا كَانُواْ يَعۡمَلُونَ۝ فَغُلِبُواْ هُنَالِكَ وَٱنقَلَبُواْ صَٰغِرِينَ۝ وَأُلۡقِيَ ٱلسَّحَرَةُ سَٰجِدِينَ۝ قَالُوٓاْ ءَامَنَّا بِرَبِّ ٱلۡعَٰلَمِينَ۝ رَبِّ مُوسَىٰ وَهَٰرُونَ۝﴾",
-            "latin": "Wa awḥaynā ilā Mūsā an alqi ʿaṣāka, fa-idhā hiya talqafu mā yaʾfikūn.\n\nFa-waqaʿa al-ḥaqqu wa baṭala mā kānū yaʿmalūn.\n\nFa-ghulibū hunālika wanqalabū ṣāghirīn.\n\nWa-ulqiya al-saḥaratu sājidīn.\n\nQālū āmannā bi-Rabbi al-ʿālamīn.\n\nRabbi Mūsā wa Hārūn.",
+            "latin": "Wa awḥaynā ilā Mūsā an alqi ʿaṣāka, fa-idhā hiya talqafu mā yaʾfikūn.\n\nFa-waqaʿal-ḥaqqu wa baṭala mā kānū yaʿmalūn.\n\nFa-ghulibū hunālika wanqalabū ṣāghirīn.\n\nWa ulqiyas-saḥaratu sājidīn.\n\nQālū āmannā bi-Rabbi al-ʿālamīn.\n\nRabbi Mūsā wa Hārūn.",
             "explanationEs": "«Y le revelamos a Musa: “Arroja tu vara”. Y, de pronto, esta comenzó a devorar todo lo que ellos habían falseado.\n\nAsí se impuso la verdad y quedó anulado todo lo que habían hecho.\n\nY fueron derrotados allí mismo y quedaron humillados.\n\nEntonces, los hechiceros cayeron prosternados.\n\nDijeron: “Creemos en el Señor de todos los mundos, el Señor de Musa y de Harun”».",
             "count": 1,
             "maxCount": 1,
-            "note": "سورة الاعراف الايات 117-122",
+            "note": "سورة الأعراف الآيات 117-122",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya22.mp3"
             ]
@@ -568,7 +568,7 @@ const ruqyahData = [
             "itemNumber": 46,
             "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ۝ ٱللَّهُ ٱلصَّمَدُ۝لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ۝ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ۝﴾",
             "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul Huwallāhu Aḥad (1). Allāhuṣ-Ṣamad (2). Lam yalid wa lam yūlad (3). Wa lam yakun lahū kufuwan aḥad (4).",
-            "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Él es Allah, Uno. Allah, el Absoluto [de Quien todos necesitan y Él no necesita de nadie]. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él».",
+            "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Él es Allah, Uno. Allah, el Absoluto [a Quien todos necesitan y Él no necesita de nadie]. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él».",
             "count": 3,
             "maxCount": 3,
             "note": "سورة الإخلاص",
@@ -578,8 +578,8 @@ const ruqyahData = [
           },
           {
             "itemNumber": 47,
-            "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيم\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ۝مِن شَرِّ مَا خَلَقَ۝وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ۝ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ۝وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ۝﴾",
-            "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul aʿūdhu bi-Rabbil-falaq (1). Min sharri mā khalaq (2). Wa min sharri ghāsiqin idhā waqab (3). Wa min sharri-n-naffāthāti fil-ʿuqud (4). Wa min sharri ḥāsidin idhā ḥasad (5).",
+            "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ۝مِن شَرِّ مَا خَلَقَ۝وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ۝ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ۝وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ۝﴾",
+            "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul aʿūdhu bi-Rabbil-falaq (1). Min sharri mā khalaq (2). Wa min sharri ghāsiqin idhā waqab (3). Wa min sharrin-naffāthāti fīl-ʿuqad (4). Wa min sharri ḥāsidin idhā ḥasad (5).",
             "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso\nDi: «Me refugio en el Señor del alba, del mal de lo que ha creado, del mal de la oscuridad cuando se extiende, del mal de quienes soplan sobre los nudos [practicando hechicería] y del mal del envidioso cuando envidia».",
             "count": 3,
             "maxCount": 3,

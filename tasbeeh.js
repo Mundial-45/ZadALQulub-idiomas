@@ -1,4 +1,4 @@
-// tasbeeh.js - Rosario Electrónico / المسبحة الإلكترونية
+// tasbeeh.js - Misbaha electrónica / المسبحة الإلكترونية
 
 const tasbeehItems = [
   { id: 't1', ar: 'سُبْحَانَ اللَّهِ', latin: 'Subḥān-Allāh', es: 'Glorificado sea Allah' },
@@ -7,11 +7,11 @@ const tasbeehItems = [
   { id: 't4', ar: 'اللَّهُ أَكْبَرُ', latin: 'Allāhu akbar', es: 'Allah es el más Grande' },
   { id: 't5', ar: 'أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ', latin: 'Astaghfirullāha wa atūbu ilayh', es: 'Pido perdón a Allah y me arrepiento ante Él' },
   { id: 't6', ar: 'لا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ', latin: 'Lā ḥawla wa lā quwwata illā billāh', es: 'No hay poder ni fuerza sino en Allah' },
-  { id: 't7', ar: 'اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ', latin: 'Allāhumma ṣalli wa sallim ‘alā nabiyyinā Muḥammad', es: '¡Oh Allah! Bendice a nuestro Profeta Muhammad' },
-  { id: 't8', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ ، سُبْحَانَ اللَّهِ الْعَظِيمِ', latin: 'Subḥān-Allāhi wa bi-ḥamdihi, Subḥān-Allāhil-‘aẓīm', es: 'Glorificado sea Allah y con Su alabanza, Glorificado sea Allah el Grandioso' },
-  { id: 't9', ar: 'حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ', latin: 'Ḥasbun-Allāhu wa ni‘mal-wakīl', es: 'Allah nos basta, y Qué excelente Protector' },
-  { id: 't10', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلا إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ، اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh. Allāhumma-ghfir lī, \nwar-ḥamnī, wa ‘āfinī, wah-dinī, war-zuqnī', es: 'Glorificado sea Allah, alabado sea Allah, no hay más divinidad que Allah, Allah es el más Grande, y no hay poder ni fuerza sino en Allah. ¡Oh Allah! Perdóname, ten misericordia de mí, concédeme salud, guíame y provéeme' },
-  { id: 't11', ar: 'لا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', latin: 'Lā ilāha illā-Allāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamdu yuḥyī wa yumītu wa huwa ‘alā kulli shay’in qadīr', es: 'No hay más divinidad que Allah, Único, sin asociado. Suyo es el dominio y Suya la alabanza; da la vida y da la muerte, y Él tiene poder sobre todas las cosas' }
+  { id: 't7', ar: 'اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ', latin: 'Allāhumma ṣalli wa sallim ʿalā nabiyyinā Muḥammad', es: '¡Oh Allah! Bendice y concede paz a nuestro Profeta Muhammad' },
+  { id: 't8', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ ، سُبْحَانَ اللَّهِ الْعَظِيمِ', latin: 'Subḥān-Allāhi wa bi-ḥamdihi, Subḥān-Allāhil-ʿaẓīm', es: 'Glorificado sea Allah y con Su alabanza, Glorificado sea Allah el Grandioso' },
+  { id: 't9', ar: 'حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ', latin: 'Ḥasbun-Allāhu wa niʿmal-wakīl', es: 'Allah nos basta, y excelente Protector' },
+  { id: 't10', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلا إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ، اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh. Allāhumma-ghfir lī, \nwar-ḥamnī, wa ʿāfinī, wah-dinī, war-zuqnī', es: 'Glorificado sea Allah, alabado sea Allah, no hay más divinidad que Allah, Allah es el más Grande, y no hay poder ni fuerza sino en Allah. ¡Oh Allah! Perdóname, ten misericordia de mí, concédeme salud, guíame y provéeme' },
+  { id: 't11', ar: 'لا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', latin: 'Lā ilāha illā-Allāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamdu yuḥyī wa yumītu wa huwa ʿalā kulli shayʾin qadīr', es: 'No hay más divinidad que Allah, Único, sin asociado. Suyo es el dominio y Suya la alabanza; da la vida y da la muerte, y Él tiene poder sobre todas las cosas' }
 ];
 
 function showTasbeeh(skipPushState = false) {
@@ -82,7 +82,7 @@ function renderTasbeehGrid() {
 
       <button type="button" onclick="incrementTasbeeh('${item.id}')" class="w-28 h-28 rounded-full bg-gradient-to-br from-amber-500 to-amber-700 hover:from-amber-600 hover:to-amber-800 text-white shadow-lg flex flex-col items-center justify-center transition transform active:scale-95 cursor-pointer border-4 border-amber-300">
         <span class="text-2xl font-extrabold">${val}</span>
-        <span class="text-[10px] opacity-80 mt-0.5">${isEs ? 'Toca' : 'تسبيح'}</span>
+        <span class="text-[10px] opacity-80 mt-0.5">${isEs ? 'Toca para contar' : 'اضغط للعد'}</span>
       </button>
 
       <button type="button" onclick="resetSingleTasbeeh('${item.id}')" class="text-xs font-semibold text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400 transition cursor-pointer">

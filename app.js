@@ -31,7 +31,7 @@ const uiTexts = {
     btnFavSub: 'الأذكار والأدعية المحفوظة لديك',
     back: 'رجوع',
     home: 'الرئيسية',
-    resetAll: 'إعادة الكل',
+    resetAll: 'إعادة ضبط الكل',
     reset: 'إعادة ضبط',
     searchPlaceholder: 'ابحث عن ذكر أو دعاء أو برقمه...',
     countLabel: 'التكرار',
@@ -49,7 +49,7 @@ const uiTexts = {
     pressToCount: 'اضغط للتكرار',
     completedItem: 'تم الإكمال ✓',
     btnMunajatTitle: 'مناجاة وتضرعات',
-    btnMunajatSub: 'مُناجاة، ثَناء، اسْتِغْفار وشَوْقٌ لِلَّه',
+    btnMunajatSub: 'مناجاة، ثناء، استغفار وشوق إلى الله',
     munajatSectionTitle: 'مناجاة وتضرعات',
     btnQuranTitle: 'القرآن الكريم (برواية ورش)',
     btnQuranSub: 'المصحف الشريف كاملًا برواية ورش عن نافع',
@@ -82,7 +82,7 @@ const uiTexts = {
   es: {
     headerTitle: 'Zad Al-Qulub',
     headerSubtitle: 'Provisión de los Corazones - Invocaciones y Súplicas',
-    homeWelcome: 'Seleccione una categoría:',
+    homeWelcome: 'Elige una categoría:',
     btnAzkarTitle: 'Azkar Diarios',
     btnAzkarSub: 'Mañana, tarde, dormir, despertar y oración',
     btnAdyaTitle: 'Súplicas (Du\'as)',
@@ -95,7 +95,7 @@ const uiTexts = {
     home: 'Inicio',
     resetAll: 'Reiniciar todo',
     reset: 'Reiniciar',
-    searchPlaceholder: 'Buscar suplicación, dhikr o número...',
+    searchPlaceholder: 'Buscar súplica, dhikr o número...',
     countLabel: 'Repetición',
     doneLabel: 'Completado',
     progressLabel: 'Progreso total',
@@ -111,7 +111,7 @@ const uiTexts = {
     pressToCount: 'Toca para contar',
     completedItem: 'Completado ✓',
     btnMunajatTitle: 'Invocaciones y Súplicas',
-    btnMunajatSub: 'Alabanza, arrepentimiento y anhelo intimo de Allah',
+    btnMunajatSub: 'Alabanza, arrepentimiento y anhelo íntimo de Allah',
     munajatSectionTitle: 'Invocaciones y Súplicas Íntimas',
     btnQuranTitle: 'El Sagrado Corán (Lectura Warsh)',
     btnQuranSub: 'Lectura completa del Corán según la recitación Warsh',
@@ -131,9 +131,9 @@ const uiTexts = {
     tabAhzabText: '2. Ahzab',
     tabAhzabSub: '60 hizb',
     tabContinueText: '3. Continuar leyendo',
-    btnRuqyahTitle: 'Ruqyah Shariyah',
+    btnRuqyahTitle: 'Ruqya legítima (sharʿiyya)',
     btnRuqyahSub: 'Curación, protección contra envidia, ojo y mal',
-    ruqyahSectionTitle: 'Ruqyah Shariyah',
+    ruqyahSectionTitle: 'Ruqya legítima (sharʿiyya)',
     btnAsmaTitle: 'Los Nombres de Allah',
     btnAsmaSub: 'Su significado y explicación breve',
     asmaSectionTitle: 'Los Nombres de Allah',
@@ -896,10 +896,10 @@ function toggleFavorite(id) {
   const index = favorites.indexOf(id);
   if (index > -1) {
     favorites.splice(index, 1);
-    showToast(currentLang === 'es' ? 'Eliminado de favoritos' : 'تم الإزالة من المفضلة');
+    showToast(currentLang === 'es' ? 'Eliminado de favoritos' : 'تمت الإزالة من المفضلة');
   } else {
     favorites.push(id);
-    showToast(currentLang === 'es' ? 'Añadido a favoritos' : 'تم الإضافة إلى المفضلة');
+    showToast(currentLang === 'es' ? 'Añadido a favoritos' : 'تمت الإضافة إلى المفضلة');
   }
   safeSetStorage(FAV_IDS_KEY, JSON.stringify(favorites));
   if (currentGroup && !document.getElementById('detailView').classList.contains('hidden')) renderGroupItems();
@@ -1460,7 +1460,7 @@ function resetSingleItem(index) {
   if (currentGroup && currentGroup.items[index]) {
     setSavedCount(currentGroup.id, index, currentGroup.items[index].count);
     renderGroupItems();
-    showToast(currentLang === 'es' ? 'Contador reiniciado' : 'تم إعادة ضبط الذكر الحالي');
+    showToast(currentLang === 'es' ? 'Contador reiniciado' : 'تمت إعادة ضبط الذكر الحالي');
   }
 }
 
@@ -1469,7 +1469,7 @@ function resetAllInGroup() {
     resetGroupProgress(currentGroup.id);
     renderGroupItems();
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    showToast(currentLang === 'es' ? 'Se han reiniciado todos los contadores' : 'تم إعادة تصفير كافة أذكار المجموعة');
+    showToast(currentLang === 'es' ? 'Se han reiniciado todos los contadores' : 'تمت إعادة تصفير كافة أذكار المجموعة');
   }
 }
 
@@ -1968,7 +1968,7 @@ function renderGroupItems() {
     const itemProgressStr = (labelModule && typeof labelModule.getItemLabel === 'function')
       ? labelModule.getItemLabel(isEs, displayedItemNumber)
       : isRuqyahSection
-      ? (isEs ? `Ruqyah n.º ${displayedItemNumber}` : `رقية رقم ${displayedItemNumber}`)
+      ? (isEs ? `Ruqya n.º ${displayedItemNumber}` : `رقية رقم ${displayedItemNumber}`)
       : isMunajatSection
         ? (isEs ? `Munajat n.º ${displayedItemNumber}` : `مناجاة رقم ${displayedItemNumber}`)
         : isAzkarSection

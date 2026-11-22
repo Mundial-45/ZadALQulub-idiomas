@@ -9,7 +9,7 @@
             "isInfo": true,
             "text": "أَسْمَاءُ اللَّهِ الْحُسْنَى",
             "explanationAr": "• قَالَ اللَّهُ تَعَالَى: ﴿وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَا﴾ [الأعراف: 180].\n• وَقَالَ النَّبِيُّ ﷺ: «إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمًا، مِائَةً إِلَّا وَاحِدًا، مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ» (البخاري ومسلم). وَإِحْصَاؤُهَا: حِفْظُهَا، وَفَهْمُ مَعَانِيهَا، وَالْإِيمَانُ بِهَا، وَدُعَاءُ اللَّهِ بِهَا، وَالْعَمَلُ بِمُقْتَضَاهَا.\n• وَأَسْمَاءُ اللَّهِ غَيْرُ مَحْصُورَةٍ فِي تِسْعَةٍ وَتِسْعِينَ، لِقَوْلِهِ ﷺ: «أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ» (أحمد).\n• لَمْ يَصِحَّ عَنِ النَّبِيِّ ﷺ تَعْيِينُ هَذِهِ الْأَسْمَاءِ، وَالسَّرْدُ الْمَشْهُورُ فِي رِوَايَةِ التِّرْمِذِيِّ ضَعَّفَهُ أَكْثَرُ أَهْلِ الْعِلْمِ. وَهَذِهِ الْقَائِمَةُ مِمَّا جَمَعَهُ الشَّيْخُ مُحَمَّدُ بْنُ صَالِحٍ الْعُثَيْمِينُ رَحِمَهُ اللَّهُ فِي كِتَابِ الْقَوَاعِدِ الْمُثْلَى مِنَ الْكِتَابِ وَالسُّنَّةِ الصَّحِيحَةِ.\n• نُثْبِتُ هَذِهِ الْأَسْمَاءَ وَمَا تَضَمَّنَتْهُ مِنَ الصِّفَاتِ عَلَى مَا يَلِيقُ بِجَلَالِ اللَّهِ، مِنْ غَيْرِ تَحْرِيفٍ وَلَا تَعْطِيلٍ، وَمِنْ غَيْرِ تَكْيِيفٍ وَلَا تَمْثِيلٍ: ﴿لَيۡسَ كَمِثۡلِهِۦ شَيۡءٞۖ وَهُوَ ٱلسَّمِيعُ ٱلۡبَصِيرُ﴾ [الشورى: 11].",
-            "explanationEs": "• Allah dice: «A Allah pertenecen los nombres más hermosos; invocadle, pues, con ellos» [Al-Aʿrāf: 180].\n• El Profeta ﷺ dijo: «Allah tiene noventa y nueve nombres, cien menos uno; quien los abarque entrará en el Paraíso» (Al-Bujari y Muslim). Abarcarlos significa memorizarlos, comprender su sentido, creer en ellos, invocar a Allah con ellos y actuar conforme a lo que implican.\n• Los Nombres de Allah no se limitan a noventa y nueve, pues el Profeta ﷺ dijo en una súplica: «…o que has reservado en Tu conocimiento de lo oculto» (Ahmad).\n• No está probado que el Profeta ﷺ enumerara estos nombres; la lista famosa de la narración de At-Tirmidhi la consideran débil la mayoría de los sabios. Esta lista es la que reunió el shaij Muhammad ibn Sālih al-ʿUzaymín en su libro Al-Qawāʿid al-Muzlā, a partir del Corán y la Sunna auténtica.\n• Afirmamos estos Nombres y los Atributos que contienen tal como corresponde a la majestad de Allah, sin alterar su sentido ni negarlos, y sin preguntar “cómo” ni compararlos con la creación: «No hay nada como Él, y Él es el que todo lo oye y todo lo ve» [Ash-Shūrā: 11]."
+            "explanationEs": "• Allah dice: «A Allah pertenecen los nombres más hermosos; invocadle, pues, con ellos» [Al-Aʿrāf: 180].\n• El Profeta ﷺ dijo: «Allah tiene noventa y nueve nombres, cien menos uno; quien los abarque entrará en el Paraíso» (Al-Bujari y Muslim). Abarcarlos significa memorizarlos, comprender su sentido, creer en ellos, invocar a Allah con ellos y actuar conforme a lo que implican.\n• Los Nombres de Allah no se limitan a noventa y nueve, pues el Profeta ﷺ dijo en una súplica: «…o que has reservado en Tu conocimiento de lo oculto» (Ahmad).\n• No está probado que el Profeta ﷺ enumerara estos nombres; la lista famosa de la narración de At-Tirmidhi la consideran débil la mayoría de los sabios. Esta lista es la que reunió el shaij Muḥammad ibn Ṣāliḥ al-ʿUthaymīn en su libro Al-Qawāʿid al-Muthlā, a partir del Corán y la Sunna auténtica.\n• Afirmamos estos Nombres y los Atributos que contienen tal como corresponde a la majestad de Allah, sin alterar su sentido ni negarlos, y sin preguntar “cómo” ni compararlos con la creación: «No hay nada como Él, y Él es el que todo lo oye y todo lo ve» [Ash-Shūrā: 11]."
           }
         ]
       },
@@ -255,7 +255,7 @@
             "text": "الْخَبِيرُ",
             "latin": "Al-Khabīr",
             "explanationAr": "الْعَالِمُ بِبَوَاطِنِ الْأُمُورِ وَخَفَايَاهَا كَمَا يَعْلَمُ ظَوَاهِرَهَا.",
-            "explanationEs": "El Conocedor de lo sutil\nConoce el interior y lo más oculto de las cosas igual que su exterior.",
+            "explanationEs": "El Bien Informado\nConoce el interior y lo más oculto de las cosas igual que su exterior.",
             "note": "وَرَدَ فِي الْقُرْآنِ",
             "noteEs": "En el Corán"
           },
@@ -282,7 +282,7 @@
             "text": "الرَّءُوفُ",
             "latin": "Ar-Raʾūf",
             "explanationAr": "شَدِيدُ الرَّأْفَةِ، وَهِيَ أَرَقُّ الرَّحْمَةِ، رَؤُوفٌ بِعِبَادِهِ.",
-            "explanationEs": "El Compasivo\nDe inmensa ternura, la forma más delicada de misericordia, con Sus siervos.",
+            "explanationEs": "El Clemente\nDe inmensa ternura, la forma más delicada de misericordia, con Sus siervos.",
             "note": "وَرَدَ فِي الْقُرْآنِ",
             "noteEs": "En el Corán"
           },
@@ -300,7 +300,7 @@
             "text": "الرَّحِيمُ",
             "latin": "Ar-Raḥīm",
             "explanationAr": "الْمُوصِلُ رَحْمَتَهُ إِلَى مَنْ يَشَاءُ مِنْ عِبَادِهِ، وَخَاصَّةً الْمُؤْمِنِينَ.",
-            "explanationEs": "El Compasivo con los creyentes\nHace llegar Su misericordia a quien quiere de Sus siervos, y en especial a los creyentes.",
+            "explanationEs": "El Compasivo\nHace llegar Su misericordia a quien quiere de Sus siervos, y en especial a los creyentes.",
             "note": "وَرَدَ فِي الْقُرْآنِ",
             "noteEs": "En el Corán"
           },
@@ -810,8 +810,8 @@
             "latin": "Ar-Rabb",
             "explanationAr": "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ لِجَمِيعِ الْخَلْقِ، الْمُرَبِّي لَهُمْ بِنِعَمِهِ.",
             "explanationEs": "El Señor\nEl Creador, Dueño y Administrador de toda la creación, que la cuida con Sus gracias.",
-            "note": "وَرَدَ فِي السُّنَّةِ",
-            "noteEs": "En la Sunna"
+            "note": "وَرَدَ فِي الْقُرْآنِ وَالسُّنَّةِ",
+            "noteEs": "En el Corán y en la Sunna"
           },
           {
             "itemNumber": 87,

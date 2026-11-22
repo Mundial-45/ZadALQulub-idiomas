@@ -11,7 +11,7 @@
   R.STR = {
     title: ['وِرْدِي الْيَوْمِيُّ', 'Mi rutina diaria'],
     sub: ['رُوتِينُكَ الْيَوْمِيُّ فِي الْعِبَادَةِ', 'Tu constancia en la adoración'],
-    done: ['أَنْجَزْتَ', 'completadas'], of: ['مِنْ', 'de'], acts: ['نَشَاطًا', 'actividades'],
+    done: ['أَنْجَزْتَ', 'completadas'], of: ['مِنْ', 'de'], acts: ['الْأَنْشِطَةُ', 'actividades'],
     customize: ['تَخْصِيصُ وِرْدِي', 'Personalizar mi rutina'], history: ['السِّجِلُّ', 'Historial'],
     back: ['رجوع', 'Volver'], open: ['افْتَحْ', 'Abrir'], hijri: ['', ''],
     emptyGroup: ['لَا أَنْشِطَةَ هُنَا', 'Sin actividades'], noActs: ['أَضِفْ نَشَاطًا مِنْ «تَخْصِيصِ وِرْدِي»', 'Añade actividades desde «Personalizar»'],
@@ -22,13 +22,13 @@
     group: ['الْوَقْتُ', 'Momento del día'], reps: ['عَدَدُ التَّكْرَارِ', 'Repeticiones'], link: ['الْمُحْتَوَى', 'Contenido enlazado'],
     none: ['بِلَا رَابِطٍ (نَشَاطٌ حُرٌّ)', 'Sin enlace (actividad libre)'], enabled: ['مُفَعَّلٌ', 'Activa'],
     reminders: ['التَّذْكِيرَاتُ', 'Recordatorios'], remNote: ['لَا يُطْلَبُ إِذْنُ الْإِشْعَارَاتِ إِلَّا عِنْدَ تَفْعِيلِ تَذْكِيرٍ.', 'El permiso de notificaciones solo se pide al activar un recordatorio.'],
-    remMorning: ['أَذْكَارُ الصَّبَاحِ', 'Adhkar de la mañana'], remEvening: ['أَذْكَارُ الْمَسَاءِ', 'Adhkar de la tarde'],
+    remMorning: ['أَذْكَارُ الصَّبَاحِ', 'Azkar de la mañana'], remEvening: ['أَذْكَارُ الْمَسَاءِ', 'Azkar de la tarde'],
     remQuran: ['قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán'], remSleep: ['قَبْلَ النَّوْمِ', 'Antes de dormir'],
     week: ['الْأُسْبُوعُ', 'Semana'], month: ['الشَّهْرُ', 'Mes'], stats: ['إِحْصَاءَاتُ الْأَنْشِطَةِ (٣٠ يَوْمًا)', 'Estadísticas de actividades (30 días)'],
     days: ['أَيَّامٌ', 'días'], noData: ['لَا بَيَانَاتٍ بَعْدُ', 'Aún no hay datos'], motto: ['الْمُدَاوَمَةُ خَيْرٌ مِنَ الْكَثْرَةِ', 'La constancia vale más que la cantidad'],
     confirmDel: ['هَلْ تُرِيدُ الْحَذْفَ؟', '¿Eliminar?'], moveUp: ['أَعْلَى', 'Subir'], moveDown: ['أَسْفَلَ', 'Bajar'],
     unavailable: ['هَذَا الْمُحْتَوَى غَيْرُ مُتَوَفِّرٍ', 'Este contenido no está disponible'], pageNo: ['رَقْمُ صَفْحَةِ الْمُصْحَفِ', 'N.º de página del Mushaf'],
-    cat: { azkar: ['الْأَذْكَارُ', 'Azkar'], adya: ['الْأَدْعِيَةُ', 'Súplicas'], munajat: ['الْمُنَاجَاةُ', 'Munayat'], ruqyah: ['الرُّقْيَةُ', 'Ruqya'], quran: ['الْقُرْآنُ الْكَرِيمُ', 'Corán'], tasbeeh: ['الْمِسْبَحَةُ', 'Misbaha'], custom: ['نَشَاطٌ حُرٌّ', 'Actividad libre'], glosario: ['الْمُعْجَمُ', 'Glosario'], situations: ['حَسَبَ الْحَالَةِ', 'Estado de ánimo'] },
+    cat: { azkar: ['الْأَذْكَارُ', 'Azkar'], adya: ['الْأَدْعِيَةُ', 'Súplicas'], munajat: ['الْمُنَاجَاةُ', 'Munajat'], ruqyah: ['الرُّقْيَةُ', 'Ruqya'], quran: ['الْقُرْآنُ الْكَرِيمُ', 'Corán'], tasbeeh: ['الْمِسْبَحَةُ', 'Misbaha'], custom: ['نَشَاطٌ حُرٌّ', 'Actividad libre'], glosario: ['الْمُعْجَمُ', 'Glosario'], situations: ['حَسَبَ الْحَالَةِ', 'Estado de ánimo'] },
     tpl: { brief: ['مُخْتَصَرٌ', 'Rutina breve'], balanced: ['مُتَوَازِنٌ', 'Rutina equilibrada'], extended: ['مُوَسَّعٌ', 'Rutina ampliada'] },
     defaultName: ['وِرْدِي', 'Mi rutina'], saved: ['تَمَّ الْحِفْظُ', 'Guardado'], todayLbl: ['الْيَوْمُ', 'Hoy'],
     wd: [['ح', 'ن', 'ث', 'ر', 'خ', 'ج', 'س'], ['D', 'L', 'M', 'X', 'J', 'V', 'S']]
@@ -56,20 +56,20 @@
     return { id: id, title: { ar: ar, es: es }, category: cat, contentId: cid || null, groupId: grp, repetitions: reps || 1, enabled: true };
   }
   var LIB = {
-    morning_adhkar: A('morning_adhkar', 'أَذْكَارُ الصَّبَاحِ', 'Adhkar de la mañana', 'azkar', 'sabah', 'after_fajr'),
+    morning_adhkar: A('morning_adhkar', 'أَذْكَارُ الصَّبَاحِ', 'Azkar de la mañana', 'azkar', 'sabah', 'after_fajr'),
     quran_fajr: A('quran_fajr', 'قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán', 'quran', 'home', 'after_fajr'),
     tahlil10_fajr: A('tahlil10_fajr', 'التَّهْلِيلُ عَشْرَ مَرَّاتٍ', 'Tahlil ×10 (tras el Fayr)', 'tasbeeh', 't11', 'after_fajr', 10),
     istighfar: A('istighfar', 'الِاسْتِغْفَارُ', 'Pedir perdón (istighfar)', 'tasbeeh', 't5', 'after_fajr', 1),
     duha_prayer: A('duha_prayer', 'صَلَاةُ الضُّحَى', 'Oración de Ad-Duha', 'glosario', 'glosario_salat|196', 'duha'),
     salawat: A('salawat', 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', 'Bendecir al Profeta ﷺ', 'tasbeeh', 't7', 'duha', 1),
-    dhuhr_adhkar: A('dhuhr_adhkar', 'أَذْكَارٌ مُخْتَارَةٌ', 'Adhkar escogidos', 'azkar', 'azkar_bada_salah', 'after_dhuhr'),
+    dhuhr_adhkar: A('dhuhr_adhkar', 'أَذْكَارٌ مُخْتَارَةٌ', 'Azkar escogidos', 'azkar', 'azkar_bada_salah', 'after_dhuhr'),
     tasbih_tahlil: A('tasbih_tahlil', 'التَّسْبِيحُ وَالتَّحْمِيدُ وَالتَّهْلِيلُ', 'Tasbih, tahmid y tahlil', 'azkar', 'fadl_tasbih_tahlil', 'after_dhuhr'),
-    evening_adhkar: A('evening_adhkar', 'أَذْكَارُ الْمَسَاءِ', 'Adhkar de la tarde', 'azkar', 'masaa', 'after_asr'),
+    evening_adhkar: A('evening_adhkar', 'أَذْكَارُ الْمَسَاءِ', 'Azkar de la tarde', 'azkar', 'masaa', 'after_asr'),
     tahlil10_maghrib: A('tahlil10_maghrib', 'التَّهْلِيلُ عَشْرَ مَرَّاتٍ', 'Tahlil ×10 (tras el Maghrib)', 'tasbeeh', 't11', 'after_maghrib', 10),
     quran_night: A('quran_night', 'قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán', 'quran', 'home', 'after_maghrib'),
     dua_quran: A('dua_quran', 'الدُّعَاءُ', 'Súplicas según tu estado de ánimo', 'situations', null, 'after_isha'),
     munajat_hamd: A('munajat_hamd', 'الْحَمْدُ وَالشُّكْرُ', 'Alabanza y gratitud', 'munajat', 'alabanza', 'after_isha'),
-    sleep_adhkar: A('sleep_adhkar', 'أَذْكَارُ النَّوْمِ', 'Adhkar antes de dormir', 'azkar', 'nawm', 'before_sleep'),
+    sleep_adhkar: A('sleep_adhkar', 'أَذْكَارُ النَّوْمِ', 'Azkar antes de dormir', 'azkar', 'nawm', 'before_sleep'),
     witr: A('witr', 'الْوِتْرُ', 'Oración de Witr', 'azkar', 'witr', 'after_isha'),
     misbaha: A('misbaha', 'الْمِسْبَحَةُ', 'Misbaha', 'tasbeeh', 'home', 'before_sleep')
   };
@@ -154,7 +154,7 @@
     e.o = e.o || {}; e.o[a.id] = (e.o[a.id] || 0) + n; R.Storage.saveLog(L);
   };
   R.actCountToday = function (r, a) { return R.Progress.count(R.Storage.log(), R.Progress.key(), r.id, a.id); };
-  R.notify = function (a) { R.toast((R.isEs() ? '✓ Marcado en tu rutina: ' : '✓ تَمَّ التَّعْلِيمُ فِي وِرْدِكَ: ') + R.actTitle(a)); };
+  R.notify = function (a) { R.toast((R.isEs() ? '✓ Marcado en tu rutina: ' : '✓ تَمَّ تَسْجِيلُ الْإِنْجَازِ فِي وِرْدِكَ: ') + R.actTitle(a)); };
   // Un grupo de azkar completado en su sección marca la actividad enlazada
   R.autoDone = function (cat, gid) {
     try {
@@ -204,7 +204,7 @@
           b.textContent = (R.isEs() ? 'Hoy en tu rutina: ' : 'الْيَوْمَ فِي وِرْدِكَ: ') + oc + (dn ? ' ✓' : '');
           var bt = document.createElement('button'); bt.type = 'button';
           bt.style.cssText = 'display:block;margin:.4rem auto 0;padding:.35rem .9rem;border-radius:.7rem;border:0;font-weight:800;font-family:inherit;background:#059669;color:#fff;cursor:pointer';
-          bt.textContent = dn ? (R.isEs() ? 'Quitar la marca' : 'إِزَالَةُ الْعَلَامَةِ') : (R.isEs() ? '✓ Marcar como hecho' : '✓ تَعْلِيمُ الْإِنْجَازِ');
+          bt.textContent = dn ? (R.isEs() ? 'Quitar la marca' : 'إِزَالَةُ الْعَلَامَةِ') : (R.isEs() ? '✓ Marcar como hecho' : '✓ تَحْدِيدُ كَمُنْجَزٍ');
           bt.onclick = function (ev) { ev.stopPropagation(); R.setActCount(x.r, x.a, dn ? 0 : 1); if (!dn) R.notify(x.a); try { renderTasbeehGrid(); } catch (e) {} };
           b.appendChild(bt);
         } else
