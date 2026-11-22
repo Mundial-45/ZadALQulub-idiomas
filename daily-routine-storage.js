@@ -24,6 +24,12 @@
       if (a.id === 'duha_prayer' && (!a.contentId || a.category === 'custom')) { a.category = 'glosario'; a.contentId = 'glosario_salat|196'; }
     }); });
   }
+  // v5: «الدعاء» lleva a la pantalla de estado de ánimo (súplicas según la situación)
+  function migrate5(d) {
+    d.routines.forEach(function (r) { r.acts.forEach(function (a) {
+      if (a.id === 'dua_quran' && a.category === 'adya') { a.category = 'situations'; a.contentId = null; a.title = { ar: a.title.ar, es: 'Súplicas según tu estado de ánimo' }; }
+    }); });
+  }
   function migrate2(d) {
     d.routines.forEach(function (r) {
       r.acts.forEach(function (a) {
@@ -48,7 +54,7 @@
     var d = rd(K_DATA);
     if (!d || d.v !== 1 || !Array.isArray(d.routines) || !d.routines.length) {
       var id = R.uid('r');
-      d = { v: 1, ver: 4, active: id, updated: Date.now(), reminders: { sabah: { on: false, h: 6, m: 0 }, masaa: { on: false, h: 17, m: 30 }, lectura: { on: false, h: 20, m: 0 }, nawm: { on: false, h: 22, m: 30 }, custom: {} },
+      d = { v: 1, ver: 5, active: id, updated: Date.now(), reminders: { sabah: { on: false, h: 6, m: 0 }, masaa: { on: false, h: 17, m: 30 }, lectura: { on: false, h: 20, m: 0 }, nawm: { on: false, h: 22, m: 30 }, custom: {} },
         routines: [{ id: id, name: { ar: R.STR.defaultName[0], es: R.STR.defaultName[1] }, tpl: 'balanced', acts: R.templateActs('balanced'), updated: Date.now() }] };
       wr(K_DATA, d);
     }
@@ -56,6 +62,7 @@
     if (!d.ver || d.ver < 2) { migrate2(d); d.ver = 2; wr(K_DATA, d); }
     if (d.ver < 3) { migrate3(d); d.ver = 3; wr(K_DATA, d); }
     if (d.ver < 4) { migrate4(d); d.ver = 4; wr(K_DATA, d); }
+    if (d.ver < 5) { migrate5(d); d.ver = 5; wr(K_DATA, d); }
     if (!d.routines.some(function (r) { return r.id === d.active; })) d.active = d.routines[0].id;
     return d;
   };

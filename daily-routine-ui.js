@@ -303,7 +303,7 @@
     ov.onclick = function (ev) { if (ev.target === ov) ov.remove(); };
     dlg.appendChild(mk('h3', 'rt-sec', isNew ? t('addAct') : t('edit')));
     function field(label, el) { dlg.appendChild(mk('label', 'rt-lab', label)); dlg.appendChild(el); return el; }
-    var cat = mk('select', 'rt-sel'); ['azkar', 'adya', 'munajat', 'ruqyah', 'quran', 'tasbeeh', 'custom'].concat(w.category === 'glosario' ? ['glosario'] : []).forEach(function (c) { var o = mk('option', '', R.STR.cat[c][e ? 1 : 0]); o.value = c; if (c === w.category) o.selected = true; cat.appendChild(o); });
+    var cat = mk('select', 'rt-sel'); ['azkar', 'adya', 'munajat', 'ruqyah', 'quran', 'tasbeeh', 'custom'].concat(w.category === 'glosario' || w.category === 'situations' ? [w.category] : []).forEach(function (c) { var o = mk('option', '', R.STR.cat[c][e ? 1 : 0]); o.value = c; if (c === w.category) o.selected = true; cat.appendChild(o); });
     field(t('link'), cat);
     var sel = mk('select', 'rt-sel'); dlg.appendChild(sel);
     var page = mk('input', 'rt-in'); page.type = 'number'; page.min = 1; page.max = 604; page.placeholder = t('pageNo'); dlg.appendChild(page);
@@ -344,7 +344,7 @@
     sv.onclick = function () {
       w.category = cat.value; w.groupId = gs.value; w.repetitions = Math.max(1, parseInt(rp.value, 10) || 1); w.enabled = cb.checked;
       w.title = { ar: ti.value.trim(), es: te.value.trim() };
-      if (R.modules[w.category]) w.contentId = sel.value || null; else if (w.category === 'quran') w.contentId = page.value ? 'page:' + parseInt(page.value, 10) : 'home'; else if (w.category === 'tasbeeh') w.contentId = sel.value || 'home'; else if (w.category === 'glosario') w.contentId = keepId || w.contentId; else w.contentId = null;
+      if (R.modules[w.category]) w.contentId = sel.value || null; else if (w.category === 'quran') w.contentId = page.value ? 'page:' + parseInt(page.value, 10) : 'home'; else if (w.category === 'tasbeeh') w.contentId = sel.value || 'home'; else if (w.category === 'glosario') w.contentId = keepId || w.contentId; else w.contentId = null; /* situations: sin contenido fijo, la persona elige su estado */
       if (!w.title.ar && !w.title.es) { R.toast(t('titleAr')); return; }
       if (!w.title.ar) w.title.ar = w.title.es; if (!w.title.es) w.title.es = w.title.ar;
       if (tcb) { if (tcb.checked) { var p = (tm.value || '09:00').split(':'); D.reminders.custom[w.id] = { on: true, h: +p[0], m: +p[1], t: w.title }; askNotif(); } else delete D.reminders.custom[w.id]; }

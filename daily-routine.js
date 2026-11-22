@@ -28,7 +28,7 @@
     days: ['أَيَّامٌ', 'días'], noData: ['لَا بَيَانَاتٍ بَعْدُ', 'Aún no hay datos'], motto: ['الْمُدَاوَمَةُ خَيْرٌ مِنَ الْكَثْرَةِ', 'La constancia vale más que la cantidad'],
     confirmDel: ['هَلْ تُرِيدُ الْحَذْفَ؟', '¿Eliminar?'], moveUp: ['أَعْلَى', 'Subir'], moveDown: ['أَسْفَلَ', 'Bajar'],
     unavailable: ['هَذَا الْمُحْتَوَى غَيْرُ مُتَوَفِّرٍ', 'Este contenido no está disponible'], pageNo: ['رَقْمُ صَفْحَةِ الْمُصْحَفِ', 'N.º de página del Mushaf'],
-    cat: { azkar: ['الْأَذْكَارُ', 'Azkar'], adya: ['الْأَدْعِيَةُ', 'Súplicas'], munajat: ['الْمُنَاجَاةُ', 'Munayat'], ruqyah: ['الرُّقْيَةُ', 'Ruqya'], quran: ['الْقُرْآنُ الْكَرِيمُ', 'Corán'], tasbeeh: ['الْمِسْبَحَةُ', 'Misbaha'], custom: ['نَشَاطٌ حُرٌّ', 'Actividad libre'], glosario: ['الْمُعْجَمُ', 'Glosario'] },
+    cat: { azkar: ['الْأَذْكَارُ', 'Azkar'], adya: ['الْأَدْعِيَةُ', 'Súplicas'], munajat: ['الْمُنَاجَاةُ', 'Munayat'], ruqyah: ['الرُّقْيَةُ', 'Ruqya'], quran: ['الْقُرْآنُ الْكَرِيمُ', 'Corán'], tasbeeh: ['الْمِسْبَحَةُ', 'Misbaha'], custom: ['نَشَاطٌ حُرٌّ', 'Actividad libre'], glosario: ['الْمُعْجَمُ', 'Glosario'], situations: ['حَسَبَ الْحَالَةِ', 'Estado de ánimo'] },
     tpl: { brief: ['مُخْتَصَرٌ', 'Rutina breve'], balanced: ['مُتَوَازِنٌ', 'Rutina equilibrada'], extended: ['مُوَسَّعٌ', 'Rutina ampliada'] },
     defaultName: ['وِرْدِي', 'Mi rutina'], saved: ['تَمَّ الْحِفْظُ', 'Guardado'], todayLbl: ['الْيَوْمُ', 'Hoy'],
     wd: [['ح', 'ن', 'ث', 'ر', 'خ', 'ج', 'س'], ['D', 'L', 'M', 'X', 'J', 'V', 'S']]
@@ -67,7 +67,7 @@
     evening_adhkar: A('evening_adhkar', 'أَذْكَارُ الْمَسَاءِ', 'Adhkar de la tarde', 'azkar', 'masaa', 'after_asr'),
     tahlil10_maghrib: A('tahlil10_maghrib', 'التَّهْلِيلُ عَشْرَ مَرَّاتٍ', 'Tahlil ×10 (tras el Maghrib)', 'tasbeeh', 't11', 'after_maghrib', 10),
     quran_night: A('quran_night', 'قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán', 'quran', 'home', 'after_maghrib'),
-    dua_quran: A('dua_quran', 'الدُّعَاءُ', 'Súplicas del Corán', 'adya', 'adya_quraniya', 'after_isha'),
+    dua_quran: A('dua_quran', 'الدُّعَاءُ', 'Súplicas según tu estado de ánimo', 'situations', null, 'after_isha'),
     munajat_hamd: A('munajat_hamd', 'الْحَمْدُ وَالشُّكْرُ', 'Alabanza y gratitud', 'munajat', 'alabanza', 'after_isha'),
     sleep_adhkar: A('sleep_adhkar', 'أَذْكَارُ النَّوْمِ', 'Adhkar antes de dormir', 'azkar', 'nawm', 'before_sleep'),
     witr: A('witr', 'الْوِتْرُ', 'Oración de Witr', 'azkar', 'witr', 'after_isha'),
@@ -105,6 +105,7 @@
     return out;
   };
   R.exists = function (a) {
+    if (a.category === 'situations') return typeof showSituations === 'function';
     if (!a.contentId) return a.category === 'custom';
     if (a.category === 'glosario') return typeof openGroup === 'function';
     if (R.modules[a.category]) return !!R.findGroup(a.category, a.contentId);
@@ -114,6 +115,7 @@
   };
   R.openContent = function (a) {
     try {
+      if (a.category === 'situations') { if (typeof showSituations === 'function') showSituations(); else R.toast(R.t('unavailable')); return; }
       if (R.modules[a.category] && a.contentId) {
         var go = function () { if (R.findGroup(a.category, a.contentId)) openGroup(a.contentId, false, a.category); else R.toast(R.t('unavailable')); };
         if (!R.findGroup(a.category, a.contentId) && typeof loadAllSections === 'function') loadAllSections().then(go); else go();
