@@ -960,6 +960,17 @@ const glosarioData = [
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
         "sourceUrl": "https://binbaz.org.sa/fatwas/7170/",
+        "table": {
+          "titleAr": "السُّنَنُ الرَّوَاتِبُ", "titleEs": "Las sunan rawatib",
+          "headAr": ["قَبْلَ", "الصَّلَاةُ", "بَعْدَ"], "headEs": ["Antes", "Oración", "Después"],
+          "rows": [
+            ["2", "الْفَجْرُ|Fayr", "-"],
+            ["4", "الظُّهْرُ|Dhuhr", "2"],
+            ["-", "الْعَصْرُ|‘Asr", "-"],
+            ["-", "الْمَغْرِبُ|Magrib", "2"],
+            ["-", "الْعِشَاءُ|‘Isha", "2"]
+          ]
+        },
         "itemNumber": 194
       },
       {

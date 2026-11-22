@@ -691,6 +691,16 @@ document.addEventListener('click', function (e) {
   if (a) { e.preventDefault(); openXref(a); }
 });
 
+// Tabla opcional del término: item.table = {titleAr,titleEs,headAr,headEs,rows:[[antes,"ar|es",después]]}; «-» = celda tachada
+function renderItemTable(item, isEs) {
+  const t = item && item.table;
+  if (!t) return '';
+  const head = (isEs ? t.headEs : t.headAr) || [];
+  const cell = v => v === '-' ? '<span class="zad-table-none"></span>' : v;
+  const rows = t.rows.map(r => { const p = String(r[1]).split('|'); return `<tr><td>${cell(r[0])}</td><th>${isEs ? (p[1] || p[0]) : p[0]}</th><td>${cell(r[2])}</td></tr>`; }).join('');
+  return `<div class="zad-table-wrap" dir="${isEs ? 'ltr' : 'rtl'}"><div class="zad-table-title">${isEs ? t.titleEs : t.titleAr}</div><table class="zad-table"><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
 function formatQuotedText(str) {
   const text = formatTextWithNewlines(str);
   if (!text) return '';
@@ -2022,6 +2032,7 @@ function renderGroupItems() {
         <div class="space-y-4">
           ${item.latin ? `<div class="text-sm sm:text-base md:text-lg text-slate-800 dark:text-slate-200 latin-text-style italic text-center font-semibold bg-amber-100/50 dark:bg-slate-900/70 p-4 rounded-2xl border border-amber-300/60 dark:border-slate-700 shadow-sm whitespace-pre-line">${formatStagedText(item.latin, item, stageInfo, false)}</div>` : ''}
           ${item.explanationEs ? `<div class="text-base sm:text-lg md:text-xl text-slate-900 dark:text-slate-50 es-text-style text-center font-bold bg-emerald-50/90 dark:bg-emerald-950/60 p-4 sm:p-5 rounded-2xl border border-emerald-300/60 dark:border-emerald-800/80 leading-relaxed shadow-sm whitespace-pre-line">${applyXref(formatStagedText(item.explanationEs, item, stageInfo, false), item)}</div>` : ''}
+          ${renderItemTable(item, true)}
           <div class="leading-relaxed custom-text-size${quranFontClass} font-bold text-emerald-950 dark:text-emerald-300 text-center tracking-wide pt-3 border-t border-amber-200/60 dark:border-slate-700/60 dir-rtl whitespace-pre-line">
             ${formatStagedText(item.text, item, stageInfo, true)}
           </div>
@@ -2031,6 +2042,7 @@ function renderGroupItems() {
           ${formatStagedText(item.text, item, stageInfo, true)}
         </div>
         ${item.explanationAr ? `<div class="guide-ar-expl whitespace-pre-line" dir="rtl">${applyXref(formatQuotedText(item.explanationAr), item)}</div>` : ''}
+        ${renderItemTable(item, false)}
       `}
       ${renderZikrNote(item.noteAfter, item.noteAfterEs, isEs, 'after')}
       ${item.sourceUrl && currentSection !== 'glosario' ? `<div class="glos-source text-xs text-center text-slate-500 dark:text-slate-400" dir="${isEs ? 'ltr' : 'rtl'}">${isEs ? 'Fuente' : 'المصدر'}: <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer" class="underline text-emerald-700 dark:text-emerald-400">${isEs ? (item.sourceNameEs || item.sourceName || item.sourceUrl) : (item.sourceName || item.sourceUrl)}</a></div>` : ''}
