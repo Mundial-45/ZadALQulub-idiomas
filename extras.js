@@ -286,6 +286,7 @@
   }
 
   function showSituation(id, push) {
+    if (!(typeof isAdminMode === 'function' && isAdminMode())) return;
     var v = ensureView();
     if (!v) return;
     var sit = id ? SITUATIONS.filter(function (s) { return s.id === id; })[0] : null;
@@ -307,7 +308,7 @@
 
   window.addEventListener('popstate', function (e) {
     var st = e.state;
-    if (st && st.view === 'situations') {
+    if (st && st.view === 'situations' && (typeof isAdminMode === 'function' && isAdminMode())) {
       e.stopImmediatePropagation();
       showSituation(st.sit || null, false);
     }
@@ -318,6 +319,7 @@
     var fav = document.querySelector('#homeView button[onclick="showFavorites()"]');
     if (!fav || !fav.parentNode) return;
     var card = document.getElementById('zxHomeCard');
+    if (!(typeof isAdminMode === 'function' && isAdminMode())) { if (card) card.remove(); return; }
     if (!card) {
       card = mk('button', fav.className.replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim());
       card.id = 'zxHomeCard';
@@ -339,6 +341,7 @@
     try { ensureHomeCard(); fitHome(); updateStar(); renderFavGroups(); if (view && !view.classList.contains('hidden')) { var st = window.history.state || {}; renderSituation(st.sit ? SITUATIONS.filter(function (s) { return s.id === st.sit; })[0] : null); } } catch (e) {}
     return r;
   };
+  window.addEventListener('zad-admin', function () { try { ensureHomeCard(); fitHome(); setTimeout(fitHome, 60); } catch (e) {} });
   function init() { ensureHomeCard(); fitHome(); setTimeout(fitHome, 300); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

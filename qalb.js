@@ -1917,7 +1917,7 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
   };
   global.ZadSectionModules = global.ZadSectionModules || {};
   global.ZadSectionModules['qalb'] = sectionModule;
-  global.openQalbSection = function (s) { sectionModule.open(!!s); };
+  global.openQalbSection = function (s) { if (!(typeof isAdminMode === 'function' && isAdminMode())) return; sectionModule.open(!!s); };
 
   /* Al final de cada etapa: súplicas relacionadas (con audio) y paso a la etapa siguiente. */
   function isEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }

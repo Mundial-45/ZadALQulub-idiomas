@@ -99,13 +99,13 @@
     window.scrollTo({ top: 0, behavior: 'instant' });
     if (push && history.pushState) { try { history.pushState({ view: 'routine', screen: screen }, '', '#routine' + (screen === 'main' ? '' : '-' + screen)); } catch (e) {} }
   }
-  W.showRoutine = function () { show('main', true); };
+  W.showRoutine = function () { if (!(typeof isAdminMode === 'function' && isAdminMode())) return; show('main', true); };
 
   var origHide = W.hideAllViews;
   W.hideAllViews = function () { var r = origHide.apply(this, arguments); hideMine(); return r; };
   W.addEventListener('popstate', function (e) {
     var st = e.state;
-    if (st && st.view === 'routine') { e.stopImmediatePropagation(); show(st.screen || 'main', false); }
+    if (st && st.view === 'routine' && (typeof isAdminMode === 'function' && isAdminMode())) { e.stopImmediatePropagation(); show(st.screen || 'main', false); }
   }, true);
 
   function go(scr) { show(scr, true); }
@@ -440,6 +440,7 @@
   function ensureHomeCard() {
     var q = document.querySelector('#homeView button[onclick="showQuranView()"]'); if (!q || !q.parentNode) return;
     var card = document.getElementById('rtHomeCard');
+    if (!(typeof isAdminMode === 'function' && isAdminMode())) { if (card) card.remove(); return; }
     if (!card) {
       card = document.createElement('button'); card.id = 'rtHomeCard'; card.type = 'button';
       card.className = q.className.replace(/bg-gradient-to-br|from-amber-600|to-amber-800|hover:from-amber-700|border-amber-300\/30/g, '').trim();
@@ -467,6 +468,7 @@
   setInterval(checkDate, 30000);
   document.addEventListener('visibilitychange', function () { if (!document.hidden) checkDate(); });
 
+  window.addEventListener('zad-admin', function () { try { ensureHomeCard(); } catch (e) {} });
   function init() { ensureHomeCard(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
   R.UI = { show: show, ensureHomeCard: ensureHomeCard };

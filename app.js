@@ -953,7 +953,7 @@ function goHome(skipPushState = false) {
 
 // Carga de secciones bajo demanda: cada archivo de datos se carga con un <script> dinámico
 // (no con fetch(), que falla en file:///android_asset) la primera vez que se necesita.
-const SECTION_FILES = { azkar: 'azkar.js', adya: 'adya.js', munajat: 'munajat.js', ruqyah: 'ruqya.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js' };
+const SECTION_FILES = { azkar: 'azkar.js', adya: 'adya.js', munajat: 'munajat.js', ruqyah: 'ruqya.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js', ramadan: 'ramadan.js' };
 const sectionLoadPromises = {};
 
 function isSectionLoaded(sec) {
@@ -1070,6 +1070,7 @@ function openFolder(folderId) {
 
 function showSection(sec, skipPushState = false, folderId = null) {
   if (!sec) sec = 'azkar';
+  if (sec === 'ramadan' && !isAdminMode()) sec = 'azkar';
   if (SECTION_FILES[sec] && !isSectionLoaded(sec)) {
     loadSection(sec).then(function () { if (isSectionLoaded(sec)) showSection(sec, skipPushState, folderId); });
     return;
@@ -1549,6 +1550,7 @@ function handleHeaderTitleTap() {
   const isEs = currentLang === 'es';
   showToast(enable ? (isEs ? 'Modo edición activado' : 'تم تفعيل وضع التعديل') : (isEs ? 'Modo edición desactivado' : 'تم إيقاف وضع التعديل'));
   updatePendingEditsDock();
+  try { window.dispatchEvent(new Event('zad-admin')); } catch (e) {}
 }
 
 function updatePendingEditsDock() {
