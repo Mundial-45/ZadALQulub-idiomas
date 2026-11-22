@@ -258,6 +258,7 @@ function applyLanguageUI() {
   document.getElementById('resetTasbeehBtn').innerText = t.resetAll;
   document.getElementById('favHeaderTitle').innerText = t.btnFavTitle;
   document.getElementById('footerText').innerText = isEs ? 'Zad Al-Qulub © 2026' : 'زَادُ الْقُلُوبِ - جامع الأذكار والأدعية والمناجاة © 2026';
+  const footerDua = document.getElementById('footerDua'); if (footerDua) footerDua.innerText = isEs ? 'Os pido una súplica 🤲' : 'أَسْأَلُكُمُ الدُّعَاءَ 🤲';
 
   document.querySelectorAll('.btn-back-label').forEach(el => el.innerText = t.back);
 
