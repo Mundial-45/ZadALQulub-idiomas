@@ -453,7 +453,7 @@
       q.parentNode.insertBefore(card, q.nextSibling);
     }
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Wird.webp" alt="وردي اليومي" class="home-category-icon" loading="lazy" decoding="async"></span>' +
-      '<span class="block"><span class="block text-lg sm:text-xl font-extrabold"></span><span class="block text-emerald-100 text-xs mt-0.5 line-clamp-1"></span></span>';
+      '<span class="block"><span class="block text-lg sm:text-xl font-bold" id="btnRoutineTitle"></span><span class="block text-emerald-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1" id="btnRoutineSub"></span></span>';
     var sp = card.querySelectorAll('span.block span.block'); sp[0].textContent = es() ? 'Mi rutina diaria' : 'وِرْدِي الْيَوْمِيُّ'; sp[1].textContent = es() ? 'Organiza tus adhkar y tu Corán, y sigue tu constancia' : 'نَظِّمْ أَذْكَارَكَ وَقِرَاءَتَكَ وَتَابِعْ مُدَاوَمَتَكَ';
   }
   var origLang = W.applyLanguageUI;
