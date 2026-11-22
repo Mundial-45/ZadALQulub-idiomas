@@ -962,3 +962,6 @@ h1, h2, h3, #headerTitle,
 .zad-table tbody th { color: #0f172a; } .dark .zad-table tbody th { color: #e2e8f0; }
 .zad-table-none { display: block; height: 30px; background: linear-gradient(to top left, transparent calc(50% - 1px), #1e3a8a, transparent calc(50% + 1px)); }
 .dark .zad-table-none { background: linear-gradient(to top left, transparent calc(50% - 1px), #94a3b8, transparent calc(50% + 1px)); }
+
+.zad-links { display: flex; flex-direction: column; gap: .45rem; margin: 10px auto 2px; max-width: 420px; }
+.zad-chip { display: block; padding: .55rem .9rem; border-radius: .9rem; border: 1px solid rgba(5,150,105,.55); background: rgba(5,150,105,.1); font-size: .9rem; line-height: 1.6; text-align: center; text-decoration: none; min-height: 44px; }

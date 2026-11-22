@@ -674,6 +674,7 @@ function applyXref(html, item) {
 function openXref(el) {
   const sec = el.dataset.xs, grp = el.dataset.xg, num = parseInt(el.dataset.xn, 10);
   openGroup(grp, false, sec);
+  if (isNaN(num)) { window.scrollTo(0, 0); return; }
   let tries = 0;
   const jump = () => {
     const g = typeof currentGroup !== 'undefined' ? currentGroup : null;
@@ -692,13 +693,25 @@ document.addEventListener('click', function (e) {
 });
 
 // Tabla opcional del término: item.table = {titleAr,titleEs,headAr,headEs,rows:[[antes,"ar|es",después]]}; «-» = celda tachada
+function renderItemLinks(item, isEs) {
+  const ls = item && item.links;
+  if (!Array.isArray(ls) || !ls.length) return '';
+  const names = { azkar: ['الأذكار', 'Adhkar'], adya: ['الأدعية', 'Súplicas'], ruqyah: ['الرقية', 'Ruqya'], munajat: ['المناجاة', 'Munayat'], asma: ['الأسماء الحسنى', 'Nombres de Allah'] };
+  const pre = isEs ? 'Ver en' : 'انظر في';
+  return `<div class="zad-links" dir="${isEs ? 'ltr' : 'rtl'}">` + ls.map(l => {
+    const sn = (names[l.section] || ['', ''])[isEs ? 1 : 0];
+    const label = isEs ? (l.es || l.ar) : (l.ar || l.es);
+    return `<a href="#" class="zad-xref zad-chip" data-xs="${l.section}" data-xg="${l.group}"${l.num ? ` data-xn="${l.num}"` : ''}>↗ ${pre} ${sn}: ${label}${l.num ? ` (${isEs ? 'n.º ' : 'رقم '}${l.num})` : ''}</a>`;
+  }).join('') + '</div>';
+}
+
 function renderItemTable(item, isEs) {
   const t = item && item.table;
-  if (!t) return '';
+  if (!t) return renderItemLinks(item, isEs);
   const head = (isEs ? t.headEs : t.headAr) || [];
   const cell = v => v === '-' ? '<span class="zad-table-none"></span>' : v;
   const rows = t.rows.map(r => { const p = String(r[1]).split('|'); return `<tr><td>${cell(r[0])}</td><th>${isEs ? (p[1] || p[0]) : p[0]}</th><td>${cell(r[2])}</td></tr>`; }).join('');
-  return `<div class="zad-table-wrap" dir="${isEs ? 'ltr' : 'rtl'}"><div class="zad-table-title">${isEs ? t.titleEs : t.titleAr}</div><table class="zad-table"><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
+  return `<div class="zad-table-wrap" dir="${isEs ? 'ltr' : 'rtl'}"><div class="zad-table-title">${isEs ? t.titleEs : t.titleAr}</div><table class="zad-table"><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>` + renderItemLinks(item, isEs);
 }
 
 function formatQuotedText(str) {
