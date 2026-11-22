@@ -59,9 +59,9 @@
     morning_adhkar: A('morning_adhkar', 'أَذْكَارُ الصَّبَاحِ', 'Adhkar de la mañana', 'azkar', 'sabah', 'after_fajr'),
     quran_fajr: A('quran_fajr', 'قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán', 'quran', 'home', 'after_fajr'),
     tahlil10_fajr: A('tahlil10_fajr', 'التَّهْلِيلُ عَشْرَ مَرَّاتٍ', 'Tahlil ×10 (tras el Fayr)', 'tasbeeh', 't11', 'after_fajr', 10),
-    istighfar: A('istighfar', 'الِاسْتِغْفَارُ', 'Pedir perdón (istighfar)', 'tasbeeh', 't5', 'after_fajr', 100),
+    istighfar: A('istighfar', 'الِاسْتِغْفَارُ', 'Pedir perdón (istighfar)', 'tasbeeh', 't5', 'after_fajr', 1),
     duha_prayer: A('duha_prayer', 'صَلَاةُ الضُّحَى', 'Oración de Ad-Duha', 'custom', null, 'duha'),
-    salawat: A('salawat', 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', 'Bendecir al Profeta ﷺ', 'tasbeeh', 't7', 'duha', 100),
+    salawat: A('salawat', 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', 'Bendecir al Profeta ﷺ', 'tasbeeh', 't7', 'duha', 1),
     dhuhr_adhkar: A('dhuhr_adhkar', 'أَذْكَارٌ مُخْتَارَةٌ', 'Adhkar escogidos', 'azkar', 'azkar_bada_salah', 'after_dhuhr'),
     tasbih_tahlil: A('tasbih_tahlil', 'التَّسْبِيحُ وَالتَّحْمِيدُ وَالتَّهْلِيلُ', 'Tasbih, tahmid y tahlil', 'azkar', 'fadl_tasbih_tahlil', 'after_dhuhr'),
     evening_adhkar: A('evening_adhkar', 'أَذْكَارُ الْمَسَاءِ', 'Adhkar de la tarde', 'azkar', 'masaa', 'after_asr'),
@@ -73,6 +73,7 @@
     witr: A('witr', 'الْوِتْرُ', 'Oración de Witr', 'azkar', 'witr', 'after_isha'),
     misbaha: A('misbaha', 'الْمِسْبَحَةُ', 'Misbaha', 'tasbeeh', 'home', 'before_sleep')
   };
+  LIB.istighfar.open = true; LIB.salawat.open = true; // sin tope: el usuario decide cuántas y confirma él mismo
   R.LIB = LIB;
   function pick(ids) { return ids.map(function (i) { return JSON.parse(JSON.stringify(LIB[i])); }); }
 
@@ -127,6 +128,12 @@
   function curRoutine() { var D = R.Storage.load(); return { D: D, r: R.Storage.active(D) }; }
   function findAct(r, pred) { return r.acts.filter(function (a) { return a.enabled !== false && pred(a); }); }
   R.setActCount = function (r, a, n) { var L = R.Storage.log(); R.Progress.setCount(L, R.Progress.key(), r, a, n); R.Storage.saveLog(L); };
+  // Contador libre (sin tope) de actividades abiertas como istighfar/salawat; no marca la casilla por sí solo
+  R.openCount = function (r, a) { var L = R.Storage.log(), e = L[R.Progress.key()] && L[R.Progress.key()][r.id]; return (e && e.o && e.o[a.id]) || 0; };
+  R.addOpen = function (r, a, n) {
+    var L = R.Storage.log(), k = R.Progress.key(); L[k] = L[k] || {}; var e = L[k][r.id] = L[k][r.id] || { n: {}, t: 0, d: 0 };
+    e.o = e.o || {}; e.o[a.id] = (e.o[a.id] || 0) + n; R.Storage.saveLog(L);
+  };
   R.actCountToday = function (r, a) { return R.Progress.count(R.Storage.log(), R.Progress.key(), r.id, a.id); };
   R.notify = function (a) { R.toast((R.isEs() ? '✓ Marcado en tu rutina: ' : '✓ تَمَّ التَّعْلِيمُ فِي وِرْدِكَ: ') + R.actTitle(a)); };
   // Un grupo de azkar completado en su sección marca la actividad enlazada
@@ -155,8 +162,11 @@
       try {
         var x = ctxAct();
         if (x && R.tasbeehCtx.tid === id) {
+          if (x.a.open) R.addOpen(x.r, x.a, 1);
+          else {
           var reps = R.Progress.reps(x.a), cur = R.actCountToday(x.r, x.a);
           if (cur < reps) { R.setActCount(x.r, x.a, cur + 1); if (cur + 1 >= reps) R.notify(x.a); }
+          }
         }
       } catch (e) {}
       return oi.apply(this, arguments);
@@ -170,6 +180,15 @@
         el.style.boxShadow = '0 0 0 3px #fbbf24';
         var b = document.createElement('div');
         b.style.cssText = 'width:100%;text-align:center;font-weight:800;padding:.45rem;border-radius:.8rem;background:rgba(251,191,36,.18)';
+        if (x.a.open) {
+          var oc = R.openCount(x.r, x.a), dn = cur >= 1;
+          b.textContent = (R.isEs() ? 'Hoy en tu rutina: ' : 'الْيَوْمَ فِي وِرْدِكَ: ') + oc + (dn ? ' ✓' : '');
+          var bt = document.createElement('button'); bt.type = 'button';
+          bt.style.cssText = 'display:block;margin:.4rem auto 0;padding:.35rem .9rem;border-radius:.7rem;border:0;font-weight:800;font-family:inherit;background:#059669;color:#fff;cursor:pointer';
+          bt.textContent = dn ? (R.isEs() ? 'Quitar la marca' : 'إِزَالَةُ الْعَلَامَةِ') : (R.isEs() ? '✓ Marcar como hecho' : '✓ تَعْلِيمُ الْإِنْجَازِ');
+          bt.onclick = function (ev) { ev.stopPropagation(); R.setActCount(x.r, x.a, dn ? 0 : 1); if (!dn) R.notify(x.a); try { renderTasbeehGrid(); } catch (e) {} };
+          b.appendChild(bt);
+        } else
         b.textContent = (R.isEs() ? 'Hoy en tu rutina: ' : 'الْيَوْمَ فِي وِرْدِكَ: ') + cur + ' / ' + reps + (cur >= reps ? ' ✓' : '');
         el.insertBefore(b, el.firstChild);
       } catch (e) {}

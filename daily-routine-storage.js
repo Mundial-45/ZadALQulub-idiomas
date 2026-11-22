@@ -12,6 +12,12 @@
   var S = R.Storage = {};
 
   // v2: Maghrib/Isha separados, istighfar y salawat en la misbaha, tahlil ×10 tras el Fayr y el Maghrib, witr tras el Isha
+  // v3: istighfar y salawat sin tope de 100; el usuario cuenta lo que quiera y confirma
+  function migrate3(d) {
+    d.routines.forEach(function (r) { r.acts.forEach(function (a) {
+      if ((a.id === 'istighfar' || a.id === 'salawat') && a.category === 'tasbeeh') { a.open = true; a.repetitions = 1; }
+    }); });
+  }
   function migrate2(d) {
     d.routines.forEach(function (r) {
       r.acts.forEach(function (a) {
@@ -36,12 +42,13 @@
     var d = rd(K_DATA);
     if (!d || d.v !== 1 || !Array.isArray(d.routines) || !d.routines.length) {
       var id = R.uid('r');
-      d = { v: 1, ver: 2, active: id, updated: Date.now(), reminders: { sabah: { on: false, h: 6, m: 0 }, masaa: { on: false, h: 17, m: 30 }, lectura: { on: false, h: 20, m: 0 }, nawm: { on: false, h: 22, m: 30 }, custom: {} },
+      d = { v: 1, ver: 3, active: id, updated: Date.now(), reminders: { sabah: { on: false, h: 6, m: 0 }, masaa: { on: false, h: 17, m: 30 }, lectura: { on: false, h: 20, m: 0 }, nawm: { on: false, h: 22, m: 30 }, custom: {} },
         routines: [{ id: id, name: { ar: R.STR.defaultName[0], es: R.STR.defaultName[1] }, tpl: 'balanced', acts: R.templateActs('balanced'), updated: Date.now() }] };
       wr(K_DATA, d);
     }
     d.reminders = d.reminders || {}; d.reminders.custom = d.reminders.custom || {};
     if (!d.ver || d.ver < 2) { migrate2(d); d.ver = 2; wr(K_DATA, d); }
+    if (d.ver < 3) { migrate3(d); d.ver = 3; wr(K_DATA, d); }
     if (!d.routines.some(function (r) { return r.id === d.active; })) d.active = d.routines[0].id;
     return d;
   };
