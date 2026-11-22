@@ -177,10 +177,13 @@
       var cs = getComputedStyle(mn), pad = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
       var vh = window.innerHeight || document.documentElement.clientHeight;
       var raw = vh - hd.offsetHeight - ft.offsetHeight - pad;
-      var rowH = (raw - 40 - 30) / 6;          // con título de bienvenida
+      var gr = hv.querySelector('.home-category-grid'), nW = 0, nN = 0;
+      if (gr) Array.prototype.forEach.call(gr.children, function (c) { if (c.classList.contains('home-category-wide') || c.id === 'rtHomeCard') nW++; else nN++; });
+      var ROWS = Math.max(6, nW + Math.ceil(nN / 2));
+      var rowH = (raw - 40 - 30) / ROWS;          // con título de bienvenida
       var noh2 = rowH < 88;
-      if (noh2) rowH = (raw - 30) / 6;
-      var avail = Math.max(raw, 6 * 74 + 30 + (noh2 ? 0 : 40));
+      if (noh2) rowH = (raw - 30) / ROWS;
+      var avail = Math.max(raw, ROWS * 74 + 30 + (noh2 ? 0 : 40));
       rowH = Math.max(rowH, 74);
       hv.classList.toggle('zx-noh2', noh2);
       hv.style.setProperty('--zx-home-h', avail + 'px');
