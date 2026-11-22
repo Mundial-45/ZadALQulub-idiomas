@@ -8,8 +8,8 @@ const glosarioData = [
       {
         "isInfo": true,
         "text": "مُعْجَمُ الْمُصْطَلَحَاتِ الْإِسْلَامِيَّةِ",
-        "explanationAr": "• يَجْمَعُ هَذَا الْمُعْجَمُ الْمُصْطَلَحَاتِ الْإِسْلَامِيَّةَ الَّتِي يَكْثُرُ وُرُودُهَا فِي الْعَقِيدَةِ وَالْعِبَادَاتِ وَالتَّزْكِيَةِ وَالْأَحْكَامِ وَالسِّيرَةِ، مَعَ شَرْحٍ مُخْتَصَرٍ لِكُلِّ مُصْطَلَحٍ.\n• وَاعْتُمِدَ فِي شَرْحِ الْمُصْطَلَحَاتِ عَلَى: إِسْلَام وَيْب (islamweb.net)، وَمَوْقِعِ الشَّيْخِ ابْنِ بَازٍ (binbaz.org.sa)، وَالدُّرَرِ السَّنِيَّةِ (dorar.net)، وَقَدْ وُثِّقَ كُلُّ مُصْطَلَحٍ مِنْ مَصْدَرٍ مِنْهَا.\n• وَلَا يُكَرَّرُ رَابِطُ الْمَصْدَرِ فِي كُلِّ بِطَاقَةٍ؛ فَالْمَصَادِرُ مَذْكُورَةٌ هُنَا.",
-        "explanationEs": "• Este glosario reúne los términos islámicos más frecuentes en la creencia, la adoración, la purificación del alma, las normas y la biografía del Profeta ﷺ, con una explicación breve de cada uno.\n• Las explicaciones de los términos se basan en: IslamWeb (islamweb.net), la web del Sheij Ibn Baz (binbaz.org.sa) y Al-Durar al-Saniyya (dorar.net); cada término se verificó en alguna de estas fuentes.\n• El enlace de la fuente no se repite en cada tarjeta: las fuentes se indican aquí."
+        "explanationAr": "• يَجْمَعُ هَذَا الْمُعْجَمُ الْمُصْطَلَحَاتِ الْإِسْلَامِيَّةَ الَّتِي يَكْثُرُ وُرُودُهَا فِي الْعَقِيدَةِ وَالْعِبَادَاتِ وَالتَّزْكِيَةِ وَالْأَحْكَامِ وَالسِّيرَةِ، مَعَ شَرْحٍ مُخْتَصَرٍ لِكُلِّ مُصْطَلَحٍ.\n• وَاعْتُمِدَ فِي شَرْحِ الْمُصْطَلَحَاتِ عَلَى: إِسْلَام وَيْب (islamweb.net)، وَمَوْقِعِ الشَّيْخِ ابْنِ بَازٍ (binbaz.org.sa)، وَالدُّرَرِ السَّنِيَّةِ (dorar.net)، وَالْإِسْلَام سُؤَال وَجَوَاب (islamqa.info)، وَقَدْ وُثِّقَ كُلُّ مُصْطَلَحٍ مِنْ مَصْدَرٍ مِنْهَا.\n• وَلَا يُكَرَّرُ رَابِطُ الْمَصْدَرِ فِي كُلِّ بِطَاقَةٍ؛ فَالْمَصَادِرُ مَذْكُورَةٌ هُنَا.",
+        "explanationEs": "• Este glosario reúne los términos islámicos más frecuentes en la creencia, la adoración, la purificación del alma, las normas y la biografía del Profeta ﷺ, con una explicación breve de cada uno.\n• Las explicaciones de los términos se basan en: IslamWeb (islamweb.net), la web del Sheij Ibn Baz (binbaz.org.sa) y Al-Durar al-Saniyya (dorar.net) e IslamQA (islamqa.info); cada término se verificó en alguna de estas fuentes.\n• El enlace de la fuente no se repite en cada tarjeta: las fuentes se indican aquí."
       }
     ]
   },
@@ -874,6 +874,210 @@ const glosarioData = [
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/205507/"
+      }
+    ]
+  },
+{
+    "id": "glosario_salat",
+    "titleAr": "الصَّلَوَاتُ وَأَوْقَاتُهَا",
+    "titleEs": "Las oraciones y sus tiempos",
+    "items": [
+      {
+        "text": "الصَّلَوَاتُ الْخَمْسُ الْمَفْرُوضَةُ",
+        "latin": "Aṣ-ṣalawāt al-jams al-mafrūḍa",
+        "explanationAr": "خَمْسُ صَلَوَاتٍ فِي الْيَوْمِ وَاللَّيْلَةِ، لِكُلِّ صَلَاةٍ وَقْتٌ مَحْدُودٌ لَا تَصِحُّ قَبْلَهُ وَيَحْرُمُ تَأْخِيرُهَا عَنْهُ بِلَا عُذْرٍ، قَالَ تَعَالَى: ﴿إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا﴾ [النساء: 103]. عَدَدُ رَكَعَاتِهَا: الْفَجْرُ 2، الظُّهْرُ 4، الْعَصْرُ 4، الْمَغْرِبُ 3، الْعِشَاءُ 4. وَقَدْ بَيَّنَ النَّبِيُّ ﷺ أَوْقَاتَهَا فِي حَدِيثِ عَبْدِ اللَّهِ بْنِ عَمْرٍو (صحيح مسلم ٦١٢).",
+        "explanationEs": "Las cinco oraciones obligatorias\nCinco oraciones al día y la noche, cada una con un tiempo fijado: no valen antes de que empiece y está prohibido retrasarlas sin excusa más allá de su fin (Corán 4:103). Rak‘as: Fayr 2, Dhuhr 4, ‘Asr 4, Magrib 3, ‘Isha 4. El Profeta ﷺ explicó sus horarios en el hadiz de ‘Abdullah ibn ‘Amr (Sahih Muslim 612). Las cinco siguientes tarjetas detallan el tiempo de cada una.",
+        "sourceName": "إسلام ويب",
+        "sourceNameEs": "IslamWeb",
+        "sourceUrl": "https://islamweb.net/ar/print.php?id=178675",
+        "itemNumber": 187
+      },
+      {
+        "text": "صَلَاةُ الْفَجْرِ (الصُّبْحِ)",
+        "latin": "Ṣalāt al-Fajr",
+        "explanationAr": "رَكْعَتَانِ. وَقْتُهَا مِنْ طُلُوعِ الْفَجْرِ الصَّادِقِ (الْبَيَاضِ الْمُعْتَرِضِ فِي الْأُفُقِ) إِلَى طُلُوعِ الشَّمْسِ. وَمَنْ أَدْرَكَ رَكْعَةً قَبْلَ طُلُوعِ الشَّمْسِ فَقَدْ أَدْرَكَ الصُّبْحَ (صحيح البخاري ٥٧٩).",
+        "explanationEs": "Oración del amanecer (Fayr / Subh)\n2 rak‘as. Su tiempo va desde la aparición del alba verdadero (la franja blanca horizontal en el horizonte) hasta la salida del sol. Quien alcanza una rak‘a antes de la salida del sol ha alcanzado la oración (Sahih al-Bujari 579).",
+        "sourceName": "الإسلام سؤال وجواب",
+        "sourceNameEs": "IslamQA",
+        "sourceUrl": "https://islamqa.info/ar/answers/9940",
+        "itemNumber": 188
+      },
+      {
+        "text": "صَلَاةُ الظُّهْرِ",
+        "latin": "Ṣalāt aẓ-Ẓuhr",
+        "explanationAr": "أَرْبَعُ رَكَعَاتٍ. يَبْدَأُ وَقْتُهَا بِزَوَالِ الشَّمْسِ عَنْ وَسَطِ السَّمَاءِ، وَيَنْتَهِي إِذَا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلَهُ (دُونَ ظِلِّ الزَّوَالِ) وَهُوَ دُخُولُ وَقْتِ الْعَصْرِ. وَيُسْتَحَبُّ الْإِبْرَادُ بِهَا فِي شِدَّةِ الْحَرِّ.",
+        "explanationEs": "Oración del mediodía (Dhuhr)\n4 rak‘as. Empieza cuando el sol pasa el cenit y termina cuando la sombra de cada objeto iguala su altura (sin contar la sombra del cenit), momento en que entra el ‘Asr. Con calor intenso se recomienda retrasarla un poco.",
+        "sourceName": "الإسلام سؤال وجواب",
+        "sourceNameEs": "IslamQA",
+        "sourceUrl": "https://islamqa.info/ar/answers/9940",
+        "itemNumber": 189
+      },
+      {
+        "text": "صَلَاةُ الْعَصْرِ",
+        "latin": "Ṣalāt al-ʿAṣr",
+        "explanationAr": "أَرْبَعُ رَكَعَاتٍ. يَبْدَأُ وَقْتُهَا بِخُرُوجِ وَقْتِ الظُّهْرِ، وَوَقْتُ الِاخْتِيَارِ مَا لَمْ تَصْفَرَّ الشَّمْسُ (صحيح مسلم ٦١٢)، ثُمَّ يَبْقَى وَقْتُ الضَّرُورَةِ إِلَى الْغُرُوبِ؛ وَمَنْ أَدْرَكَ رَكْعَةً قَبْلَ الْغُرُوبِ فَقَدْ أَدْرَكَ الْعَصْرَ (صحيح البخاري ٥٧٩). وَيَحْرُمُ تَعَمُّدُ تَأْخِيرِهَا إِلَى ذَلِكَ.",
+        "explanationEs": "Oración de la tarde (‘Asr)\n4 rak‘as. Empieza al terminar el Dhuhr. El tiempo preferido dura mientras el sol no amarillee (Sahih Muslim 612); después queda el tiempo de necesidad hasta la puesta del sol: quien alcanza una rak‘a antes del ocaso ha alcanzado el ‘Asr (Sahih al-Bujari 579), pero retrasarla a propósito hasta ahí no está permitido.",
+        "sourceName": "الإسلام سؤال وجواب",
+        "sourceNameEs": "IslamQA",
+        "sourceUrl": "https://islamqa.info/ar/answers/9940",
+        "itemNumber": 190
+      },
+      {
+        "text": "صَلَاةُ الْمَغْرِبِ",
+        "latin": "Ṣalāt al-Maghrib",
+        "explanationAr": "ثَلَاثُ رَكَعَاتٍ. يَبْدَأُ وَقْتُهَا بِغُرُوبِ الشَّمْسِ (سُقُوطِ قُرْصِهَا كُلِّهِ) وَيَمْتَدُّ مَا لَمْ يَغِبِ الشَّفَقُ الْأَحْمَرُ (صحيح مسلم ٦١٢)، وَيُسْتَحَبُّ تَعْجِيلُهَا.",
+        "explanationEs": "Oración del ocaso (Magrib)\n3 rak‘as. Empieza con la puesta del sol (cuando desaparece todo el disco) y dura mientras no desaparezca el crepúsculo rojizo (Sahih Muslim 612). Se recomienda hacerla pronto.",
+        "sourceName": "الإسلام سؤال وجواب",
+        "sourceNameEs": "IslamQA",
+        "sourceUrl": "https://islamqa.info/ar/answers/9940",
+        "itemNumber": 191
+      },
+      {
+        "text": "صَلَاةُ الْعِشَاءِ",
+        "latin": "Ṣalāt al-ʿIshāʾ",
+        "explanationAr": "أَرْبَعُ رَكَعَاتٍ. يَبْدَأُ وَقْتُهَا بِمَغِيبِ الشَّفَقِ الْأَحْمَرِ وَيَمْتَدُّ إِلَى نِصْفِ اللَّيْلِ (صحيح مسلم ٦١٢)، وَيَبْقَى وَقْتُ الضَّرُورَةِ إِلَى طُلُوعِ الْفَجْرِ عِنْدَ بَعْضِ أَهْلِ الْعِلْمِ. وَيُحْسَبُ نِصْفُ اللَّيْلِ بَيْنَ الْغُرُوبِ وَالْفَجْرِ.",
+        "explanationEs": "Oración de la noche (‘Isha)\n4 rak‘as. Empieza al desaparecer el crepúsculo rojizo y llega hasta la medianoche (Sahih Muslim 612); según parte de los sabios queda un tiempo de necesidad hasta el alba. La medianoche se calcula entre la puesta del sol y el alba.",
+        "sourceName": "الإسلام سؤال وجواب",
+        "sourceNameEs": "IslamQA",
+        "sourceUrl": "https://islamqa.info/ar/answers/9940",
+        "itemNumber": 192
+      },
+      {
+        "text": "صَلَاةُ الْجُمُعَةِ",
+        "latin": "Ṣalāt al-Jumuʿa",
+        "explanationAr": "رَكْعَتَانِ تُصَلَّى فِي جَمَاعَةٍ بَعْدَ خُطْبَتَيْنِ يَوْمَ الْجُمُعَةِ بَدَلَ الظُّهْرِ، وَهِيَ فَرْضُ عَيْنٍ عَلَى الرِّجَالِ الْمُقِيمِينَ الْأَحْرَارِ الْبَالِغِينَ. وَقْتُهَا وَقْتُ الظُّهْرِ، وَجُمْهُورُ الْعُلَمَاءِ عَلَى أَنَّهَا بَعْدَ الزَّوَالِ، وَأَجَازَ بَعْضُهُمْ أَدَاءَهَا قَبْلَهُ؛ وَالْأَحْوَطُ بَعْدَ الزَّوَالِ.",
+        "explanationEs": "Oración del viernes (Yumu‘a)\n2 rak‘as en congregación tras dos sermones, en lugar del Dhuhr; obligatoria para el varón adulto, residente y libre. Su tiempo es el del Dhuhr: la mayoría de los sabios opina que es después del cenit; algunos permiten hacerla antes, y lo más prudente es esperar al cenit.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/5142/",
+        "itemNumber": 193
+      },
+      {
+        "text": "السُّنَنُ الرَّوَاتِبُ",
+        "latin": "As-sunan ar-rawātib",
+        "explanationAr": "سُنَنٌ مُؤَكَّدَةٌ حَافَظَ عَلَيْهَا النَّبِيُّ ﷺ مَعَ الْفَرَائِضِ، وَهِيَ اثْنَتَا عَشْرَةَ رَكْعَةً: أَرْبَعٌ قَبْلَ الظُّهْرِ بِتَسْلِيمَتَيْنِ وَثِنْتَانِ بَعْدَهُ، وَثِنْتَانِ بَعْدَ الْمَغْرِبِ، وَثِنْتَانِ بَعْدَ الْعِشَاءِ، وَثِنْتَانِ قَبْلَ الْفَجْرِ. قَالَ ﷺ: «مَنْ صَلَّى ثِنْتَيْ عَشْرَةَ رَكْعَةً فِي يَوْمٍ وَلَيْلَةٍ بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ» (صحيح مسلم ٧٢٨). وَقْتُ كُلِّ سُنَّةٍ قَبْلِيَّةٍ بَعْدَ دُخُولِ وَقْتِ الْفَرِيضَةِ إِلَى إِقَامَتِهَا، وَالْبَعْدِيَّةِ بَعْدَ الْفَرِيضَةِ. وَفِي السَّفَرِ الْأَفْضَلُ تَرْكُهَا إِلَّا سُنَّةَ الْفَجْرِ وَالْوِتْرَ. وَيُسْتَحَبُّ أَيْضًا أَرْبَعٌ قَبْلَ الْعَصْرِ وَهِيَ غَيْرُ رَاتِبَةٍ.",
+        "explanationEs": "Las sunan rawatib (sunnas regulares)\nSon las prácticas voluntarias reforzadas que el Profeta ﷺ mantenía junto a las obligatorias: 12 rak‘as en total — 4 antes del Dhuhr (de 2 en 2) y 2 después, 2 después del Magrib, 2 después de la ‘Isha y 2 antes del Fayr. Dijo ﷺ: «Quien haga doce rak‘as voluntarias en un día y una noche, se le construirá por ellas una casa en el Paraíso» (Sahih Muslim 728). Las de antes se hacen una vez entrado el tiempo de la obligatoria y antes de su iqama; las de después, al terminarla. De viaje lo mejor es omitirlas, salvo la sunna del Fayr y el Witr. También se recomiendan 4 rak‘as antes del ‘Asr, pero no son «rawatib».",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/7170/",
+        "itemNumber": 194
+      },
+      {
+        "text": "سُنَّةُ الْفَجْرِ",
+        "latin": "Sunnat al-Fajr",
+        "explanationAr": "رَكْعَتَانِ خَفِيفَتَانِ بَعْدَ طُلُوعِ الْفَجْرِ وَقَبْلَ صَلَاةِ الْفَرْضِ، وَهِيَ أَوْكَدُ الرَّوَاتِبِ؛ قَالَ ﷺ: «رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا» (صحيح مسلم ٧٢٥). وَكَانَ النَّبِيُّ ﷺ يُحَافِظُ عَلَيْهَا حَضَرًا وَسَفَرًا.",
+        "explanationEs": "La sunna del Fayr\n2 rak‘as breves entre la salida del alba y la oración obligatoria. Es la más reforzada de las rawatib: «Las dos rak‘as del Fayr son mejores que el mundo y cuanto hay en él» (Sahih Muslim 725). El Profeta ﷺ las mantenía tanto en residencia como de viaje.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/14870/",
+        "itemNumber": 195
+      },
+      {
+        "text": "صَلَاةُ الضُّحَى",
+        "latin": "Ṣalāt aḍ-Ḍuḥā",
+        "explanationAr": "سُنَّةٌ مُؤَكَّدَةٌ أَقَلُّهَا رَكْعَتَانِ، وَلَا حَدَّ لِأَكْثَرِهَا وَيُسَلِّمُ مِنْ كُلِّ ثِنْتَيْنِ؛ أَوْصَى بِهَا النَّبِيُّ ﷺ أَبَا هُرَيْرَةَ وَأَبَا الدَّرْدَاءِ، وَقَالَ عَنِ الصَّدَقَةِ عَلَى كُلِّ سُلَامَى: «وَيُجْزِئُ مِنْ ذَلِكَ رَكْعَتَانِ يَرْكَعُهُمَا مِنَ الضُّحَى» (صحيح مسلم). وَقْتُهَا مِنِ ارْتِفَاعِ الشَّمْسِ قَيْدَ رُمْحٍ (نَحْوَ رُبْعِ سَاعَةٍ بَعْدَ الشُّرُوقِ) إِلَى قُبَيْلِ وُقُوفِ الشَّمْسِ فِي كَبِدِ السَّمَاءِ؛ وَالْأَفْضَلُ عِنْدَ اشْتِدَادِ الضُّحَى (حِينَ تَرْمَضُ الْفِصَالُ).",
+        "explanationEs": "La oración de Duha (media mañana)\nSunna reforzada: mínimo 2 rak‘as, sin límite superior, saludando cada 2. El Profeta ﷺ la recomendó a Abu Hurayra y Abu al-Darda’, y dijo que 2 rak‘as de Duha bastan como la sadaqa debida por cada articulación del cuerpo (Sahih Muslim). Su tiempo empieza cuando el sol se eleva «una lanza» (unos 15 minutos después del amanecer solar) y termina poco antes de que el sol llegue al cenit; lo mejor es hacerla cuando ya aprieta el calor.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/10120/",
+        "itemNumber": 196
+      },
+      {
+        "text": "صَلَاةُ الْوِتْرِ",
+        "latin": "Ṣalāt al-Witr",
+        "explanationAr": "سُنَّةٌ مُؤَكَّدَةٌ تُخْتَمُ بِهَا صَلَاةُ اللَّيْلِ، أَقَلُّهَا رَكْعَةٌ وَأَكْثَرُهَا مَا تَيَسَّرَ، وَالْأَفْضَلُ أَنْ يُسَلِّمَ مِنْ كُلِّ ثِنْتَيْنِ وَيُوتِرَ بِوَاحِدَةٍ؛ وَكَانَ النَّبِيُّ ﷺ يُوتِرُ غَالِبًا بِإِحْدَى عَشْرَةَ رَكْعَةً. قَالَ ﷺ: «صَلَاةُ اللَّيْلِ مَثْنَى مَثْنَى، فَإِذَا خَشِيَ أَحَدُكُمُ الصُّبْحَ صَلَّى رَكْعَةً وَاحِدَةً تُوتِرُ لَهُ مَا قَدْ صَلَّى» (صحيح البخاري ٩٩٠). وَوَقْتُهُ مِنْ بَعْدِ صَلَاةِ الْعِشَاءِ إِلَى طُلُوعِ الْفَجْرِ، وَمَنْ خَافَ أَلَّا يَقُومَ آخِرَ اللَّيْلِ أَوْتَرَ قَبْلَ أَنْ يَنَامَ.",
+        "explanationEs": "El Witr (oración impar)\nSunna reforzada con la que se cierra la oración nocturna: mínimo 1 rak‘a, máximo lo que uno pueda; lo mejor es saludar cada 2 rak‘as y terminar con una sola. El Profeta ﷺ solía hacer 11. Dijo ﷺ: «La oración de la noche es de dos en dos; y si uno teme que llegue el alba, que haga una rak‘a que haga impar lo ya rezado» (Sahih al-Bujari 990). Su tiempo va desde después de la ‘Isha hasta el alba; quien teme no despertarse en la última parte de la noche, lo reza antes de dormir.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/13689/",
+        "itemNumber": 197
+      },
+      {
+        "text": "قِيَامُ اللَّيْلِ وَالتَّهَجُّدُ",
+        "latin": "Qiyām al-layl wa-t-tahajjud",
+        "explanationAr": "صَلَاةُ التَّطَوُّعِ فِي اللَّيْلِ، وَهِيَ أَفْضَلُ النَّوَافِلِ بَعْدَ الرَّوَاتِبِ وَأَفْضَلُ الصَّلَاةِ بَعْدَ الْفَرِيضَةِ؛ لَيْسَ لَهَا عَدَدٌ مَحْصُورٌ. وَقْتُهَا مِنْ بَعْدِ الْعِشَاءِ إِلَى الْفَجْرِ، وَأَفْضَلُهُ آخِرُ اللَّيْلِ، وَأَحَبُّ الصَّلَاةِ إِلَى اللَّهِ صَلَاةُ دَاوُدَ: يَنَامُ نِصْفَ اللَّيْلِ وَيَقُومُ ثُلُثَهُ وَيَنَامُ سُدُسَهُ (صحيح مسلم ١١٥٩). وَيُسَمِّيهَا بَعْضُهُمْ تَهَجُّدًا إِذَا كَانَتْ بَعْدَ نَوْمٍ.",
+        "explanationEs": "Oración nocturna (qiyam al-layl / tahayyud)\nOración voluntaria de la noche, la más virtuosa tras la obligatoria y las sunnas; no tiene número fijo. Va de después de la ‘Isha hasta el alba, y lo mejor es el último tercio. La oración más amada por Allah es la de Dawud: dormía la mitad de la noche, rezaba un tercio y dormía un sexto (Sahih Muslim 1159). Algunos llaman «tahayyud» a la que se hace tras haber dormido.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/18313/",
+        "itemNumber": 198
+      },
+      {
+        "text": "صَلَاةُ التَّرَاوِيحِ",
+        "latin": "Ṣalāt at-tarāwīḥ",
+        "explanationAr": "هِيَ قِيَامُ اللَّيْلِ فِي رَمَضَانَ، سُمِّيَتْ بِذَلِكَ لِأَنَّ السَّلَفَ كَانُوا يَسْتَرِيحُونَ بَعْدَ كُلِّ رَكْعَتَيْنِ أَوْ أَرْبَعٍ. وَهِيَ سُنَّةٌ مُؤَكَّدَةٌ تُصَلَّى جَمَاعَةً بَعْدَ الْعِشَاءِ، قَالَ ﷺ: «مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ». وَالتَّرَاوِيحُ وَالْقِيَامُ وَالتَّهَجُّدُ أَسْمَاءٌ لِصَلَاةِ اللَّيْلِ، وَلَمْ يَزِدْ ﷺ عَلَى إِحْدَى عَشْرَةَ رَكْعَةً فِي رَمَضَانَ وَغَيْرِهِ، وَيَجُوزُ الزِّيَادَةُ (وَالْمَسْأَلَةُ مَحَلُّ سَعَةٍ).",
+        "explanationEs": "Tarawih\nEs la oración nocturna de Ramadán; el nombre viene de que los antiguos descansaban (rawha) tras cada 2 o 4 rak‘as. Es sunna reforzada, se reza en congregación tras la ‘Isha. Dijo ﷺ: «Quien reza de noche en Ramadán con fe y esperando la recompensa, se le perdonan sus pecados pasados». Tarawih, qiyam y tahayyud son nombres de la misma oración nocturna. El Profeta ﷺ no pasó de 11 rak‘as, aunque se permite hacer más (hay amplitud en este asunto entre los sabios).",
+        "sourceName": "الإسلام سؤال وجواب",
+        "sourceNameEs": "IslamQA",
+        "sourceUrl": "https://islamqa.info/ar/researches/8",
+        "itemNumber": 199
+      },
+      {
+        "text": "تَحِيَّةُ الْمَسْجِدِ",
+        "latin": "Taḥiyyat al-masjid",
+        "explanationAr": "رَكْعَتَانِ لِمَنْ دَخَلَ الْمَسْجِدَ قَبْلَ أَنْ يَجْلِسَ؛ قَالَ ﷺ: «إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ» (صحيح البخاري ١١٦٧). وَوَقْتُهَا عِنْدَ الدُّخُولِ، وَتُشْرَعُ فِي كُلِّ وَقْتٍ حَتَّى بَعْدَ الْعَصْرِ، وَتَكْفِي عَنْهَا الْفَرِيضَةُ أَوِ الرَّاتِبَةُ، وَتُصَلَّى يَوْمَ الْجُمُعَةِ وَالْخَطِيبُ يَخْطُبُ خَفِيفَةً.",
+        "explanationEs": "Saludo a la mezquita\n2 rak‘as para quien entra en la mezquita antes de sentarse: «Si alguno de vosotros entra en la mezquita, que no se siente hasta rezar dos rak‘as» (Sahih al-Bujari 1167). Su tiempo es al entrar; se pide a cualquier hora, incluso tras el ‘Asr, y la oración obligatoria o una rawatib la cubren. El viernes se hace breve aunque el imam esté dando el sermón.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/22280/",
+        "itemNumber": 200
+      },
+      {
+        "text": "سُنَّةُ الْوُضُوءِ",
+        "latin": "Sunnat al-wuḍūʾ",
+        "explanationAr": "رَكْعَتَانِ بَعْدَ الْوُضُوءِ؛ قَالَ ﷺ: «مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا ثُمَّ صَلَّى رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ» (متفق عليه). سُنَّةٌ مُؤَكَّدَةٌ لَا إِثْمَ فِي تَرْكِهَا، وَالْأَفْضَلُ المُبَادَرَةُ بِهَا، وَتُصَلَّى فِي أَيِّ وَقْتٍ، وَتَقُومُ مَقَامَهَا تَحِيَّةُ الْمَسْجِدِ أَوِ الرَّاتِبَةُ.",
+        "explanationEs": "La sunna del wudu\n2 rak‘as tras la ablución: «Quien haga la ablución como esta mía y luego rece dos rak‘as sin distraerse en ellas, se le perdonan sus pecados pasados» (al-Bujari y Muslim). Es sunna reforzada, no hay pecado en omitirla; lo mejor es hacerla enseguida, a cualquier hora, y el saludo a la mezquita o una rawatib la cubren.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/18411/",
+        "itemNumber": 201
+      },
+      {
+        "text": "صَلَاةُ الِاسْتِخَارَةِ",
+        "latin": "Ṣalāt al-istikhāra",
+        "explanationAr": "رَكْعَتَانِ مِنْ غَيْرِ الْفَرِيضَةِ لِمَنْ هَمَّ بِأَمْرٍ مُبَاحٍ وَتَرَدَّدَ فِيهِ، ثُمَّ يَدْعُو بِدُعَاءِ الِاسْتِخَارَةِ الْمَأْثُورِ؛ رَوَاهُ الْبُخَارِيُّ (١١٦٦) مِنْ حَدِيثِ جَابِرٍ. تُصَلَّى فِي أَيِّ وَقْتٍ مِنْ لَيْلٍ أَوْ نَهَارٍ عِنْدَ الْحَاجَةِ.",
+        "explanationEs": "Oración de la istijara (pedir guía)\n2 rak‘as voluntarias para quien duda ante un asunto permitido, seguidas de la súplica transmitida por el Profeta ﷺ (Sahih al-Bujari 1166, hadiz de Yabir). Se hace en cualquier momento del día o de la noche cuando surge la necesidad.",
+        "itemNumber": 202
+      },
+      {
+        "text": "صَلَاةُ الْعِيدَيْنِ",
+        "latin": "Ṣalāt al-ʿīdayn",
+        "explanationAr": "رَكْعَتَانِ فِي عِيدِ الْفِطْرِ وَعِيدِ الْأَضْحَى تُصَلَّيَانِ جَمَاعَةً فِي الْمُصَلَّى، وَوَقْتُهُمَا بَعْدَ ارْتِفَاعِ الشَّمْسِ قَدْرَ رُمْحٍ إِلَى الزَّوَالِ، وَلَهَا خُطْبَةٌ بَعْدَهَا. وَاخْتَلَفَ الْعُلَمَاءُ فِي حُكْمِهَا: فَرْضُ عَيْنٍ عَلَى الرِّجَالِ عِنْدَ الشَّيْخِ ابْنِ بَازٍ، وَفَرْضُ كِفَايَةٍ عِنْدَ كَثِيرٍ مِنْ أَهْلِ الْعِلْمِ؛ وَلِلنِّسَاءِ سُنَّةٌ إِنْ أُمِنَتِ الْفِتْنَةُ.",
+        "explanationEs": "Oración de las dos fiestas (‘Id)\n2 rak‘as en ‘Id al-Fitr y ‘Id al-Adha, en congregación en el musalla, desde que el sol se eleva «una lanza» hasta el cenit; después va el sermón. Los sabios difieren en su rango: obligación individual para los varones según el Sheij Ibn Baz, obligación comunitaria (fard kifaya) según muchos otros; para las mujeres es sunna si no hay riesgo de fitna.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/categories/fiqhi/55?page=4",
+        "itemNumber": 203
+      },
+      {
+        "text": "صَلَاةُ الِاسْتِسْقَاءِ",
+        "latin": "Ṣalāt al-istisqāʾ",
+        "explanationAr": "صَلَاةُ طَلَبِ الْمَطَرِ عِنْدَ الْقَحْطِ، رَكْعَتَانِ كَصَلَاةِ الْعِيدِ مَعَ الدُّعَاءِ وَالِاسْتِغْفَارِ، وَتُصَلَّى جَمَاعَةً فِي الْمُصَلَّى، وَوَقْتُهَا بَعْدَ ارْتِفَاعِ الشَّمْسِ كَالْعِيدِ. وَإِنِ اسْتَسْقَى الْمُنْفَرِدُ فَصَلَّى رَكْعَتَيْنِ وَدَعَا فَحَسَنٌ.",
+        "explanationEs": "Oración de la lluvia (istisqa’)\nSe hace en tiempos de sequía: 2 rak‘as como la del ‘Id, con súplica e istigfar, en congregación en el musalla y a la misma hora que el ‘Id. Si una persona la reza sola, 2 rak‘as y súplica, también es válido y bueno.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/22378/",
+        "itemNumber": 204
+      },
+      {
+        "text": "صَلَاةُ الْكُسُوفِ وَالْخُسُوفِ",
+        "latin": "Ṣalāt al-kusūf wa-l-khusūf",
+        "explanationAr": "تُصَلَّى عِنْدَ كُسُوفِ الشَّمْسِ أَوْ خُسُوفِ الْقَمَرِ؛ قَالَ ﷺ: «إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ… فَإِذَا رَأَيْتُمُوهُمَا فَادْعُوا اللَّهَ وَصَلُّوا». وَقْتُهَا مِنْ بِدَايَةِ الْحَدَثِ إِلَى انْجِلَائِهِ، وَهِيَ رَكْعَتَانِ بِرُكُوعَيْنِ فِي كُلِّ رَكْعَةٍ. الْمَشْهُورُ أَنَّهَا سُنَّةٌ مُؤَكَّدَةٌ، وَقَالَ بَعْضُ الْعُلَمَاءِ بِوُجُوبِهَا.",
+        "explanationEs": "Oración del eclipse (kusuf / jusuf)\nSe hace durante un eclipse de sol o de luna. Dijo ﷺ: «El sol y la luna son dos signos de Allah… cuando los veáis, invocad a Allah y rezad». Su tiempo es desde que empieza el eclipse hasta que termina. Son 2 rak‘as con dos inclinaciones en cada una. Lo más conocido es que es sunna reforzada; algunos sabios la consideran obligatoria.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/categories/fiqhi/55?page=4",
+        "itemNumber": 205
+      },
+      {
+        "text": "صَلَاةُ الْجَنَازَةِ",
+        "latin": "Ṣalāt al-janāza",
+        "explanationAr": "صَلَاةٌ عَلَى الْمَيِّتِ الْمُسْلِمِ فَرْضُ كِفَايَةٍ إِذَا قَامَ بِهَا مَنْ يَكْفِي سَقَطَتْ عَنِ الْبَاقِينَ، وَهِيَ مَشْرُوعَةٌ لِلرِّجَالِ وَالنِّسَاءِ. وَصِفَتُهَا: أَرْبَعُ تَكْبِيرَاتٍ بِلَا رُكُوعٍ وَلَا سُجُودٍ: الْفَاتِحَةُ بَعْدَ الْأُولَى، ثُمَّ الصَّلَاةُ عَلَى النَّبِيِّ ﷺ بَعْدَ الثَّانِيَةِ، ثُمَّ الدُّعَاءُ لِلْمَيِّتِ بَعْدَ الثَّالِثَةِ، ثُمَّ يُسَلِّمُ بَعْدَ الرَّابِعَةِ. وَلَيْسَ لَهَا وَقْتٌ مُحَدَّدٌ، تُصَلَّى مَتَى حَضَرَتِ الْجِنَازَةُ، وَيُسْتَحَبُّ تَكْثِيرُ الْمُصَلِّينَ.",
+        "explanationEs": "Oración fúnebre (yanaza)\nOración por un musulmán fallecido; es obligación comunitaria (fard kifaya): si la cumple un grupo suficiente, se libra el resto. Es para hombres y mujeres. Se hace con cuatro takbires, de pie y sin inclinación ni postración: Fatiha tras el primero, bendición al Profeta ﷺ tras el segundo, súplica por el difunto tras el tercero y saludo final tras el cuarto. No tiene hora fija: se reza cuando llega el cortejo, y es recomendable que haya mucha gente.",
+        "sourceName": "موقع ابن باز",
+        "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceUrl": "https://binbaz.org.sa/fatwas/14025/",
+        "itemNumber": 206
       }
     ]
   },
