@@ -965,3 +965,6 @@ h1, h2, h3, #headerTitle,
 
 .zad-links { display: flex; flex-direction: column; gap: .45rem; margin: 10px auto 2px; max-width: 420px; }
 .zad-chip { display: block; padding: .55rem .9rem; border-radius: .9rem; border: 1px solid rgba(5,150,105,.55); background: rgba(5,150,105,.1); font-size: .9rem; line-height: 1.6; text-align: center; text-decoration: none; min-height: 44px; }
+
+.zad-shared-note { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; justify-content: center; padding: .5rem .7rem; border-radius: .9rem; background: rgba(251,191,36,.18); border: 1px dashed rgba(217,119,6,.7); font-size: .8rem; font-weight: 700; line-height: 1.6; text-align: center; }
+.zad-chip-sm { display: inline-block; padding: .25rem .7rem; min-height: 32px; border-radius: 2rem; border: 1px solid rgba(5,150,105,.6); background: rgba(5,150,105,.12); text-decoration: none; font-weight: 800; }

@@ -693,6 +693,36 @@ document.addEventListener('click', function (e) {
 });
 
 // Tabla opcional del término: item.table = {titleAr,titleEs,headAr,headEs,rows:[[antes,"ar|es",después]]}; «-» = celda tachada
+// Aviso solo para el administrador: otros elementos de la misma sección con el mismo texto árabe (ignora tashkil y puntuación).
+let _sharedIdx = null;
+function sharedTextNorm(s) {
+  return String(s || '').normalize('NFD').replace(/[\u0300-\u036f\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
+    .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\p{L}\p{N}]/gu, '');
+}
+function renderSharedTextNotice(item, isEs) {
+  if (typeof isAdminMode !== 'function' || !isAdminMode() || !item || item.isInfo || !currentSection) return '';
+  const key = sharedTextNorm(item.text);
+  if (!key) return '';
+  const now = Date.now();
+  if (!_sharedIdx || _sharedIdx.sec !== currentSection || now - _sharedIdx.t > 10000) {
+    const map = new Map(), m = getSectionModule(currentSection);
+    const groups = m && typeof m.getGroups === 'function' ? m.getGroups() : [];
+    groups.forEach(g => (g.items || []).forEach((it, i) => {
+      if (!it || it.isInfo) return;
+      const k = sharedTextNorm(it.text); if (!k) return;
+      (map.get(k) || map.set(k, []).get(k)).push({ gid: g.id, num: Number(it.itemNumber) || (i + 1) });
+    }));
+    _sharedIdx = { sec: currentSection, t: now, map };
+  }
+  const me = Number(item.itemNumber) || 0;
+  const others = (_sharedIdx.map.get(key) || []).filter(o => o.num !== me);
+  if (!others.length) return '';
+  const names = { azkar: ['ذكر', 'Zikr'], adya: ['دعاء', 'Dua'], munajat: ['مناجاة', 'Munajat'], ruqyah: ['رقية', 'Ruqya'] };
+  const nm = (names[currentSection] || ['رقم', 'N.º'])[isEs ? 1 : 0];
+  const links = others.slice(0, 12).map(o => `<a href="#" class="zad-xref zad-chip-sm" data-xs="${currentSection}" data-xg="${o.gid}" data-xn="${o.num}">${nm} ${isEs ? 'n.º ' : ''}${o.num}</a>`).join('');
+  return `<div data-no-share class="zad-shared-note" dir="${isEs ? 'ltr' : 'rtl'}"><span>⚠ ${isEs ? 'Admin: este elemento comparte el mismo texto con' : 'للمشرف: يشترك هذا النص مع'}</span> ${links}${others.length > 12 ? ' …' : ''}</div>`;
+}
+
 function renderItemLinks(item, isEs) {
   const ls = item && item.links;
   if (!Array.isArray(ls) || !ls.length) return '';
@@ -2044,6 +2074,7 @@ function renderGroupItems() {
         ${item.note ? `<span class="bg-amber-100/80 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 px-3 py-1 rounded-full border border-amber-300 dark:border-amber-800">${isEs && item.noteEs ? item.noteEs : item.note}</span>` : ''}
       </div>`}
 
+      ${renderSharedTextNotice(item, isEs)}
       ${renderZikrNote(item.noteBefore, item.noteBeforeEs, isEs, 'before')}
             ${isEs ? `
         <div class="space-y-4">
