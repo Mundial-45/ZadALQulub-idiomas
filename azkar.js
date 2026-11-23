@@ -1397,7 +1397,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20106.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20106.opus"
                     ],
                     "noCounter": true
                   },
@@ -1455,7 +1455,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20110.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20110.opus"
                     ],
                     "noCounter": true
                   },
@@ -1483,7 +1483,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2035.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20112.opus"
                     ],
                     "noCounter": true
                   },
@@ -1497,7 +1497,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2048.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20113.opus"
                     ],
                     "noCounter": true
                   },
@@ -1511,7 +1511,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20114.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20114.opus"
                     ],
                     "noCounter": true
                   },
@@ -1525,7 +1525,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20115.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20115.opus"
                     ],
                     "noCounter": true
                   },
@@ -1539,7 +1539,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20118.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20118.opus"
                     ],
                     "noCounter": true
                   },
@@ -1567,7 +1567,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20120.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20120.opus"
                     ],
                     "noCounter": true
                   },
@@ -1581,19 +1581,8 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20121.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20121.opus"
                     ],
-                    "noCounter": true
-                  },
-                  {
-                    "itemNumber": 122,
-                    "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلاَمِ",
-                    "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
-                    "text": "borrar",
-                    "latin": "",
-                    "explanationEs": "borrar",
-                    "count": 1,
-                    "maxCount": 1,
                     "noCounter": true
                   },
                   {
@@ -1606,7 +1595,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2033.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20123.opus"
                     ],
                     "noCounter": true
                   },
@@ -1620,7 +1609,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20124.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20124.opus"
                     ],
                     "noCounter": true
                   },
@@ -1634,7 +1623,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20125.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20125.opus"
                     ],
                     "noCounter": true
                   },
@@ -1662,7 +1651,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20127.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20127.opus"
                     ],
                     "noCounter": true
                   },
@@ -1690,7 +1679,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20129.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20129.opus"
                     ],
                     "noCounter": true
                   },
@@ -1704,22 +1693,10 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20130.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20130.opus"
                     ],
                     "noCounter": true
-                  },
-                  {
-                    "itemNumber": 131,
-                    "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلاَمِ",
-                    "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
-                    "text": "borrar",
-                    "latin": "",
-                    "explanationEs": "borrar",
-                    "count": 1,
-                    "maxCount": 1,
-                    "noCounter": true
-                  }
-            ]
+                  }            ]
       },
       {
             "id": "azkar_bada_salah",
@@ -1734,7 +1711,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20132.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20132.opus"
                     ],
                     "noCounter": true
                   },
@@ -1746,7 +1723,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20133.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20133.opus"
                     ],
                     "noCounter": true
                   },
@@ -1758,7 +1735,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20134.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20134.opus"
                     ],
                     "noCounter": true
                   },
@@ -1771,20 +1748,15 @@ const azkarData = [
                     "maxCount": 33,
                     "noCounter": true,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135-1.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135-2.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135-3.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135-4.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135-5.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135-6.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135-7.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135-8.opus"
                     ]
-                  },
-                  {
-                    "itemNumber": 136,
-                    "text": "borrar",
-                    "latin": "borrar",
-                    "explanationEs": "borrar",
-                    "count": 1,
-                    "maxCount": 1,
-                    "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20136.mp3"
-                    ],
-                    "noCounter": true
                   },
                   {
                     "itemNumber": 137,
@@ -1822,7 +1794,7 @@ const azkarData = [
                     "count": 10,
                     "maxCount": 10,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20139.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20139.opus"
                     ],
                     "noCounter": true,
                     "noteBefore": "10 مَرَّاتٍ بَعْدَ صَلَاتَيِ الْمَغْرِبِ وَالْفَجْرِ.",
@@ -1836,7 +1808,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2021.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20140.opus"
                     ],
                     "noCounter": true
                   }
@@ -1849,6 +1821,13 @@ const azkarData = [
             "items": [
                   {
                     "itemNumber": 141,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20141-1.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20141-2.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20141-3.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20141-4.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20141-5.opus"
+                    ],
                     "text": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ؛ فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ، وَتَعْلَمُ وَلاَ أَعْلَمُ، وَأَنْتَ عَلاَّمُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ -(وَيُسَمِّي حَاجَتَهُ)- خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ -(وَيُسَمِّي حَاجَتَهُ)-  شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ.",
                     "latin": "Allāhumma innī astakhīruka biʿilmika, wa astaqdiruka biqudratika, wa asʾaluka min faḍlika al-ʿaẓīm; fa-innaka taqdiru wa lā aqdiru, wa taʿlamu wa lā aʿlamu, wa anta ʿallāmu al-ghuyūb.\nAllāhumma in kunta taʿlamu anna hādhā al-amra -(mencionando aquí la necesidad concreta por la que se pide orientación)- khayrun lī fī dīnī wa maʿāshī wa ʿāqibati amrī, faqdurhu lī wa yassirhu lī, thumma bārik lī fīh.\nWa in kunta taʿlamu anna hādhā al-amra sharrun lī fī dīnī wa maʿāshī wa ʿāqibati amrī, faṣrifhu ʿannī waṣrifnī ʿanhu, waqdur liya al-khayra ḥaythu kāna, thumma arḍinī bih.",
                     "explanationEs": "¡Oh, Allah! Te pido que elijas por mí mediante Tu conocimiento, y Te pido capacidad mediante Tu poder, y Te suplico que me concedas de Tu inmenso favor. Ciertamente, Tú tienes poder y yo no tengo poder; Tú sabes y yo no sé, y Tú eres el Conocedor de todo lo oculto.\n¡Oh, Allah! Si sabes que este asunto -(mencionando aquí la necesidad concreta por la que se pide orientación)- es bueno para mí en mi religión, en mi sustento y en el desenlace de mis asuntos, decrétalo para mí, facilítamelo y después bendíceme en ello.\nY si sabes que este asunto es malo para mí en mi religión, en mi sustento y en el desenlace de mis asuntos, apártalo de mí y apártame de él. Decreta para mí el bien dondequiera que se encuentre y después haz que quede satisfecho con él.",
@@ -1926,6 +1905,9 @@ const azkarData = [
             "items": [
                   {
                     "itemNumber": 116,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20110.opus"
+                    ],
                     "text": "اللَّهُمَّ لَكَ سَجَدْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ.",
                     "latin": "Allāhumma laka sajadtu, wa bika āmantu, wa laka aslamtu. Sajada wajhiya lilladhī khalaqahu wa ṣawwarahu, wa shaqqa samʿahu wa baṣarahu. Tabāraka Allāhu aḥsanu al-khāliqīn.",
                     "explanationEs": "¡Oh, Allah! Ante Ti me he postrado, en Ti he creído y a Ti me he sometido. Mi rostro se ha postrado ante Aquel que lo creó y le dio forma, y le concedió el oído y la vista. ¡Bendito sea Allah, el mejor de los creadores!",
@@ -1941,7 +1923,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20117.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20117.opus"
                     ],
                     "noCounter": true
                   }
@@ -1962,7 +1944,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20146.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20146.opus"
                     ],
                     "noCounter": true
                   },
@@ -1976,7 +1958,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2048.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20113.opus"
                     ],
                     "noCounter": true
                   },
@@ -1990,12 +1972,15 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20148.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20148.opus"
                     ],
                     "noCounter": true
                   },
                   {
                     "itemNumber": 149,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20149.opus"
+                    ],
                     "subtitleAr": "الذِّكْرُ عَقِبَ السَّلاَمِ مِنَ الوِتْرِ",
                     "subtitleEs": "Súplica tras el saludo final en la oración del Witr",
                     "text": "سُبْحَانَ الْمَلِكِ الْقُدُّوسِ،\nسُبْحَانَ الْمَلِكِ الْقُدُّوسِ،\nسُبْحَانَ الْمَلِكِ الْقُدُّوسِ، رَبِّ الْمَلاَئِكَةِ وَالرُّوحِ.",
@@ -2862,8 +2847,8 @@ const azkarData = [
                         "maxCount": 1,
                         "noCounter": true,
                         "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20206.mp3"
-                        ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20206.opus"
+                    ]
                   },
                   {
                         "itemNumber": 207,
@@ -2876,8 +2861,8 @@ const azkarData = [
                         "maxCount": 1,
                         "noCounter": true,
                         "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20207.mp3"
-                        ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20207.opus"
+                    ]
                   },
                   {
                     "itemNumber": 208,
@@ -2906,7 +2891,10 @@ const azkarData = [
                     "maxCount": 1,
                     "noCounter": true,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20209.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20209-1.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20209-2.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20209-3.opus",
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20209-4.opus"
                     ],
                     "noteBefore": "مَنْ أَطْعَمَهُ اللَّهُ الطَّعَامَ فَلْيَقُلْ: اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَأَطْعِمْنَا خَيْراً مِنْهُ.",
                     "noteBeforeEs": "A quien Allah le proporcione comida, que diga: '¡Oh Allah! Bendícenosla y danos de comer algo mejor que ella'.",
@@ -2926,8 +2914,8 @@ const azkarData = [
                         "maxCount": 1,
                         "noCounter": true,
                         "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20210.mp3"
-                        ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20210.opus"
+                    ]
                   },
                   {
                         "itemNumber": 211,
@@ -2940,8 +2928,8 @@ const azkarData = [
                         "maxCount": 1,
                         "noCounter": true,
                         "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20211.mp3"
-                        ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20211.opus"
+                    ]
                   },
                   {
                         "itemNumber": 212,
@@ -2954,8 +2942,8 @@ const azkarData = [
                         "maxCount": 1,
                         "noCounter": true,
                         "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20212.mp3"
-                        ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20212.opus"
+                    ]
                   },
                   {
                         "itemNumber": 213,
@@ -2968,8 +2956,8 @@ const azkarData = [
                         "maxCount": 1,
                         "noCounter": true,
                         "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20213.mp3"
-                        ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20213.opus"
+                    ]
                   },
                   {
                         "itemNumber": 214,
@@ -2982,19 +2970,8 @@ const azkarData = [
                         "maxCount": 1,
                         "noCounter": true,
                         "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20214.mp3"
-                        ]
-                  },
-                  {
-                    "itemNumber": 215,
-                    "subtitleAr": "borrar",
-                    "subtitleEs": "borrar",
-                    "text": "borra",
-                    "latin": "Idhā duʿiya aḥadukum fal-yujib, fa-in kāna ṣāʾiman fal-yuṣalli, wa in kāna mufṭiran fal-yaṭʿam (wa maʿnā fal-yuṣalli ay fal-yadʿu).",
-                    "explanationEs": "borrar",
-                    "count": 1,
-                    "maxCount": 1,
-                    "noCounter": true
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20214.opus"
+                    ]
                   },
                   {
                     "itemNumber": 216,
@@ -3007,21 +2984,9 @@ const azkarData = [
                     "maxCount": 1,
                     "noCounter": true,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20216.mp3"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20216.opus"
                     ]
-                  },
-                  {
-                    "itemNumber": 217,
-                    "subtitleAr": "borrar",
-                    "subtitleEs": "Súplica al ver los primeros frutos de la temporada",
-                    "text": "borrar",
-                    "latin": "",
-                    "explanationEs": "",
-                    "count": 1,
-                    "maxCount": 1,
-                    "noCounter": true
-                  }
-            ]
+                  }            ]
       },
       {
             "id": "utas",
