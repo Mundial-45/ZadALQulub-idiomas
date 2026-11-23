@@ -1575,9 +1575,9 @@ const azkarData = [
                     "itemNumber": 121,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلاَمِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
-                    "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ جَهَنَّمَ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ.",
-                    "latin": "Allāhumma innī aʿūdhu bika min ʿadhābi al-qabr, wa min ʿadhābi jahannam, wa min fitnati al-maḥyā wal-mamāt, wa min sharri fitnati al-masīḥi ad-dajjāl.",
-                    "explanationEs": "¡Oh Allah! Me refugio en Ti del castigo de la tumba, del castigo del Infierno, de las pruebas de la vida y de la muerte, y del mal de la prueba del Falso Mesías (Anticristo).",
+                    "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ النَّارِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ.",
+                    "latin": "Allāhumma innī aʿūdhu bika min ʿadhābi al-qabri, wa-min ʿadhābi an-nāri, wa-min fitnati al-maḥyā wa-l-mamāti, wa-min fitnati al-Masīḥi ad-Dajjāl.",
+                    "explanationEs": "Oh Allah, me refugio en Ti del castigo de la tumba, del castigo del Fuego, de las tribulaciones de la vida y de la muerte, y de la tribulación del Falso Mesías (Dajjāl).",
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
@@ -1589,14 +1589,11 @@ const azkarData = [
                     "itemNumber": 122,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلاَمِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
-                    "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْمَأْثَمِ وَالْمَغْرَمِ.",
-                    "latin": "Allāhumma innī aʿūdhu bika min ʿadhābi al-qabr, wa aʿūdhu bika min fitnati al-masīḥi ad-dajjāl, wa aʿūdhu bika min fitnati al-maḥyā wal-mamāt. Allāhumma innī aʿūdhu bika minal-maʾthami wal-maghram.",
-                    "explanationEs": "¡Oh Allah! Me refugio en Ti del castigo de la tumba, de la prueba del Falso Mesías, y de las pruebas de la vida y de la muerte. ¡Oh Allah! Me refugio en Ti del pecado y de las deudas agobiantes.",
+                    "text": "borrar",
+                    "latin": "",
+                    "explanationEs": "borrar",
                     "count": 1,
                     "maxCount": 1,
-                    "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20122.mp3"
-                    ],
                     "noCounter": true
                   },
                   {
@@ -1715,14 +1712,11 @@ const azkarData = [
                     "itemNumber": 131,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلاَمِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
-                    "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللَّهُ لاَ إِلَهَ إِلاَّ أَنْتَ الأَحَدُ الصَّمَدُ الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُواً أَحَدٌ.",
-                    "latin": "Allāhumma innī asʾaluka bi-annī ashhadu annaka anta Allāhu lā ilāha illā anta al-aḥadu aṣ-ṣamadu alladhī lam yalid wa lam yūlad wa lam yakun lahu kufuwan aḥad.",
-                    "explanationEs": "¡Oh Allah! Te pido pues atestiguo que Tú eres Allah, no hay más divinidad excepto Tú, el Único, el Absoluto, Quien no engendró ni fue engendrado y no hay nadie semejante a Él.",
+                    "text": "borrar",
+                    "latin": "",
+                    "explanationEs": "borrar",
                     "count": 1,
                     "maxCount": 1,
-                    "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20131.mp3"
-                    ],
                     "noCounter": true
                   }
             ]
@@ -1734,8 +1728,8 @@ const azkarData = [
             "items": [
                   {
                     "itemNumber": 132,
-                    "text": "أَسْتَغْفِرُ اللَّهَ (ثَلاَثاً)، اللَّهُمَّ أَنْتَ السَّلاَمُ، وَمِنْكَ السَّلاَمُ، تَبَارَكْتَ يَا ذَا الْجَلاَلِ وَالإِكْرَامِ.",
-                    "latin": "Astaghfiru Allāh (tres veces). Allāhumma anta as-salām, wa minka as-salām, tabārakta yā dhā al-jalāli wal-ikrām.",
+                    "text": "أَسْتَغْفِرُ اللَّهَ، أَسْتَغْفِرُ اللَّهَ، أَسْتَغْفِرُ اللَّهَ، اللَّهُمَّ أَنْتَ السَّلاَمُ، وَمِنْكَ السَّلاَمُ، تَبَارَكْتَ يَا ذَا الْجَلاَلِ وَالإِكْرَامِ.",
+                    "latin": "Astaghfiru Allāh. Astaghfiru Allāh. Astaghfiru Allāh. Allāhumma anta as-salām, wa minka as-salām, tabārakta yā dhā al-jalāli wal-ikrām.",
                     "explanationEs": "Pido perdón a Allah (tres veces). ¡Oh Allah! Tú eres la Paz y de Ti procede la paz. Bendito seas, ¡oh Poseedor de la majestad y del honor!",
                     "count": 1,
                     "maxCount": 1,
@@ -1769,24 +1763,22 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
-                        "itemNumber": 135,
-                        "text": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ.",
-                        "latin": "Subḥānallāh, wal-ḥamdu lillāh, wallāhu akbar.",
-                        "explanationEs": "Glorificado sea Allah, alabado sea Allah, Allah es el más Grande. (33 veces cada uno).",
-                        "count": 33,
-                        "maxCount": 33,
-                        "noCounter": true,
-                        "noteAfter": "(يُقَالُ 33 مَرَّةً)",
-                        "noteAfterEs": "(Se dice 33 veces)",
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135.mp3"
-                        ]
+                    "itemNumber": 135,
+                    "text": "سُبْحَانَ اللَّهِ. (يَقُولُهَا ٣٣ مَرَّةً)\nالْحَمْدُ لِلَّهِ. (يَقُولُهَا ٣٣ مَرَّةً)\nاللَّهُ أَكْبَرُ. (يَقُولُهَا ٣٣ مَرَّةً)\nلَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. (يَقُولُهَا مَرَّةً وَاحِدَةً)",
+                    "latin": "Subḥānallāh. x33\nAl-ḥamdu lillāh. x33\nAllāhu akbar. x33\nLā ilāha illā Allāhu waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamdu wa huwa ʿalā kulli shayʾin qadīr. x1",
+                    "explanationEs": "Glorificado sea Allah, alabado sea Allah, Allah es el más Grande. (33 veces cada uno).\nNo hay más divinidad que Allah, Único, sin asociados. Suyo es el reino y Suya es la alabanza, y Él es Omnipotente sobre todas las cosas. x1",
+                    "count": 33,
+                    "maxCount": 33,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20135.mp3"
+                    ]
                   },
                   {
                     "itemNumber": 136,
-                    "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
-                    "latin": "Lā ilāha illā Allāhu waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamdu wa huwa ʿalā kulli shayʾin qadīr.",
-                    "explanationEs": "No hay más divinidad que Allah, Único, sin asociados. Suyo es el reino y Suya es la alabanza, y Él es Omnipotente sobre todas las cosas.",
+                    "text": "borrar",
+                    "latin": "borrar",
+                    "explanationEs": "borrar",
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
@@ -1857,7 +1849,7 @@ const azkarData = [
             "items": [
                   {
                     "itemNumber": 141,
-                    "text": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ؛ فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ، وَتَعْلَمُ وَلاَ أَعْلَمُ، وَأَنْتَ عَلاَّمُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ  -(وَيُسَمِّي حَاجَتَهُ)- خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ.",
+                    "text": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ؛ فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ، وَتَعْلَمُ وَلاَ أَعْلَمُ، وَأَنْتَ عَلاَّمُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ -(وَيُسَمِّي حَاجَتَهُ)- خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ -(وَيُسَمِّي حَاجَتَهُ)-  شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ.",
                     "latin": "Allāhumma innī astakhīruka biʿilmika, wa astaqdiruka biqudratika, wa asʾaluka min faḍlika al-ʿaẓīm; fa-innaka taqdiru wa lā aqdiru, wa taʿlamu wa lā aʿlamu, wa anta ʿallāmu al-ghuyūb.\nAllāhumma in kunta taʿlamu anna hādhā al-amra -(mencionando aquí la necesidad concreta por la que se pide orientación)- khayrun lī fī dīnī wa maʿāshī wa ʿāqibati amrī, faqdurhu lī wa yassirhu lī, thumma bārik lī fīh.\nWa in kunta taʿlamu anna hādhā al-amra sharrun lī fī dīnī wa maʿāshī wa ʿāqibati amrī, faṣrifhu ʿannī waṣrifnī ʿanhu, waqdur liya al-khayra ḥaythu kāna, thumma arḍinī bih.",
                     "explanationEs": "¡Oh, Allah! Te pido que elijas por mí mediante Tu conocimiento, y Te pido capacidad mediante Tu poder, y Te suplico que me concedas de Tu inmenso favor. Ciertamente, Tú tienes poder y yo no tengo poder; Tú sabes y yo no sé, y Tú eres el Conocedor de todo lo oculto.\n¡Oh, Allah! Si sabes que este asunto -(mencionando aquí la necesidad concreta por la que se pide orientación)- es bueno para mí en mi religión, en mi sustento y en el desenlace de mis asuntos, decrétalo para mí, facilítamelo y después bendíceme en ello.\nY si sabes que este asunto es malo para mí en mi religión, en mi sustento y en el desenlace de mis asuntos, apártalo de mí y apártame de él. Decreta para mí el bien dondequiera que se encuentre y después haz que quede satisfecho con él.",
                     "count": 1,
@@ -1964,9 +1956,9 @@ const azkarData = [
                     "itemNumber": 146,
                     "subtitleAr": "دُعَاءُ قُنُوتِ الوِتْرِ",
                     "subtitleEs": "Súplica del Qunūt en la oración del Witr",
-                    "text": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلاَ يُقْضَى عَلَيْكَ، إِنَّهُ لاَ يَذِلُّ مَنْ وَالَيْتَ، [وَلاَ يَعِزُّ مَنْ عَادَيْتَ]، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.",
-                    "latin": "Allāhumma ihdinī fīman hadayt, wa ʿāfinī fīman ʿāfayt, wa tawallanī fīman tawallayt, wa bārik lī fīmā aʿṭayt, wa qinī sharra mā qaḍayt; fa-innaka taqḍī wa lā yuqḍā ʿalayk, innahu lā yadhillu man wālayt, [wa lā yaʿizzu man ʿādayt], tabārakta rabbanā wa taʿālayt.",
-                    "explanationEs": "¡Oh Allah! Guíame junto a quienes has guiado, dame salud junto a quienes has sanado, protégeme junto a quienes has protegido, bendice para mí lo que me has concedido y líbrame del mal de lo que has decretado. Ciertamente Tú decretas y nadie decreta contra Ti; no será humillado aquel a quien Tú proteges [ni será enaltecido aquel a quien Tú tomas por enemigo]. Bendito y Enaltecido seas, Señor nuestro.",
+                    "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا شَرَّ مَا قَضَيْتَ، إِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، إِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.",
+                    "latin": "Allāhumma ihdinā fīman hadayt, wa-ʿāfinā fīman ʿāfayt, wa-tawallanā fīman tawallayt, wa-bārik lanā fīmā aʿṭayt, wa-qinā sharra mā qaḍayt. Innaka taqḍī wa-lā yuqḍā ʿalayk. Innahu lā yadhillu man wālayt, wa-lā yaʿizzu man ʿādayt. Tabārakta rabbanā wa-taʿālayt.",
+                    "explanationEs": "Oh Allah, guíanos junto a quienes has guiado; concédenos bienestar junto a quienes se lo has concedido; sé nuestro protector junto a quienes has protegido. Bendice lo que nos has concedido y protégenos del mal de lo que has decretado. Tú decretas y nadie decreta sobre Ti. No queda humillado quien está bajo Tu protección, ni alcanza honor quien se opone a Ti. Bendito y exaltado seas, Señor nuestro.",
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
@@ -2994,46 +2986,40 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 215,
-                        "subtitleAr": "دُعَاءُ الصَّائِمِ إِذَا حَضَرَ الطَّعَامُ وَلَمْ يُفْطِرْ",
-                        "subtitleEs": "Qué debe hacer el ayunante si le invitan a comer y no rompe su ayuno",
-                        "text": "إِذَا دُعِيَ أَحَدُكُمْ فَلْيُجِبْ، فَإِنْ كَانَ صَائِماً فَلْيُصَلِّ، وَإِنْ كَانَ مُفْطِراً فَلْيَطْعَمْ (وَمَعْنَى فَلْيُصَلِّ أَيْ فَلْيَدْعُ).",
-                        "latin": "Idhā duʿiya aḥadukum fal-yujib, fa-in kāna ṣāʾiman fal-yuṣalli, wa in kāna mufṭiran fal-yaṭʿam (wa maʿnā fal-yuṣalli ay fal-yadʿu).",
-                        "explanationEs": "Si uno de vosotros es invitado a comer, que acepte. Si está ayunando, que suplique por los anfitriones; y si no está ayunando, que coma.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20215.mp3"
-                        ]
+                    "itemNumber": 215,
+                    "subtitleAr": "borrar",
+                    "subtitleEs": "borrar",
+                    "text": "borra",
+                    "latin": "Idhā duʿiya aḥadukum fal-yujib, fa-in kāna ṣāʾiman fal-yuṣalli, wa in kāna mufṭiran fal-yaṭʿam (wa maʿnā fal-yuṣalli ay fal-yadʿu).",
+                    "explanationEs": "borrar",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true
                   },
                   {
-                        "itemNumber": 216,
-                        "subtitleAr": "مَا يَقُولُ الصَّائِمُ إِذَا سَابَّهُ أَحَدٌ",
-                        "subtitleEs": "Lo que dice el ayunante si alguien lo insulta o provoca",
-                        "text": "إِنِّي صَائِمٌ، إِنِّي صَائِمٌ.",
-                        "latin": "Innī ṣāʾim, innī ṣāʾim.",
-                        "explanationEs": "Estoy ayunando, estoy ayunando.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20216.mp3"
-                        ]
+                    "itemNumber": 216,
+                    "subtitleAr": "ما يقوله الصَّائِم إن سابَّه أحد أو قاتله",
+                    "subtitleEs": "Lo que dice el ayunante si alguien lo insulta o provoca",
+                    "text": "إِنِّي صَائِمٌ.",
+                    "latin": "Innī ṣāʾim.",
+                    "explanationEs": "Estoy ayunando.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20216.mp3"
+                    ]
                   },
                   {
-                        "itemNumber": 217,
-                        "subtitleAr": "الدُّعَاءُ عِنْدَ رُؤْيَةِ بَاكُورَةِ الثَّمَرِ",
-                        "subtitleEs": "Súplica al ver los primeros frutos de la temporada",
-                        "text": "اللَّهُمَّ بَارِكْ لَنَا فِي ثَمَرِنَا، وَبَارِكْ لَنَا فِي مَدِينَتِنَا، وَبَارِكْ لَنَا فِي صَاعِنَا، وَبَارِكْ لَنَا فِي مُدِّنَا.",
-                        "latin": "Allāhumma bārik lanā fī thamarinā, wa bārik lanā fī madīnatinā, wa bārik lanā fī ṣāʿinā, wa bārik lanā fī muddinā.",
-                        "explanationEs": "¡Oh Allah! Bendícenos en nuestros frutos, bendícenos en nuestra ciudad, bendícenos en nuestros recipientes de medida (Sa' y Mudd).",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20217.mp3"
-                        ]
+                    "itemNumber": 217,
+                    "subtitleAr": "borrar",
+                    "subtitleEs": "Súplica al ver los primeros frutos de la temporada",
+                    "text": "borrar",
+                    "latin": "",
+                    "explanationEs": "",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true
                   }
             ]
       },
