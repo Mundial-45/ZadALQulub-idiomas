@@ -701,15 +701,37 @@ function sharedTextNorm(s) {
 }
 // Aviso solo para el administrador: audio ya terminado (formato .opus o grupos de la mañana/tarde/sueño/despertar).
 const AUDIO_DONE_GROUPS = ['sabah', 'masaa', 'nawm', 'istiyqadh'];
+function isAudioDone(item, groupId) {
+  if (!item || item.isInfo) return false;
+  const list = Array.isArray(item.audioUrls) && item.audioUrls.length ? item.audioUrls : (item.audioUrl ? [item.audioUrl] : []);
+  if (!list.length) return false;
+  return AUDIO_DONE_GROUPS.indexOf(groupId) !== -1 || list.every(u => /\.opus(\?|$)/i.test(String(u)));
+}
 function renderAudioDoneBadge(item, isEs) {
   if (typeof isAdminMode !== 'function' || !isAdminMode() || !item || item.isInfo) return '';
-  const list = Array.isArray(item.audioUrls) && item.audioUrls.length ? item.audioUrls : (item.audioUrl ? [item.audioUrl] : []);
-  if (!list.length) return '';
-  const done = (currentSection === 'azkar' && currentGroup && AUDIO_DONE_GROUPS.indexOf(currentGroup.id) !== -1)
-    || list.every(u => /\.opus(\?|$)/i.test(String(u)));
-  if (!done) return '';
+  const gid = item._g || (currentGroup && currentGroup.id);
+  if (currentSection !== 'azkar' || !isAudioDone(item, gid)) return '';
   const label = isEs ? 'Audio ya hecho' : 'الصوت جاهز';
   return `<div data-no-share class="zad-audio-done" title="${label}" aria-label="${label}"><span class="zad-audio-check">✓</span> ${label}</div>`;
+}
+
+// Grupo virtual solo para el administrador: tarjetas de azkar cuyo audio aún no está hecho.
+// Se calcula al abrirlo, así una tarjeta desaparece sola cuando su audio queda hecho.
+const AUDIO_PENDING_ID = 'audio_pendiente';
+function buildPendingAudioGroup() {
+  const m = getSectionModule('azkar');
+  const groups = m && typeof m.getGroups === 'function' ? m.getGroups() : [];
+  const items = [];
+  groups.forEach(g => (g.items || []).forEach(it => {
+    if (!it || it.isInfo || isAudioDone(it, g.id)) return;
+    items.push(Object.assign({}, it, { _g: g.id, _gTitleAr: g.titleAr, _gTitleEs: g.titleEs }));
+  }));
+  return { id: AUDIO_PENDING_ID, titleAr: 'صوت لم يُنجز بعد', titleEs: 'Audio pendiente', synthetic: true, items };
+}
+function renderPendingOrigin(item, isEs) {
+  if (!item || !item._g || !currentGroup || !currentGroup.synthetic) return '';
+  const t = isEs ? (item._gTitleEs || item._gTitleAr) : (item._gTitleAr || item._gTitleEs);
+  return `<div data-no-share class="zad-shared-note" dir="${isEs ? 'ltr' : 'rtl'}"><span>${isEs ? 'Grupo:' : 'المجموعة:'}</span> <a href="#" class="zad-xref zad-chip-sm" data-xs="azkar" data-xg="${item._g}" data-xn="${Number(item.itemNumber) || ''}">${t} · ${isEs ? 'n.º ' : 'رقم '}${item.itemNumber || ''}</a></div>`;
 }
 
 function renderSharedTextNotice(item, isEs) {
@@ -1385,6 +1407,17 @@ function renderButtonsGrid() {
     'background: linear-gradient(135deg, #14b8a6, #0369a1) !important; color: #ffffff !important;'
   ];
 
+  if (currentSection === 'azkar' && !currentFolderId && isAdminMode()) {
+    const pg = buildPendingAudioGroup();
+    const pb = document.createElement('button');
+    pb.type = 'button';
+    pb.onclick = () => openGroup(AUDIO_PENDING_ID);
+    pb.className = 'p-3.5 sm:p-5 rounded-2xl shadow-md flex justify-between items-center cursor-pointer text-right min-w-0 border border-white/10 text-white';
+    pb.style.cssText = 'background: linear-gradient(135deg, #d97706, #92400e) !important; color: #ffffff !important;';
+    pb.innerHTML = `<div class="min-w-0 flex-1 pointer-events-none"><h3 class="font-bold text-white text-sm sm:text-base leading-snug">🔊 ${isEs ? 'Audio pendiente (admin)' : 'صوت لم يُنجز بعد (للمشرف)'}</h3><p class="text-xs text-amber-100 mt-1">${pg.items.length} ${getCountUnit(isEs)}</p></div><span class="text-amber-200 font-bold text-sm sm:text-lg pointer-events-none mr-1 flex-shrink-0">${isEs ? '→' : '←'}</span>`;
+    grid.appendChild(pb);
+  }
+
   data.forEach((group, index) => {
     const title = isEs ? (group.titleEs || group.titleAr) : (group.titleAr || group.titleEs);
     if (!title) return;
@@ -1416,7 +1449,7 @@ function renderButtonsGrid() {
 
 function openGroup(groupId, skipPushState = false, sectionHint = null) {
   if (!groupId) return;
-  if (!findSectionGroup(groupId) && !allSectionsLoaded()) {
+  if (groupId !== AUDIO_PENDING_ID && !findSectionGroup(groupId) && !allSectionsLoaded()) {
     const loading = sectionHint && SECTION_FILES[sectionHint] ? loadSection(sectionHint) : loadAllSections();
     loading.then(function () {
       if (findSectionGroup(groupId)) openGroup(groupId, skipPushState);
@@ -1426,11 +1459,13 @@ function openGroup(groupId, skipPushState = false, sectionHint = null) {
   }
   // Resolve from the active section first, then fall back to all registered modules.
   const activeModule = getSectionModule(currentSection);
-  const activeGroup = activeModule && typeof activeModule.findGroup === 'function'
-    ? activeModule.findGroup(groupId)
-    : null;
+  const pendingAudio = groupId === AUDIO_PENDING_ID && isAdminMode();
+  const activeGroup = pendingAudio ? buildPendingAudioGroup()
+    : (activeModule && typeof activeModule.findGroup === 'function'
+      ? activeModule.findGroup(groupId)
+      : null);
   const match = activeGroup
-    ? { group: activeGroup, section: activeModule.id }
+    ? { group: activeGroup, section: pendingAudio ? 'azkar' : activeModule.id }
     : findSectionGroup(groupId);
   if (!match || !match.group || !Array.isArray(match.group.items)) return;
   currentGroup = match.group;
@@ -2087,6 +2122,7 @@ function renderGroupItems() {
         ${item.note ? `<span class="bg-amber-100/80 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 px-3 py-1 rounded-full border border-amber-300 dark:border-amber-800">${isEs && item.noteEs ? item.noteEs : item.note}</span>` : ''}
       </div>`}
 
+      ${renderPendingOrigin(item, isEs)}
       ${renderAudioDoneBadge(item, isEs)}
       ${renderSharedTextNotice(item, isEs)}
       ${renderZikrNote(item.noteBefore, item.noteBeforeEs, isEs, 'before')}
@@ -2149,7 +2185,7 @@ function renderGroupItems() {
         <button type="button" onclick="toggleFavorite('${escapeJsStr(itemId)}')" class="p-2.5 rounded-xl ${isFav ? 'bg-rose-100 dark:bg-rose-950 text-rose-600' : 'bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200'} hover:bg-rose-100 dark:hover:bg-rose-900 transition cursor-pointer" title="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}" aria-label="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}">
           ${isFav ? '★' : '☆'}
         </button>
-        ${isAdminMode() && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan'].includes(currentSection) ? `
+        ${isAdminMode() && !(currentGroup && currentGroup.synthetic) && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan'].includes(currentSection) ? `
           <button type="button" onclick="openItemEditor(${index})" class="p-2.5 rounded-xl bg-amber-100 dark:bg-amber-950 hover:bg-amber-200 dark:hover:bg-amber-900 text-amber-800 dark:text-amber-200 transition cursor-pointer" title="${isEs ? 'Editar elemento' : 'تعديل الذكر'}">
             ✏️ ${isEs ? 'Editar' : 'تعديل'}
           </button>
