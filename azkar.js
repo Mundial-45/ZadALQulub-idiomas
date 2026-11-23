@@ -4223,7 +4223,14 @@ const azkarData = [
       { id: 'folder_sabah_masaa', titleAr: 'أذكار الصباح والمساء', titleEs: 'Azkar de la mañana y de la tarde', children: ['sabah', 'masaa'] },
       { id: 'folder_layl_nawm', titleAr: 'أَذْكَارُ اللَّيْلِ وَالنَّوْمِ', titleEs: 'Azkar de la noche y del sueño', children: ['nawm', 'istiyqadh', 'layl'] },
       { id: 'folder_tahara_salat', titleAr: 'أَذْكَارُ الطَّهَارَةِ وَالصَّلَاةِ', titleEs: 'Azkar de la purificación y la oración', children: ['khala', 'wudu', 'masjid', 'azkar_adhan', 'salat', 'azkar_bada_salah', 'sujud_tilawa', 'witr', 'istikhara'] },
-      { id: 'folder_hayat_yawmiya', titleAr: 'أَذْكَارُ الحَيَاةِ اليَوْمِيَّةِ', titleEs: 'Azkar de la vida diaria', children: ['libas', 'manzil', 'taam_siyam', 'utas', 'salam', 'muamala', 'zawaj', 'awlad', 'safar_all'] }
+      { id: 'folder_hayat_yawmiya', titleAr: 'أَذْكَارُ الحَيَاةِ اليَوْمِيَّةِ', titleEs: 'Azkar de la vida diaria', children: ['libas', 'manzil', 'taam_siyam'] },
+      { id: 'folder_hamm_hifz', titleAr: 'الْهُمُومُ وَالْحِفْظُ مِنَ الشَّيْطَانِ', titleEs: 'Angustia y protección', children: ['karb_khawf', 'waswasa', 'shadaid', 'amr_yakrahuh', 'khashya_isabat_ayn', 'ind_faza', 'radd_kayd_shayatin', 'himayat_din'] },
+      { id: 'folder_marad_mawt', titleAr: 'الْمَرَضُ وَالْمَوْتُ', titleEs: 'Enfermedad y muerte', children: ['marid', 'waja_fi_jasad', 'janaiz'] },
+      { id: 'folder_usra', titleAr: 'الْأُسْرَةُ وَالْمُنَاسَبَاتُ', titleEs: 'Familia y ocasiones', children: ['zawaj', 'awlad', 'dhabh_nahr', 'amr_yasurruh', 'taajjub_amr_sarr'] },
+      { id: 'folder_muamala_adab', titleAr: 'الْمُعَامَلَةُ وَالْآدَابُ', titleEs: 'Trato y buenos modales', children: ['muamala', 'salam', 'utas', 'dua_liman_sababtah', 'madh_muslim', 'idha_zukkiya', 'anwa_khayr_adab'] },
+      { id: 'folder_kawn', titleAr: 'الطَّبِيعَةُ وَالْمَخْلُوقَاتُ', titleEs: 'Naturaleza y criaturas', children: ['rih_matar', 'hayawan'] },
+      { id: 'folder_safar_hajj', titleAr: 'السَّفَرُ وَالْحَجُّ', titleEs: 'Viaje y peregrinación', children: ['safar_all', 'hajj'] },
+      { id: 'folder_fadail_dhikr', titleAr: 'فَضَائِلُ الذِّكْرِ وَالِاسْتِغْفَارِ', titleEs: 'Virtudes del dhikr y el perdón', children: ['fadl_salah_ala_nabi', 'istighfar_tawbah', 'fadl_tasbih_tahlil', 'kayfa_yusabbih_nabi'] }
     ],
     getGroups: function () { return groups; },
     findGroup: function (groupId) { return groups.find(function (group) { return group.id === groupId; }) || null; },
