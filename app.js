@@ -722,10 +722,10 @@ function buildPendingAudioGroup() {
   const m = getSectionModule('azkar');
   const groups = m && typeof m.getGroups === 'function' ? m.getGroups() : [];
   const items = [];
-  groups.forEach(g => (g.items || []).forEach(it => {
+  groups.forEach(g => { applyPendingEditsToGroup(g, 'azkar'); (g.items || []).forEach(it => {
     if (!it || it.isInfo || isAudioDone(it, g.id)) return;
     items.push(Object.assign({}, it, { _g: g.id, _gTitleAr: g.titleAr, _gTitleEs: g.titleEs }));
-  }));
+  }); });
   return { id: AUDIO_PENDING_ID, titleAr: 'صوت لم يُنجز بعد', titleEs: 'Audio pendiente', synthetic: true, items };
 }
 function renderPendingOrigin(item, isEs) {
@@ -1701,7 +1701,19 @@ function updatePendingEditsDock() {
 
 window.addEventListener('DOMContentLoaded', updatePendingEditsDock);
 
+let _editFromPendingAudio = false;
 function openItemEditor(index) {
+  // Desde la vista «Audio pendiente» se edita el elemento en su grupo real.
+  if (currentGroup && currentGroup.synthetic && currentGroup.items[index]) {
+    const it = currentGroup.items[index];
+    const m = getSectionModule('azkar');
+    const real = m && typeof m.findGroup === 'function' ? m.findGroup(it._g) : null;
+    const ri = real ? real.items.findIndex(x => Number(x.itemNumber) === Number(it.itemNumber)) : -1;
+    if (ri < 0) return;
+    _editFromPendingAudio = true;
+    currentGroup = real;
+    index = ri;
+  }
   if (!currentGroup || !currentGroup.items || !currentGroup.items[index]) return;
   const filePath = EDITOR_FILES[currentSection];
   if (!filePath) return showToast(currentLang === 'es' ? 'Esta sección no admite edición.' : 'لا يمكن تعديل هذا القسم.');
@@ -1796,6 +1808,11 @@ function openItemEditor(index) {
 function closeItemEditor() {
   const modal = document.getElementById('itemEditorModal'); if (modal) modal.classList.add('hidden');
   document.body.classList.remove('overflow-hidden'); itemEditorState = null;
+  if (_editFromPendingAudio) {
+    _editFromPendingAudio = false;
+    currentGroup = buildPendingAudioGroup();
+    if (typeof renderGroupItems === 'function') renderGroupItems();
+  }
 }
 
 function setItemEditorStatus(message, isError) {
@@ -2185,7 +2202,7 @@ function renderGroupItems() {
         <button type="button" onclick="toggleFavorite('${escapeJsStr(itemId)}')" class="p-2.5 rounded-xl ${isFav ? 'bg-rose-100 dark:bg-rose-950 text-rose-600' : 'bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200'} hover:bg-rose-100 dark:hover:bg-rose-900 transition cursor-pointer" title="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}" aria-label="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}">
           ${isFav ? '★' : '☆'}
         </button>
-        ${isAdminMode() && !(currentGroup && currentGroup.synthetic) && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan'].includes(currentSection) ? `
+        ${isAdminMode() && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan'].includes(currentSection) ? `
           <button type="button" onclick="openItemEditor(${index})" class="p-2.5 rounded-xl bg-amber-100 dark:bg-amber-950 hover:bg-amber-200 dark:hover:bg-amber-900 text-amber-800 dark:text-amber-200 transition cursor-pointer" title="${isEs ? 'Editar elemento' : 'تعديل الذكر'}">
             ✏️ ${isEs ? 'Editar' : 'تعديل'}
           </button>
