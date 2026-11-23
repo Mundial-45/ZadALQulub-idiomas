@@ -699,6 +699,19 @@ function sharedTextNorm(s) {
   return String(s || '').normalize('NFD').replace(/[\u0300-\u036f\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
     .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\p{L}\p{N}]/gu, '');
 }
+// Aviso solo para el administrador: audio ya terminado (formato .opus o grupos de la mañana/tarde/sueño/despertar).
+const AUDIO_DONE_GROUPS = ['sabah', 'masaa', 'nawm', 'istiyqadh'];
+function renderAudioDoneBadge(item, isEs) {
+  if (typeof isAdminMode !== 'function' || !isAdminMode() || !item || item.isInfo) return '';
+  const list = Array.isArray(item.audioUrls) && item.audioUrls.length ? item.audioUrls : (item.audioUrl ? [item.audioUrl] : []);
+  if (!list.length) return '';
+  const done = (currentSection === 'azkar' && currentGroup && AUDIO_DONE_GROUPS.indexOf(currentGroup.id) !== -1)
+    || list.every(u => /\.opus(\?|$)/i.test(String(u)));
+  if (!done) return '';
+  const label = isEs ? 'Audio ya hecho' : 'الصوت جاهز';
+  return `<div data-no-share class="zad-audio-done" title="${label}" aria-label="${label}"><span class="zad-audio-check">✓</span> ${label}</div>`;
+}
+
 function renderSharedTextNotice(item, isEs) {
   if (typeof isAdminMode !== 'function' || !isAdminMode() || !item || item.isInfo || !currentSection) return '';
   const key = sharedTextNorm(item.text);
@@ -2074,6 +2087,7 @@ function renderGroupItems() {
         ${item.note ? `<span class="bg-amber-100/80 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 px-3 py-1 rounded-full border border-amber-300 dark:border-amber-800">${isEs && item.noteEs ? item.noteEs : item.note}</span>` : ''}
       </div>`}
 
+      ${renderAudioDoneBadge(item, isEs)}
       ${renderSharedTextNotice(item, isEs)}
       ${renderZikrNote(item.noteBefore, item.noteBeforeEs, isEs, 'before')}
             ${isEs ? `
