@@ -1631,9 +1631,9 @@ const azkarData = [
                     "itemNumber": 126,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلاَمِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
-                    "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبُخْلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ، وَأَعُوذُ بِكَ مِنْ أَنْ أُرَدَّ إِلَى أَرْذَلِ الْعُمُرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الدُّنْيَا وَعَذَابِ الْقَبْرِ.",
-                    "latin": "Allāhumma innī aʿūdhu bika minal-bukhl, wa aʿūdhu bika minal-jubn, wa aʿūdhu bika min an uradda ilā ardhali al-ʿumur, wa aʿūdhu bika min fitnati ad-dunyā wa ʿadhābi al-qabr.",
-                    "explanationEs": "¡Oh Allah! Me refugio en Ti de la tacañería, la cobardía, la decrepitud en la vejez, las pruebas de este mundo y el castigo de la tumba.",
+                    "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبُخْلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ، وَأَعُوذُ بِكَ أَنْ أُرَدَّ إِلَى أَرْذَلِ الْعُمُرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الدُّنْيَا، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ.",
+                    "latin": "Allāhumma innī aʿūdhu bika mina al-bukhli, wa-aʿūdhu bika mina al-jubni, wa-aʿūdhu bika an uradda ilā ardhal al-ʿumuri, wa-aʿūdhu bika min fitnati ad-dunyā, wa-aʿūdhu bika min ʿadhābi al-qabri.",
+                    "explanationEs": "Oh Allah, me refugio en Ti de la avaricia, de la cobardía, de llegar a la etapa más debilitante de la vejez, de las pruebas de esta vida y del castigo de la tumba.",
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
@@ -2000,18 +2000,24 @@ const azkarData = [
             "titleEs": "Angustia, aflicción y miedo",
             "items": [
                   {
-                        "itemNumber": 150,
-                        "subtitleAr": "دُعَاءُ الهَمِّ وَالحَزَنِ",
-                        "subtitleEs": "Súplica ante la preocupación y la tristeza",
-                        "text": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَداً مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجَلاَءَ حُزْنِي، وَذَهَابَ هَمِّي.",
-                        "latin": "Allāhumma innī ʿabduka, ibnu ʿabdika, ibnu amatika, nāṣiyatī bi-yadik, māḍin fiyya ḥukmuk, ʿadlun fiyya qaḍāʾuk, asʾaluka bi-kulli ismin huwa lak, sammayta bihi nafsak, aw anzaltahu fī kitābik, aw ʿallamtahu aḥadan min khalqik, aw istaʾtharta bihi fī ʿilmi al-ghaybi ʿindak, an tajʿala al-qurʾāna rabīʿa qalbī, wa nūra ṣadrī, wa jalāʾa ḥuznī, wa dhahāba hammī.",
-                        "explanationEs": "¡Oh Allah! Ciertamente soy Tu siervo, hijo de Tu siervo, hijo de Tu sierva. Mi frente está en Tu mano, Tu juicio sobre mí es ejecutable y Tu decreto sobre mí es justo. Te pido por cada nombre que Te pertenece, con el que Te has nombrado a Ti mismo, o has revelado en Tu Libro, o has enseñado a alguno de Tus seres creados, o Te has reservado en el conocimiento de lo oculto junto a Ti, que hagas del Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la liberación de mi preocupación.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20150.mp3"
-                        ]
+                    "itemNumber": 150,
+                    "subtitleAr": "دُعَاءُ الهَمِّ وَالحَزَنِ",
+                    "subtitleEs": "Súplica ante la preocupación y la tristeza",
+                    "text": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَداً مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجَلاَءَ حُزْنِي، وَذَهَابَ هَمِّي.",
+                    "latin": "Allāhumma innī ʿabduka, ibnu ʿabdika, ibnu amatika, nāṣiyatī bi-yadik, māḍin fiyya ḥukmuk, ʿadlun fiyya qaḍāʾuk, asʾaluka bi-kulli ismin huwa lak, sammayta bihi nafsak, aw anzaltahu fī kitābik, aw ʿallamtahu aḥadan min khalqik, aw istaʾtharta bihi fī ʿilmi al-ghaybi ʿindak, an tajʿala al-qurʾāna rabīʿa qalbī, wa nūra ṣadrī, wa jalāʾa ḥuznī, wa dhahāba hammī.",
+                    "explanationEs": "¡Oh Allah! Ciertamente soy Tu siervo, hijo de Tu siervo, hijo de Tu sierva. Mi frente está en Tu mano, Tu juicio sobre mí es ejecutable y Tu decreto sobre mí es justo. Te pido por cada nombre que Te pertenece, con el que Te has nombrado a Ti mismo, o has revelado en Tu Libro, o has enseñado a alguno de Tus seres creados, o Te has reservado en el conocimiento de lo oculto junto a Ti, que hagas del Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la liberación de mi preocupación.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.mp3"
+                    ],
+                    "note": "",
+                    "audioUrl": "",
+                    "noteBefore": "",
+                    "noteBeforeEs": "",
+                    "noteAfter": "",
+                    "noteAfterEs": ""
                   },
                   {
                         "itemNumber": 151,
@@ -2028,18 +2034,18 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 152,
-                        "subtitleAr": "دُعَاءُ الكَرْبِ",
-                        "subtitleEs": "Súplica ante la aflicción o angustia severa",
-                        "text": "لاَ إِلَهَ إِلاَّ اللَّهُ الْعَظِيمُ الْحَلِيمُ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ السَّمَوَاتِ وَرَبُّ الأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ.",
-                        "latin": "Lā ilāha illā Allāhu al-ʿaẓīmu al-ḥalīm, lā ilāha illā Allāhu rabbu al-ʿarshi al-ʿaẓīm, lā ilāha illā Allāhu rabbu as-samāwāti wa rabbu al-arḍi wa rabbu al-ʿarshi al-karīm.",
-                        "explanationEs": "No hay más divinidad que Allah, el Grandioso, el Tolerante. No hay más divinidad que Allah, Señor del Trono grandioso. No hay más divinidad que Allah, Señor de los cielos, Señor de la tierra y Señor del Trono noble.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20152.mp3"
-                        ]
+                    "itemNumber": 152,
+                    "subtitleAr": "دُعَاءُ الكَرْبِ",
+                    "subtitleEs": "Súplica ante la aflicción o angustia severa",
+                    "text": "لاَ إِلَهَ إِلاَّ اللَّهُ الْعَظِيمُ الْحَلِيمُ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ السَّمَوَاتِ وَرَبُّ الأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ.",
+                    "latin": "Lā ilāha illā Allāhu al-ʿaẓīmu al-ḥalīm, lā ilāha illā Allāhu rabbu al-ʿarshi al-ʿaẓīm, lā ilāha illā Allāhu rabbu as-samāwāti wa rabbu al-arḍi wa rabbu al-ʿarshi al-karīm.",
+                    "explanationEs": "No hay más divinidad que Allah, el Grandioso, el Tolerante. No hay más divinidad que Allah, Señor del Trono grandioso. No hay más divinidad que Allah, Señor de los cielos, Señor de la tierra y Señor del Trono noble.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20253.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 153,
@@ -2056,18 +2062,18 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 154,
-                        "subtitleAr": "دُعَاءُ الكَرْبِ",
-                        "subtitleEs": "Súplica ante la aflicción o angustia severa",
-                        "text": "لاَ إِلَهَ إِلاَّ أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ.",
-                        "latin": "Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
-                        "explanationEs": "No hay más divinidad excepto Tú, ¡glorificado seas! Ciertamente he sido de los injustos.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20154.mp3"
-                        ]
+                    "itemNumber": 154,
+                    "subtitleAr": "دُعَاءُ الكَرْبِ",
+                    "subtitleEs": "Súplica ante la aflicción o angustia severa",
+                    "text": "﴿لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ۝﴾",
+                    "latin": "Lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
+                    "explanationEs": "«No hay otra divinidad excepto Tú; ¡glorificado seas! Ciertamente he sido de los injustos.» (Al-Anbiya: 87)",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 155,
@@ -2233,60 +2239,53 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 166,
-                        "subtitleAr": "دُعَاءُ الوَسْوَسَةِ فِي الصَّلاَةِ وَالقِرَاءَةِ",
-                        "subtitleEs": "Súplica contra las distracciones y susurros en la oración y la lectura",
-                        "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ،\n\nوَاتْفُلْ عَلَى يَسَارِكَ (ثَلاَثاً).",
-                        "latin": "Aʿūdhu billāhi minash-shayṭāni ar-rajīm (y escupe suavemente a tu izquierda tres veces).",
-                        "explanationEs": "Dice: Me refugio en Allah de Shaitán el maldito, y escupe suavemente a tu izquierda tres veces.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20166.mp3"
-                        ]
+                    "itemNumber": 166,
+                    "subtitleAr": "دُعَاءُ الوَسْوَسَةِ فِي الصَّلاَةِ وَالقِرَاءَةِ",
+                    "subtitleEs": "Súplica contra las distracciones y susurros en la oración y la lectura",
+                    "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ.",
+                    "latin": "Aʿūdhu billāhi minash-shayṭāni ar-rajīm.",
+                    "explanationEs": "Dice: Me refugio en Allah de Shaitán el maldito.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20166.mp3"
+                    ],
+                    "noteAfter": "وَاتْفُلْ عَلَى يَسَارِكَ (ثَلاَثاً).",
+                    "noteAfterEs": "(y escupe suavemente a tu izquierda tres veces)."
                   },
                   {
-                        "itemNumber": 167,
-                        "subtitleAr": "دُعَاءُ طَرْدِ الشَّيْطَانِ وَوَسَاوِسِهِ",
-                        "subtitleEs": "Acciones para ahuyentar a Shaitán y sus susurros",
-                        "text": "الاسْتِعَاذَةُ بِاللَّهِ مِنْهُ.",
-                        "latin": "Al-istiʿādhatu billāhi minh.",
-                        "explanationEs": "Buscar refugio en Allah de él (diciendo: A'udhu billahi mina ash-shaytan ar-rajim).",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20167.mp3"
-                        ]
+                    "itemNumber": 167,
+                    "subtitleAr": "دُعَاءُ طَرْدِ الشَّيْطَانِ وَوَسَاوِسِهِ",
+                    "subtitleEs": "Acciones para ahuyentar a Shaitán y sus susurros",
+                    "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ.\n\n",
+                    "latin": "Aʿūdhu billāhi minash-shayṭāni ar-rajīm.\n",
+                    "explanationEs": "Buscar refugio en Allah de él (diciendo: Aʿūdhu billāhi minash-shayṭāni ar-rajīm).",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true
                   },
                   {
-                        "itemNumber": 168,
-                        "subtitleAr": "دُعَاءُ طَرْدِ الشَّيْطَانِ وَوَسَاوِسِهِ",
-                        "subtitleEs": "Acciones para ahuyentar a Shaitán y sus susurros",
-                        "text": "الأَذَانُ.",
-                        "latin": "Al-adhān.",
-                        "explanationEs": "La llamada a la oración (el Adhán ahuyenta a Shaitán).",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20168.mp3"
-                        ]
+                    "itemNumber": 168,
+                    "subtitleAr": "دُعَاءُ طَرْدِ الشَّيْطَانِ وَوَسَاوِسِهِ",
+                    "subtitleEs": "Acciones para ahuyentar a Shaitán y sus susurros",
+                    "text": "الأَذَانُ.",
+                    "latin": "Al-adhān.",
+                    "explanationEs": "La llamada a la oración (el Adhán ahuyenta a Shaitán).",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true
                   },
                   {
-                        "itemNumber": 169,
-                        "subtitleAr": "دُعَاءُ طَرْدِ الشَّيْطَانِ وَوَسَاوِسِهِ",
-                        "subtitleEs": "Acciones para ahuyentar a Shaitán y sus susurros",
-                        "text": "الأَذْكَارُ وَقِرَاءَةُ الْقُرْآنِ.",
-                        "latin": "Al-adhkāru wa qirāʾatu al-qurʾān.",
-                        "explanationEs": "Las súplicas de recuerdo y la lectura del Corán.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20169.mp3"
-                        ]
+                    "itemNumber": 169,
+                    "subtitleAr": "دُعَاءُ طَرْدِ الشَّيْطَانِ وَوَسَاوِسِهِ",
+                    "subtitleEs": "Acciones para ahuyentar a Shaitán y sus susurros",
+                    "text": "الأَذْكَارُ وَقِرَاءَةُ الْقُرْآنِ.",
+                    "latin": "Al-adhkāru wa qirāʾatu al-qurʾān.",
+                    "explanationEs": "Las súplicas de recuerdo y la lectura del Corán.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true
                   }
             ]
       },
@@ -2338,18 +2337,15 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 173,
-                        "subtitleAr": "مَا يَقُولُ وَيَفْعَلُ مَنْ أَذْنَبَ ذَنْباً",
-                        "subtitleEs": "Lo que dice y hace quien comete un pecado",
-                        "text": "مَا مِنْ عَبْدٍ يُذْنِبُ ذَنْباً فَيُحْسِنُ الطُّهُورَ، ثُمَّ يَقُومُ فَيُصَلِّي رَكْعَتَيْنِ، ثُمَّ يَسْتَغْفِرُ اللَّهَ إِلاَّ غَفَرَ اللَّهُ لَهُ.",
-                        "latin": "Mā min ʿabdin yudhnibu dhanban fa-yuḥsinu aṭ-ṭuhūra, thumma yaqūmu fa-yuṣallī rakʿatayni, thumma yastaghfiru Allāha illā ghafara Allāhu lah.",
-                        "explanationEs": "No hay siervo que cometa un pecado, se purifique minuciosamente, luego se levante y realice dos unidades de oración (raka'at), y pida perdón a Allah, sin que Allah lo perdone.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20173.mp3"
-                        ]
+                    "itemNumber": 173,
+                    "subtitleAr": "مَا يَفْعَلُ مَنْ أَذْنَبَ ذَنْباً",
+                    "subtitleEs": "Lo que dice y hace quien comete un pecado",
+                    "text": "مَا مِنْ عَبْدٍ يُذْنِبُ ذَنْباً فَيُحْسِنُ الطُّهُورَ، ثُمَّ يَقُومُ فَيُصَلِّي رَكْعَتَيْنِ، ثُمَّ يَسْتَغْفِرُ اللَّهَ إِلاَّ غَفَرَ اللَّهُ لَهُ.",
+                    "latin": "",
+                    "explanationEs": "No hay siervo que cometa un pecado, se purifique minuciosamente, luego se levante y realice dos unidades de oración (raka'at), y pida perdón a Allah, sin que Allah lo perdone.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true
                   },
                   {
                         "itemNumber": 174,
@@ -2387,18 +2383,18 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 176,
-                        "subtitleAr": "مَا يُعَوَّذُ بِهِ الأَوْلاَدُ",
-                        "subtitleEs": "Súplica de protección para los niños",
-                        "text": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لاَمَّةٍ.",
-                        "latin": "Uʿīdhukumā bi-kalimāti Allāhi at-tāmmati min kulli shayṭānin wa hāmmah, wa min kulli ʿaynin lāmmah.",
-                        "explanationEs": "Los pongo bajo la protección de las palabras perfectas de Allah de todo demonio, de todo animal venenoso y de todo ojo dañino.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20176.mp3"
-                        ]
+                    "itemNumber": 176,
+                    "subtitleAr": "مَا يُعَوَّذُ بِهِ الأَوْلاَدُ",
+                    "subtitleEs": "Súplica de protección para los niños",
+                    "text": "أُعِيذُكُم بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لاَمَّةٍ.",
+                    "latin": "Uʿīdhukum bi-kalimāti Allāhi at-tāmmati min kulli shayṭānin wa hāmmah, wa min kulli ʿaynin lāmmah.",
+                    "explanationEs": "Los pongo bajo la protección de las palabras perfectas de Allah de todo demonio, de todo animal venenoso y de todo ojo dañino.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20176.mp3"
+                    ]
                   }
             ]
       },
