@@ -2228,11 +2228,15 @@ function renderGroupItems() {
 
       ${!isAdya && !isInfoItem && !noCounter ? `
         <div data-no-share class="flex flex-col items-center justify-center pt-2">
-          <button type="button" onclick="decrementCounter(${index})" class="dhikr-counter-btn ${isDone ? 'is-done' : ''} w-32 h-32 rounded-full flex flex-col items-center justify-center transition transform active:scale-90 cursor-pointer shadow-xl border-4 ${isDone ? 'bg-emerald-600 text-white border-emerald-400 hover:bg-emerald-700' : 'bg-gradient-to-br from-emerald-500 to-teal-700 text-white border-emerald-300 hover:from-emerald-600 hover:to-teal-800'}">
-            <span class="text-3xl font-extrabold text-white">${isDone ? '✓' : (stageInfo ? stageInfo.remaining : currentCount)}</span>
-            <span class="text-[11px] font-semibold mt-1 opacity-90 text-white">${isDone ? t.completedItem : t.pressToCount}</span>
-            ${!isDone ? `<span class="text-[10px] opacity-75 mt-0.5 text-white">${stageInfo ? stageInfo.remaining + ' /' + stageInfo.max : currentCount + ' /' + initialMax}</span>` : ''}
-          </button>
+          ${(() => {
+            const _tot = stageInfo ? stageInfo.max : initialMax, _rem = stageInfo ? stageInfo.remaining : currentCount;
+            const _off = isDone ? 0 : Math.round(226.2 * (_tot > 0 ? Math.min(1, Math.max(0, _rem / _tot)) : 1) * 10) / 10;
+            return `<button type="button" onclick="decrementCounter(${index})" class="dhikr-counter-btn ${isDone ? 'is-done' : ''}">
+            <span class="zad-ring ${isDone ? 'is-done' : ''}"><svg viewBox="0 0 84 84" aria-hidden="true"><circle class="zad-ring-track" cx="42" cy="42" r="36" fill="none" stroke-width="7"/><circle class="zad-ring-bar" cx="42" cy="42" r="36" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="226.2" stroke-dashoffset="${_off}" transform="rotate(-90 42 42)"/></svg><span class="zad-ring-num">${isDone ? '✓' : _rem}</span></span>
+            <span class="zad-ring-cap">${isDone ? t.completedItem : t.pressToCount}</span>
+            ${!isDone ? `<span class="zad-ring-sub">${_rem} /${_tot}</span>` : ''}
+          </button>`;
+          })()}
         </div>
       ` : ''}
 
