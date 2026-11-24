@@ -17,21 +17,40 @@
   const isEs = () => (typeof currentLang !== 'undefined' ? currentLang === 'es' : false);
   const TITLE = { ar: 'الشكر والمصادر', es: 'Créditos y fuentes' };
 
+  function injectCss() {
+    if (document.getElementById('zadCreditsCss')) return;
+    const st = document.createElement('style'); st.id = 'zadCreditsCss';
+    st.textContent =
+      '.zad-credits-link{display:block;margin:.75rem auto 0;padding:.25rem .5rem;background:none;border:0;font:inherit;font-size:.8rem;font-weight:700;text-decoration:underline;color:#047857;cursor:pointer}' +
+      'html.dark .zad-credits-link{color:#6ee7b7}' +
+      '.zad-credits-overlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:1rem}' +
+      '.zad-credits-overlay[hidden]{display:none}' +
+      '.zad-credits-box{background:#fff;color:#0f172a;border-radius:1rem;box-shadow:0 20px 50px rgba(0,0,0,.35);width:100%;max-width:22rem;max-height:80vh;overflow-y:auto;padding:.9rem 1rem}' +
+      'html.dark .zad-credits-box{background:#1e293b;color:#f1f5f9}' +
+      '.zad-credits-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.6rem}' +
+      '.zad-credits-head h2{font-size:1rem;font-weight:700;margin:0;color:inherit}' +
+      '.zad-credits-head button{background:none;border:0;font-size:1.5rem;line-height:1;padding:0 .35rem;color:inherit;cursor:pointer}' +
+      '#creditsList{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem}' +
+      '#creditsList li{font-size:.85rem;line-height:1.6;padding:.5rem .7rem;border-radius:.7rem;background:#ecfdf5;border:1px solid #a7f3d0;color:#064e3b}' +
+      'html.dark #creditsList li{background:#0f2b25;border-color:#065f46;color:#d1fae5}';
+    document.head.appendChild(st);
+  }
   function ensure() {
+    injectCss();
     const grid = document.querySelector('#homeView .home-category-grid');
     const host = grid || document.querySelector('footer');
     if (!host || document.getElementById('creditsLink')) return;
     const a = document.createElement('button');
     a.type = 'button'; a.id = 'creditsLink';
-    a.className = 'block mx-auto mt-3 underline font-semibold text-emerald-700 dark:text-emerald-400';
+    a.className = 'zad-credits-link';
     a.addEventListener('click', openCredits);
     if (grid) grid.insertAdjacentElement('afterend', a); else host.appendChild(a);
     const ov = document.createElement('div');
     ov.id = 'creditsOverlay';
-    ov.className = 'hidden fixed inset-0 z-[60] bg-black/60 flex items-center justify-center p-4';
-    ov.innerHTML = '<div role="dialog" aria-modal="true" aria-labelledby="creditsTitle" class="bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 rounded-2xl shadow-2xl max-w-md w-full max-h-[85vh] overflow-y-auto p-5 text-right">' +
-      '<div class="flex items-center justify-between gap-3 mb-3"><h2 id="creditsTitle" class="font-bold text-lg"></h2><button type="button" id="creditsClose" class="text-2xl leading-none px-2" aria-label="Cerrar / إغلاق">×</button></div>' +
-      '<ul id="creditsList" class="space-y-3 text-sm leading-relaxed"></ul></div>';
+    ov.className = 'zad-credits-overlay'; ov.hidden = true;
+    ov.innerHTML = '<div role="dialog" aria-modal="true" aria-labelledby="creditsTitle" class="zad-credits-box">' +
+      '<div class="zad-credits-head"><h2 id="creditsTitle"></h2><button type="button" id="creditsClose" aria-label="Cerrar / إغلاق">×</button></div>' +
+      '<ul id="creditsList"></ul></div>';
     document.body.appendChild(ov);
     ov.addEventListener('click', e => { if (e.target === ov) closeCredits(); });
     document.getElementById('creditsClose').addEventListener('click', closeCredits);
@@ -46,12 +65,12 @@
     if (l) {
       l.setAttribute('dir', es ? 'ltr' : 'rtl');
       l.parentElement.style.textAlign = es ? 'left' : 'right';
-      l.innerHTML = ZAD_CREDITS.map(c => '<li class="p-3 rounded-xl bg-emerald-50 dark:bg-slate-700/60 border border-emerald-200 dark:border-slate-600"></li>').join('');
+      l.innerHTML = ZAD_CREDITS.map(c => '<li></li>').join('');
       [...l.children].forEach((li, i) => { li.textContent = es ? ZAD_CREDITS[i].es : ZAD_CREDITS[i].ar; });
     }
   }
-  function openCredits() { refresh(); const o = document.getElementById('creditsOverlay'); if (o) { o.classList.remove('hidden'); document.getElementById('creditsClose').focus(); } }
-  function closeCredits() { const o = document.getElementById('creditsOverlay'); if (o) o.classList.add('hidden'); }
+  function openCredits() { refresh(); const o = document.getElementById('creditsOverlay'); if (o) { o.hidden = false; document.getElementById('creditsClose').focus(); } }
+  function closeCredits() { const o = document.getElementById('creditsOverlay'); if (o) o.hidden = true; }
   window.zadCreditsRefresh = refresh;
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ensure); else ensure();
 })();
