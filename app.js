@@ -2230,11 +2230,11 @@ function renderGroupItems() {
         <div data-no-share class="flex flex-col items-center justify-center pt-2">
           ${(() => {
             const _tot = stageInfo ? stageInfo.max : initialMax, _rem = stageInfo ? stageInfo.remaining : currentCount;
-            const _off = isDone ? 0 : Math.round(226.2 * (_tot > 0 ? Math.min(1, Math.max(0, _rem / _tot)) : 1) * 10) / 10;
+            const _off = isDone ? 0 : Math.round(282.7 * (_tot > 0 ? Math.min(1, Math.max(0, _rem / _tot)) : 1) * 10) / 10;
             return `<button type="button" onclick="decrementCounter(${index})" class="dhikr-counter-btn ${isDone ? 'is-done' : ''}">
-            <span class="zad-ring ${isDone ? 'is-done' : ''}"><svg viewBox="0 0 84 84" aria-hidden="true"><circle class="zad-ring-track" cx="42" cy="42" r="36" fill="none" stroke-width="7"/><circle class="zad-ring-bar" cx="42" cy="42" r="36" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="226.2" stroke-dashoffset="${_off}" transform="rotate(-90 42 42)"/></svg><span class="zad-ring-num">${isDone ? '✓' : _rem}</span></span>
+            <svg class="zad-ring-svg" viewBox="0 0 100 100" aria-hidden="true"><circle class="zad-ring-track" cx="50" cy="50" r="45" fill="none" stroke-width="5"/><circle class="zad-ring-bar" cx="50" cy="50" r="45" fill="none" stroke-width="5" stroke-linecap="round" stroke-dasharray="282.7" stroke-dashoffset="${_off}" transform="rotate(-90 50 50)"/></svg>
+            <span class="zad-ring-num">${isDone ? '✓' : _rem}</span>
             <span class="zad-ring-cap">${isDone ? t.completedItem : t.pressToCount}</span>
-            ${!isDone ? `<span class="zad-ring-sub">${_rem} /${_tot}</span>` : ''}
           </button>`;
           })()}
         </div>

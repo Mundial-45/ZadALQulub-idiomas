@@ -171,35 +171,29 @@ button[onclick*="showFavorites"] {
   box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4) !important;
 }
 
-/* Counter button: progress ring + short caption */
+/* Counter button: green circle with progress ring */
 .dhikr-counter-btn, button[onclick*="decrementCounter"] {
-  width: auto !important; height: auto !important; min-width: 0 !important; min-height: 0 !important;
-  display: flex !important; flex-direction: column !important; align-items: center !important; gap: 6px !important;
-  background: transparent !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important;
-  cursor: pointer !important; user-select: none !important; -webkit-tap-highlight-color: transparent !important;
+  position: relative !important;
+  width: 7.25rem !important; height: 7.25rem !important; min-width: 7.25rem !important; min-height: 7.25rem !important;
+  border-radius: 9999px !important;
+  display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center !important;
+  background: linear-gradient(135deg, #059669 0%, #0d9488 100%) !important;
+  color: #ffffff !important; border: 0 !important;
+  box-shadow: 0 10px 20px -5px rgba(5, 150, 105, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.1) !important;
+  cursor: pointer !important; transition: transform 0.15s ease !important;
+  user-select: none !important; -webkit-tap-highlight-color: transparent !important;
   outline: none !important; margin: 0 auto !important; padding: 0 !important;
-  transition: transform 0.15s ease !important;
 }
 .dhikr-counter-btn:active, button[onclick*="decrementCounter"]:active { transform: scale(0.94) !important; }
-.zad-ring { position: relative; width: 84px; height: 84px; display: block; }
-.zad-ring svg { width: 84px; height: 84px; display: block; }
-.zad-ring .zad-ring-track { stroke: #a7f3d0; }
-.zad-ring .zad-ring-bar { stroke: #047857; transition: stroke-dashoffset 0.25s ease; }
-.zad-ring .zad-ring-num { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 800; color: #065f46 !important; text-shadow: none !important; }
-.zad-ring.is-done { background: #047857; border-radius: 9999px; }
-.zad-ring.is-done .zad-ring-track { stroke: #047857; }
-.zad-ring.is-done .zad-ring-bar { stroke: #6ee7b7; }
-.zad-ring.is-done .zad-ring-num { color: #fff !important; font-size: 30px; }
-.zad-ring-cap { font-size: 12px; font-weight: 700; color: #065f46 !important; text-shadow: none !important; }
-.zad-ring-sub { font-size: 11px; color: #475569 !important; text-shadow: none !important; }
-.dark .zad-ring .zad-ring-track { stroke: #064e3b; }
-.dark .zad-ring .zad-ring-bar { stroke: #34d399; }
-.dark .zad-ring .zad-ring-num, .dark .zad-ring-cap { color: #a7f3d0 !important; }
-.dark .zad-ring-sub { color: #94a3b8 !important; }
-.dark .zad-ring.is-done { background: #059669; }
-.dark .zad-ring.is-done .zad-ring-track { stroke: #059669; }
-.dark .zad-ring.is-done .zad-ring-bar { stroke: #d1fae5; }
-.dark .zad-ring.is-done .zad-ring-num { color: #fff !important; }
+.dhikr-counter-btn.is-done, button[onclick*="decrementCounter"].is-done {
+  background: linear-gradient(135deg, #10b981 0%, #047857 100%) !important;
+}
+.dhikr-counter-btn *, button[onclick*="decrementCounter"] * { color: #ffffff !important; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important; }
+.zad-ring-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.zad-ring-svg .zad-ring-track { stroke: rgba(255, 255, 255, 0.28); }
+.zad-ring-svg .zad-ring-bar { stroke: #ecfdf5; transition: stroke-dashoffset 0.25s ease; }
+.zad-ring-num { font-size: 1.9rem; font-weight: 800; line-height: 1; position: relative; }
+.zad-ring-cap { font-size: 10.5px; font-weight: 600; margin-top: 4px; position: relative; max-width: 5.2rem; text-align: center; line-height: 1.15; opacity: 0.95; }
 
 /* Tasbeeh Counter Button */
 .tasbeeh-counter-btn, button[onclick*="incrementTasbeeh"] {
