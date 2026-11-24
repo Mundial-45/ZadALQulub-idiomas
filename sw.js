@@ -1,6 +1,6 @@
 // sw.js — service worker de la versión web (PWA). No se registra dentro de la app de Android.
 // Al cambiar archivos de la app, subir CACHE_VERSION para que los móviles descarguen la versión nueva.
-const CACHE_VERSION = 'zad-v64';
+const CACHE_VERSION = 'zad-v65';
 const CORE_CACHE = CACHE_VERSION + '-core';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 
@@ -72,7 +72,7 @@ self.addEventListener('fetch', function (event) {
   if (isCodeOrPage(url)) {
     // Red primero: con conexión siempre se ve la última versión; sin conexión, la guardada.
     event.respondWith(
-      fetch(request).then(function (response) {
+      fetch(request, { cache: 'no-cache' }).then(function (response) {
         if (response && response.ok) {
           const copy = response.clone();
           caches.open(CORE_CACHE).then(function (cache) { cache.put(request, copy); });
