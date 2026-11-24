@@ -725,6 +725,7 @@ const AUDIO_DONE_GROUPS = ['sabah', 'masaa', 'nawm', 'istiyqadh'];
 function isAudioDone(item, groupId) {
   if (!item || item.isInfo) return false;
   const list = Array.isArray(item.audioUrls) && item.audioUrls.length ? item.audioUrls : (item.audioUrl ? [item.audioUrl] : []);
+  if (item.audioConfirmed === true) return true;
   if (!list.length) return false;
   return AUDIO_DONE_GROUPS.indexOf(groupId) !== -1 || list.every(u => /\.opus(\?|$)/i.test(String(u)));
 }
@@ -748,6 +749,34 @@ function buildPendingAudioGroup() {
     items.push(Object.assign({}, it, { _g: g.id, _gTitleAr: g.titleAr, _gTitleEs: g.titleEs }));
   }); });
   return { id: AUDIO_PENDING_ID, titleAr: 'صوت لم يُنجز بعد', titleEs: 'Audio pendiente', synthetic: true, items };
+}
+// Confirma una tarjeta de «Audio pendiente» sin cambiar su audio: guarda audioConfirmed:true como edición temporal.
+function confirmPendingAudio(index) {
+  if (!currentGroup || !currentGroup.synthetic || !currentGroup.items[index]) return;
+  const it = currentGroup.items[index];
+  const m = getSectionModule('azkar');
+  const real = m && typeof m.findGroup === 'function' ? m.findGroup(it._g) : null;
+  const ri = real ? real.items.findIndex(x => Number(x.itemNumber) === Number(it.itemNumber)) : -1;
+  if (ri < 0) return;
+  const existing = getPendingEdit('azkar', real.id, ri);
+  const original = existing ? existing.originalItem : JSON.parse(JSON.stringify(real.items[ri]));
+  const updated = JSON.parse(JSON.stringify(existing ? existing.updatedItem : real.items[ri]));
+  updated.audioConfirmed = true;
+  let occurrence = 0;
+  for (let i = 0; i < ri; i++) { const p = getBaselineItem('azkar', real.id, i, real.items[i]); if (p && p.text === original.text) occurrence++; }
+  const entry = { section: 'azkar', groupId: real.id, index: ri, filePath: EDITOR_FILES.azkar, originalItem: original, updatedItem: updated, occurrence: existing ? existing.occurrence : occurrence };
+  const ei = pendingItemEdits.findIndex(p => p.section === 'azkar' && p.groupId === real.id && p.index === ri);
+  if (ei >= 0) pendingItemEdits[ei] = entry; else pendingItemEdits.push(entry);
+  real.items[ri] = updated;
+  persistPendingItemEdits();
+  currentGroup = buildPendingAudioGroup();
+  renderGroupItems();
+  showToast(currentLang === 'es' ? 'Audio confirmado. Pendiente de enviar a GitHub.' : 'تم تأكيد الصوت. لم يُرسل إلى GitHub بعد.');
+}
+function renderConfirmAudioBtn(item, index, isEs) {
+  if (!item || !item._g || !currentGroup || !currentGroup.synthetic) return '';
+  const label = isEs ? 'Confirmar audio sin cambiarlo' : 'تأكيد الصوت دون تغييره';
+  return `<div data-no-share class="flex justify-center"><button type="button" onclick="confirmPendingAudio(${index})" class="zad-confirm-audio">✓ ${label}</button></div>`;
 }
 function renderPendingOrigin(item, isEs) {
   if (!item || !item._g || !currentGroup || !currentGroup.synthetic) return '';
@@ -2166,6 +2195,7 @@ function renderGroupItems() {
       </div>`}
 
       ${renderPendingOrigin(item, isEs)}
+      ${renderConfirmAudioBtn(item, index, isEs)}
       ${renderAudioDoneBadge(item, isEs)}
       ${renderSharedTextNotice(item, isEs)}
       ${renderZikrNote(item.noteBefore, item.noteBeforeEs, isEs, 'before')}
