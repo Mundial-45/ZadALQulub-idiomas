@@ -671,8 +671,27 @@ function applyXref(html, item) {
   if (!x || !html || html.indexOf(ph) < 0) return html;
   return html.replace(ph, `<a href="#" class="zad-xref" data-xs="${x.section}" data-xg="${x.group}" data-xn="${x.num}">${ph}</a>`);
 }
+// Enlaces en línea (varios por elemento): item.xrefs = [{field:'text'|'explanationEs'|'explanationAr', phrase, section, group?, num?}]
+function applyXrefs(html, item, field) {
+  const list = item && Array.isArray(item.xrefs) ? item.xrefs : null;
+  if (!list || !html) return html;
+  let out = html;
+  list.forEach(x => {
+    if (!x || x.field !== field || !x.phrase || out.indexOf(x.phrase) < 0) return;
+    out = out.replace(x.phrase, `<a href="#" class="zad-xref" data-xs="${x.section}"${x.group ? ` data-xg="${x.group}"` : ''}${x.num ? ` data-xn="${x.num}"` : ''}>${x.phrase}</a>`);
+  });
+  return out;
+}
+function global_openAzkar() { if (typeof window.openAzkarSection === 'function') window.openAzkarSection(); }
 function openXref(el) {
   const sec = el.dataset.xs, grp = el.dataset.xg, num = parseInt(el.dataset.xn, 10);
+  if (!grp) {
+    if (sec === 'quran' && typeof showQuranView === 'function') showQuranView();
+    else if (sec === 'azkar' && typeof global_openAzkar === 'function') global_openAzkar();
+    else if (typeof showSection === 'function') showSection(sec);
+    window.scrollTo(0, 0);
+    return;
+  }
   openGroup(grp, false, sec);
   if (isNaN(num)) { window.scrollTo(0, 0); return; }
   let tries = 0;
@@ -2146,17 +2165,17 @@ function renderGroupItems() {
             ${isEs ? `
         <div class="space-y-4">
           ${item.latin ? `<div class="text-sm sm:text-base md:text-lg text-slate-800 dark:text-slate-200 latin-text-style italic text-center font-semibold bg-amber-100/50 dark:bg-slate-900/70 p-4 rounded-2xl border border-amber-300/60 dark:border-slate-700 shadow-sm whitespace-pre-line">${formatStagedText(item.latin, item, stageInfo, false)}</div>` : ''}
-          ${item.explanationEs ? `<div class="text-base sm:text-lg md:text-xl text-slate-900 dark:text-slate-50 es-text-style text-center font-bold bg-emerald-50/90 dark:bg-emerald-950/60 p-4 sm:p-5 rounded-2xl border border-emerald-300/60 dark:border-emerald-800/80 leading-relaxed shadow-sm whitespace-pre-line">${applyXref(formatStagedText(item.explanationEs, item, stageInfo, false), item)}</div>` : ''}
+          ${item.explanationEs ? `<div class="text-base sm:text-lg md:text-xl text-slate-900 dark:text-slate-50 es-text-style text-center font-bold bg-emerald-50/90 dark:bg-emerald-950/60 p-4 sm:p-5 rounded-2xl border border-emerald-300/60 dark:border-emerald-800/80 leading-relaxed shadow-sm whitespace-pre-line">${applyXrefs(applyXref(formatStagedText(item.explanationEs, item, stageInfo, false), item), item, 'explanationEs')}</div>` : ''}
           ${renderItemTable(item, true)}
           <div class="leading-relaxed custom-text-size${quranFontClass} font-bold text-emerald-950 dark:text-emerald-300 text-center tracking-wide pt-3 border-t border-amber-200/60 dark:border-slate-700/60 dir-rtl whitespace-pre-line">
-            ${formatStagedText(item.text, item, stageInfo, true)}
+            ${applyXrefs(formatStagedText(item.text, item, stageInfo, true), item, 'text')}
           </div>
         </div>
       ` : `
         <div class="leading-relaxed custom-text-size${quranFontClass} font-bold text-slate-950 dark:text-slate-50 text-center tracking-wide py-2 whitespace-pre-line">
-          ${formatStagedText(item.text, item, stageInfo, true)}
+          ${applyXrefs(formatStagedText(item.text, item, stageInfo, true), item, 'text')}
         </div>
-        ${item.explanationAr ? `<div class="guide-ar-expl whitespace-pre-line" dir="rtl">${applyXref(formatQuotedText(item.explanationAr), item)}</div>` : ''}
+        ${item.explanationAr ? `<div class="guide-ar-expl whitespace-pre-line" dir="rtl">${applyXrefs(applyXref(formatQuotedText(item.explanationAr), item), item, 'explanationAr')}</div>` : ''}
         ${renderItemTable(item, false)}
       `}
       ${renderZikrNote(item.noteAfter, item.noteAfterEs, isEs, 'after')}
