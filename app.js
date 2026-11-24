@@ -184,7 +184,8 @@ function applyLanguageUI() {
   }
 
   document.getElementById('langBtnText').innerText = isEs ? 'AR' : 'ES';
-  document.getElementById('headerTitle').innerText = t.headerTitle;
+  document.getElementById('headerTitle').innerText = t.headerTitle + adminTitleSuffix();
+  document.title = (isAdminMode() ? '[ADMIN] ' : '') + 'زاد القلوب - Zad Al-Qulub';
   document.getElementById('headerSubtitle').innerText = t.headerSubtitle;
   document.getElementById('homeWelcome').innerText = t.homeWelcome;
 
@@ -1689,6 +1690,8 @@ function isAdminMode() {
   try { return localStorage.getItem(ADMIN_MODE_KEY) === '1'; } catch (e) { return false; }
 }
 
+function adminTitleSuffix() { return isAdminMode() ? ' ⚙️ Admin' : ''; }
+
 function handleHeaderTitleTap() {
   if (window.AndroidBridge) return;
   const now = Date.now();
@@ -1702,6 +1705,9 @@ function handleHeaderTitleTap() {
   } catch (e) {}
   const isEs = currentLang === 'es';
   showToast(enable ? (isEs ? 'Modo edición activado' : 'تم تفعيل وضع التعديل') : (isEs ? 'Modo edición desactivado' : 'تم إيقاف وضع التعديل'));
+  const ht = document.getElementById('headerTitle');
+  if (ht) ht.innerText = (isEs ? 'Zad Al-Qulub' : 'زَادُ الْقُلُوبِ') + adminTitleSuffix();
+  document.title = (isAdminMode() ? '[ADMIN] ' : '') + 'زاد القلوب - Zad Al-Qulub';
   updatePendingEditsDock();
   try { window.dispatchEvent(new Event('zad-admin')); } catch (e) {}
 }
