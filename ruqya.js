@@ -25,7 +25,7 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "سورة الفاتحة",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya2.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.mp3"
             ]
           },
           {
@@ -37,7 +37,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآية 255",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2052.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.mp3"
             ]
           },
           {
@@ -49,7 +49,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2053.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.mp3"
             ]
           },
           {
@@ -61,7 +61,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الإخلاص",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2051-1.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.mp3"
             ]
           },
           {
@@ -73,7 +73,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الفلق",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2051-2.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.mp3"
             ]
           },
           {
@@ -85,7 +85,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الناس",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2051-3.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.mp3"
             ]
           },
           {
@@ -224,7 +224,7 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "سورة الفاتحة",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya2.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.mp3"
             ]
           },
           {
@@ -237,7 +237,7 @@ const ruqyahData = [
             "note": "سورة البقرة الآية 102",
             "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya19.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3"
             ]
           },
           {
@@ -250,7 +250,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "آية الكرسي",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2052.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.mp3"
             ]
           },
           {
@@ -262,7 +262,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2053.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.mp3"
             ]
           },
           {
@@ -274,7 +274,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الأعراف الآيات 117-122",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya22.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.mp3"
             ]
           },
           {
@@ -287,7 +287,7 @@ const ruqyahData = [
             "note": "سورة يونس الآيات 79-82",
             "audioUrl": "",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya23.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.mp3"
             ]
           },
           {
@@ -299,7 +299,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة طه من الآية 69",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya24.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.mp3"
             ]
           },
           {
@@ -311,7 +311,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الكافرون",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya25.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.mp3"
             ]
           },
           {
@@ -323,7 +323,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الإخلاص",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2051-1.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.mp3"
             ]
           },
           {
@@ -335,7 +335,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الفلق",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2051-2.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.mp3"
             ]
           },
           {
@@ -347,7 +347,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الناس",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2051-3.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.mp3"
             ]
           },
           {
@@ -474,7 +474,7 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "سورة الفاتحة",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya2.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.mp3"
             ]
           },
           {
@@ -487,7 +487,7 @@ const ruqyahData = [
             "note": "سورة البقرة الآية 102",
             "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya19.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3"
             ]
           },
           {
@@ -500,7 +500,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "آية الكرسي",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2052.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.mp3"
             ]
           },
           {
@@ -512,7 +512,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2053.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.mp3"
             ]
           },
           {
@@ -524,7 +524,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الأعراف الآيات 117-122",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya22.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.mp3"
             ]
           },
           {
@@ -537,7 +537,7 @@ const ruqyahData = [
             "note": "سورة يونس الآيات 79-82",
             "audioUrl": "",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya23.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.mp3"
             ]
           },
           {
@@ -549,7 +549,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة طه من الآية 69",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya24.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.mp3"
             ]
           },
           {
@@ -561,7 +561,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الكافرون",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya25.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.mp3"
             ]
           },
           {
@@ -573,7 +573,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الإخلاص",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2051-1.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.mp3"
             ]
           },
           {
@@ -585,7 +585,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الفلق",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2051-2.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.mp3"
             ]
           },
           {
@@ -597,7 +597,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الناس",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2051-3.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.mp3"
             ]
           },
           {
