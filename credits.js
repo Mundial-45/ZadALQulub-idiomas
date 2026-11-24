@@ -12,6 +12,22 @@
     {
       ar: 'شرح آيات القرآن الكريم بالإسبانية: من شرح الشيخ عيسى غارسيا.',
       es: 'Explicación de los versículos del Corán en español: según la explicación del Sheij Isa García.'
+    },
+    {
+      ar: 'المعجم (معاني المصطلحات الإسلامية): مبني على موقع إسلام ويب، وموقع الشيخ ابن باز، والدرر السنية، وموقع الإسلام سؤال وجواب.',
+      es: 'Glosario (términos islámicos): basado en IslamWeb (islamweb.net), la web del Sheij Ibn Baz (binbaz.org.sa), Al-Durar al-Saniyya (dorar.net) e IslamQA (islamqa.info).'
+    },
+    {
+      ar: 'قسم الآداب: ملخَّص من فتاوى إسلام ويب وموقع الشيخ ابن باز وأقوال العلماء، ولكل بطاقة مصدرها.',
+      es: 'Sección de Adab (buenos modales): resumen basado en fatwas de IslamWeb, del Sheij Ibn Baz y en palabras de ulemas; cada tarjeta indica su fuente.'
+    },
+    {
+      ar: 'رحلة القلب: الآيات بالرسم العثماني من Quran API مع ترجمة الشيخ عيسى غارسيا، وتلاوة كل آية بصوت مشاري العفاسي (everyayah.com)، والأحاديث من صحيح البخاري وصحيح مسلم وسنن الترمذي. ترجمة الأحاديث والتأملات تلخيصٌ للمعنى.',
+      es: 'Viaje del corazón: ayat en grafía uzmaní de Quran API con la traducción de Isa García; recitación de cada aya por Mishari Alafasy (everyayah.com); hadices de Bujari, Muslim y Tirmidhi. Las traducciones de los hadices y las reflexiones son un resumen del sentido.'
+    },
+    {
+      ar: 'الخطوط: خط حفص للمصحف من مجمع الملك فهد لطباعة المصحف الشريف، وخطوط أميري وتجوال وإنتر.',
+      es: 'Tipografías: KFGQPC Uthmanic Hafs del Complejo del Rey Fahd para la impresión del Corán, y las fuentes Amiri, Tajawal e Inter.'
     }
   ];
   const isEs = () => (typeof currentLang !== 'undefined' ? currentLang === 'es' : false);
