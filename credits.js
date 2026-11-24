@@ -18,13 +18,14 @@
   const TITLE = { ar: 'الشكر والمصادر', es: 'Créditos y fuentes' };
 
   function ensure() {
-    const footer = document.querySelector('footer');
-    if (!footer || document.getElementById('creditsLink')) return;
+    const grid = document.querySelector('#homeView .home-category-grid');
+    const host = grid || document.querySelector('footer');
+    if (!host || document.getElementById('creditsLink')) return;
     const a = document.createElement('button');
     a.type = 'button'; a.id = 'creditsLink';
-    a.className = 'mt-2 block mx-auto underline font-semibold text-emerald-700 dark:text-emerald-400';
+    a.className = 'block mx-auto mt-3 underline font-semibold text-emerald-700 dark:text-emerald-400';
     a.addEventListener('click', openCredits);
-    footer.appendChild(a);
+    if (grid) grid.insertAdjacentElement('afterend', a); else host.appendChild(a);
     const ov = document.createElement('div');
     ov.id = 'creditsOverlay';
     ov.className = 'hidden fixed inset-0 z-[60] bg-black/60 flex items-center justify-center p-4';
