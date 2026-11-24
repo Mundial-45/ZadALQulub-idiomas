@@ -21,7 +21,7 @@
     if (document.getElementById('zadCreditsCss')) return;
     const st = document.createElement('style'); st.id = 'zadCreditsCss';
     st.textContent =
-      '.zad-credits-link{display:block;margin:.75rem auto 0;padding:.25rem .5rem;background:none;border:0;font:inherit;font-size:.8rem;font-weight:700;text-decoration:underline;color:#047857;cursor:pointer}' +
+      '.zad-credits-link{display:block;margin:-.15rem auto -.15rem !important;padding:.1rem .5rem;background:none;border:0;font:inherit;font-size:.8rem;font-weight:700;text-decoration:underline;color:#047857;cursor:pointer}' +
       'html.dark .zad-credits-link{color:#6ee7b7}' +
       '.zad-credits-overlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:1rem}' +
       '.zad-credits-overlay[hidden]{display:none}' +
