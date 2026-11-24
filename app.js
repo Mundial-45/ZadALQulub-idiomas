@@ -789,22 +789,30 @@ function renderSharedTextNotice(item, isEs) {
   const key = sharedTextNorm(item.text);
   if (!key) return '';
   const now = Date.now();
-  if (!_sharedIdx || _sharedIdx.sec !== currentSection || now - _sharedIdx.t > 10000) {
-    const map = new Map(), m = getSectionModule(currentSection);
-    const groups = m && typeof m.getGroups === 'function' ? m.getGroups() : [];
-    groups.forEach(g => (g.items || []).forEach((it, i) => {
-      if (!it || it.isInfo) return;
-      const k = sharedTextNorm(it.text); if (!k) return;
-      (map.get(k) || map.set(k, []).get(k)).push({ gid: g.id, num: Number(it.itemNumber) || (i + 1) });
-    }));
-    _sharedIdx = { sec: currentSection, t: now, map };
+  const SEC = ['azkar', 'adya', 'ruqyah'];
+  const missing = SEC.filter(x => !isSectionLoaded(x));
+  if (missing.length && !renderSharedTextNotice._loading) {
+    renderSharedTextNotice._loading = true;
+    Promise.all(missing.map(loadSection)).then(() => { _sharedIdx = null; if (typeof renderGroupItems === 'function' && currentGroup) renderGroupItems(); }).catch(() => {});
+  }
+  if (!_sharedIdx || now - _sharedIdx.t > 10000) {
+    const map = new Map();
+    SEC.forEach(sec => {
+      const m = getSectionModule(sec);
+      const groups = m && typeof m.getGroups === 'function' ? m.getGroups() : [];
+      groups.forEach(g => (g.items || []).forEach((it, i) => {
+        if (!it || it.isInfo) return;
+        const k = sharedTextNorm(it.text); if (!k) return;
+        (map.get(k) || map.set(k, []).get(k)).push({ sec, gid: g.id, num: Number(it.itemNumber) || (i + 1) });
+      }));
+    });
+    _sharedIdx = { t: now, map };
   }
   const me = Number(item.itemNumber) || 0;
-  const others = (_sharedIdx.map.get(key) || []).filter(o => o.num !== me);
+  const others = (_sharedIdx.map.get(key) || []).filter(o => !(o.sec === currentSection && o.num === me));
   if (!others.length) return '';
   const names = { azkar: ['ذكر', 'Zikr'], adya: ['دعاء', 'Dua'], munajat: ['مناجاة', 'Munajat'], ruqyah: ['رقية', 'Ruqya'] };
-  const nm = (names[currentSection] || ['رقم', 'N.º'])[isEs ? 1 : 0];
-  const links = others.slice(0, 12).map(o => `<a href="#" class="zad-xref zad-chip-sm" data-xs="${currentSection}" data-xg="${o.gid}" data-xn="${o.num}">${nm} ${isEs ? 'n.º ' : ''}${o.num}</a>`).join('');
+  const links = others.slice(0, 12).map(o => { const nm = (names[o.sec] || ['رقم', 'N.º'])[isEs ? 1 : 0]; return `<a href="#" class="zad-xref zad-chip-sm" data-xs="${o.sec}" data-xg="${o.gid}" data-xn="${o.num}">${nm} ${isEs ? 'n.º ' : ''}${o.num}</a>`; }).join('');
   return `<div data-no-share class="zad-shared-note" dir="${isEs ? 'ltr' : 'rtl'}"><span>⚠ ${isEs ? 'Admin: este elemento comparte el mismo texto con' : 'للمشرف: يشترك هذا النص مع'}</span> ${links}${others.length > 12 ? ' …' : ''}</div>`;
 }
 
