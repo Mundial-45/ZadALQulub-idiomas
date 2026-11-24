@@ -6,8 +6,8 @@
       es: 'Azkar de la mañana, de la tarde, de antes de dormir y de al despertar, la Ruqya y el Qunut: grabaciones con la voz del Sheij Qadir al-Kurdi, utilizadas con su permiso. Que Allah lo recompense.'
     },
     {
-      ar: 'باقي تسجيلات الأذكار والأدعية: بصوت صناعي (آلي).',
-      es: 'El resto de las grabaciones de azkar y súplicas: voz sintética (artificial).'
+      ar: 'بعض تسجيلات الأدعية والأذكار: بصوت آلي.',
+      es: 'Algunas grabaciones de súplicas y azkar: voz sintética.'
     },
     {
       ar: 'شرح آيات القرآن الكريم بالإسبانية: من شرح الشيخ عيسى غارسيا.',
