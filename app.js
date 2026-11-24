@@ -260,6 +260,7 @@ function applyLanguageUI() {
   document.getElementById('footerText').innerText = isEs ? 'Zad Al-Qulub © 2026' : 'زَادُ الْقُلُوبِ - جامع الأذكار والأدعية والمناجاة © 2026';
   const footerDua = document.getElementById('footerDua'); if (footerDua) footerDua.innerText = isEs ? 'No me olvidéis en vuestras súplicas 🤲' : 'لَا تَنْسَوْنِي بِالدُّعَاءِ 🤲';
 
+  if (typeof window.zadCreditsRefresh === 'function') window.zadCreditsRefresh();
   document.querySelectorAll('.btn-back-label').forEach(el => el.innerText = t.back);
 
   if (currentGroup) {
