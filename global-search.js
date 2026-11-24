@@ -12,7 +12,7 @@
 
   // Secciones disponibles según el mismo criterio que la app (qalb solo admin en la web; ramadán por fecha)
   function secAllowed(sec) {
-    if (sec === 'qalb') return (typeof isAdminMode === 'function' && isAdminMode());
+    if (sec === 'qalb') return true;
     if (sec === 'ramadan') return typeof isRamadanVisible === 'function' && isRamadanVisible();
     return true;
   }

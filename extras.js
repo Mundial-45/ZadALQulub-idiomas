@@ -286,7 +286,7 @@
   }
 
   function showSituation(id, push) {
-    if (!(typeof isAdminMode === 'function' && isAdminMode())) return;
+    if (!true) return;
     var v = ensureView();
     if (!v) return;
     var sit = id ? SITUATIONS.filter(function (s) { return s.id === id; })[0] : null;
@@ -308,7 +308,7 @@
 
   window.addEventListener('popstate', function (e) {
     var st = e.state;
-    if (st && st.view === 'situations' && (typeof isAdminMode === 'function' && isAdminMode())) {
+    if (st && st.view === 'situations' && true) {
       e.stopImmediatePropagation();
       showSituation(st.sit || null, false);
     }
@@ -319,7 +319,7 @@
     var fav = document.querySelector('#homeView button[onclick="showFavorites()"]');
     if (!fav || !fav.parentNode) return;
     var card = document.getElementById('zxHomeCard');
-    if (!(typeof isAdminMode === 'function' && isAdminMode())) { if (card) card.remove(); return; }
+    if (!true) { if (card) card.remove(); return; }
     if (!card) {
       card = mk('button', fav.className.replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim());
       card.id = 'zxHomeCard';

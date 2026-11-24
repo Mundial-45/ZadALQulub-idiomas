@@ -6,9 +6,9 @@
     var base = document.querySelector('#homeView button[onclick="showFavorites()"]');
     var anchor = document.getElementById('zxHomeCard') || base;
     if (!anchor || !anchor.parentNode) return;
-    if (!(typeof isAdminMode === 'function' && isAdminMode())) { var o = document.getElementById('rhHomeCard'); if (o) o.remove(); return; }
+    
     var card = document.getElementById('rhHomeCard');
-    if (!(typeof isAdminMode === 'function' && isAdminMode())) { if (card) card.remove(); return; }
+    if (!true) { if (card) card.remove(); return; }
     if (!card) {
       card = document.createElement('button');
       card.className = (base ? base.className : '').replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim();
