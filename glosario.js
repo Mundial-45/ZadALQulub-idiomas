@@ -482,7 +482,7 @@ const glosarioData = [
         "sourceUrl": "https://dorar.net/feqhia/1255/"
       },
       {
-        "links": [{"section": "azkar", "group": "janaiz", "num": 186, "ar": "دُعَاءُ الْجَنَازَةِ لِلْمَيِّتِ", "es": "Súplica por el difunto en la oración fúnebre"}],
+        "links": [{"section": "adya", "group": "adya_lilmawta", "num": 373, "ar": "دُعَاءُ الْجَنَازَةِ لِلْمَيِّتِ", "es": "Súplica por el difunto en la oración fúnebre"}],
         "itemNumber": 35,
         "text": "صَلَاةُ الْجَنَازَةِ",
         "latin": "Ṣalāt al-janāza",
@@ -1140,7 +1140,7 @@ const glosarioData = [
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
         "sourceUrl": "https://binbaz.org.sa/fatwas/14025/",
-        "links": [{"section": "azkar", "group": "janaiz", "num": 186, "ar": "دُعَاءُ الْجَنَازَةِ لِلْمَيِّتِ", "es": "Súplica por el difunto en la oración fúnebre"}],
+        "links": [{"section": "adya", "group": "adya_lilmawta", "num": 373, "ar": "دُعَاءُ الْجَنَازَةِ لِلْمَيِّتِ", "es": "Súplica por el difunto en la oración fúnebre"}],
         "itemNumber": 206
       }
     ]
@@ -2123,7 +2123,7 @@ const glosarioData = [
         "sourceUrl": "https://dorar.net/hadith/sharh/908"
       },
       {
-        "links": [{"section": "azkar", "group": "janaiz", "num": 184, "ar": "دُعَاءُ الْمُصِيبَةِ", "es": "Súplica ante la desgracia"}],
+        "links": [{"section": "adya", "group": "adya_musiba", "num": 380, "ar": "دُعَاءُ الْمُصِيبَةِ", "es": "Súplica ante la desgracia"}],
         "itemNumber": 101,
         "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
         "latin": "Innā lillāhi wa innā ilayhi rājiʿūn",

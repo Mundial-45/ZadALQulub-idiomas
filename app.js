@@ -995,7 +995,11 @@ const ZAD_FAV_REMAP_FLAG = 'zad_fav_remap_v2';
 // Azkar que pasaron a otro grupo conservando su numero: el id antiguo apunta al nuevo.
 const ITEM_MOVES = {
   'azkar|salat|116': 'azkar|sujud_tilawa|116',
-  'azkar|salat|117': 'azkar|sujud_tilawa|117'
+  'azkar|salat|117': 'azkar|sujud_tilawa|117',
+  'azkar|marid|180': 'adya|adya_ihtidar|360', 'azkar|marid|181': 'adya|adya_ihtidar|363', 'azkar|marid|182': 'adya|adya_ihtidar|378', 'azkar|marid|183': 'adya|adya_ihtidar|359',
+  'azkar|janaiz|184': 'adya|adya_musiba|380', 'azkar|janaiz|185': 'adya|adya_ihtidar|364', 'azkar|janaiz|186': 'adya|adya_lilmawta|373', 'azkar|janaiz|187': 'adya|adya_lilmawta|372',
+  'azkar|janaiz|188': 'adya|adya_lilmawta|374', 'azkar|janaiz|189': 'adya|adya_lilmawta|379', 'azkar|janaiz|190': 'adya|adya_atfal_mawta|376', 'azkar|janaiz|191': 'adya|adya_atfal_mawta|375',
+  'azkar|janaiz|192': 'adya|adya_musiba|381', 'azkar|janaiz|193': 'adya|adya_ba3d_dafn|365', 'azkar|janaiz|194': 'adya|adya_ba3d_dafn|367', 'azkar|janaiz|195': 'adya|adya_ba3d_dafn|368'
 };
 
 function normaliseItemId(id) {

@@ -2878,7 +2878,10 @@ const adyaData = [
           "text": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَأَلْحِقْنِي بِالرَّفِيقِ الْأَعْلَى.",
           "latin": "Allāhumma-ghfir lī war-ḥamnī wa-alḥiqnī bir-rafīqil-aʿlā.",
           "explanationEs": "¡Oh Allah! Perdóname, ten misericordia de mí y reúneme con la compañía más elevada. Lo dijo el Profeta ﷺ al final de su vida, apoyado en Aisha. La compañía más elevada son los profetas, los veraces, los mártires y los justos (Corán 4:69). Se dice cuando se sabe que es la enfermedad final, no por desear la muerte.",
-          "note": "متفق عليه"
+          "note": "متفق عليه",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20180.opus"
+          ]
         },
         {
           "itemNumber": 361,
@@ -2905,7 +2908,10 @@ const adyaData = [
           "text": "لَا إِلَهَ إِلَّا اللَّهُ، إِنَّ لِلْمَوْتِ سَكَرَاتٍ.",
           "latin": "Lā ilāha illā-llāh, inna lil-mawti sakarāt.",
           "explanationEs": "No hay divinidad digna de adoración salvo Allah. Ciertamente la muerte tiene agonías. Lo decía el Profeta ﷺ en su última enfermedad mientras se pasaba las manos mojadas por el rostro.",
-          "note": "رواه البخاري"
+          "note": "رواه البخاري",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20181.opus"
+          ]
         },
         {
           "itemNumber": 364,
@@ -2914,7 +2920,21 @@ const adyaData = [
           "text": "اللَّهُمَّ اغْفِرْ لِفُلاَنٍ\n\n(ثُمَّ يَذْكُرُ اسْمَ الْمَيِّتِ.)\n\nوَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ، وَنَوِّرْ لَهُ فِيهِ.",
           "latin": "Allāhumma-ghfir li-fulān (se dice su nombre), warfaʿ darajatahu fil-mahdiyyīn, wakhlufhu fī ʿaqibihi fil-ghābirīn, waghfir lanā wa-lahu yā Rabbal-ʿālamīn, wafsaḥ lahu fī qabrihi wa-nawwir lahu fīh.",
           "explanationEs": "¡Oh Allah! Perdona a (nombre), eleva su rango entre los guiados, sé su sucesor entre los que quedan de su descendencia, perdónanos a nosotros y a él, Señor de los mundos, amplíale su tumba e ilumínasela. El Profeta ﷺ dijo esto al cerrar los ojos de Abu Salama, y añadió: «No supliquéis por vosotros mismos sino el bien, pues los ángeles dicen “amén” a lo que decís».",
-          "note": "رواه مسلم"
+          "note": "رواه مسلم",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20185.opus"
+          ]
+        },
+        {
+          "itemNumber": 378,
+          "subtitleAr": "دُعَاءُ المَرِيضِ الَّذِي يَئِسَ مِنْ حَيَاتِهِ",
+          "subtitleEs": "Súplica del enfermo terminal o que pierde la esperanza de vida",
+          "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لاَ إِلَهَ إِلاَّ اللَّهُ لَهُ المُلْكُ وَلَهُ الْحَمْدُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ.",
+          "latin": "Lā ilāha illā Allāhu wallāhu akbar, lā ilāha illā Allāhu waḥdah, lā ilāha illā Allāhu waḥdahu lā sharīka lah, lā ilāha illā Allāhu lahu al-mulku wa lahu al-ḥamd, lā ilāha illā Allāhu wa lā ḥawla wa lā quwwata illā billāh.",
+          "explanationEs": "No hay más divinidad que Allah y Allah es el más Grande. No hay más divinidad que Allah, Único. No hay más divinidad que Allah, Único, sin asociados. No hay más divinidad que Allah, Suyo es el reino y Suya es la alabanza. No hay más divinidad que Allah y no hay fuerza ni poder sino en Allah.",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20182.opus"
+          ]
         }
       ]
     },
@@ -2951,7 +2971,10 @@ const adyaData = [
           "text": "اللَّهُمَّ اغْفِرْ لَهُ، اللَّهُمَّ ثَبِّتْهُ.",
           "latin": "Allāhumma-ghfir lah, Allāhumma thabbith.",
           "explanationEs": "¡Oh Allah! Perdónalo. ¡Oh Allah! Hazlo firme. Es una fórmula que concreta lo que ordena el hadiz anterior; los sabios explican que se puede decir con estas u otras palabras parecidas. No es un texto transmitido literalmente.",
-          "note": "صيغة مأخوذة من شرح الحديث السابق"
+          "note": "صيغة مأخوذة من شرح الحديث السابق",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20194.opus"
+          ]
         },
         {
           "itemNumber": 368,
@@ -2979,7 +3002,10 @@ const adyaData = [
           "text": "﴿رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ۝﴾",
           "latin": "Rabbanā-ghfir lanā wa-li-ikhwāninā-lladhīna sabaqūnā bil-īmān, wa lā tajʿal fī qulūbinā ghillan lilladhīna āmanū, Rabbanā innaka Raʾūfun Raḥīm.",
           "explanationEs": "¡Señor nuestro! Perdónanos a nosotros y a nuestros hermanos que nos precedieron en la fe, y no pongas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro! Tú eres Compasivo, Misericordioso. (Al-Hashr: 10)",
-          "note": "سورة الحشر الآية 10"
+          "note": "سورة الحشر الآية 10",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q059-010.mp3"
+          ]
         },
         {
           "itemNumber": 370,
@@ -2988,7 +3014,10 @@ const adyaData = [
           "text": "﴿رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ۝﴾",
           "latin": "Rabbanā-ghfir lī wa-liwālidayya wa-lil-muʾminīna yawma yaqūmul-ḥisāb.",
           "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca la cuenta. Súplica del profeta Ibrahim (que la paz sea con él). (Ibrahim: 41)",
-          "note": "سورة إبراهيم الآية 41"
+          "note": "سورة إبراهيم الآية 41",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.mp3"
+          ]
         },
         {
           "itemNumber": 371,
@@ -2997,7 +3026,10 @@ const adyaData = [
           "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ۝﴾",
           "latin": "Rabbi-ghfir lī wa-liwālidayya wa-liman dakhala baytiya muʾminan wa-lil-muʾminīna wal-muʾmināt.",
           "explanationEs": "¡Señor mío! Perdóname a mí, a mis padres, a quien entre en mi casa siendo creyente, y a los creyentes y las creyentes. Súplica del profeta Nuh (que la paz sea con él). (Nuh: 28)",
-          "note": "سورة نوح من الآية 28"
+          "note": "سورة نوح من الآية 28",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.mp3"
+          ]
         },
         {
           "itemNumber": 372,
@@ -3006,7 +3038,10 @@ const adyaData = [
           "text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ، اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ، وَلاَ تُضِلَّنَا بَعْدَهُ.",
           "latin": "Allāhumma ighfir li-ḥayyinā wa mayyitinā, wa shāhidinā wa ghāʾibinā, wa ṣaghīrinā wa kabīrinā, wa dhakarinā wa unthānā. Allāhumma man aḥyaytahu minnā fa-aḥyihi ʿalal-islām, wa man tawaffaytahu minnā fa-tawaffahu ʿalal-īmān. Allāhumma lā taḥrimnā ajrah, wa lā tuḍillanā baʿdah.",
           "explanationEs": "¡Oh Allah! Perdona a nuestros vivos y a nuestros muertos, a los presentes y a los ausentes, a nuestros pequeños y a nuestros grandes, a nuestros hombres y a nuestras mujeres. ¡Oh Allah! A quien de nosotros mantengas con vida, hazlo vivir en el Islam, y a quien hagas morir, hazlo morir en la fe. ¡Oh Allah! No nos prives de su recompensa ni nos extravíes después de él.",
-          "note": "رواه أبو داود والترمذي وابن ماجه، وصححه الألباني"
+          "note": "رواه أبو داود والترمذي وابن ماجه، وصححه الألباني",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20187.opus"
+          ]
         },
         {
           "itemNumber": 373,
@@ -3015,7 +3050,10 @@ const adyaData = [
           "text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ.",
           "latin": "Allāhumma-ghfir lahu war-ḥamhu, wa-ʿāfihi waʿfu ʿanhu, wa-akrim nuzulahu, wa-wassiʿ mudkhalahu, waghsilhu bil-māʾi wath-thalji wal-barad, wa-naqqihi mina-l-khaṭāyā kamā naqqayta-th-thawba-l-abyaḍa mina-d-danas, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih, wa-zawjan khayran min zawjih, wa-adkhilhu-l-jannah, wa-aʿidhhu min ʿadhābi-l-qabr.",
           "explanationEs": "¡Oh Allah! Perdónalo, ten misericordia de él, dale bienestar y discúlpalo; honra su llegada, amplía su entrada, lávalo con agua, nieve y granizo, límpialo de sus faltas como se limpia el vestido blanco de la suciedad, dale una morada mejor que la suya, una familia mejor que la suya y una pareja mejor que la suya, hazle entrar en el Paraíso y presérvalo del castigo de la tumba.",
-          "note": "رواه مسلم"
+          "note": "رواه مسلم",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20186.opus"
+          ]
         },
         {
           "itemNumber": 374,
@@ -3024,7 +3062,21 @@ const adyaData = [
           "text": "اللَّهُمَّ إِنَّ فُلاَنَ بْنَ فُلاَنٍ فِي ذِمَّتِكَ، وَحَبْلِ جِوَارِكَ، فَقِهِ مِنْ فِتْنَةِ الْقَبْرِ، وَعَذَابِ النَّارِ، وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَقِّ، فَاغْفِرْ لَهُ وَارْحَمْهُ إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
           "latin": "Allāhumma inna fulāna ibna fulān fī dhimmatika, wa ḥabli jiwārik, fa-qihi min fitnati al-qabr, wa ʿadhābi an-nār, wa anta ahlu al-wafāʾi wal-ḥaqq, faghfir lahu warḥamhu innaka anta al-ghafūru ar-raḥīm.",
           "explanationEs": "¡Oh Allah! Ciertamente (Fulano hijo de Fulano) está bajo Tu protección y Tu amparo; protégelo de la prueba de la tumba y del castigo del Fuego. Tú eres el Dueño del cumplimiento y de la Verdad, perdónalo y ten misericordia de él, ciertamente Tú eres el Absolvedor, el Misericordioso.",
-          "note": "رواه أبو داود وابن ماجه، وصححه الألباني"
+          "note": "رواه أبو داود وابن ماجه، وصححه الألباني",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20188.opus"
+          ]
+        },
+        {
+          "itemNumber": 379,
+          "subtitleAr": "الدُّعَاءُ لِلْمَيِّتِ فِي الصَّلاَةِ عَلَيْهِ",
+          "subtitleEs": "Súplica por el difunto en la oración fúnebre (Janazah)",
+          "text": "اللَّهُمَّ عَبْدُكَ وَابْنُ أَمَتِكَ احْتَاجَ إِلَى رَحْمَتِكَ، وَأَنْتَ غَنِيٌّ عَنْ عَذَابِهِ، إِنْ كَانَ مُحْسِناً فَزِدْ فِي حَسَنَاتِهِ، وَإِنْ كَانَ مُسِيئاً فَتَجَاوَزْ عَنْهُ.",
+          "latin": "Allāhumma ʿabduka wabnu amatika iḥtāja ilā raḥmatik, wa anta ghaniyyun ʿan ʿadhābih, in kāna muḥsinan fa-zid fī ḥasanātih, wa in kāna musīʾan fa-tajāwaz ʿanh.",
+          "explanationEs": "¡Oh Allah! Tu siervo e hijo de Tu sierva está necesitado de Tu misericordia, y Tú no necesitas de su castigo. Si fue benefactor, aumenta sus buenas obras; y si fue pecador, pasa por alto sus faltas.",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20189.opus"
+          ]
         }
       ]
     },
@@ -3040,7 +3092,10 @@ const adyaData = [
           "text": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا.",
           "latin": "Allāhummaj-ʿalhu lanā faraṭan wa-salafan wa-ajrā.",
           "explanationEs": "¡Oh Allah! Hazlo para nosotros un adelantado, un precursor y una recompensa. Al-Hasan al-Basri recitaba la Fátiha en la oración fúnebre por un niño y decía esto. Como el niño no tiene pecados, no se pide perdón por él: se pide misericordia y se suplica por sus padres.",
-          "note": "أثر عن الحسن البصري، علّقه البخاري ووصله عبد الرزاق وابن أبي شيبة"
+          "note": "أثر عن الحسن البصري، علّقه البخاري ووصله عبد الرزاق وابن أبي شيبة",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20191.opus"
+          ]
         },
         {
           "itemNumber": 376,
@@ -3049,7 +3104,10 @@ const adyaData = [
           "text": "اللَّهُمَّ أَعِذْهُ مِنْ عَذَابِ الْقَبْرِ. اللَّهُمَّ اجْعَلْهُ فَرَطًا وَذُخْرًا لِوَالِدَيْهِ، وَشَفِيعًا مُجَابًا. اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَعْظِمْ بِهِ أُجُورَهُمَا، وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ، وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ، وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ. اللَّهُمَّ اغْفِرْ لِأَسْلَافِنَا وَأَفْرَاطِنَا وَمَنْ سَبَقَنَا بِالْإِيمَانِ.",
           "latin": "Allāhumma aʿidhhu min ʿadhābi-l-qabr. Allāhummaj-ʿalhu faraṭan wa-dhukhran liwālidayh, wa-shafīʿan mujābā. Allāhumma thaqqil bihi mawāzīnahumā, wa-aʿẓim bihi ujūrahumā, wa-alḥiqhu biṣāliḥi-l-muʾminīn, waj-ʿalhu fī kafālati Ibrāhīm, wa-qihi biraḥmatika ʿadhāba-l-jaḥīm, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih. Allāhumma-ghfir li-aslāfinā wa-afrāṭinā wa-man sabaqanā bil-īmān.",
           "explanationEs": "¡Oh Allah! Presérvalo del castigo de la tumba. ¡Oh Allah! Hazlo un adelantado y un tesoro para sus padres, y un intercesor aceptado. ¡Oh Allah! Haz pesar con él sus balanzas, engrandece con él su recompensa, reúnelo con los justos de los creyentes, ponlo bajo el cuidado de Ibrahim, protégelo con Tu misericordia del castigo del Infierno, dale una morada mejor que la suya y una familia mejor que la suya. ¡Oh Allah! Perdona a nuestros antepasados, a los que se nos adelantaron y a quienes nos precedieron en la fe. Es la fórmula que citan los juristas (Ibn Qudama); Ibn Uzaymin dijo que no toda ella es transmitida, pero que es una buena súplica.",
-          "note": "ذكره ابن قدامة في المغني، وهو في حصن المسلم"
+          "note": "ذكره ابن قدامة في المغني، وهو في حصن المسلم",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20190.opus"
+          ]
         },
         {
           "itemNumber": 377,
@@ -3059,6 +3117,35 @@ const adyaData = [
           "latin": "Allāhummaj-ʿalhu lanā faraṭan, Allāhummaj-ʿalhu lanā dhukhran, Allāhummaj-ʿalhu lanā shāfiʿan mushaffaʿā.",
           "explanationEs": "¡Oh Allah! Hazlo para nosotros un adelantado. ¡Oh Allah! Hazlo para nosotros un tesoro. ¡Oh Allah! Hazlo para nosotros un intercesor cuya intercesión sea aceptada. Se transmite de Abu Hanifa (al-Muhit al-Burhani).",
           "note": "رُوي عن أبي حنيفة في المحيط البرهاني"
+        }
+      ]
+    },
+  {
+  id: 'adya_musiba',
+  titleAr: 'الْمُصِيبَةُ وَالتَّعْزِيَةُ',
+  titleEs: 'La desgracia y el pésame',
+  items: [
+        {
+          "itemNumber": 380,
+          "subtitleAr": "دُعَاءُ مَنْ أَصَابَهُ مُصِيبَةٌ",
+          "subtitleEs": "Súplica de quien sufre una desgracia o calamidad",
+          "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْراً مِنْهَا.",
+          "latin": "Innā lillāhi wa innā ilayhi rājiʿūn, Allāhummaʾ-jurnī fī muṣībatī, wa akhlif lī khayran minhā.",
+          "explanationEs": "Ciertamente pertenecemos a Allah y a Él hemos de retornar. ¡Oh Allah! Recompénsame en mi desgracia y reemplázamela por algo mejor.",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20184.opus"
+          ]
+        },
+        {
+          "itemNumber": 381,
+          "subtitleAr": "دُعَاءُ التَّعْزِيَةِ",
+          "subtitleEs": "Súplica de pésame o condolencia",
+          "text": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى... فَلْتَصْبِرْ وَلْتَحْتَسِبْ. \n\nأَعْظَمَ اللَّهُ أَجْرَكَ، وَأَحْسَنَ عَزَاءَكَ، وَغَفَرَ لِمَيِّتِكَ.",
+          "latin": "Inna lillāhi mā akhadha, wa lahu mā aʿṭā, wa kullu shayʾin ʿindahu bi-ajalin musammā... fal-taṣbir wal-taḥtasib. \n\nAʿẓama Allāhu ajrak, wa aḥsana ʿazāʾak, wa ghafara li-mayyitik.",
+          "explanationEs": "Ciertamente a Allah pertenece lo que toma y lo que da, y todo para Él tiene un plazo fijado... Ten paciencia y busca la recompensa divina. \n\nQue Allah engrandezca tu recompensa, consolide tu consuelo y perdone a tu difunto.",
+          "audioUrls": [
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20192.opus"
+          ]
         }
       ]
     },
@@ -3661,7 +3748,7 @@ const adyaData = [
   const sectionModule = {
     id: 'adya',
     folders: [
-      { id: 'folder_mawta', titleAr: 'أَدْعِيَةُ الْمَوْتَى', titleEs: 'Súplicas por los difuntos', children: ['adya_ihtidar', 'adya_ba3d_dafn', 'adya_lilmawta', 'adya_atfal_mawta'] }
+      { id: 'folder_mawta', titleAr: 'أَدْعِيَةُ الْمَوْتَى', titleEs: 'Súplicas por los difuntos', children: ['adya_ihtidar', 'adya_ba3d_dafn', 'adya_lilmawta', 'adya_atfal_mawta', 'adya_musiba'] }
     ],
     getGroups: function () { return groups; },
     findGroup: function (groupId) { return groups.find(function (group) { return group.id === groupId; }) || null; },
