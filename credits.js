@@ -10,6 +10,10 @@
       es: 'Algunas grabaciones de súplicas y azkar: voz sintética.'
     },
     {
+      ar: 'بعض الأذكار والأدعية بأصوات مختلفة مأخوذة من الإنترنت، ولم نتمكن من مراسلة أصحابها لطلب الإذن لعدم توفر معلومات التواصل معهم. نسأل الله أن يجزيهم خيرًا.',
+      es: 'Algunos azkar y súplicas usan grabaciones de voces distintas tomadas de internet; no hemos podido contactar con sus autores para pedirles permiso por no disponer de sus datos. Que Allah los recompense.'
+    },
+    {
       ar: 'شرح آيات القرآن الكريم بالإسبانية: من شرح الشيخ عيسى غارسيا.',
       es: 'Explicación de los versículos del Corán en español: según la explicación del Sheij Isa García.'
     },
@@ -18,12 +22,12 @@
       es: 'Glosario (términos islámicos): basado en IslamWeb (islamweb.net), la web del Sheij Ibn Baz (binbaz.org.sa), Al-Durar al-Saniyya (dorar.net) e IslamQA (islamqa.info).'
     },
     {
-      ar: 'قسم الآداب: ملخَّص من فتاوى إسلام ويب وموقع الشيخ ابن باز وأقوال العلماء، ولكل بطاقة مصدرها.',
-      es: 'Sección de Adab (buenos modales): resumen basado en fatwas de IslamWeb, del Sheij Ibn Baz y en palabras de ulemas; cada tarjeta indica su fuente.'
+      ar: 'آداب ونصائح الأذكار والأدعية (الشاشة التي تظهر في بداية قسم الأذكار وقسم الأدعية): ملخَّص من فتاوى إسلام ويب وموقع الشيخ ابن باز وأقوال العلماء، ولكل بطاقة مصدرها.',
+      es: 'Normas y consejos de los azkar y las súplicas (la pantalla del inicio de las secciones Azkar y Súplicas): resumen basado en fatwas de IslamWeb, del Sheij Ibn Baz y en palabras de ulemas; cada tarjeta indica su fuente.'
     },
     {
-      ar: 'رحلة القلب: الآيات بالرسم العثماني من Quran API مع ترجمة الشيخ عيسى غارسيا، وتلاوة كل آية بصوت مشاري العفاسي (everyayah.com)، والأحاديث من صحيح البخاري وصحيح مسلم وسنن الترمذي. ترجمة الأحاديث والتأملات تلخيصٌ للمعنى.',
-      es: 'Viaje del corazón: ayat en grafía uzmaní de Quran API con la traducción de Isa García; recitación de cada aya por Mishari Alafasy (everyayah.com); hadices de Bujari, Muslim y Tirmidhi. Las traducciones de los hadices y las reflexiones son un resumen del sentido.'
+      ar: 'رحلة القلب: الآيات بالرسم العثماني من Quran API مع ترجمة الشيخ عيسى غارسيا، والأحاديث من صحيح البخاري وصحيح مسلم وسنن الترمذي. ترجمة الأحاديث والتأملات تلخيصٌ للمعنى.',
+      es: 'Viaje del corazón: ayat en grafía uzmaní de Quran API con la traducción de Isa García; hadices de Bujari, Muslim y Tirmidhi. Las traducciones de los hadices y las reflexiones son un resumen del sentido.'
     },
     {
       ar: 'الخطوط: خط حفص للمصحف من مجمع الملك فهد لطباعة المصحف الشريف، وخطوط أميري وتجوال وإنتر.',
