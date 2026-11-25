@@ -519,7 +519,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
       "note": "رواه الترمذي (إسناد حسن)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20170.opus"
       ]
     },
     {
@@ -1074,7 +1074,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, haz que me baste con lo lícito frente a lo prohibido, y enriquéceme con Tu gracia para no necesitar de nadie más.",
       "note": "سنن الترمذي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20170.opus"
       ]
     },
     {
@@ -2591,7 +2591,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Haz que lo que es lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor para que no tenga necesidad de nadie más que de Ti.",
       "note": "سنن الترمذي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20259.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20170.opus"
       ]
     },
     {
