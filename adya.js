@@ -2866,18 +2866,18 @@ const adyaData = [
           "itemNumber": 359,
           "subtitleAr": "تَلْقِينُ الْمُحْتَضَرِ",
           "subtitleEs": "Recordar la shahada al moribundo",
-          "text": "«لَقِّنُوا مَوْتَاكُمْ: لَا إِلَهَ إِلَّا اللَّهُ.»",
+          "text": "لَقِّنُوا مَوْتَاكُمْ: لَا إِلَهَ إِلَّا اللَّهُ.",
           "latin": "Laqqinū mawtākum: lā ilāha illā-llāh.",
-          "explanationEs": "«Inculcad a vuestros moribundos: “No hay divinidad digna de adoración salvo Allah”». Se le recuerda con suavidad, sin agobiarlo ni insistir; el Profeta ﷺ dijo también que quien tenga como últimas palabras «lā ilāha illā-llāh» entrará al Paraíso (Abu Dawud).",
+          "explanationEs": "El Profeta ﷺ dijo: «Inculcad a vuestros moribundos: “No hay divinidad digna de adoración salvo Allah”». Se le recuerda con suavidad, sin agobiarlo ni insistir; el Profeta ﷺ dijo también: «Quien tenga como últimas palabras “lā ilāha illā-llāh” entrará al Paraíso» (Abu Dawud).",
           "note": "رواه مسلم"
         },
         {
           "itemNumber": 360,
           "subtitleAr": "دُعَاءُ الْمُحْتَضَرِ",
           "subtitleEs": "Súplica del propio moribundo",
-          "text": "«اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَأَلْحِقْنِي بِالرَّفِيقِ الْأَعْلَى.»",
+          "text": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَأَلْحِقْنِي بِالرَّفِيقِ الْأَعْلَى.",
           "latin": "Allāhumma-ghfir lī war-ḥamnī wa-alḥiqnī bir-rafīqil-aʿlā.",
-          "explanationEs": "«¡Oh Allah! Perdóname, ten misericordia de mí y reúneme con la compañía más elevada». Lo dijo el Profeta ﷺ al final de su vida, apoyado en Aisha. «La compañía más elevada» son los profetas, los veraces, los mártires y los justos (Corán 4:69). Se dice cuando se sabe que es la enfermedad final, no por desear la muerte.",
+          "explanationEs": "¡Oh Allah! Perdóname, ten misericordia de mí y reúneme con la compañía más elevada. Lo dijo el Profeta ﷺ al final de su vida, apoyado en Aisha. La compañía más elevada son los profetas, los veraces, los mártires y los justos (Corán 4:69). Se dice cuando se sabe que es la enfermedad final, no por desear la muerte.",
           "note": "متفق عليه"
         },
         {
@@ -2886,7 +2886,7 @@ const adyaData = [
           "subtitleEs": "Del Corán: un buen final",
           "text": "﴿أَنْتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ۝﴾",
           "latin": "Anta waliyyī fid-dunyā wal-ākhirah, tawaffanī musliman wa-alḥiqnī biṣ-ṣāliḥīn.",
-          "explanationEs": "«Tú eres mi protector en esta vida y en la otra. Hazme morir como musulmán y reúneme con los justos». Súplica del profeta Yusuf (que la paz sea con él). (Yusuf: 101)",
+          "explanationEs": "Tú eres mi protector en esta vida y en la otra. Hazme morir como musulmán y reúneme con los justos. Súplica del profeta Yusuf (que la paz sea con él). (Yusuf: 101)",
           "note": "سورة يوسف من الآية 101"
         },
         {
@@ -2895,25 +2895,25 @@ const adyaData = [
           "subtitleEs": "Del Corán: firmeza al morir",
           "text": "﴿رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ۝﴾",
           "latin": "Rabbanā afrigh ʿalaynā ṣabran wa-tawaffanā muslimīn.",
-          "explanationEs": "«¡Señor nuestro! Derrama sobre nosotros paciencia y haznos morir como musulmanes». Súplica de los magos de Faraón cuando los amenazó de muerte y se mantuvieron firmes en la fe. (Al-A'raf: 126)",
+          "explanationEs": "¡Señor nuestro! Derrama sobre nosotros paciencia y haznos morir como musulmanes. Súplica de los magos de Faraón cuando los amenazó de muerte y se mantuvieron firmes en la fe. (Al-A'raf: 126)",
           "note": "سورة الأعراف من الآية 126"
         },
         {
           "itemNumber": 363,
           "subtitleAr": "سَكَرَاتُ الْمَوْتِ",
           "subtitleEs": "Las agonías de la muerte",
-          "text": "«لَا إِلَهَ إِلَّا اللَّهُ، إِنَّ لِلْمَوْتِ سَكَرَاتٍ.»",
+          "text": "لَا إِلَهَ إِلَّا اللَّهُ، إِنَّ لِلْمَوْتِ سَكَرَاتٍ.",
           "latin": "Lā ilāha illā-llāh, inna lil-mawti sakarāt.",
-          "explanationEs": "«No hay divinidad digna de adoración salvo Allah. Ciertamente la muerte tiene agonías». Lo decía el Profeta ﷺ en su última enfermedad mientras se pasaba las manos mojadas por el rostro.",
+          "explanationEs": "No hay divinidad digna de adoración salvo Allah. Ciertamente la muerte tiene agonías. Lo decía el Profeta ﷺ en su última enfermedad mientras se pasaba las manos mojadas por el rostro.",
           "note": "رواه البخاري"
         },
         {
           "itemNumber": 364,
           "subtitleAr": "بَعْدَ وَفَاتِهِ وَإِغْمَاضِ عَيْنَيْهِ",
           "subtitleEs": "Al fallecer y cerrarle los ojos",
-          "text": "«اللَّهُمَّ اغْفِرْ لِفُلَانٍ (يُسَمِّيهِ بِاسْمِهِ)، وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ وَنَوِّرْ لَهُ فِيهِ.»",
+          "text": "اللَّهُمَّ اغْفِرْ لِفُلَانٍ (يُسَمِّيهِ بِاسْمِهِ)، وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ وَنَوِّرْ لَهُ فِيهِ.",
           "latin": "Allāhumma-ghfir li-fulān (se dice su nombre), warfaʿ darajatahu fil-mahdiyyīn, wakhlufhu fī ʿaqibihi fil-ghābirīn, waghfir lanā wa-lahu yā Rabbal-ʿālamīn, wafsaḥ lahu fī qabrihi wa-nawwir lahu fīh.",
-          "explanationEs": "«¡Oh Allah! Perdona a (nombre), eleva su rango entre los guiados, sé su sucesor entre los que quedan de su descendencia, perdónanos a nosotros y a él, Señor de los mundos, amplíale su tumba e ilumínasela». Lo dijo el Profeta ﷺ al cerrar los ojos de Abu Salama, y añadió: «No supliquéis por vosotros mismos sino el bien, pues los ángeles dicen “amén” a lo que decís».",
+          "explanationEs": "¡Oh Allah! Perdona a (nombre), eleva su rango entre los guiados, sé su sucesor entre los que quedan de su descendencia, perdónanos a nosotros y a él, Señor de los mundos, amplíale su tumba e ilumínasela. El Profeta ﷺ dijo esto al cerrar los ojos de Abu Salama, y añadió: «No supliquéis por vosotros mismos sino el bien, pues los ángeles dicen “amén” a lo que decís».",
           "note": "رواه مسلم"
         }
       ]
@@ -2927,9 +2927,9 @@ const adyaData = [
           "itemNumber": 365,
           "subtitleAr": "عِنْدَ إِدْخَالِ الْمَيِّتِ الْقَبْرَ",
           "subtitleEs": "Al introducir al difunto en la tumba",
-          "text": "«بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ.»",
+          "text": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ.",
           "latin": "Bismillāhi wa ʿalā sunnati rasūlillāh.",
-          "explanationEs": "«En el nombre de Allah y siguiendo la Sunna del Mensajero de Allah».",
+          "explanationEs": "En el nombre de Allah y siguiendo la Sunna del Mensajero de Allah.",
           "note": "رواه أبو داود والترمذي وابن ماجه",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20193.opus"
@@ -2939,25 +2939,25 @@ const adyaData = [
           "itemNumber": 366,
           "subtitleAr": "بَعْدَ الِانْتِهَاءِ مِنَ الدَّفْنِ",
           "subtitleEs": "Al terminar el entierro",
-          "text": "«اسْتَغْفِرُوا لِأَخِيكُمْ، وَسَلُوا لَهُ بِالتَّثْبِيتِ، فَإِنَّهُ الْآنَ يُسْأَلُ.»",
+          "text": "اسْتَغْفِرُوا لِأَخِيكُمْ، وَسَلُوا لَهُ بِالتَّثْبِيتِ، فَإِنَّهُ الْآنَ يُسْأَلُ.",
           "latin": "Istaghfirū li-akhīkum, wa-salū lahu bit-tathbīt, fa-innahu l-āna yus'al.",
-          "explanationEs": "«Pedid perdón para vuestro hermano y pedid para él firmeza, pues ahora está siendo interrogado». Cuando el Profeta ﷺ terminaba de enterrar a un difunto, se detenía junto a su tumba y decía esto. Ibn Baz y al-Albani lo consideran válido.",
+          "explanationEs": "Cuando el Profeta ﷺ terminaba de enterrar a un difunto, se detenía junto a su tumba y decía: «Pedid perdón para vuestro hermano y pedid para él firmeza, pues ahora está siendo interrogado». Ibn Baz y al-Albani lo consideran válido.",
           "note": "رواه أبو داود (3221) وصححه الألباني"
         },
         {
           "itemNumber": 367,
           "subtitleAr": "صِيغَةُ الدُّعَاءِ بِالتَّثْبِيتِ",
           "subtitleEs": "Fórmula para pedir firmeza para el difunto",
-          "text": "«اللَّهُمَّ اغْفِرْ لَهُ، اللَّهُمَّ ثَبِّتْهُ.»",
+          "text": "اللَّهُمَّ اغْفِرْ لَهُ، اللَّهُمَّ ثَبِّتْهُ.",
           "latin": "Allāhumma-ghfir lah, Allāhumma thabbith.",
-          "explanationEs": "«¡Oh Allah! Perdónalo. ¡Oh Allah! Hazlo firme». Es una fórmula que concreta lo que ordena el hadiz anterior; los sabios explican que se puede decir con estas u otras palabras parecidas. No es un texto transmitido literalmente.",
+          "explanationEs": "¡Oh Allah! Perdónalo. ¡Oh Allah! Hazlo firme. Es una fórmula que concreta lo que ordena el hadiz anterior; los sabios explican que se puede decir con estas u otras palabras parecidas. No es un texto transmitido literalmente.",
           "note": "صيغة مأخوذة من شرح الحديث السابق"
         },
         {
           "itemNumber": 368,
           "subtitleAr": "عِنْدَ زِيَارَةِ الْقُبُورِ",
           "subtitleEs": "Al visitar los cementerios",
-          "text": "«السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ. أَنْتُمْ لَنَا فَرَطٌ، وَنَحْنُ لَكُمْ تَبَعٌ. أَسْأَلُ اللَّهَ الْعَافِيَةَ لَنَا وَلَكُمْ.»",
+          "text": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ. أَنْتُمْ لَنَا فَرَطٌ، وَنَحْنُ لَكُمْ تَبَعٌ. أَسْأَلُ اللَّهَ الْعَافِيَةَ لَنَا وَلَكُمْ.",
           "latin": "As-salāmu ʿalaykum ahla ad-diyāri mina al-muʾminīna wa-l-muslimīn, wa-innā in shāʾa Allāhu bikum lāḥiqūn. Antum lanā faraṭun wa-naḥnu lakum tabaʿun. Asʾalu Allāha al-ʿāfiyata lanā wa-lakum.",
           "explanationEs": "La paz sea con ustedes, habitantes de estas moradas, creyentes y musulmanes. Si Allah quiere, nos reuniremos con ustedes. Ustedes nos precedieron y nosotros los seguiremos. Pido a Allah bienestar para nosotros y para ustedes.",
           "note": "رواه مسلم",
@@ -2978,7 +2978,7 @@ const adyaData = [
           "subtitleEs": "Del Corán: por los creyentes que nos precedieron",
           "text": "﴿رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ۝﴾",
           "latin": "Rabbanā-ghfir lanā wa-li-ikhwāninā-lladhīna sabaqūnā bil-īmān, wa lā tajʿal fī qulūbinā ghillan lilladhīna āmanū, Rabbanā innaka Raʾūfun Raḥīm.",
-          "explanationEs": "«¡Señor nuestro! Perdónanos a nosotros y a nuestros hermanos que nos precedieron en la fe, y no pongas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro! Tú eres Compasivo, Misericordioso». (Al-Hashr: 10)",
+          "explanationEs": "¡Señor nuestro! Perdónanos a nosotros y a nuestros hermanos que nos precedieron en la fe, y no pongas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro! Tú eres Compasivo, Misericordioso. (Al-Hashr: 10)",
           "note": "سورة الحشر الآية 10"
         },
         {
@@ -2987,7 +2987,7 @@ const adyaData = [
           "subtitleEs": "Del Corán: por los padres y los creyentes",
           "text": "﴿رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ۝﴾",
           "latin": "Rabbanā-ghfir lī wa-liwālidayya wa-lil-muʾminīna yawma yaqūmul-ḥisāb.",
-          "explanationEs": "«¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca la cuenta». Súplica del profeta Ibrahim (que la paz sea con él). (Ibrahim: 41)",
+          "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca la cuenta. Súplica del profeta Ibrahim (que la paz sea con él). (Ibrahim: 41)",
           "note": "سورة إبراهيم الآية 41"
         },
         {
@@ -2996,34 +2996,34 @@ const adyaData = [
           "subtitleEs": "Del Corán: por los creyentes y las creyentes",
           "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ۝﴾",
           "latin": "Rabbi-ghfir lī wa-liwālidayya wa-liman dakhala baytiya muʾminan wa-lil-muʾminīna wal-muʾmināt.",
-          "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien entre en mi casa siendo creyente, y a los creyentes y las creyentes». Súplica del profeta Nuh (que la paz sea con él). (Nuh: 28)",
+          "explanationEs": "¡Señor mío! Perdóname a mí, a mis padres, a quien entre en mi casa siendo creyente, y a los creyentes y las creyentes. Súplica del profeta Nuh (que la paz sea con él). (Nuh: 28)",
           "note": "سورة نوح من الآية 28"
         },
         {
           "itemNumber": 372,
           "subtitleAr": "الدُّعَاءُ الْعَامُّ لِلْمَيِّتِ فِي صَلَاةِ الْجَنَازَةِ",
           "subtitleEs": "Súplica general en la oración fúnebre",
-          "text": "«اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ.»",
+          "text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ.",
           "latin": "Allāhumma-ghfir li-ḥayyinā wa-mayyitinā, wa-shāhidinā wa-ghāʾibinā, wa-ṣaghīrinā wa-kabīrinā, wa-dhakarinā wa-unthānā. Allāhumma man aḥyaytahu minnā fa-aḥyihi ʿalā-l-islām, wa-man tawaffaytahu minnā fa-tawaffahu ʿalā-l-īmān.",
-          "explanationEs": "«¡Oh Allah! Perdona a nuestros vivos y a nuestros muertos, a los presentes y a los ausentes, a los pequeños y a los mayores, a los hombres y a las mujeres. ¡Oh Allah! A quien de nosotros hagas vivir, hazlo vivir en el Islam, y a quien de nosotros hagas morir, hazlo morir en la fe». Se dice en la oración fúnebre y se puede repetir en cualquier momento por los difuntos.",
+          "explanationEs": "¡Oh Allah! Perdona a nuestros vivos y a nuestros muertos, a los presentes y a los ausentes, a los pequeños y a los mayores, a los hombres y a las mujeres. ¡Oh Allah! A quien de nosotros hagas vivir, hazlo vivir en el Islam, y a quien de nosotros hagas morir, hazlo morir en la fe. Se dice en la oración fúnebre y se puede repetir en cualquier momento por los difuntos.",
           "note": "رواه أبو داود والترمذي وابن ماجه، وصححه الألباني"
         },
         {
           "itemNumber": 373,
           "subtitleAr": "دُعَاءُ النَّبِيِّ ﷺ لِلْمَيِّتِ",
           "subtitleEs": "Súplica del Profeta ﷺ por el difunto",
-          "text": "«اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ -أَوْ مِنْ عَذَابِ النَّارِ-.»",
+          "text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ -أَوْ مِنْ عَذَابِ النَّارِ-.",
           "latin": "Allāhumma-ghfir lahu war-ḥamhu, wa-ʿāfihi waʿfu ʿanhu, wa-akrim nuzulahu, wa-wassiʿ mudkhalahu, waghsilhu bil-māʾi wath-thalji wal-barad, wa-naqqihi mina-l-khaṭāyā kamā naqqayta-th-thawba-l-abyaḍa mina-d-danas, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih, wa-zawjan khayran min zawjih, wa-adkhilhu-l-jannah, wa-aʿidhhu min ʿadhābi-l-qabr (aw min ʿadhābi-n-nār).",
-          "explanationEs": "«¡Oh Allah! Perdónalo, ten misericordia de él, dale bienestar y discúlpalo; honra su llegada, amplía su entrada, lávalo con agua, nieve y granizo, límpialo de sus faltas como se limpia el vestido blanco de la suciedad, dale una morada mejor que la suya, una familia mejor que la suya y una pareja mejor que la suya, hazle entrar en el Paraíso y presérvalo del castigo de la tumba —o del castigo del Fuego—». Awf ibn Malik dijo que, al oírlo, deseó ser él ese difunto.",
+          "explanationEs": "¡Oh Allah! Perdónalo, ten misericordia de él, dale bienestar y discúlpalo; honra su llegada, amplía su entrada, lávalo con agua, nieve y granizo, límpialo de sus faltas como se limpia el vestido blanco de la suciedad, dale una morada mejor que la suya, una familia mejor que la suya y una pareja mejor que la suya, hazle entrar en el Paraíso y presérvalo del castigo de la tumba —o del castigo del Fuego—. Awf ibn Malik dijo que, al oírlo, deseó ser él ese difunto.",
           "note": "رواه مسلم"
         },
         {
           "itemNumber": 374,
           "subtitleAr": "طَلَبُ الْحِفْظِ مِنْ فِتْنَةِ الْقَبْرِ",
           "subtitleEs": "Pedir protección de la prueba de la tumba",
-          "text": "«اللَّهُمَّ إِنَّ فُلَانَ بْنَ فُلَانٍ فِي ذِمَّتِكَ وَحَبْلِ جِوَارِكَ، فَقِهِ فِتْنَةَ الْقَبْرِ وَعَذَابَ النَّارِ، وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَمْدِ. اللَّهُمَّ فَاغْفِرْ لَهُ وَارْحَمْهُ، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.»",
+          "text": "اللَّهُمَّ إِنَّ فُلَانَ بْنَ فُلَانٍ فِي ذِمَّتِكَ وَحَبْلِ جِوَارِكَ، فَقِهِ فِتْنَةَ الْقَبْرِ وَعَذَابَ النَّارِ، وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَمْدِ. اللَّهُمَّ فَاغْفِرْ لَهُ وَارْحَمْهُ، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
           "latin": "Allāhumma inna fulāna-bna fulānin fī dhimmatika wa-ḥabli jiwārik, fa-qihi fitnata-l-qabri wa-ʿadhāba-n-nār, wa-anta ahlu-l-wafāʾi wal-ḥamd. Allāhumma-ghfir lahu war-ḥamh, innaka anta-l-Ghafūru-r-Raḥīm.",
-          "explanationEs": "«¡Oh Allah! Fulano, hijo de fulano, está bajo Tu protección y Tu amparo: presérvalo de la prueba de la tumba y del castigo del Fuego. Tú eres digno de cumplir y de ser alabado. ¡Oh Allah! Perdónalo y ten misericordia de él; Tú eres el Perdonador, el Misericordioso». Se dice mencionando el nombre del difunto y el de su padre.",
+          "explanationEs": "¡Oh Allah! Fulano, hijo de fulano, está bajo Tu protección y Tu amparo: presérvalo de la prueba de la tumba y del castigo del Fuego. Tú eres digno de cumplir y de ser alabado. ¡Oh Allah! Perdónalo y ten misericordia de él; Tú eres el Perdonador, el Misericordioso. Se dice mencionando el nombre del difunto y el de su padre.",
           "note": "رواه أبو داود وابن ماجه، وصححه الألباني"
         }
       ]
@@ -3037,27 +3037,27 @@ const adyaData = [
           "itemNumber": 375,
           "subtitleAr": "دُعَاءُ الْحَسَنِ الْبَصْرِيِّ",
           "subtitleEs": "Súplica transmitida de al-Hasan al-Basri",
-          "text": "«اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا.»",
+          "text": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا.",
           "latin": "Allāhummaj-ʿalhu lanā faraṭan wa-salafan wa-ajrā.",
-          "explanationEs": "«¡Oh Allah! Hazlo para nosotros un adelantado, un precursor y una recompensa». Al-Hasan al-Basri recitaba la Fátiha en la oración fúnebre por un niño y decía esto. Como el niño no tiene pecados, no se pide perdón por él: se pide misericordia y se suplica por sus padres.",
+          "explanationEs": "¡Oh Allah! Hazlo para nosotros un adelantado, un precursor y una recompensa. Al-Hasan al-Basri recitaba la Fátiha en la oración fúnebre por un niño y decía esto. Como el niño no tiene pecados, no se pide perdón por él: se pide misericordia y se suplica por sus padres.",
           "note": "أثر عن الحسن البصري، علّقه البخاري ووصله عبد الرزاق وابن أبي شيبة"
         },
         {
           "itemNumber": 376,
           "subtitleAr": "دُعَاءٌ لِلطِّفْلِ وَلِوَالِدَيْهِ",
           "subtitleEs": "Súplica por el niño y por sus padres",
-          "text": "«اللَّهُمَّ أَعِذْهُ مِنْ عَذَابِ الْقَبْرِ. اللَّهُمَّ اجْعَلْهُ فَرَطًا وَذُخْرًا لِوَالِدَيْهِ، وَشَفِيعًا مُجَابًا. اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَعْظِمْ بِهِ أُجُورَهُمَا، وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ، وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ، وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ. اللَّهُمَّ اغْفِرْ لِأَسْلَافِنَا وَأَفْرَاطِنَا وَمَنْ سَبَقَنَا بِالْإِيمَانِ.»",
+          "text": "اللَّهُمَّ أَعِذْهُ مِنْ عَذَابِ الْقَبْرِ. اللَّهُمَّ اجْعَلْهُ فَرَطًا وَذُخْرًا لِوَالِدَيْهِ، وَشَفِيعًا مُجَابًا. اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَعْظِمْ بِهِ أُجُورَهُمَا، وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ، وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ، وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ. اللَّهُمَّ اغْفِرْ لِأَسْلَافِنَا وَأَفْرَاطِنَا وَمَنْ سَبَقَنَا بِالْإِيمَانِ.",
           "latin": "Allāhumma aʿidhhu min ʿadhābi-l-qabr. Allāhummaj-ʿalhu faraṭan wa-dhukhran liwālidayh, wa-shafīʿan mujābā. Allāhumma thaqqil bihi mawāzīnahumā, wa-aʿẓim bihi ujūrahumā, wa-alḥiqhu biṣāliḥi-l-muʾminīn, waj-ʿalhu fī kafālati Ibrāhīm, wa-qihi biraḥmatika ʿadhāba-l-jaḥīm, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih. Allāhumma-ghfir li-aslāfinā wa-afrāṭinā wa-man sabaqanā bil-īmān.",
-          "explanationEs": "«¡Oh Allah! Presérvalo del castigo de la tumba. ¡Oh Allah! Hazlo un adelantado y un tesoro para sus padres, y un intercesor aceptado. ¡Oh Allah! Haz pesar con él sus balanzas, engrandece con él su recompensa, reúnelo con los justos de los creyentes, ponlo bajo el cuidado de Ibrahim, protégelo con Tu misericordia del castigo del Infierno, dale una morada mejor que la suya y una familia mejor que la suya. ¡Oh Allah! Perdona a nuestros antepasados, a los que se nos adelantaron y a quienes nos precedieron en la fe». Es la fórmula que citan los juristas (Ibn Qudama); Ibn Uzaymin dijo que no toda ella es transmitida, pero que es una buena súplica.",
+          "explanationEs": "¡Oh Allah! Presérvalo del castigo de la tumba. ¡Oh Allah! Hazlo un adelantado y un tesoro para sus padres, y un intercesor aceptado. ¡Oh Allah! Haz pesar con él sus balanzas, engrandece con él su recompensa, reúnelo con los justos de los creyentes, ponlo bajo el cuidado de Ibrahim, protégelo con Tu misericordia del castigo del Infierno, dale una morada mejor que la suya y una familia mejor que la suya. ¡Oh Allah! Perdona a nuestros antepasados, a los que se nos adelantaron y a quienes nos precedieron en la fe. Es la fórmula que citan los juristas (Ibn Qudama); Ibn Uzaymin dijo que no toda ella es transmitida, pero que es una buena súplica.",
           "note": "ذكره ابن قدامة في المغني، وهو في حصن المسلم"
         },
         {
           "itemNumber": 377,
           "subtitleAr": "دُعَاءٌ مَرْوِيٌّ عَنْ أَبِي حَنِيفَةَ",
           "subtitleEs": "Súplica transmitida de Abu Hanifa",
-          "text": "«اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا، اللَّهُمَّ اجْعَلْهُ لَنَا ذُخْرًا، اللَّهُمَّ اجْعَلْهُ لَنَا شَافِعًا مُشَفَّعًا.»",
+          "text": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا، اللَّهُمَّ اجْعَلْهُ لَنَا ذُخْرًا، اللَّهُمَّ اجْعَلْهُ لَنَا شَافِعًا مُشَفَّعًا.",
           "latin": "Allāhummaj-ʿalhu lanā faraṭan, Allāhummaj-ʿalhu lanā dhukhran, Allāhummaj-ʿalhu lanā shāfiʿan mushaffaʿā.",
-          "explanationEs": "«¡Oh Allah! Hazlo para nosotros un adelantado. ¡Oh Allah! Hazlo para nosotros un tesoro. ¡Oh Allah! Hazlo para nosotros un intercesor cuya intercesión sea aceptada». Se transmite de Abu Hanifa (al-Muhit al-Burhani).",
+          "explanationEs": "¡Oh Allah! Hazlo para nosotros un adelantado. ¡Oh Allah! Hazlo para nosotros un tesoro. ¡Oh Allah! Hazlo para nosotros un intercesor cuya intercesión sea aceptada. Se transmite de Abu Hanifa (al-Muhit al-Burhani).",
           "note": "رُوي عن أبي حنيفة في المحيط البرهاني"
         }
       ]
