@@ -3256,52 +3256,52 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 250,
-                        "text": "وَقَالَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لاَ تَجْعَلُوا قَبْرِي عِيداً وَصَلُّوا عَلَيَّ؛ فَإِنَّ صَلاَتَكُمْ تَبْلُغُنِي حَيْثُ كُنْتُمْ.",
-                        "latin": "Wa qāla ṣallā Allāhu ʿalayhi wa sallam: Lā tajʿalū qabrī ʿīdā, wa ṣallū ʿalayya; fa-inna ṣalātakum tablughunī ḥaythu kuntum.",
-                        "explanationEs": "Y dijo: No hagáis de mi tumba un lugar de festividad recurrente, y pedid bendiciones por mí; pues vuestra oración me llega dondequiera que estéis.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20250.mp3"
-                        ]
+                    "itemNumber": 250,
+                    "text": "وَقَالَ ﷺ: \n«لاَ تَجْعَلُوا قَبْرِي عِيداً وَصَلُّوا عَلَيَّ؛ فَإِنَّ صَلاَتَكُمْ تَبْلُغُنِي حَيْثُ كُنْتُمْ».",
+                    "latin": "Wa qāla ṣallā Allāhu ʿalayhi wa sallam: Lā tajʿalū qabrī ʿīdā, wa ṣallū ʿalayya; fa-inna ṣalātakum tablughunī ḥaythu kuntum.",
+                    "explanationEs": "Y dijo: No hagáis de mi tumba un lugar de festividad recurrente, y pedid bendiciones por mí; pues vuestra oración me llega dondequiera que estéis.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20250.mp3"
+                    ]
                   },
                   {
-                        "itemNumber": 251,
-                        "text": "وَقَالَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْبَخِيلُ مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ.",
-                        "latin": "Wa qāla ṣallā Allāhu ʿalayhi wa sallam: Al-bakhīlu man dhukirtu ʿindahu falam yuṣalli ʿalayy.",
-                        "explanationEs": "Y dijo: El tacaño es aquel ante quien soy mencionado y no pide bendiciones por mí.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20251.mp3"
-                        ]
+                    "itemNumber": 251,
+                    "text": "وَقَالَ ﷺ: \n«الْبَخِيلُ مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ».",
+                    "latin": "Wa qāla ṣallā Allāhu ʿalayhi wa sallam: Al-bakhīlu man dhukirtu ʿindahu falam yuṣalli ʿalayy.",
+                    "explanationEs": "Y dijo: El tacaño es aquel ante quien soy mencionado y no pide bendiciones por mí.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20251.mp3"
+                    ]
                   },
                   {
-                        "itemNumber": 252,
-                        "text": "وَقَالَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ لِلَّهِ مَلاَئِكَةً سَيَّاحِينَ فِي الأَرْضِ يُبَلِّغُونِي مِنْ أُمَّتِي السَّلاَمَ.",
-                        "latin": "Wa qāla ṣallā Allāhu ʿalayhi wa sallam: Inna lillāhi malāʾikatan sayyāḥīna fil-arḍi yuballighūnī min ummatī as-salām.",
-                        "explanationEs": "Y dijo: Allah tiene ángeles que recorren la tierra para hacerme llegar el saludo de paz de mi comunidad.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20252.mp3"
-                        ]
+                    "itemNumber": 252,
+                    "text": "وَقَالَ ﷺ: \n«إِنَّ لِلَّهِ مَلاَئِكَةً سَيَّاحِينَ فِي الأَرْضِ يُبَلِّغُونِي مِنْ أُمَّتِي السَّلاَمَ».",
+                    "latin": "Wa qāla ṣallā Allāhu ʿalayhi wa sallam: Inna lillāhi malāʾikatan sayyāḥīna fil-arḍi yuballighūnī min ummatī as-salām.",
+                    "explanationEs": "Y dijo: Allah tiene ángeles que recorren la tierra para hacerme llegar el saludo de paz de mi comunidad.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20252.mp3"
+                    ]
                   },
                   {
-                        "itemNumber": 253,
-                        "text": "وَقَالَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا مِنْ أَحَدٍ يُسَلِّمُ عَلَيَّ إِلاَّ رَدَّ اللَّهُ عَلَيَّ رُوحِيَ حَتَّى أَرُدَّ عَلَيْهِ السَّلاَمَ.",
-                        "latin": "Wa qāla ṣallā Allāhu ʿalayhi wa sallam: Mā min aḥadin yusallimu ʿalayya illā radda Allāhu ʿalayya rūḥī ḥattā arudda ʿalayhi as-salām.",
-                        "explanationEs": "Y dijo: No hay nadie que me salude con la paz sin que Allah me devuelva el alma para que yo le devuelva el saludo.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20253.mp3"
-                        ]
+                    "itemNumber": 253,
+                    "text": "وَقَالَ ﷺ: \n«مَا مِنْ أَحَدٍ يُسَلِّمُ عَلَيَّ إِلاَّ رَدَّ اللَّهُ عَلَيَّ رُوحِيَ حَتَّى أَرُدَّ عَلَيْهِ السَّلاَمَ».",
+                    "latin": "Wa qāla ṣallā Allāhu ʿalayhi wa sallam: Mā min aḥadin yusallimu ʿalayya illā radda Allāhu ʿalayya rūḥī ḥattā arudda ʿalayhi as-salām.",
+                    "explanationEs": "Y dijo: No hay nadie que me salude con la paz sin que Allah me devuelva el alma para que yo le devuelva el saludo.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20253.mp3"
+                    ]
                   }
             ]
       },
@@ -3311,46 +3311,52 @@ const azkarData = [
             "titleEs": "El saludo de paz",
             "items": [
                   {
-                        "itemNumber": 254,
-                        "subtitleAr": "إِفْشَاءُ السَّلاَمِ",
-                        "subtitleEs": "Difundir el saludo de paz (Salam)",
-                        "text": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لاَ تَدْخُلُوا الْجَنَّةَ حَتَّى تُؤْمِنُوا، وَلاَ تُؤْمِنُوا حَتَّى تَحَابُّوا، أَوَلاَ أَدُلُّكُمْ عَلَى شَيْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُمْ، أَفْشُوا السَّلاَمَ بَيْنَكُمْ.",
-                        "latin": "Qāla rasūlu Allāhi ṣallā Allāhu ʿalayhi wa sallam: Lā tadkhulū al-jannata ḥattā tuʾminū, wa lā tuʾminū ḥattā taḥābbū, awalā adullukum ʿalā shayʾin idhā faʿaltumūhu taḥābabtum, afshū as-salāma baynakum.",
-                        "explanationEs": "Dijo el Mensajero de Allah (paz y bendiciones de Allah sean con él): No entraréis al Paraíso hasta que creáis, y no creeréis (plenamente) hasta que os améis unos a otros. ¿Acaso no os indicaré algo que si lo hacéis os amaréis? Difundid el saludo de paz entre vosotros.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20254.mp3"
-                        ]
+                    "itemNumber": 254,
+                    "subtitleAr": "إِفْشَاءُ السَّلاَمِ",
+                    "subtitleEs": "Difundir el saludo de paz (Salam)",
+                    "text": "قَالَ رَسُولُ اللَّهِ ﷺ: \n«لاَ تَدْخُلُوا الْجَنَّةَ حَتَّى تُؤْمِنُوا، وَلاَ تُؤْمِنُوا حَتَّى تَحَابُّوا، أَوَلاَ أَدُلُّكُمْ عَلَى شَيْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُمْ، أَفْشُوا السَّلاَمَ بَيْنَكُمْ».",
+                    "latin": "Qāla rasūlu Allāhi ṣallā Allāhu ʿalayhi wa sallam: Lā tadkhulū al-jannata ḥattā tuʾminū, wa lā tuʾminū ḥattā taḥābbū, awalā adullukum ʿalā shayʾin idhā faʿaltumūhu taḥābabtum, afshū as-salāma baynakum.",
+                    "explanationEs": "Dijo el Mensajero de Allah (paz y bendiciones de Allah sean con él): No entraréis al Paraíso hasta que creáis, y no creeréis (plenamente) hasta que os améis unos a otros. ¿Acaso no os indicaré algo que si lo hacéis os amaréis? Difundid el saludo de paz entre vosotros.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20254.mp3"
+                    ],
+                    "note": "",
+                    "audioUrl": "",
+                    "noteBefore": "",
+                    "noteBeforeEs": "",
+                    "noteAfter": "",
+                    "noteAfterEs": ""
                   },
                   {
-                        "itemNumber": 255,
-                        "subtitleAr": "إِفْشَاءُ السَّلاَمِ",
-                        "subtitleEs": "Difundir el saludo de paz (Salam)",
-                        "text": "ثَلاَثٌ مَنْ جَمَعَهُنَّ فَقَدْ جَمَعَ الإِيمَانَ: الإِنْصَافُ مِنْ نَفْسِكَ، وَبَذْلُ السَّلاَمِ لِلْعَالَمِ، وَالإِنْفَاقُ مِنَ الإِقْتَارِ.",
-                        "latin": "Thalāthun man jamaʿahunna faqad jamaʿa al-īmān: Al-inṣāfu min nafsik, wa badhlu as-salāmi lil-ʿālam, wal-infāqu minal-iqtār.",
-                        "explanationEs": "Tres cosas, quien las reúna habrá reunido la fe completa: la equidad con uno mismo, saludar con la paz a todo el mundo y dar en caridad aun en la escasez.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20255.mp3"
-                        ]
+                    "itemNumber": 255,
+                    "subtitleAr": "إِفْشَاءُ السَّلاَمِ",
+                    "subtitleEs": "Difundir el saludo de paz (Salam)",
+                    "text": "قَالَ عَمَّارُ بْنُ يَاسِرٍ رَضِيَ اللَّهُ عَنْهُ: \nثَلَاثٌ مَنْ جَمَعَهُنَّ فَقَدْ جَمَعَ الْإِيمَانَ: الْإِنْصَافُ مِنْ نَفْسِكَ، وَبَذْلُ السَّلَامِ لِلْعَالَمِ، وَالْإِنْفَاقُ مِنَ الْإِقْتَارِ.",
+                    "latin": "Qāla ʿAmmāru bnu Yāsirin raḍiya Allāhu ʿanhu: thalāthun man jamaʿahunna faqad jamaʿa al-īmān: al-inṣāfu min nafsik, wa-badhl as-salāmi li-l-ʿālam, wa-l-infāqu mina al-iqtār.",
+                    "explanationEs": "ʿAmmār ibn Yāsir, que Allah esté complacido con él, dijo: «Tres cualidades reúnen la fe: ser justo incluso contigo mismo, ofrecer el saludo de paz a todos y dar incluso cuando se tienen pocos recursos».",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20255.mp3"
+                    ]
                   },
                   {
-                        "itemNumber": 256,
-                        "subtitleAr": "إِفْشَاءُ السَّلاَمِ",
-                        "subtitleEs": "Difundir el saludo de paz (Salam)",
-                        "text": "وَعَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو رَضِيَ اللَّهُ عَنْهُمَا: أَنَّ رَجُلاً سَأَلَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَيُّ الإِسْلاَمِ خَيْرٌ؟ قَالَ: تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ.",
-                        "latin": "Wa ʿan ʿAbdillāhi ibni ʿAmrin raḍiya Allāhu ʿanhumā: Anna rajulan saʾala an-nabiyya ṣallā Allāhu ʿalayhi wa sallama ayyu al-islāmi khayr? Qāl: Tuṭʿimu aṭ-ṭaʿām, wa taqraʾu as-salāma ʿalā man ʿarafta wa man lam taʿrif.",
-                        "explanationEs": "Un hombre preguntó al Profeta (paz y bendiciones sean con él): ¿Qué acción del Islam es la mejor? Respondió: Dar de comer y saludar con la paz a quien conoces y a quien no conoces.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20256.mp3"
-                        ]
+                    "itemNumber": 256,
+                    "subtitleAr": "إِفْشَاءُ السَّلاَمِ",
+                    "subtitleEs": "Difundir el saludo de paz (Salam)",
+                    "text": "وَعَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو رَضِيَ اللَّهُ عَنْهُمَا: أَنَّ رَجُلاً سَأَلَ النَّبِيَّ ﷺ أَيُّ الإِسْلاَمِ خَيْرٌ؟ قَالَ:\n«تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ».",
+                    "latin": "Wa ʿan ʿAbdillāhi ibni ʿAmrin raḍiya Allāhu ʿanhumā: Anna rajulan saʾala an-nabiyya ṣallā Allāhu ʿalayhi wa sallama ayyu al-islāmi khayr? Qāl: Tuṭʿimu aṭ-ṭaʿām, wa taqraʾu as-salāma ʿalā man ʿarafta wa man lam taʿrif.",
+                    "explanationEs": "Un hombre preguntó al Profeta (paz y bendiciones sean con él): ¿Qué acción del Islam es la mejor? Respondió: Dar de comer y saludar con la paz a quien conoces y a quien no conoces.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20256.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 257,
@@ -3374,32 +3380,32 @@ const azkarData = [
             "titleEs": "Al escuchar animales",
             "items": [
                   {
-                        "itemNumber": 258,
-                        "subtitleAr": "الدُّعَاءُ عِنْدَ سَمَاعِ صِيَاحِ الدِّيكِ وَنَهِيقِ الحِمَارِ",
-                        "subtitleEs": "Súplica al escuchar el canto del gallo o el rebuzno del asno",
-                        "text": "إِذَا سَمِعْتُمْ صِيَاحَ الدِّيَكَةِ فَاسْأَلُوا اللَّهَ مِنْ فَضْلِهِ؛ فَإِنَّهَا رَأَتْ مَلَكاً، وَإِذَا سَمِعْتُمْ نَهِيقَ الْحِمَارِ فَتَعَوَّذُوا بِاللَّهِ مِنَ الشَّيْطَانِ؛ فَإِنَّهُ رَأَى شَيْطَاناً.",
-                        "latin": "Idhā samiʿtum ṣiyāḥa ad-diyakati fasʾalū Allāha min faḍlihi; fa-innahā raʾat malakā, wa idhā samiʿtum nahīqa al-ḥimāri fa-taʿawwadhū billāhi minash-shayṭāni; fa-innahu raʾā shayṭānā.",
-                        "explanationEs": "Cuando escuchéis el canto de los gallos, pedid a Allah de Su favor, pues han visto a un ángel; y cuando escuchéis el rebuzno del asno, refugiaos en Allah de Shaitán, pues ha visto a un demonio.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20258.mp3"
-                        ]
+                    "itemNumber": 258,
+                    "subtitleAr": "الدُّعَاءُ عِنْدَ سَمَاعِ صِيَاحِ الدِّيكِ وَنَهِيقِ الحِمَارِ",
+                    "subtitleEs": "Súplica al escuchar el canto del gallo o el rebuzno del asno",
+                    "text": "قَالَ رَسُولُ اللَّهِ ﷺ: \n«إِذَا سَمِعْتُمْ صِيَاحَ الدِّيَكَةِ فَاسْأَلُوا اللَّهَ مِنْ فَضْلِهِ؛ فَإِنَّهَا رَأَتْ مَلَكاً، وَإِذَا سَمِعْتُمْ نَهِيقَ الْحِمَارِ فَتَعَوَّذُوا بِاللَّهِ مِنَ الشَّيْطَانِ؛ فَإِنَّهُ رَأَى شَيْطَاناً».",
+                    "latin": "Qāla rasūlu Allāhi ṣallā Allāhu ʿalayhi wa sallam: Idhā samiʿtum ṣiyāḥa ad-diyakati fasʾalū Allāha min faḍlihi; fa-innahā raʾat malakā, wa idhā samiʿtum nahīqa al-ḥimāri fa-taʿawwadhū billāhi minash-shayṭāni; fa-innahu raʾā shayṭānā.",
+                    "explanationEs": "Dijo el Mensajero de Allah (paz y bendiciones de Allah sean con él): Cuando escuchéis el canto de los gallos, pedid a Allah de Su favor, pues han visto a un ángel; y cuando escuchéis el rebuzno del asno, refugiaos en Allah de Shaitán, pues ha visto a un demonio.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20258.mp3"
+                    ]
                   },
                   {
-                        "itemNumber": 259,
-                        "subtitleAr": "دُعَاءُ نُبَاحِ الكِلاَبِ بِاللَّيْلِ",
-                        "subtitleEs": "Súplica al escuchar el ladrido de los perros por la noche",
-                        "text": "إِذَا سَمِعْتُمْ نُبَاحَ الْكِلاَبِ وَنَهِيقَ الْحَمِيرِ بِاللَّيْلِ فَتَعَوَّذُوا بِاللَّهِ مِنْهُنَّ؛ فَإِنَّهُنَّ يَرَيْنَ مَا لاَ تَرَوْنَ.",
-                        "latin": "Idhā samiʿtum nubāḥa al-kilābi wa nahīqa al-ḥamīri bil-layli fa-taʿawwadhū billāhi minhunna; fa-innahunna yarayna mā lā tarawn.",
-                        "explanationEs": "Cuando escuchéis el ladrido de los perros o el rebuzno de los asnos por la noche, refugiaos en Allah de ellos, pues ven lo que vosotros no veis.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20259.mp3"
-                        ]
+                    "itemNumber": 259,
+                    "subtitleAr": "دُعَاءُ نُبَاحِ الكِلاَبِ بِاللَّيْلِ",
+                    "subtitleEs": "Súplica al escuchar el ladrido de los perros por la noche",
+                    "text": "قَالَ رَسُولُ اللَّهِ ﷺ: \n«إِذَا سَمِعْتُمْ نُبَاحَ الْكِلاَبِ وَنَهِيقَ الْحَمِيرِ بِاللَّيْلِ فَتَعَوَّذُوا بِاللَّهِ مِنْهُنَّ؛ فَإِنَّهُنَّ يَرَيْنَ مَا لاَ تَرَوْنَ».",
+                    "latin": "Qāla rasūlu Allāhi ṣallā Allāhu ʿalayhi wa sallam: Idhā samiʿtum nubāḥa al-kilābi wa nahīqa al-ḥamīri bil-layli fa-taʿawwadhū billāhi minhunna; fa-innahunna yarayna mā lā tarawn.",
+                    "explanationEs": "Dijo el Mensajero de Allah (paz y bendiciones de Allah sean con él): Cuando escuchéis el ladrido de los perros o el rebuzno de los asnos por la noche, refugiaos en Allah de ellos, pues ven lo que vosotros no veis.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20259.mp3"
+                    ]
                   }
             ]
       },
@@ -3447,16 +3453,16 @@ const azkarData = [
             "titleEs": "Lo que dice el musulmán cuando es elogiado",
             "items": [
                   {
-                        "itemNumber": 262,
-                        "text": "اللَّهُمَّ لاَ تُؤَاخِذْنِي بِمَا يَقُولُونَ، وَاغْفِرْ لِي مَا لاَ يَعْلَمُونَ، [وَاجْعَلْنِي خَيْراً مِمَّا يَظُنُّونَ].",
-                        "latin": "Allāhumma lā tuʾākhidhnī bi-mā yaqūlūn, waghfir lī mā lā yaʿlamūn, [wajʿalnī khayran mimmā yaẓunnūn].",
-                        "explanationEs": "¡Oh Allah! No me juzgues por lo que dicen, perdóname lo que ignoran de mí y [hazme mejor de lo que ellos piensan].",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20262.mp3"
-                        ]
+                    "itemNumber": 262,
+                    "text": "اللَّهُمَّ لاَ تُؤَاخِذْنِي بِمَا يَقُولُونَ، وَاغْفِرْ لِي مَا لاَ يَعْلَمُونَ، وَاجْعَلْنِي خَيْراً مِمَّا يَظُنُّونَ.",
+                    "latin": "Allāhumma lā tuʾākhidhnī bi-mā yaqūlūn, waghfir lī mā lā yaʿlamūn, [wajʿalnī khayran mimmā yaẓunnūn].",
+                    "explanationEs": "¡Oh Allah! No me juzgues por lo que dicen, perdóname lo que ignoran de mí y [hazme mejor de lo que ellos piensan].",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20262.mp3"
+                    ]
                   }
             ]
       },
@@ -3494,19 +3500,19 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 265,
-                        "subtitleAr": "الدُّعَاءُ بَيْنَ الرُّكْنِ اليَمَانِي وَالحَجَرِ الأَسْوَدِ",
-                        "subtitleEs": "Súplica entre la Esquina Yamani y la Piedra Negra",
-                        "text": "﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ۝﴾",
-                        "latin": "Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāba an-nār.",
-                        "explanationEs": "¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "note": "سورة البقرة الآية 201",
-                        "audioUrls": [
-                              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20265.mp3"
-                        ]
+                    "itemNumber": 265,
+                    "subtitleAr": "الدُّعَاءُ بَيْنَ الرُّكْنِ اليَمَانِي وَالحَجَرِ الأَسْوَدِ",
+                    "subtitleEs": "Súplica entre la Esquina Yamani y la Piedra Negra",
+                    "text": "﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ۝﴾",
+                    "latin": "Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāba an-nār.",
+                    "explanationEs": "¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "note": "سورة البقرة الآية 201",
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-201.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 266,
@@ -3572,28 +3578,28 @@ const azkarData = [
             "titleEs": "Exclamaciones ante el asombro o una noticia grata",
             "items": [
                   {
-                        "itemNumber": 270,
-                        "text": "سُبْحَانَ اللَّهِ!",
-                        "latin": "Subḥānallāh!",
-                        "explanationEs": "¡Glorificado sea Allah!",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20270.mp3"
-                        ]
+                    "itemNumber": 270,
+                    "text": "سُبْحَانَ اللَّهِ!",
+                    "latin": "Subḥānallāh!",
+                    "explanationEs": "¡Glorificado sea Allah!",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2058.mp3"
+                    ]
                   },
                   {
-                        "itemNumber": 271,
-                        "text": "اللَّهُ أَكْبَرُ!",
-                        "latin": "Allāhu akbar!",
-                        "explanationEs": "¡Allah es el más Grande!",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20271.mp3"
-                        ]
+                    "itemNumber": 271,
+                    "text": "اللَّهُ أَكْبَرُ!",
+                    "latin": "Allāhu akbar!",
+                    "explanationEs": "¡Allah es el más Grande!",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2060.mp3"
+                    ]
                   }
             ]
       },
@@ -3697,16 +3703,16 @@ const azkarData = [
             "titleEs": "Súplica para repeler la trama de los demonios rebeldes",
             "items": [
                   {
-                        "itemNumber": 277,
-                        "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لاَ يُجَاوِزُهُنَّ بَرٌّ وَلاَ فَاجِرٌ: مِنْ شَرِّ مَا خَلَقَ، وَبَرَأَ وَذَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلاَّ طَارِقاً يَطْرُقُ بِخَيْرٍ يَا رَحْمَنُ.",
-                        "latin": "Aʿūdhu bi-kalimāti Allāhi at-tāmmāti allatī lā yujāwizuhunna barrun wa lā fājir: min sharri mā khalaqa, wa baraʾa wa dharaʾa, wa min sharri mā yanzilu minas-samāʾi, wa min sharri mā yaʿruju fīhā, wa min sharri mā dharaʾa fil-arḍi, wa min sharri mā yakhruju minhā, wa min sharri fitani al-layli wan-nahār, wa min sharri kulli ṭāriqin illā ṭāriqan yaṭruqu bi-khayrin yā raḥmān.",
-                        "explanationEs": "Me refugio en las palabras perfectas de Allah, que ningún piadoso ni perverso puede traspasar: del mal de lo que creó, concibió y multiplicó; del mal de lo que desciende del cielo y de lo que asciende a él; del mal de lo que se multiplica en la tierra y de lo que sale de ella; del mal de las pruebas de la noche y del día; y del mal de todo visitante nocturno, excepto aquel que trae el bien, ¡oh Misericordioso!",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20277.mp3"
-                        ]
+                    "itemNumber": 277,
+                    "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لاَ يُجَاوِزُهُنَّ بَرٌّ وَلاَ فَاجِرٌ: مِنْ شَرِّ مَا خَلَقَ، وَبَرَأَ وَذَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلاَّ طَارِقاً يَطْرُقُ بِخَيْرٍ يَا رَحْمَنُ.",
+                    "latin": "Aʿūdhu bi-kalimāti Allāhi at-tāmmāti allatī lā yujāwizuhunna barrun wa lā fājir: min sharri mā khalaqa, wa baraʾa wa dharaʾa, wa min sharri mā yanzilu minas-samāʾi, wa min sharri mā yaʿruju fīhā, wa min sharri mā dharaʾa fil-arḍi, wa min sharri mā yakhruju minhā, wa min sharri fitani al-layli wan-nahār, wa min sharri kulli ṭāriqin illā ṭāriqan yaṭruqu bi-khayrin yā raḥmān.",
+                    "explanationEs": "Me refugio en las palabras perfectas de Allah, que ningún piadoso ni perverso puede traspasar: del mal de lo que creó, concibió y multiplicó; del mal de lo que desciende del cielo y de lo que asciende a él; del mal de lo que se multiplica en la tierra y de lo que sale de ella; del mal de las pruebas de la noche y del día; y del mal de todo visitante nocturno, excepto aquel que trae el bien, ¡oh Misericordioso!",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya52.mp3"
+                    ]
                   }
             ]
       },
