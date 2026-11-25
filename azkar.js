@@ -2915,18 +2915,18 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 227,
-                        "subtitleAr": "الدُّعَاءُ لِمَنْ قَالَ: غَفَرَ اللَّهُ لَكَ",
-                        "subtitleEs": "Súplica para quien te dice 'Que Allah te perdone'",
-                        "text": "وَلَكَ.",
-                        "latin": "Wa lak.",
-                        "explanationEs": "Y a ti también.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20227.mp3"
-                        ]
+                    "itemNumber": 227,
+                    "subtitleAr": "الدُّعَاءُ لِمَنْ قَالَ: غَفَرَ اللَّهُ لَكَ",
+                    "subtitleEs": "Súplica para quien te dice 'Que Allah te perdone'",
+                    "text": "borrar",
+                    "latin": "",
+                    "explanationEs": "",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20227.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 228,
@@ -3055,34 +3055,32 @@ const azkarData = [
             "titleEs": "El viaje",
             "items": [
                   {
-                        "itemNumber": 236,
-                        "subtitleAr": "دُعَاءُ الرُّكُوبِ",
-                        "subtitleEs": "Súplica al montar un medio de transporte",
-                        "text": "بِسْمِ اللَّهِ، وَالْحَمْدُ لِلَّهِ ﴿سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ۝ وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ۝﴾، الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَكَ اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي؛ فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ.",
-                        "latin": "Bismillāh, wal-ḥamdu lillāh Subḥāna alladhī sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn, wa innā ilā rabbinā la-munqalibūn, Al-ḥamdu lillāh, Al-ḥamdu lillāh, Al-ḥamdu lillāh, Allāhu akbar, Allāhu akbar, Allāhu akbar, Subḥānaka Allāhumma innī ẓalamtu nafsī faghfir lī; fa-innahu lā yaghfiru adhdhunūba illā ant.",
-                        "explanationEs": "En el nombre de Allah, y alabado sea Allah. «Glorificado sea Quien nos lo ha facilitado, ya que nosotros no habríamos sido capaces [por nuestro mero esfuerzo], y ante nuestro Señor hemos de regresar». Alabado sea Allah (x3), Allah es el más Grande (x3). Glorificado seas, ¡oh Allah! Ciertamente me he oprimido a mí mismo, perdóname pues nadie perdona los pecados excepto Tú.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "note": "سورة الزخرف الآيات 13-14",
-                        "audioUrls": [
-                              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20236.mp3"
-                        ]
+                    "itemNumber": 236,
+                    "subtitleAr": "دُعَاءُ الرُّكُوبِ",
+                    "subtitleEs": "Súplica al montar un medio de transporte",
+                    "text": "بِسْمِ اللَّهِ، وَالْحَمْدُ لِلَّهِ، سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ، وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ، الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَكَ اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي؛ فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ.",
+                    "latin": "Bismillāh, wal-ḥamdu lillāh Subḥāna alladhī sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn, wa innā ilā rabbinā la-munqalibūn, Al-ḥamdu lillāh, Al-ḥamdu lillāh, Al-ḥamdu lillāh, Allāhu akbar, Allāhu akbar, Allāhu akbar, Subḥānaka Allāhumma innī ẓalamtu nafsī faghfir lī; fa-innahu lā yaghfiru adhdhunūba illā ant.",
+                    "explanationEs": "En el nombre de Allah, y alabado sea Allah. «Glorificado sea Quien nos lo ha facilitado, ya que nosotros no habríamos sido capaces [por nuestro mero esfuerzo], y ante nuestro Señor hemos de regresar». Alabado sea Allah (x3), Allah es el más Grande (x3). Glorificado seas, ¡oh Allah! Ciertamente me he oprimido a mí mismo, perdóname pues nadie perdona los pecados excepto Tú.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20236.mp3"
+                    ]
                   },
                   {
-                        "itemNumber": 237,
-                        "subtitleAr": "دُعَاءُ السَّفَرِ",
-                        "subtitleEs": "Súplica de viaje",
-                        "text": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، ﴿سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ۝ وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ۝﴾. اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا البِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ المَنْظَرِ، وَسُوءِ المُنْقَلَبِ فِي المَالِ وَالأَهْلِ. (وَإِذَا رَجَعَ قَالَهُنَّ وَزَادَ فِيهِنَّ: آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ).",
-                        "latin": "Allāhu akbar, Allāhu akbar, Allāhu akbar, Subḥāna alladhī sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn, wa innā ilā rabbinā la-munqalibūn. Allāhumma innā nasʾaluka fī safarinā hādhā al-birra wat-taqwā, wa minal-ʿamali mā tarḍā, Allāhumma hawwin ʿalaynā safaranā hādhā waṭwi ʿannā buʿdah, Allāhumma anta aṣ-ṣāḥibu fis-safar, wal-khalīfatu fil-ahl, Allāhumma innī aʿūdhu bika min waʿthāʾi as-safar, wa kaʾābati al-manẓar, wa sūʾi al-munqalabi fil-māli wal-ahl. (Wa idhā rajaʿa qālahunna wa zāda fīhinna: Āyibūna, tāʾibūna, ʿābidūna, li-rabbinā ḥāmidūn).",
-                        "explanationEs": "Allah es el Más Grande (tres veces). «Glorificado sea Quien nos lo ha facilitado, ya que nosotros no habríamos sido capaces [por nuestro mero esfuerzo], y ante nuestro Señor hemos de regresar». ¡Oh Allah! Te pedimos en este viaje la piedad, el temor de Ti y las obras que Te complacen. ¡Oh Allah! Haznos fácil este viaje y acorta su distancia. ¡Oh Allah! Tú eres el Compañero en el viaje y el Protector de la familia. ¡Oh Allah! Me refugio en Ti de las dificultades del viaje, de la tristeza de las vistas y de un mal regreso en mis bienes y mi familia. Al regresar, repite lo mismo y añade: «Regresamos arrepentidos, adorando y alabando a nuestro Señor».",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "note": "سورة الزخرف الآيات 13-14",
-                        "audioUrls": [
-                              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20237.mp3"
-                        ]
+                    "itemNumber": 237,
+                    "subtitleAr": "دُعَاءُ السَّفَرِ",
+                    "subtitleEs": "Súplica de viaje",
+                    "text": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ، وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا البِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ المَنْظَرِ، وَسُوءِ المُنْقَلَبِ فِي المَالِ وَالأَهْلِ.\n(وَإِذَا رَجَعَ قَالَهُنَّ وَزَادَ فِيهِنَّ: آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ).",
+                    "latin": "Allāhu akbar, Allāhu akbar, Allāhu akbar, Subḥāna alladhī sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn, wa innā ilā rabbinā la-munqalibūn. Allāhumma innā nasʾaluka fī safarinā hādhā al-birra wat-taqwā, wa minal-ʿamali mā tarḍā, Allāhumma hawwin ʿalaynā safaranā hādhā waṭwi ʿannā buʿdah, Allāhumma anta aṣ-ṣāḥibu fis-safar, wal-khalīfatu fil-ahl, Allāhumma innī aʿūdhu bika min waʿthāʾi as-safar, wa kaʾābati al-manẓar, wa sūʾi al-munqalabi fil-māli wal-ahl. (Wa idhā rajaʿa qālahunna wa zāda fīhinna: Āyibūna, tāʾibūna, ʿābidūna, li-rabbinā ḥāmidūn).",
+                    "explanationEs": "Allah es el Más Grande (tres veces). «Glorificado sea Quien nos lo ha facilitado, ya que nosotros no habríamos sido capaces [por nuestro mero esfuerzo], y ante nuestro Señor hemos de regresar». ¡Oh Allah! Te pedimos en este viaje la piedad, el temor de Ti y las obras que Te complacen. ¡Oh Allah! Haznos fácil este viaje y acorta su distancia. ¡Oh Allah! Tú eres el Compañero en el viaje y el Protector de la familia. ¡Oh Allah! Me refugio en Ti de las dificultades del viaje, de la tristeza de las vistas y de un mal regreso en mis bienes y mi familia. Al regresar, repite lo mismo y añade: «Regresamos arrepentidos, adorando y alabando a nuestro Señor».",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20237.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 238,
@@ -3197,18 +3195,18 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 246,
-                        "subtitleAr": "الدُّعَاءُ إِذَا نَزَلَ مَنْزِلاً فِي سَفَرٍ أَوْ غَيْرِهِ",
-                        "subtitleEs": "Súplica al hacer una parada o alojarse en un lugar",
-                        "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.",
-                        "latin": "Aʿūdhu bi-kalimāti Allāhi at-tāmmāti min sharri mā khalaq.",
-                        "explanationEs": "Me refugio en las palabras perfectas de Allah del mal de lo que ha creado.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2020.mp3"
-                        ]
+                    "itemNumber": 246,
+                    "subtitleAr": "الدُّعَاءُ إِذَا نَزَلَ مَنْزِلاً فِي سَفَرٍ أَوْ غَيْرِهِ",
+                    "subtitleEs": "Súplica al hacer una parada o alojarse en un lugar",
+                    "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.",
+                    "latin": "Aʿūdhu bi-kalimāti Allāhi at-tāmmāti min sharri mā khalaq.",
+                    "explanationEs": "Me refugio en las palabras perfectas de Allah del mal de lo que ha creado.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2045.opus"
+                    ]
                   },
                   {
                         "itemNumber": 247,
