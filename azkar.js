@@ -2922,20 +2922,6 @@ const azkarData = [
                         ]
                   },
                   {
-                    "itemNumber": 227,
-                    "subtitleAr": "الدُّعَاءُ لِمَنْ قَالَ: غَفَرَ اللَّهُ لَكَ",
-                    "subtitleEs": "Súplica para quien te dice 'Que Allah te perdone'",
-                    "text": "borrar",
-                    "latin": "",
-                    "explanationEs": "",
-                    "count": 1,
-                    "maxCount": 1,
-                    "noCounter": true,
-                    "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20227.mp3"
-                    ]
-                  },
-                  {
                         "itemNumber": 228,
                         "subtitleAr": "الدُّعَاءُ لِمَنْ صَنَعَ إِلَيْكَ مَعْرُوفاً",
                         "subtitleEs": "Súplica para quien te hace un favor o buena acción",
