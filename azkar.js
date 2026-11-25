@@ -1858,27 +1858,23 @@ const azkarData = [
                     "itemNumber": 144,
                     "subtitleAr": "مَا يَفْعَلُ مَنْ رَأَى الرُّؤْيَا أَوْ الحُلْمَ",
                     "subtitleEs": "Lo que debe hacer quien tiene una visión o un sueño",
-                    "text": "",
+                    "text": "يَنْفُثُ عَنْ يَسَارِهِ (ثَلاَثَ مَرَّاتٍ)، وَيَسْتَعِيذُ بِاللَّهِ مِنَ الشَّيْطَانِ وَمِنْ شَرِّ مَا رَأَى (ثَلاَثَ مَرَّاتٍ)، وَلاَ يُحَدِّثْ بِهَا أَحَداً، وَيَتَحَوَّلُ عَنْ جَنْبِهِ الَّذِي كَانَ عَلَيْهِ.\n\nوَيَقُومُ يُصَلِّي إِنْ أَرَادَ ذَلِكَ.",
                     "latin": "",
-                    "explanationEs": "",
+                    "explanationEs": "Sopla suavemente hacia su izquierda (tres veces), busca refugio en Allah de Shaitán y del mal de lo que ha visto (tres veces), no se lo cuenta a nadie y cambia de costado.\n\nY se levanta a orar si así lo desea.",
                     "count": 1,
                     "maxCount": 1,
-                    "noCounter": true,
-                    "noteBefore": "يَنْفُثُ عَنْ يَسَارِهِ (ثَلاَثاً)، وَيَسْتَعِيذُ بِاللَّهِ مِنَ الشَّيْطَانِ وَمِنْ شَرِّ مَا رَأَى (ثَلاَثَ مَرَّاتٍ)، وَلاَ يُحَدِّثْ بِهَا أَحَداً، وَيَتَحَوَّلُ عَنْ جَنْبِهِ الَّذِي كَانَ عَلَيْهِ.",
-                    "noteBeforeEs": "Sopla suavemente hacia su izquierda (tres veces), busca refugio en Allah de Shaitán y del mal de lo que ha visto (tres veces), no se lo cuenta a nadie y cambia de costado."
+                    "noCounter": true
                   },
                   {
                     "itemNumber": 145,
                     "subtitleAr": "مَا يَفْعَلُ مَنْ رَأَى الرُّؤْيَا أَوْ الحُلْمَ",
                     "subtitleEs": "Lo que debe hacer quien tiene una visión o un sueño",
-                    "text": "",
+                    "text": "borrar",
                     "latin": "",
                     "explanationEs": "",
                     "count": 1,
                     "maxCount": 1,
-                    "noCounter": true,
-                    "noteBefore": "وَيَقُومُ يُصَلِّي إِنْ أَرَادَ ذَلِكَ.",
-                    "noteBeforeEs": "Y se levanta a orar si así lo desea."
+                    "noCounter": true
                   }
             ]
       },
@@ -2262,8 +2258,8 @@ const azkarData = [
                     "itemNumber": 168,
                     "subtitleAr": "دُعَاءُ طَرْدِ الشَّيْطَانِ وَوَسَاوِسِهِ",
                     "subtitleEs": "Acciones para ahuyentar a Shaitán y sus susurros",
-                    "text": "الأَذَانُ.",
-                    "latin": "Al-adhān.",
+                    "text": "يَقُومُ وَيُؤَذِّنُ",
+                    "latin": "",
                     "explanationEs": "La llamada a la oración (el Adhán ahuyenta a Shaitán).",
                     "count": 1,
                     "maxCount": 1,
@@ -2273,13 +2269,34 @@ const azkarData = [
                     "itemNumber": 169,
                     "subtitleAr": "دُعَاءُ طَرْدِ الشَّيْطَانِ وَوَسَاوِسِهِ",
                     "subtitleEs": "Acciones para ahuyentar a Shaitán y sus susurros",
-                    "text": "الأَذْكَارُ وَقِرَاءَةُ الْقُرْآنِ.",
-                    "latin": "Al-adhkāru wa qirāʾatu al-qurʾān.",
-                    "explanationEs": "Las súplicas de recuerdo y la lectura del Corán.",
+                    "text": "الْأَذْكَارُ وَقِرَاءَةُ الْقُرْآنِ تَطْرُدُ الشَّيْطَانَ.",
+                    "latin": "",
+                    "explanationEs": "Los adhkar y la recitación del Corán ahuyentan al Shaytán.",
                     "count": 1,
                     "maxCount": 1,
                     "noCounter": true,
-                    "xrefs": [ { "field": "text", "phrase": "الأَذْكَارُ", "section": "azkar" }, { "field": "text", "phrase": "الْقُرْآنِ", "section": "quran" }, { "field": "explanationEs", "phrase": "súplicas de recuerdo", "section": "azkar" }, { "field": "explanationEs", "phrase": "Corán", "section": "quran" } ]
+                    "xrefs": [
+                      {
+                        "field": "text",
+                        "phrase": "الْأَذْكَارُ",
+                        "section": "azkar"
+                      },
+                      {
+                        "field": "text",
+                        "phrase": "الْقُرْآنِ",
+                        "section": "quran"
+                      },
+                      {
+                        "field": "explanationEs",
+                        "phrase": "súplicas de recuerdo",
+                        "section": "azkar"
+                      },
+                      {
+                        "field": "explanationEs",
+                        "phrase": "Corán",
+                        "section": "quran"
+                      }
+                    ]
                   }
             ]
       },
@@ -2431,18 +2448,18 @@ const azkarData = [
                     ]
                   },
                   {
-                        "itemNumber": 179,
-                        "subtitleAr": "فَضْلُ عِيَادَةِ المَرِيضِ",
-                        "subtitleEs": "Mérito de visitar al enfermo",
-                        "text": "قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا عَادَ الرَّجُلُ أَخَاهُ الْمُسْلِمَ مَشَى فِي خِرَافَةِ الْجَنَّةِ حَتَّى يَجْلِسَ، فَإِذَا جَلَسَ غَمَرَتْهُ الرَّحْمَةُ، فَإِنْ كَانَ غُدْوَةً صَلَّى عَلَيْهِ سَبْعُونَ أَلْفَ مَلَكٍ حَتَّى يُمْسِيَ، وَإِنْ كَانَ مَسَاءً صَلَّى عَلَيْهِ سَبْعُونَ أَلْفَ مَلَكٍ حَتَّى يُصْبِحَ.",
-                        "latin": "Qāla an-nabiyyu ṣallā Allāhu ʿalayhi wa sallam: Idhā ʿāda ar-rajulu akhāhu al-muslima mashā fī khirāfati al-jannati ḥattā yajlis, fa-idhā jalasa ghamarathu ar-raḥmah, fa-in kāna ghudwatan ṣallā ʿalayhi sabʿūna alfa malakin ḥattā yumsiya, wa in kāna masāʾan ṣallā ʿalayhi sabʿūna alfa malakin ḥattā yuṣbiḥ.",
-                        "explanationEs": "Dijo el Profeta (que la paz y las bendiciones de Allah sean con él): Cuando un musulmán visita a su hermano musulmán enfermo, camina recolectando los frutos del Paraíso hasta que se sienta; y cuando se sienta, la misericordia lo envuelve. Si es por la mañana, setenta mil ángeles piden por él hasta la tarde; y si es por la tarde, setenta mil ángeles piden por él hasta la mañana.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20179.mp3"
-                        ]
+                    "itemNumber": 179,
+                    "subtitleAr": "فَضْلُ عِيَادَةِ المَرِيضِ",
+                    "subtitleEs": "Mérito de visitar al enfermo",
+                    "text": "قَالَ النَّبِيُّ ﷺ: مَنْ عَادَ مَرِيضًا لَمْ يَزَلْ فِي خُرْفَةِ الْجَنَّةِ.\n\nوقال ﷺ: مَا مِنْ مُسْلِمٍ يَعُودُ مُسْلِمًا غُدْوَةً إِلَّا صَلَّى عَلَيْهِ سَبْعُونَ أَلْفَ مَلَكٍ حَتَّى يُمْسِيَ، وَلَا يَعُودُهُ مَسَاءً إِلَّا صَلَّى عَلَيْهِ سَبْعُونَ أَلْفَ مَلَكٍ حَتَّى يُصْبِحَ، وَكَانَ لَهُ خَرِيفٌ فِي الْجَنَّةِ.",
+                    "latin": "Qāla an-nabiyyu ṣallā Allāhu ʿalayhi wa-sallam: man ʿāda marīḍan lam yazal fī khurfati al-jannah.\n\nWa-qāla ṣallā Allāhu ʿalayhi wa-sallam: mā min muslimin yaʿūdu musliman ghudwatan illā ṣallā ʿalayhi sabʿūna alfa malakin ḥattā yumsī, wa-lā yaʿūduhu masāʾan illā ṣallā ʿalayhi sabʿūna alfa malakin ḥattā yuṣbiḥa, wa-kāna lahu kharīfun fī al-jannah.",
+                    "explanationEs": "El Profeta ﷺ dijo: «Quien visita a un enfermo permanece recogiendo los frutos del Paraíso».\n\nY dijo ﷺ: «No hay musulmán que visite a otro musulmán por la mañana sin que setenta mil ángeles pidan bendiciones por él hasta la tarde. Si lo visita al anochecer, setenta mil ángeles piden bendiciones por él hasta la mañana, y recibirá frutos del Paraíso».",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20179.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 180,
@@ -2522,32 +2539,32 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 185,
-                        "subtitleAr": "الدُّعَاءُ عِنْدَ إِغْمَاضِ المَيِّتِ",
-                        "subtitleEs": "Súplica al cerrar los ojos al difunto",
-                        "text": "اللَّهُمَّ اغْفِرْ لِفُلاَنٍ\n\n(بِاسْمِهِ)\n\nوَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ، وَنَوِّرْ لَهُ فِيهِ.",
-                        "latin": "Allāhumma ighfir li-fulān (por su nombre) warfaʿ darajatahu fil-mahdiyyīn, wakhlufhu fī ʿaqibihi fil-ghābirīn, waghfir lanā wa lahu yā rabba al-ʿālamīn, wafsaḥ lahu fī qabrih, wa nawwir lahu fīh.",
-                        "explanationEs": "¡Oh Allah! Perdona a (menciona su nombre) y eleva su rango entre los bien guiados, sé Tú su sustituto entre sus descendientes que quedan atrás, perdónanos a nosotros y a él, ¡oh Señor de los mundos!, ensancha para él su tumba e ilumínasela.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20185.mp3"
-                        ]
+                    "itemNumber": 185,
+                    "subtitleAr": "الدُّعَاءُ عِنْدَ إِغْمَاضِ المَيِّتِ",
+                    "subtitleEs": "Súplica al cerrar los ojos al difunto",
+                    "text": "اللَّهُمَّ اغْفِرْ لِفُلاَنٍ\n\n(ثُمَّ يَذْكُرُ اسْمَ الْمَيِّتِ.)\n\nوَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ، وَنَوِّرْ لَهُ فِيهِ.",
+                    "latin": "Allāhumma ighfir li-fulān (por su nombre) warfaʿ darajatahu fil-mahdiyyīn, wakhlufhu fī ʿaqibihi fil-ghābirīn, waghfir lanā wa lahu yā rabba al-ʿālamīn, wafsaḥ lahu fī qabrih, wa nawwir lahu fīh.",
+                    "explanationEs": "¡Oh Allah! Perdona a (menciona su nombre) y eleva su rango entre los bien guiados, sé Tú su sustituto entre sus descendientes que quedan atrás, perdónanos a nosotros y a él, ¡oh Señor de los mundos!, ensancha para él su tumba e ilumínasela.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20185.mp3"
+                    ]
                   },
                   {
-                        "itemNumber": 186,
-                        "subtitleAr": "الدُّعَاءُ لِلْمَيِّتِ فِي الصَّلاَةِ عَلَيْهِ",
-                        "subtitleEs": "Súplica por el difunto en la oración fúnebre (Janazah)",
-                        "text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ، وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَاراً خَيْراً مِنْ دَارِهِ، وَأَهْلاً خَيْراً مِنْ أَهْلِهِ، وَزَوْجاً خَيْراً مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ القَبْرِ [وَعَذَابِ النَّارِ].",
-                        "latin": "Allāhumma ighfir lahu warḥamhu, wa ʿāfihi, waʿfu ʿanhu, wa akrim nuzulahu, wa wassiʿ mudkhalahu, waghsilhu bil-māʾi wath-thalji wal-barad, wa naqqihi minal-khaṭāyā kamā naqqayta ath-thawba al-abyaḍa minad-danas, wa abdilhu dāran khayran min dārih, wa ahlan khayran min ahlih, wa zawjan khayran min zawjih, wa adkhilhu al-jannah, wa aʿidhhu min ʿadhābi al-qabr [wa ʿadhābi an-nār].",
-                        "explanationEs": "¡Oh Allah! Perdónalo y ten misericordia de él, dale bienestar y pasa por alto sus faltas, honra su morada y ensancha su entrada; lávalo con agua, nieve y granizo, y purifícalo de los pecados como purificas el vestido blanco de la impureza. Concédele una morada mejor que su morada, una familia mejor que su familia, un cónyuge mejor que su cónyuge, introdúcelo en el Paraíso y protégelo del castigo de la tumba [y del castigo del Fuego].",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20186.mp3"
-                        ]
+                    "itemNumber": 186,
+                    "subtitleAr": "الدُّعَاءُ لِلْمَيِّتِ فِي الصَّلاَةِ عَلَيْهِ",
+                    "subtitleEs": "Súplica por el difunto en la oración fúnebre (Janazah)",
+                    "text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ، وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَاراً خَيْراً مِنْ دَارِهِ، وَأَهْلاً خَيْراً مِنْ أَهْلِهِ، وَزَوْجاً خَيْراً مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ القَبْرِ.",
+                    "latin": "Allāhumma ighfir lahu warḥamhu, wa ʿāfihi, waʿfu ʿanhu, wa akrim nuzulahu, wa wassiʿ mudkhalahu, waghsilhu bil-māʾi wath-thalji wal-barad, wa naqqihi minal-khaṭāyā kamā naqqayta ath-thawba al-abyaḍa minad-danas, wa abdilhu dāran khayran min dārih, wa ahlan khayran min ahlih, wa zawjan khayran min zawjih, wa adkhilhu al-jannah, wa aʿidhhu min ʿadhābi al-qabr.",
+                    "explanationEs": "¡Oh Allah! Perdónalo y ten misericordia de él, dale bienestar y pasa por alto sus faltas, honra su morada y ensancha su entrada; lávalo con agua, nieve y granizo, y purifícalo de los pecados como purificas el vestido blanco de la impureza. Concédele una morada mejor que su morada, una familia mejor que su familia, un cónyuge mejor que su cónyuge, introdúcelo en el Paraíso y protégelo del castigo de la tumba.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20186.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 187,
@@ -2592,18 +2609,18 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 190,
-                        "subtitleAr": "الدُّعَاءُ لِلْفَرَطِ فِي الصَّلاَةِ عَلَيْهِ",
-                        "subtitleEs": "Súplica en la oración fúnebre por un niño fallecido (Farat)",
-                        "text": "اللَّهُمَّ أَعِذْهُ مِنْ عَذَابِ الْقَبْرِ. [اللَّهُمَّ اجْعَلْهُ فَرَطاً وَذُخْراً لِوَالِدَيْهِ، وَشَفِيعاً مُجَاباً، اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَعْظِمْ بِهِ أُجُورَهُمَا، وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ، وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ، وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ، وَأَبْدِلْهُ دَاراً خَيْراً مِنْ دَارِهِ، وَأَهْلاً خَيْراً مِنْ أَهْلِهِ، اللَّهُمَّ اغْفِرْ لِأَسْلاَفِنَا، وَأَفْرَاطِنَا، وَمَنْ سَبَقَنَا بِالإِيمَانِ].",
-                        "latin": "Allāhumma aʿidhhu min ʿadhābi al-qabr. [Allāhumma ijʿalhu faraṭan wa dhukhran li-wālidayh, wa shafīʿan mujābā, Allāhumma thaqqil bihi mawāzīnahumā, wa aʿẓim bihi ujūrahumā, wa alḥiqhu bi-ṣāliḥi al-muʾminīn, wa ijʿalhu fī kafālati Ibrāhīm, wa qihi bi-raḥmatika ʿadhāba al-jaḥīm, wa abdilhu dāran khayran min dārih, wa ahlan khayran min ahlih, Allāhumma ighfir li-aslāfinā, wa afrāṭinā, wa man sabaqanā bil-īmān].",
-                        "explanationEs": "¡Oh Allah! Protégelo del castigo de la tumba. [¡Oh Allah! Hazlo un precursor y un tesoro para sus padres, y un intercesor cuya intercesión sea aceptada. ¡Oh Allah! Haz pesada con él la balanza de sus padres, engrandece con él sus recompensas, únelo a los creyentes piadosos, ponlo bajo el cuidado de Ibrahim y líbralo con Tu misericordia del castigo del Infierno. Concédele una morada mejor que su morada y una familia mejor que su familia. ¡Oh Allah! Perdona a nuestros antepasados, a nuestros niños fallecidos y a quienes nos precedieron en la fe].",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20190.mp3"
-                        ]
+                    "itemNumber": 190,
+                    "subtitleAr": "الدُّعَاءُ لِلْفَرَطِ فِي الصَّلاَةِ عَلَيْهِ",
+                    "subtitleEs": "Súplica en la oración fúnebre por un niño fallecido (Farat)",
+                    "text": "اللَّهُمَّ أَعِذْهُ مِنْ عَذَابِ الْقَبْرِ. اللَّهُمَّ اجْعَلْهُ فَرَطاً وَذُخْراً لِوَالِدَيْهِ، وَشَفِيعاً مُجَاباً، اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَعْظِمْ بِهِ أُجُورَهُمَا، وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ، وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ، وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ، وَأَبْدِلْهُ دَاراً خَيْراً مِنْ دَارِهِ، وَأَهْلاً خَيْراً مِنْ أَهْلِهِ، اللَّهُمَّ اغْفِرْ لِأَسْلاَفِنَا، وَأَفْرَاطِنَا، وَمَنْ سَبَقَنَا بِالإِيمَانِ.",
+                    "latin": "Allāhumma aʿidhhu min ʿadhābi al-qabr. [Allāhumma ijʿalhu faraṭan wa dhukhran li-wālidayh, wa shafīʿan mujābā, Allāhumma thaqqil bihi mawāzīnahumā, wa aʿẓim bihi ujūrahumā, wa alḥiqhu bi-ṣāliḥi al-muʾminīn, wa ijʿalhu fī kafālati Ibrāhīm, wa qihi bi-raḥmatika ʿadhāba al-jaḥīm, wa abdilhu dāran khayran min dārih, wa ahlan khayran min ahlih, Allāhumma ighfir li-aslāfinā, wa afrāṭinā, wa man sabaqanā bil-īmān].",
+                    "explanationEs": "¡Oh Allah! Protégelo del castigo de la tumba. [¡Oh Allah! Hazlo un precursor y un tesoro para sus padres, y un intercesor cuya intercesión sea aceptada. ¡Oh Allah! Haz pesada con él la balanza de sus padres, engrandece con él sus recompensas, únelo a los creyentes piadosos, ponlo bajo el cuidado de Ibrahim y líbralo con Tu misericordia del castigo del Infierno. Concédele una morada mejor que su morada y una familia mejor que su familia. ¡Oh Allah! Perdona a nuestros antepasados, a nuestros niños fallecidos y a quienes nos precedieron en la fe].",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20190.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 191,
@@ -2620,18 +2637,18 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 192,
-                        "subtitleAr": "دُعَاءُ التَّعْزِيَةِ",
-                        "subtitleEs": "Súplica de pésame o condolencia",
-                        "text": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى... فَلْتَصْبِرْ وَلْتَحْتَسِبْ. [أَعْظَمَ اللَّهُ أَجْرَكَ، وَأَحْسَنَ عَزَاءَكَ، وَغَفَرَ لِمَيِّتِكَ].",
-                        "latin": "Inna lillāhi mā akhadha, wa lahu mā aʿṭā, wa kullu shayʾin ʿindahu bi-ajalin musammā... fal-taṣbir wal-taḥtasib. [Aʿẓama Allāhu ajrak, wa aḥsana ʿazāʾak, wa ghafara li-mayyitik].",
-                        "explanationEs": "Ciertamente a Allah pertenece lo que toma y lo que da, y todo para Él tiene un plazo fijado... Ten paciencia y busca la recompensa divina. [Que Allah engrandezca tu recompensa, consolide tu consuelo y perdone a tu difunto].",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20192.mp3"
-                        ]
+                    "itemNumber": 192,
+                    "subtitleAr": "دُعَاءُ التَّعْزِيَةِ",
+                    "subtitleEs": "Súplica de pésame o condolencia",
+                    "text": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى... فَلْتَصْبِرْ وَلْتَحْتَسِبْ. \n\nأَعْظَمَ اللَّهُ أَجْرَكَ، وَأَحْسَنَ عَزَاءَكَ، وَغَفَرَ لِمَيِّتِكَ.",
+                    "latin": "Inna lillāhi mā akhadha, wa lahu mā aʿṭā, wa kullu shayʾin ʿindahu bi-ajalin musammā... fal-taṣbir wal-taḥtasib. \n\nAʿẓama Allāhu ajrak, wa aḥsana ʿazāʾak, wa ghafara li-mayyitik.",
+                    "explanationEs": "Ciertamente a Allah pertenece lo que toma y lo que da, y todo para Él tiene un plazo fijado... Ten paciencia y busca la recompensa divina. \n\nQue Allah engrandezca tu recompensa, consolide tu consuelo y perdone a tu difunto.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20192.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 193,
@@ -2662,18 +2679,18 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 195,
-                        "subtitleAr": "دُعَاءُ زِيَارَةِ القُبُورِ",
-                        "subtitleEs": "Súplica al visitar los cementerios",
-                        "text": "السَّلاَمُ عَلَيْكُمْ أَهْلَ الدِّيَارِ، مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لاَحِقُونَ، [وَيَرْحَمُ اللَّهُ الْمُسْتَقْدِمِينَ مِنَّا وَالْمُسْتَأْخِرِينَ]، أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ.",
-                        "latin": "As-salāmu ʿalaykum ahla ad-diyār, minal-muʾminīna wal-muslimīn, wa innā in shāʾa Allāhu bikum lāḥiqūn, [wa yarḥamu Allāhu al-mustaqdimīna minnā wal-mustaʾkhirīn], asʾalu Allāha lanā wa lakumu al-ʿāfiyah.",
-                        "explanationEs": "La paz sea con vosotros, habitantes de las moradas, de entre los creyentes y los musulmanes. Ciertamente nosotros, si Allah quiere, nos uniremos a vosotros. [Que Allah tenga misericordia de los primeros y de los últimos de entre nosotros]. Pido a Allah el bienestar para nosotros y para vosotros.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20195.mp3"
-                        ]
+                    "itemNumber": 195,
+                    "subtitleAr": "دُعَاءُ زِيَارَةِ القُبُورِ",
+                    "subtitleEs": "Súplica al visitar los cementerios",
+                    "text": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ. أَنْتُمْ لَنَا فَرَطٌ، وَنَحْنُ لَكُمْ تَبَعٌ. أَسْأَلُ اللَّهَ الْعَافِيَةَ لَنَا وَلَكُمْ.",
+                    "latin": "As-salāmu ʿalaykum ahla ad-diyāri mina al-muʾminīna wa-l-muslimīn, wa-innā in shāʾa Allāhu bikum lāḥiqūn. Antum lanā faraṭun wa-naḥnu lakum tabaʿun. Asʾalu Allāha al-ʿāfiyata lanā wa-lakum.",
+                    "explanationEs": "La paz sea con ustedes, habitantes de estas moradas, creyentes y musulmanes. Si Allah quiere, nos reuniremos con ustedes. Ustedes nos precedieron y nosotros los seguiremos. Pido a Allah bienestar para nosotros y para ustedes.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20195.mp3"
+                    ]
                   }
             ]
       },
@@ -2753,18 +2770,18 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 201,
-                        "subtitleAr": "مِنْ أَدْعِيَةِ الاسْتِسْقَاءِ",
-                        "subtitleEs": "Súplicas para pedir la lluvia (Istisqa')",
-                        "text": "اللَّهُمَّ اسْقِ عِبَادَكَ، وَبَهَائِمَكَ، وَانْشُرْ رَحْمَتَكَ، وَأَحْيِي بَلَدَكَ الْمَيِّتَ.",
-                        "latin": "Allāhumma isqi ʿibādaka, wa bahāʾimaka, wan-shur raḥmataka, wa aḥyi baladaka al-mayyit.",
-                        "explanationEs": "¡Oh Allah! Da de beber a Tus siervos y a Tus animales, extiende Tu misericordia y da vida a Tu tierra muerta.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20201.mp3"
-                        ]
+                    "itemNumber": 201,
+                    "subtitleAr": "مِنْ أَدْعِيَةِ الاسْتِسْقَاءِ",
+                    "subtitleEs": "Súplicas para pedir la lluvia (Istisqa')",
+                    "text": "اللَّهُمَّ اسْقِ عِبَادَكَ وَبَهِيمَتَكَ، وَانْشُرْ رَحْمَتَكَ، وَأَحْيِ بَلَدَكَ الْمَيِّتَ.",
+                    "latin": "Allāhumma asqi ʿibādaka wa-bahīmataka, wa-nshur raḥmataka, wa-aḥyi baladaka al-mayyita.",
+                    "explanationEs": "Oh Allah, da de beber a Tus siervos y a Tus animales, extiende Tu misericordia y devuelve la vida a Tu tierra muerta.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20201.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 202,
