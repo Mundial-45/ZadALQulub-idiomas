@@ -3231,12 +3231,12 @@ const azkarData = [
                     "maxCount": 1,
                     "noCounter": true,
                     "noteBefore": "كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أَتَاهُ الأَمْرُ يَكْرَهُهُ قَالَ:",
-                    "noteBeforeEs": "Cuando al Profeta (paz y bendiciones de Allah sean con él) le acontecía algo indeseado, decía:"
-                  }
-            ],
+                    "noteBeforeEs": "Cuando al Profeta (paz y bendiciones de Allah sean con él) le acontecía algo indeseado, decía:",
                         "audioUrls": [
                           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20248.opus"
                         ]
+                  }
+            ],
                   },
       {
             "id": "fadl_salah_ala_nabi",
