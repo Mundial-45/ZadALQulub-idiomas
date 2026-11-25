@@ -2911,7 +2911,7 @@ const adyaData = [
           "itemNumber": 364,
           "subtitleAr": "بَعْدَ وَفَاتِهِ وَإِغْمَاضِ عَيْنَيْهِ",
           "subtitleEs": "Al fallecer y cerrarle los ojos",
-          "text": "اللَّهُمَّ اغْفِرْ لِفُلَانٍ (يُسَمِّيهِ بِاسْمِهِ)، وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ وَنَوِّرْ لَهُ فِيهِ.",
+          "text": "اللَّهُمَّ اغْفِرْ لِفُلاَنٍ\n\n(ثُمَّ يَذْكُرُ اسْمَ الْمَيِّتِ.)\n\nوَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ، وَنَوِّرْ لَهُ فِيهِ.",
           "latin": "Allāhumma-ghfir li-fulān (se dice su nombre), warfaʿ darajatahu fil-mahdiyyīn, wakhlufhu fī ʿaqibihi fil-ghābirīn, waghfir lanā wa-lahu yā Rabbal-ʿālamīn, wafsaḥ lahu fī qabrihi wa-nawwir lahu fīh.",
           "explanationEs": "¡Oh Allah! Perdona a (nombre), eleva su rango entre los guiados, sé su sucesor entre los que quedan de su descendencia, perdónanos a nosotros y a él, Señor de los mundos, amplíale su tumba e ilumínasela. El Profeta ﷺ dijo esto al cerrar los ojos de Abu Salama, y añadió: «No supliquéis por vosotros mismos sino el bien, pues los ángeles dicen “amén” a lo que decís».",
           "note": "رواه مسلم"
@@ -3003,27 +3003,27 @@ const adyaData = [
           "itemNumber": 372,
           "subtitleAr": "الدُّعَاءُ الْعَامُّ لِلْمَيِّتِ فِي صَلَاةِ الْجَنَازَةِ",
           "subtitleEs": "Súplica general en la oración fúnebre",
-          "text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ.",
-          "latin": "Allāhumma-ghfir li-ḥayyinā wa-mayyitinā, wa-shāhidinā wa-ghāʾibinā, wa-ṣaghīrinā wa-kabīrinā, wa-dhakarinā wa-unthānā. Allāhumma man aḥyaytahu minnā fa-aḥyihi ʿalā-l-islām, wa-man tawaffaytahu minnā fa-tawaffahu ʿalā-l-īmān.",
-          "explanationEs": "¡Oh Allah! Perdona a nuestros vivos y a nuestros muertos, a los presentes y a los ausentes, a los pequeños y a los mayores, a los hombres y a las mujeres. ¡Oh Allah! A quien de nosotros hagas vivir, hazlo vivir en el Islam, y a quien de nosotros hagas morir, hazlo morir en la fe. Se dice en la oración fúnebre y se puede repetir en cualquier momento por los difuntos.",
+          "text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ، اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ، وَلاَ تُضِلَّنَا بَعْدَهُ.",
+          "latin": "Allāhumma ighfir li-ḥayyinā wa mayyitinā, wa shāhidinā wa ghāʾibinā, wa ṣaghīrinā wa kabīrinā, wa dhakarinā wa unthānā. Allāhumma man aḥyaytahu minnā fa-aḥyihi ʿalal-islām, wa man tawaffaytahu minnā fa-tawaffahu ʿalal-īmān. Allāhumma lā taḥrimnā ajrah, wa lā tuḍillanā baʿdah.",
+          "explanationEs": "¡Oh Allah! Perdona a nuestros vivos y a nuestros muertos, a los presentes y a los ausentes, a nuestros pequeños y a nuestros grandes, a nuestros hombres y a nuestras mujeres. ¡Oh Allah! A quien de nosotros mantengas con vida, hazlo vivir en el Islam, y a quien hagas morir, hazlo morir en la fe. ¡Oh Allah! No nos prives de su recompensa ni nos extravíes después de él.",
           "note": "رواه أبو داود والترمذي وابن ماجه، وصححه الألباني"
         },
         {
           "itemNumber": 373,
           "subtitleAr": "دُعَاءُ النَّبِيِّ ﷺ لِلْمَيِّتِ",
           "subtitleEs": "Súplica del Profeta ﷺ por el difunto",
-          "text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ -أَوْ مِنْ عَذَابِ النَّارِ-.",
-          "latin": "Allāhumma-ghfir lahu war-ḥamhu, wa-ʿāfihi waʿfu ʿanhu, wa-akrim nuzulahu, wa-wassiʿ mudkhalahu, waghsilhu bil-māʾi wath-thalji wal-barad, wa-naqqihi mina-l-khaṭāyā kamā naqqayta-th-thawba-l-abyaḍa mina-d-danas, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih, wa-zawjan khayran min zawjih, wa-adkhilhu-l-jannah, wa-aʿidhhu min ʿadhābi-l-qabr (aw min ʿadhābi-n-nār).",
-          "explanationEs": "¡Oh Allah! Perdónalo, ten misericordia de él, dale bienestar y discúlpalo; honra su llegada, amplía su entrada, lávalo con agua, nieve y granizo, límpialo de sus faltas como se limpia el vestido blanco de la suciedad, dale una morada mejor que la suya, una familia mejor que la suya y una pareja mejor que la suya, hazle entrar en el Paraíso y presérvalo del castigo de la tumba —o del castigo del Fuego—. Awf ibn Malik dijo que, al oírlo, deseó ser él ese difunto.",
+          "text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ.",
+          "latin": "Allāhumma-ghfir lahu war-ḥamhu, wa-ʿāfihi waʿfu ʿanhu, wa-akrim nuzulahu, wa-wassiʿ mudkhalahu, waghsilhu bil-māʾi wath-thalji wal-barad, wa-naqqihi mina-l-khaṭāyā kamā naqqayta-th-thawba-l-abyaḍa mina-d-danas, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih, wa-zawjan khayran min zawjih, wa-adkhilhu-l-jannah, wa-aʿidhhu min ʿadhābi-l-qabr.",
+          "explanationEs": "¡Oh Allah! Perdónalo, ten misericordia de él, dale bienestar y discúlpalo; honra su llegada, amplía su entrada, lávalo con agua, nieve y granizo, límpialo de sus faltas como se limpia el vestido blanco de la suciedad, dale una morada mejor que la suya, una familia mejor que la suya y una pareja mejor que la suya, hazle entrar en el Paraíso y presérvalo del castigo de la tumba.",
           "note": "رواه مسلم"
         },
         {
           "itemNumber": 374,
           "subtitleAr": "طَلَبُ الْحِفْظِ مِنْ فِتْنَةِ الْقَبْرِ",
           "subtitleEs": "Pedir protección de la prueba de la tumba",
-          "text": "اللَّهُمَّ إِنَّ فُلَانَ بْنَ فُلَانٍ فِي ذِمَّتِكَ وَحَبْلِ جِوَارِكَ، فَقِهِ فِتْنَةَ الْقَبْرِ وَعَذَابَ النَّارِ، وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَمْدِ. اللَّهُمَّ فَاغْفِرْ لَهُ وَارْحَمْهُ، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
-          "latin": "Allāhumma inna fulāna-bna fulānin fī dhimmatika wa-ḥabli jiwārik, fa-qihi fitnata-l-qabri wa-ʿadhāba-n-nār, wa-anta ahlu-l-wafāʾi wal-ḥamd. Allāhumma-ghfir lahu war-ḥamh, innaka anta-l-Ghafūru-r-Raḥīm.",
-          "explanationEs": "¡Oh Allah! Fulano, hijo de fulano, está bajo Tu protección y Tu amparo: presérvalo de la prueba de la tumba y del castigo del Fuego. Tú eres digno de cumplir y de ser alabado. ¡Oh Allah! Perdónalo y ten misericordia de él; Tú eres el Perdonador, el Misericordioso. Se dice mencionando el nombre del difunto y el de su padre.",
+          "text": "اللَّهُمَّ إِنَّ فُلاَنَ بْنَ فُلاَنٍ فِي ذِمَّتِكَ، وَحَبْلِ جِوَارِكَ، فَقِهِ مِنْ فِتْنَةِ الْقَبْرِ، وَعَذَابِ النَّارِ، وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَقِّ، فَاغْفِرْ لَهُ وَارْحَمْهُ إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
+          "latin": "Allāhumma inna fulāna ibna fulān fī dhimmatika, wa ḥabli jiwārik, fa-qihi min fitnati al-qabr, wa ʿadhābi an-nār, wa anta ahlu al-wafāʾi wal-ḥaqq, faghfir lahu warḥamhu innaka anta al-ghafūru ar-raḥīm.",
+          "explanationEs": "¡Oh Allah! Ciertamente (Fulano hijo de Fulano) está bajo Tu protección y Tu amparo; protégelo de la prueba de la tumba y del castigo del Fuego. Tú eres el Dueño del cumplimiento y de la Verdad, perdónalo y ten misericordia de él, ciertamente Tú eres el Absolvedor, el Misericordioso.",
           "note": "رواه أبو داود وابن ماجه، وصححه الألباني"
         }
       ]
