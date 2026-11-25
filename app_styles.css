@@ -807,9 +807,9 @@ h1, h2, h3, #headerTitle,
 #buttonsGrid h3, .group-title { font-family: 'Montserrat', 'Cairo', system-ui, sans-serif !important; }
 /* Citas: ﴿…﴾ con la fuente del Corán y «…» con la del hadiz; el resto del texto, Amiri Quran */
 .inline-quran { font-family: 'KFGQPC Hafs', 'Scheherazade New', serif; font-size: 1.12em; font-weight: 400; line-height: 2.3; }
-.inline-hadith { font-family: 'Scheherazade New', 'Crimson Pro', serif; font-size: 1.12em; }
+.inline-hadith { font-family: 'Lateef', 'Scheherazade New', 'Crimson Pro', serif; font-size: 1.25em; }
 .custom-text-size .inline-quran { font-size: 1.15em; font-weight: 400 !important; line-height: inherit; }
-.custom-text-size .inline-hadith { font-size: 1.08em; }
+.custom-text-size .inline-hadith { font-size: 1.2em; }
 /* Modo oscuro: pie de página, favoritos, cabecera del lector del Corán y guía de transliteración.
    El Tailwind reducido no trae las clases dark:, así que se definen aquí. */
 .dark footer {
