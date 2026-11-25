@@ -2802,7 +2802,7 @@ const azkarData = [
                         "maxCount": 1,
                         "noCounter": true,
                         "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20219.mp3"
+                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20219.opus"
                         ]
                   }
             ]
