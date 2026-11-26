@@ -280,7 +280,7 @@ const adyaData = [
       "latin": "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa anā ʿabduk, wa anā ʿalā ʿahdika wa waʿdika mā staṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka bi-niʿmatika ʿalayya, wa abūʾu laka bi-dhanbī faghfir lī fa-innahū lā yaghfirudh-dhunūba illā ant.",
       "explanationEs": "¡Oh, Allah! Tú eres mi Señor, no hay divinidad digna de adoración excepto Tú. Tú me has creado y yo soy Tu siervo. Me mantengo fiel a Tu pacto y a Tu promesa tanto como puedo.\n\nMe refugio en Ti del mal de lo que he hecho. Reconozco ante Ti Tus bendiciones sobre mí y reconozco mis pecados. Así que perdóname, pues nadie puede perdonar los pecados excepto Tú.",
       "note": "رواه البخاري (6306) - سيد الاستغفار",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2032.opus"]
     },
     {
       "itemNumber": 33,
@@ -489,7 +489,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te pido el perdón y la salud en esta vida y en la otra. ¡Oh Allah! Te pido el perdón y la salud en mi religión, mis asuntos mundanales, mi familia y mis bienes. ¡Oh Allah! Cubre mis faltas y calma mis temores. ¡Oh Allah! Protégeme por delante, por detrás, a mi derecha, a mi izquierda y por encima de mí; y me refugio en Tu grandeza de ser tragado por la tierra.",
       "note": "رواه أبو داود (إسناد صحيح)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2012.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2053.opus"
       ]
     },
     {
@@ -499,7 +499,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Conocedor de lo oculto y de lo manifiesto, Creador de los cielos y de la tierra, Señor de todas las cosas y su Soberano. Testifico que no hay más divinidad que Tú. Me refugio en Ti del mal de mi alma, del mal del Shaitán y de su idolatría, y de cometer un mal contra mí mismo o infligírselo a un musulmán.",
       "note": "رواه الترمذي (إسناد صحيح)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2013.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2054.opus"
       ]
     },
     {
@@ -519,7 +519,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
       "note": "رواه الترمذي (إسناد حسن)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20170.opus"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
       ]
     },
     {
@@ -529,7 +529,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Concédeme salud en mi cuerpo. ¡Oh Allah! Concédeme salud en mi oído. ¡Oh Allah! Concédeme salud en mi vista. No hay más divinidad que Tú. ¡Oh Allah! Me refugio en Ti de la incredulidad y de la pobreza, y me refugio en Ti del castigo de la tumba. No hay más divinidad que Tú.",
       "note": "رواه أبو داود (إسناد حسن)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2010.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2057.opus"
       ]
     },
     {
@@ -1074,7 +1074,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, haz que me baste con lo lícito frente a lo prohibido, y enriquéceme con Tu gracia para no necesitar de nadie más.",
       "note": "سنن الترمذي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20170.opus"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20110.opus"
       ]
     },
     {
@@ -1474,7 +1474,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Tú eres mi Señor; no hay divinidad digna de adoración excepto Tú. Me creaste y soy Tu siervo; me mantengo en Tu pacto y promesa tanto como puedo. Me refugio en Ti del mal que he cometido. Reconozco ante Ti Tus favores sobre mí y reconozco mi pecado. Perdóname, pues nadie perdona los pecados sino Tú. (Súplica del perdón supremo; Sahih al-Bujari)",
       "note": "سيد الاستغفار (صحيح البخاري)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20149.opus"
       ]
     },
     {
@@ -2591,7 +2591,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Haz que lo que es lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor para que no tenga necesidad de nadie más que de Ti.",
       "note": "سنن الترمذي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20170.opus"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20259.opus"
       ]
     },
     {
@@ -2880,7 +2880,7 @@ const adyaData = [
           "explanationEs": "¡Oh Allah! Perdóname, ten misericordia de mí y reúneme con la compañía más elevada. Lo dijo el Profeta ﷺ al final de su vida, apoyado en Aisha. La compañía más elevada son los profetas, los veraces, los mártires y los justos (Corán 4:69). Se dice cuando se sabe que es la enfermedad final, no por desear la muerte.",
           "note": "متفق عليه",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20180.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20360.opus"
           ]
         },
         {
@@ -2910,7 +2910,7 @@ const adyaData = [
           "explanationEs": "No hay divinidad digna de adoración salvo Allah. Ciertamente la muerte tiene agonías. Lo decía el Profeta ﷺ en su última enfermedad mientras se pasaba las manos mojadas por el rostro.",
           "note": "رواه البخاري",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20181.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20363.opus"
           ]
         },
         {
@@ -2922,7 +2922,7 @@ const adyaData = [
           "explanationEs": "¡Oh Allah! Perdona a (nombre), eleva su rango entre los guiados, sé su sucesor entre los que quedan de su descendencia, perdónanos a nosotros y a él, Señor de los mundos, amplíale su tumba e ilumínasela. El Profeta ﷺ dijo esto al cerrar los ojos de Abu Salama, y añadió: «No supliquéis por vosotros mismos sino el bien, pues los ángeles dicen “amén” a lo que decís».",
           "note": "رواه مسلم",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20185.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20364.opus"
           ]
         },
         {
@@ -2933,7 +2933,7 @@ const adyaData = [
           "latin": "Lā ilāha illā Allāhu wallāhu akbar, lā ilāha illā Allāhu waḥdah, lā ilāha illā Allāhu waḥdahu lā sharīka lah, lā ilāha illā Allāhu lahu al-mulku wa lahu al-ḥamd, lā ilāha illā Allāhu wa lā ḥawla wa lā quwwata illā billāh.",
           "explanationEs": "No hay más divinidad que Allah y Allah es el más Grande. No hay más divinidad que Allah, Único. No hay más divinidad que Allah, Único, sin asociados. No hay más divinidad que Allah, Suyo es el reino y Suya es la alabanza. No hay más divinidad que Allah y no hay fuerza ni poder sino en Allah.",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20182.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20378.opus"
           ]
         }
       ]
@@ -2952,7 +2952,7 @@ const adyaData = [
           "explanationEs": "En el nombre de Allah y siguiendo la Sunna del Mensajero de Allah.",
           "note": "رواه أبو داود والترمذي وابن ماجه",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20193.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20365.opus"
           ]
         },
         {
@@ -2973,7 +2973,7 @@ const adyaData = [
           "explanationEs": "¡Oh Allah! Perdónalo. ¡Oh Allah! Hazlo firme. Es una fórmula que concreta lo que ordena el hadiz anterior; los sabios explican que se puede decir con estas u otras palabras parecidas. No es un texto transmitido literalmente.",
           "note": "صيغة مأخوذة من شرح الحديث السابق",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20194.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20367.opus"
           ]
         },
         {
@@ -2985,7 +2985,7 @@ const adyaData = [
           "explanationEs": "La paz sea con ustedes, habitantes de estas moradas, creyentes y musulmanes. Si Allah quiere, nos reuniremos con ustedes. Ustedes nos precedieron y nosotros los seguiremos. Pido a Allah bienestar para nosotros y para ustedes.",
           "note": "رواه مسلم",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20195.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20368.opus"
           ]
         }
       ]
@@ -3040,7 +3040,7 @@ const adyaData = [
           "explanationEs": "¡Oh Allah! Perdona a nuestros vivos y a nuestros muertos, a los presentes y a los ausentes, a nuestros pequeños y a nuestros grandes, a nuestros hombres y a nuestras mujeres. ¡Oh Allah! A quien de nosotros mantengas con vida, hazlo vivir en el Islam, y a quien hagas morir, hazlo morir en la fe. ¡Oh Allah! No nos prives de su recompensa ni nos extravíes después de él.",
           "note": "رواه أبو داود والترمذي وابن ماجه، وصححه الألباني",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20187.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20372.opus"
           ]
         },
         {
@@ -3052,7 +3052,7 @@ const adyaData = [
           "explanationEs": "¡Oh Allah! Perdónalo, ten misericordia de él, dale bienestar y discúlpalo; honra su llegada, amplía su entrada, lávalo con agua, nieve y granizo, límpialo de sus faltas como se limpia el vestido blanco de la suciedad, dale una morada mejor que la suya, una familia mejor que la suya y una pareja mejor que la suya, hazle entrar en el Paraíso y presérvalo del castigo de la tumba.",
           "note": "رواه مسلم",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20186.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20373.opus"
           ]
         },
         {
@@ -3064,7 +3064,7 @@ const adyaData = [
           "explanationEs": "¡Oh Allah! Ciertamente (Fulano hijo de Fulano) está bajo Tu protección y Tu amparo; protégelo de la prueba de la tumba y del castigo del Fuego. Tú eres el Dueño del cumplimiento y de la Verdad, perdónalo y ten misericordia de él, ciertamente Tú eres el Absolvedor, el Misericordioso.",
           "note": "رواه أبو داود وابن ماجه، وصححه الألباني",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20188.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20374.opus"
           ]
         },
         {
@@ -3075,7 +3075,7 @@ const adyaData = [
           "latin": "Allāhumma ʿabduka wabnu amatika iḥtāja ilā raḥmatik, wa anta ghaniyyun ʿan ʿadhābih, in kāna muḥsinan fa-zid fī ḥasanātih, wa in kāna musīʾan fa-tajāwaz ʿanh.",
           "explanationEs": "¡Oh Allah! Tu siervo e hijo de Tu sierva está necesitado de Tu misericordia, y Tú no necesitas de su castigo. Si fue benefactor, aumenta sus buenas obras; y si fue pecador, pasa por alto sus faltas.",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20189.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20379.opus"
           ]
         }
       ]
@@ -3094,7 +3094,7 @@ const adyaData = [
           "explanationEs": "¡Oh Allah! Hazlo para nosotros un adelantado, un precursor y una recompensa. Al-Hasan al-Basri recitaba la Fátiha en la oración fúnebre por un niño y decía esto. Como el niño no tiene pecados, no se pide perdón por él: se pide misericordia y se suplica por sus padres.",
           "note": "أثر عن الحسن البصري، علّقه البخاري ووصله عبد الرزاق وابن أبي شيبة",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20191.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20375.opus"
           ]
         },
         {
@@ -3106,7 +3106,7 @@ const adyaData = [
           "explanationEs": "¡Oh Allah! Presérvalo del castigo de la tumba. ¡Oh Allah! Hazlo un adelantado y un tesoro para sus padres, y un intercesor aceptado. ¡Oh Allah! Haz pesar con él sus balanzas, engrandece con él su recompensa, reúnelo con los justos de los creyentes, ponlo bajo el cuidado de Ibrahim, protégelo con Tu misericordia del castigo del Infierno, dale una morada mejor que la suya y una familia mejor que la suya. ¡Oh Allah! Perdona a nuestros antepasados, a los que se nos adelantaron y a quienes nos precedieron en la fe. Es la fórmula que citan los juristas (Ibn Qudama); Ibn Uzaymin dijo que no toda ella es transmitida, pero que es una buena súplica.",
           "note": "ذكره ابن قدامة في المغني، وهو في حصن المسلم",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20190.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20376.opus"
           ]
         },
         {
@@ -3133,7 +3133,7 @@ const adyaData = [
           "latin": "Innā lillāhi wa innā ilayhi rājiʿūn, Allāhummaʾ-jurnī fī muṣībatī, wa akhlif lī khayran minhā.",
           "explanationEs": "Ciertamente pertenecemos a Allah y a Él hemos de retornar. ¡Oh Allah! Recompénsame en mi desgracia y reemplázamela por algo mejor.",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20184.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20380.opus"
           ]
         },
         {
@@ -3144,7 +3144,7 @@ const adyaData = [
           "latin": "Inna lillāhi mā akhadha, wa lahu mā aʿṭā, wa kullu shayʾin ʿindahu bi-ajalin musammā... fal-taṣbir wal-taḥtasib. \n\nAʿẓama Allāhu ajrak, wa aḥsana ʿazāʾak, wa ghafara li-mayyitik.",
           "explanationEs": "Ciertamente a Allah pertenece lo que toma y lo que da, y todo para Él tiene un plazo fijado... Ten paciencia y busca la recompensa divina. \n\nQue Allah engrandezca tu recompensa, consolide tu consuelo y perdone a tu difunto.",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20192.opus"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20381.opus"
           ]
         }
       ]

@@ -63,6 +63,11 @@
     if (d.ver < 3) { migrate3(d); d.ver = 3; wr(K_DATA, d); }
     if (d.ver < 4) { migrate4(d); d.ver = 4; wr(K_DATA, d); }
     if (d.ver < 5) { migrate5(d); d.ver = 5; wr(K_DATA, d); }
+    var fixedRos = false;
+    d.routines.forEach(function (r) { r.acts.forEach(function (a) {
+      if (a.category === 'azkar' && ['fadl_salah_ala_nabi', 'istighfar_tawbah', 'fadl_tasbih_tahlil', 'kayfa_yusabbih_nabi'].indexOf(a.contentId) >= 0) { a.category = 'rosario'; fixedRos = true; }
+    }); });
+    if (fixedRos) wr(K_DATA, d);
     if (!d.routines.some(function (r) { return r.id === d.active; })) d.active = d.routines[0].id;
     return d;
   };

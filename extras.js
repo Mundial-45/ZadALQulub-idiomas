@@ -212,7 +212,7 @@
     { id: 'rizq', emo: '🤲', ar: 'أَطْلُبُ الرِّزْقَ', es: 'Busco sustento',
       groups: [['adya', 'adya_rizq'], ['munajat', 'sustento'], ['azkar', 'shadaid']] },
     { id: 'tawba', emo: '💧', ar: 'أُرِيدُ أَنْ أَتُوبَ', es: 'Quiero arrepentirme',
-      groups: [['azkar', 'istighfar_tawbah'], ['adya', 'adya_tawba_maghfirah'], ['munajat', 'perdon'], ['munajat', 'arrepentimiento']] },
+      groups: [['rosario', 'istighfar_tawbah'], ['adya', 'adya_tawba_maghfirah'], ['munajat', 'perdon'], ['munajat', 'arrepentimiento']] },
     { id: 'protect', emo: '🛡️', ar: 'أَحْتَاجُ إِلَى الْحِمَايَةِ', es: 'Necesito protección',
       groups: [['azkar', 'sabah'], ['azkar', 'masaa'], ['azkar', 'waswasa'], ['azkar', 'radd_kayd_shayatin'], ['azkar', 'himayat_din'], ['munajat', 'refugio'], ['ruqyah', 'ruqyah_shariyah_complete_healing'], ['ruqyah', 'ruqyah_bayt']] },
     { id: 'grief', emo: '😔', ar: 'أَنَا حَزِينٌ أَوْ فَقَدْتُ عَزِيزًا', es: 'Estoy triste o de luto',

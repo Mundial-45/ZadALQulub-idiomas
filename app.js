@@ -720,70 +720,6 @@ function sharedTextNorm(s) {
   return String(s || '').normalize('NFD').replace(/[\u0300-\u036f\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
     .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\p{L}\p{N}]/gu, '');
 }
-// Aviso solo para el administrador: audio ya terminado (formato .opus o grupos de la mañana/tarde/sueño/despertar).
-const AUDIO_DONE_GROUPS = ['sabah', 'masaa', 'nawm', 'istiyqadh'];
-function isAudioDone(item, groupId) {
-  if (!item || item.isInfo) return false;
-  const list = Array.isArray(item.audioUrls) && item.audioUrls.length ? item.audioUrls : (item.audioUrl ? [item.audioUrl] : []);
-  if (item.audioConfirmed === true) return true;
-  if (!list.length) return false;
-  return AUDIO_DONE_GROUPS.indexOf(groupId) !== -1 || list.every(u => /\.opus(\?|$)/i.test(String(u)));
-}
-function renderAudioDoneBadge(item, isEs) {
-  if (typeof isAdminMode !== 'function' || !isAdminMode() || !item || item.isInfo) return '';
-  const gid = item._g || (currentGroup && currentGroup.id);
-  if (currentSection !== 'azkar' || !isAudioDone(item, gid)) return '';
-  const label = isEs ? 'Audio ya hecho' : 'الصوت جاهز';
-  return `<div data-no-share class="zad-audio-done" title="${label}" aria-label="${label}"><span class="zad-audio-check">✓</span> ${label}</div>`;
-}
-
-// Grupo virtual solo para el administrador: tarjetas de azkar cuyo audio aún no está hecho.
-// Se calcula al abrirlo, así una tarjeta desaparece sola cuando su audio queda hecho.
-const AUDIO_PENDING_ID = 'audio_pendiente';
-function buildPendingAudioGroup() {
-  const m = getSectionModule('azkar');
-  const groups = m && typeof m.getGroups === 'function' ? m.getGroups() : [];
-  const items = [];
-  groups.forEach(g => { applyPendingEditsToGroup(g, 'azkar'); (g.items || []).forEach(it => {
-    if (!it || it.isInfo || isAudioDone(it, g.id)) return;
-    items.push(Object.assign({}, it, { _g: g.id, _gTitleAr: g.titleAr, _gTitleEs: g.titleEs }));
-  }); });
-  return { id: AUDIO_PENDING_ID, titleAr: 'صوت لم يُنجز بعد', titleEs: 'Audio pendiente', synthetic: true, items };
-}
-// Confirma una tarjeta de «Audio pendiente» sin cambiar su audio: guarda audioConfirmed:true como edición temporal.
-function confirmPendingAudio(index) {
-  if (!currentGroup || !currentGroup.synthetic || !currentGroup.items[index]) return;
-  const it = currentGroup.items[index];
-  const m = getSectionModule('azkar');
-  const real = m && typeof m.findGroup === 'function' ? m.findGroup(it._g) : null;
-  const ri = real ? real.items.findIndex(x => Number(x.itemNumber) === Number(it.itemNumber)) : -1;
-  if (ri < 0) return;
-  const existing = getPendingEdit('azkar', real.id, ri);
-  const original = existing ? existing.originalItem : JSON.parse(JSON.stringify(real.items[ri]));
-  const updated = JSON.parse(JSON.stringify(existing ? existing.updatedItem : real.items[ri]));
-  updated.audioConfirmed = true;
-  let occurrence = 0;
-  for (let i = 0; i < ri; i++) { const p = getBaselineItem('azkar', real.id, i, real.items[i]); if (p && p.text === original.text) occurrence++; }
-  const entry = { section: 'azkar', groupId: real.id, index: ri, filePath: EDITOR_FILES.azkar, originalItem: original, updatedItem: updated, occurrence: existing ? existing.occurrence : occurrence };
-  const ei = pendingItemEdits.findIndex(p => p.section === 'azkar' && p.groupId === real.id && p.index === ri);
-  if (ei >= 0) pendingItemEdits[ei] = entry; else pendingItemEdits.push(entry);
-  real.items[ri] = updated;
-  persistPendingItemEdits();
-  currentGroup = buildPendingAudioGroup();
-  renderGroupItems();
-  showToast(currentLang === 'es' ? 'Audio confirmado. Pendiente de enviar a GitHub.' : 'تم تأكيد الصوت. لم يُرسل إلى GitHub بعد.');
-}
-function renderConfirmAudioBtn(item, index, isEs) {
-  if (!item || !item._g || !currentGroup || !currentGroup.synthetic) return '';
-  const label = isEs ? 'Confirmar audio sin cambiarlo' : 'تأكيد الصوت دون تغييره';
-  return `<div data-no-share class="flex justify-center"><button type="button" onclick="confirmPendingAudio(${index})" class="zad-confirm-audio">✓ ${label}</button></div>`;
-}
-function renderPendingOrigin(item, isEs) {
-  if (!item || !item._g || !currentGroup || !currentGroup.synthetic) return '';
-  const t = isEs ? (item._gTitleEs || item._gTitleAr) : (item._gTitleAr || item._gTitleEs);
-  return `<div data-no-share class="zad-shared-note" dir="${isEs ? 'ltr' : 'rtl'}"><span>${isEs ? 'Grupo:' : 'المجموعة:'}</span> <a href="#" class="zad-xref zad-chip-sm" data-xs="azkar" data-xg="${item._g}" data-xn="${Number(item.itemNumber) || ''}">${t} · ${isEs ? 'n.º ' : 'رقم '}${item.itemNumber || ''}</a></div>`;
-}
-
 function renderSharedTextNotice(item, isEs) {
   if (typeof isAdminMode !== 'function' || !isAdminMode() || !item || item.isInfo || !currentSection) return '';
   const key = sharedTextNorm(item.text);
@@ -947,7 +883,7 @@ const GROUP_ID_ALIASES = {
   'azkar|qabla_wudu': 'azkar|wudu', 'azkar|bada_wudu': 'azkar|wudu',
   'azkar|khuruj_manzil': 'azkar|manzil', 'azkar|dukhul_manzil': 'azkar|manzil',
   'azkar|dhahab_masjid': 'azkar|masjid', 'azkar|dukhul_masjid': 'azkar|masjid', 'azkar|khuruj_masjid': 'azkar|masjid',
-  'azkar|istiftah_salah': 'azkar|salat', 'azkar|ruku': 'azkar|salat', 'azkar|raf_ruku': 'azkar|salat', 'azkar|sujud': 'azkar|salat', 'azkar|jalsa_sajdatayn': 'azkar|salat', 'azkar|sujud_tilawa': 'azkar|salat', 'azkar|tashahhud': 'azkar|salat', 'azkar|salah_ala_nabi_tashahhud': 'azkar|salat', 'azkar|dua_bada_tashahhud': 'azkar|salat',
+  'azkar|istiftah_salah': 'azkar|salat', 'azkar|ruku': 'azkar|salat', 'azkar|raf_ruku': 'azkar|salat', 'azkar|sujud': 'azkar|salat', 'azkar|jalsa_sajdatayn': 'azkar|salat', 'azkar|tashahhud': 'azkar|salat', 'azkar|salah_ala_nabi_tashahhud': 'azkar|salat', 'azkar|dua_bada_tashahhud': 'azkar|salat',
   'azkar|taqallub_firash': 'azkar|layl', 'azkar|faza_nawm': 'azkar|layl', 'azkar|ruya_hulm': 'azkar|layl',
   'azkar|qunut_witr': 'azkar|witr', 'azkar|azkar_bada_witr': 'azkar|witr',
   'azkar|hamm_hazan': 'azkar|karb_khawf', 'azkar|karb': 'azkar|karb_khawf', 'azkar|liqa_aduw': 'azkar|karb_khawf', 'azkar|khawf_zulm_sultan': 'azkar|karb_khawf', 'azkar|dua_ala_aduw': 'azkar|karb_khawf', 'azkar|khawf_qawm': 'azkar|karb_khawf',
@@ -1002,12 +938,100 @@ const ITEM_MOVES = {
   'azkar|janaiz|192': 'adya|adya_musiba|381', 'azkar|janaiz|193': 'adya|adya_ba3d_dafn|365', 'azkar|janaiz|194': 'adya|adya_ba3d_dafn|367', 'azkar|janaiz|195': 'adya|adya_ba3d_dafn|368'
 };
 
-function normaliseItemId(id) {
+// Renumeración de azkar (números por orden de archivo): los favoritos guardados con el número antiguo se pasan UNA vez al nuevo.
+const AZKAR_NUM_REMAP_V3 = {
+  'azkar|sabah|21': 'azkar|sabah|20', 'azkar|sabah|22': 'azkar|sabah|21', 'azkar|sabah|23': 'azkar|sabah|22', 'azkar|sabah|24': 'azkar|sabah|23',
+  'azkar|sabah|25': 'azkar|sabah|24', 'azkar|masaa|26': 'azkar|masaa|25', 'azkar|masaa|27': 'azkar|masaa|26', 'azkar|masaa|28': 'azkar|masaa|27',
+  'azkar|masaa|29': 'azkar|masaa|28', 'azkar|masaa|30': 'azkar|masaa|29', 'azkar|masaa|31': 'azkar|masaa|30', 'azkar|masaa|32': 'azkar|masaa|31',
+  'azkar|masaa|33': 'azkar|masaa|32', 'azkar|masaa|34': 'azkar|masaa|33', 'azkar|masaa|35': 'azkar|masaa|34', 'azkar|masaa|36': 'azkar|masaa|35',
+  'azkar|masaa|37': 'azkar|masaa|36', 'azkar|masaa|38': 'azkar|masaa|37', 'azkar|masaa|39': 'azkar|masaa|38', 'azkar|masaa|40': 'azkar|masaa|39',
+  'azkar|masaa|41': 'azkar|masaa|40', 'azkar|masaa|42': 'azkar|masaa|41', 'azkar|masaa|43': 'azkar|masaa|42', 'azkar|masaa|44': 'azkar|masaa|43',
+  'azkar|masaa|45': 'azkar|masaa|44', 'azkar|masaa|47': 'azkar|masaa|45', 'azkar|masaa|48': 'azkar|masaa|46', 'azkar|masaa|49': 'azkar|masaa|47',
+  'azkar|masaa|50': 'azkar|masaa|48', 'azkar|nawm|51': 'azkar|nawm|49', 'azkar|nawm|52': 'azkar|nawm|50', 'azkar|nawm|53': 'azkar|nawm|51',
+  'azkar|nawm|54': 'azkar|nawm|52', 'azkar|nawm|55': 'azkar|nawm|53', 'azkar|nawm|56': 'azkar|nawm|54', 'azkar|nawm|57': 'azkar|nawm|55',
+  'azkar|nawm|58': 'azkar|nawm|56', 'azkar|nawm|59': 'azkar|nawm|57', 'azkar|nawm|60': 'azkar|nawm|58', 'azkar|nawm|61': 'azkar|nawm|59',
+  'azkar|nawm|62': 'azkar|nawm|60', 'azkar|nawm|63': 'azkar|nawm|61', 'azkar|nawm|64': 'azkar|nawm|62', 'azkar|nawm|65': 'azkar|nawm|63',
+  'azkar|nawm|66': 'azkar|nawm|64', 'azkar|istiyqadh|67': 'azkar|istiyqadh|65', 'azkar|istiyqadh|68': 'azkar|istiyqadh|66',
+  'azkar|istiyqadh|69': 'azkar|istiyqadh|67', 'azkar|istiyqadh|70': 'azkar|istiyqadh|68', 'azkar|layl|142': 'azkar|layl|69',
+  'azkar|layl|143': 'azkar|layl|70', 'azkar|layl|144': 'azkar|layl|71', 'azkar|khala|76': 'azkar|khala|72', 'azkar|khala|77': 'azkar|khala|73',
+  'azkar|wudu|78': 'azkar|wudu|74', 'azkar|wudu|79': 'azkar|wudu|75', 'azkar|wudu|80': 'azkar|wudu|76', 'azkar|wudu|81': 'azkar|wudu|77',
+  'azkar|masjid|85': 'azkar|masjid|78', 'azkar|masjid|86': 'azkar|masjid|79', 'azkar|masjid|87': 'azkar|masjid|80',
+  'azkar|azkar_adhan|88': 'azkar|azkar_adhan|81', 'azkar|azkar_adhan|89': 'azkar|azkar_adhan|82', 'azkar|azkar_adhan|90': 'azkar|azkar_adhan|83',
+  'azkar|azkar_adhan|91': 'azkar|azkar_adhan|84', 'azkar|azkar_adhan|92': 'azkar|azkar_adhan|85', 'azkar|salat|93': 'azkar|salat|86',
+  'azkar|salat|94': 'azkar|salat|87', 'azkar|salat|95': 'azkar|salat|88', 'azkar|salat|96': 'azkar|salat|89', 'azkar|salat|97': 'azkar|salat|90',
+  'azkar|salat|98': 'azkar|salat|91', 'azkar|salat|99': 'azkar|salat|92', 'azkar|salat|100': 'azkar|salat|93', 'azkar|salat|101': 'azkar|salat|94',
+  'azkar|salat|102': 'azkar|salat|95', 'azkar|salat|103': 'azkar|salat|96', 'azkar|salat|104': 'azkar|salat|97', 'azkar|salat|105': 'azkar|salat|98',
+  'azkar|salat|106': 'azkar|salat|99', 'azkar|salat|107': 'azkar|salat|100', 'azkar|salat|108': 'azkar|salat|101', 'azkar|salat|109': 'azkar|salat|102',
+  'azkar|salat|110': 'azkar|salat|103', 'azkar|salat|111': 'azkar|salat|104', 'azkar|salat|112': 'azkar|salat|105', 'azkar|salat|113': 'azkar|salat|106',
+  'azkar|salat|114': 'azkar|salat|107', 'azkar|salat|115': 'azkar|salat|108', 'azkar|salat|118': 'azkar|salat|109', 'azkar|salat|119': 'azkar|salat|110',
+  'azkar|salat|120': 'azkar|salat|111', 'azkar|salat|121': 'azkar|salat|112', 'azkar|salat|123': 'azkar|salat|113', 'azkar|salat|124': 'azkar|salat|114',
+  'azkar|salat|125': 'azkar|salat|115', 'azkar|salat|126': 'azkar|salat|116', 'azkar|salat|127': 'azkar|salat|117', 'azkar|salat|128': 'azkar|salat|118',
+  'azkar|salat|129': 'azkar|salat|119', 'azkar|salat|130': 'azkar|salat|120', 'azkar|azkar_bada_salah|132': 'azkar|azkar_bada_salah|121',
+  'azkar|azkar_bada_salah|133': 'azkar|azkar_bada_salah|122', 'azkar|azkar_bada_salah|134': 'azkar|azkar_bada_salah|123',
+  'azkar|azkar_bada_salah|135': 'azkar|azkar_bada_salah|124', 'azkar|azkar_bada_salah|137': 'azkar|azkar_bada_salah|125',
+  'azkar|azkar_bada_salah|138': 'azkar|azkar_bada_salah|126', 'azkar|azkar_bada_salah|139': 'azkar|azkar_bada_salah|127',
+  'azkar|azkar_bada_salah|140': 'azkar|azkar_bada_salah|128', 'azkar|sujud_tilawa|116': 'azkar|sujud_tilawa|129',
+  'azkar|sujud_tilawa|117': 'azkar|sujud_tilawa|130', 'azkar|witr|146': 'azkar|witr|131', 'azkar|witr|147': 'azkar|witr|132',
+  'azkar|witr|148': 'azkar|witr|133', 'azkar|witr|149': 'azkar|witr|134', 'azkar|istikhara|141': 'azkar|istikhara|135',
+  'azkar|karb_khawf|150': 'azkar|karb_khawf|136', 'azkar|karb_khawf|151': 'azkar|karb_khawf|137', 'azkar|karb_khawf|152': 'azkar|karb_khawf|138',
+  'azkar|karb_khawf|153': 'azkar|karb_khawf|139', 'azkar|karb_khawf|154': 'azkar|karb_khawf|140', 'azkar|karb_khawf|155': 'azkar|karb_khawf|141',
+  'azkar|karb_khawf|156': 'azkar|karb_khawf|142', 'azkar|karb_khawf|157': 'azkar|karb_khawf|143', 'azkar|karb_khawf|158': 'azkar|karb_khawf|144',
+  'azkar|karb_khawf|159': 'azkar|karb_khawf|145', 'azkar|karb_khawf|160': 'azkar|karb_khawf|146', 'azkar|karb_khawf|161': 'azkar|karb_khawf|147',
+  'azkar|karb_khawf|162': 'azkar|karb_khawf|148', 'azkar|waswasa|163': 'azkar|waswasa|149', 'azkar|waswasa|164': 'azkar|waswasa|150',
+  'azkar|waswasa|165': 'azkar|waswasa|151', 'azkar|waswasa|166': 'azkar|waswasa|152', 'azkar|waswasa|167': 'azkar|waswasa|153',
+  'azkar|waswasa|168': 'azkar|waswasa|154', 'azkar|waswasa|169': 'azkar|waswasa|155', 'azkar|shadaid|170': 'azkar|shadaid|156',
+  'azkar|shadaid|171': 'azkar|shadaid|157', 'azkar|shadaid|172': 'azkar|shadaid|158', 'azkar|shadaid|173': 'azkar|shadaid|159',
+  'azkar|shadaid|174': 'azkar|shadaid|160', 'azkar|amr_yakrahuh|248': 'azkar|amr_yakrahuh|161',
+  'azkar|khashya_isabat_ayn|274': 'azkar|khashya_isabat_ayn|162', 'azkar|ind_faza|275': 'azkar|ind_faza|163',
+  'azkar|radd_kayd_shayatin|277': 'azkar|radd_kayd_shayatin|164', 'azkar|himayat_din|233': 'azkar|himayat_din|165',
+  'azkar|himayat_din|234': 'azkar|himayat_din|166', 'azkar|himayat_din|235': 'azkar|himayat_din|167', 'azkar|libas|71': 'azkar|libas|168',
+  'azkar|libas|72': 'azkar|libas|169', 'azkar|libas|73': 'azkar|libas|170', 'azkar|libas|74': 'azkar|libas|171', 'azkar|libas|75': 'azkar|libas|172',
+  'azkar|manzil|82': 'azkar|manzil|173', 'azkar|manzil|83': 'azkar|manzil|174', 'azkar|manzil|84': 'azkar|manzil|175',
+  'azkar|taam_siyam|206': 'azkar|taam_siyam|176', 'azkar|taam_siyam|207': 'azkar|taam_siyam|177', 'azkar|taam_siyam|208': 'azkar|taam_siyam|178',
+  'azkar|taam_siyam|209': 'azkar|taam_siyam|179', 'azkar|taam_siyam|210': 'azkar|taam_siyam|180', 'azkar|taam_siyam|211': 'azkar|taam_siyam|181',
+  'azkar|taam_siyam|212': 'azkar|taam_siyam|182', 'azkar|taam_siyam|213': 'azkar|taam_siyam|183', 'azkar|taam_siyam|214': 'azkar|taam_siyam|184',
+  'azkar|taam_siyam|216': 'azkar|taam_siyam|185', 'azkar|safar_all|236': 'azkar|safar_all|186', 'azkar|safar_all|237': 'azkar|safar_all|187',
+  'azkar|safar_all|238': 'azkar|safar_all|188', 'azkar|safar_all|239': 'azkar|safar_all|189', 'azkar|safar_all|240': 'azkar|safar_all|190',
+  'azkar|safar_all|241': 'azkar|safar_all|191', 'azkar|safar_all|242': 'azkar|safar_all|192', 'azkar|safar_all|243': 'azkar|safar_all|193',
+  'azkar|safar_all|244': 'azkar|safar_all|194', 'azkar|safar_all|245': 'azkar|safar_all|195', 'azkar|safar_all|246': 'azkar|safar_all|196',
+  'azkar|safar_all|247': 'azkar|safar_all|197', 'azkar|marid|177': 'azkar|marid|198', 'azkar|marid|178': 'azkar|marid|199',
+  'azkar|marid|179': 'azkar|marid|200', 'azkar|waja_fi_jasad|273': 'azkar|waja_fi_jasad|201', 'azkar|zawaj|220': 'azkar|zawaj|202',
+  'azkar|zawaj|221': 'azkar|zawaj|203', 'azkar|zawaj|222': 'azkar|zawaj|204', 'azkar|awlad|175': 'azkar|awlad|205', 'azkar|awlad|176': 'azkar|awlad|206',
+  'azkar|dhabh_nahr|276': 'azkar|dhabh_nahr|207', 'azkar|amr_yasurruh|272': 'azkar|amr_yasurruh|208',
+  'azkar|taajjub_amr_sarr|270': 'azkar|taajjub_amr_sarr|209', 'azkar|taajjub_amr_sarr|271': 'azkar|taajjub_amr_sarr|210',
+  'azkar|muamala|223': 'azkar|muamala|211', 'azkar|muamala|224': 'azkar|muamala|212', 'azkar|muamala|225': 'azkar|muamala|213',
+  'azkar|muamala|226': 'azkar|muamala|214', 'azkar|muamala|228': 'azkar|muamala|215', 'azkar|muamala|229': 'azkar|muamala|216',
+  'azkar|muamala|230': 'azkar|muamala|217', 'azkar|muamala|231': 'azkar|muamala|218', 'azkar|muamala|232': 'azkar|muamala|219',
+  'azkar|salam|254': 'azkar|salam|220', 'azkar|salam|255': 'azkar|salam|221', 'azkar|salam|256': 'azkar|salam|222', 'azkar|salam|257': 'azkar|salam|223',
+  'azkar|utas|218': 'azkar|utas|224', 'azkar|utas|219': 'azkar|utas|225', 'azkar|dua_liman_sababtah|260': 'azkar|dua_liman_sababtah|226',
+  'azkar|madh_muslim|261': 'azkar|madh_muslim|227', 'azkar|idha_zukkiya|262': 'azkar|idha_zukkiya|228',
+  'azkar|anwa_khayr_adab|297': 'azkar|anwa_khayr_adab|229', 'azkar|rih_matar|196': 'azkar|rih_matar|230', 'azkar|rih_matar|197': 'azkar|rih_matar|231',
+  'azkar|rih_matar|198': 'azkar|rih_matar|232', 'azkar|rih_matar|199': 'azkar|rih_matar|233', 'azkar|rih_matar|200': 'azkar|rih_matar|234',
+  'azkar|rih_matar|201': 'azkar|rih_matar|235', 'azkar|rih_matar|202': 'azkar|rih_matar|236', 'azkar|rih_matar|203': 'azkar|rih_matar|237',
+  'azkar|rih_matar|204': 'azkar|rih_matar|238', 'azkar|rih_matar|205': 'azkar|rih_matar|239', 'azkar|hayawan|258': 'azkar|hayawan|240',
+  'azkar|hayawan|259': 'azkar|hayawan|241', 'azkar|fadl_salah_ala_nabi|249': 'rosario|fadl_salah_ala_nabi|1',
+  'azkar|fadl_salah_ala_nabi|250': 'rosario|fadl_salah_ala_nabi|2', 'azkar|fadl_salah_ala_nabi|251': 'rosario|fadl_salah_ala_nabi|3',
+  'azkar|fadl_salah_ala_nabi|252': 'rosario|fadl_salah_ala_nabi|4', 'azkar|fadl_salah_ala_nabi|253': 'rosario|fadl_salah_ala_nabi|5',
+  'azkar|istighfar_tawbah|278': 'rosario|istighfar_tawbah|6', 'azkar|istighfar_tawbah|279': 'rosario|istighfar_tawbah|7',
+  'azkar|istighfar_tawbah|280': 'rosario|istighfar_tawbah|8', 'azkar|istighfar_tawbah|281': 'rosario|istighfar_tawbah|9',
+  'azkar|istighfar_tawbah|282': 'rosario|istighfar_tawbah|10', 'azkar|istighfar_tawbah|283': 'rosario|istighfar_tawbah|11',
+  'azkar|fadl_tasbih_tahlil|284': 'rosario|fadl_tasbih_tahlil|12', 'azkar|fadl_tasbih_tahlil|285': 'rosario|fadl_tasbih_tahlil|13',
+  'azkar|fadl_tasbih_tahlil|286': 'rosario|fadl_tasbih_tahlil|14', 'azkar|fadl_tasbih_tahlil|287': 'rosario|fadl_tasbih_tahlil|15',
+  'azkar|fadl_tasbih_tahlil|288': 'rosario|fadl_tasbih_tahlil|16', 'azkar|fadl_tasbih_tahlil|289': 'rosario|fadl_tasbih_tahlil|17',
+  'azkar|fadl_tasbih_tahlil|290': 'rosario|fadl_tasbih_tahlil|18', 'azkar|fadl_tasbih_tahlil|291': 'rosario|fadl_tasbih_tahlil|19',
+  'azkar|fadl_tasbih_tahlil|292': 'rosario|fadl_tasbih_tahlil|20', 'azkar|fadl_tasbih_tahlil|293': 'rosario|fadl_tasbih_tahlil|21',
+  'azkar|fadl_tasbih_tahlil|294': 'rosario|fadl_tasbih_tahlil|22', 'azkar|fadl_tasbih_tahlil|295': 'rosario|fadl_tasbih_tahlil|23',
+  'azkar|kayfa_yusabbih_nabi|296': 'rosario|kayfa_yusabbih_nabi|24'
+};
+const ZAD_FAV_REMAP_V3_FLAG = 'zad_fav_remap_v3';
+
+function normaliseItemId(id, useMoves) {
   const parts = String(id || '').split('|');
   if (parts.length !== 3) return id;
   const alias = GROUP_ID_ALIASES[parts[0] + '|' + parts[1]];
   const resolved = alias ? alias + '|' + parts[2] : id;
-  return ITEM_MOVES[resolved] || resolved;
+  // ITEM_MOVES usa numeración antigua: solo en la migración única (si no, chocaría con los números nuevos).
+  return (useMoves && ITEM_MOVES[resolved]) || resolved;
 }
 
 function findItemById(id) {
@@ -1027,12 +1051,16 @@ function loadFavorites() {
     favorites = Array.isArray(saved) ? saved : [];
     // Pasar los favoritos de grupos que se han unido a su grupo nuevo.
     const remapOnce = !safeGetStorage(ZAD_FAV_REMAP_FLAG);
-    const normalised = favorites.map(normaliseItemId).map(function (id) {
+    const remapV3 = !safeGetStorage(ZAD_FAV_REMAP_V3_FLAG);
+    const normalised = favorites.map(function (id) { return normaliseItemId(id, remapV3); }).map(function (id) {
       const target = AZKAR_ITEM_REMAP_V2[id];
       if (!target) return id;
       return (remapOnce || id.indexOf('azkar|waswasa_shadaid|') === 0) ? target : id;
     }).filter(function (id, i, arr) { return arr.indexOf(id) === i; });
     if (remapOnce) safeSetStorage(ZAD_FAV_REMAP_FLAG, '1');
+    if (remapV3) { for (let i = 0; i < normalised.length; i++) { const t = AZKAR_NUM_REMAP_V3[normalised[i]]; if (t) normalised[i] = t; } safeSetStorage(ZAD_FAV_REMAP_V3_FLAG, '1'); }
+    const dedup = normalised.filter(function (id, i, arr) { return arr.indexOf(id) === i; });
+    normalised.length = 0; Array.prototype.push.apply(normalised, dedup);
     if (normalised.join() !== favorites.join()) {
       favorites = normalised;
       safeSetStorage(FAV_IDS_KEY, JSON.stringify(favorites));
@@ -1131,7 +1159,7 @@ function goHome(skipPushState = false) {
 
 // Carga de secciones bajo demanda: cada archivo de datos se carga con un <script> dinámico
 // (no con fetch(), que falla en file:///android_asset) la primera vez que se necesita.
-const SECTION_FILES = { azkar: 'azkar.js', adya: 'adya.js', munajat: 'munajat.js', ruqyah: 'ruqya.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js', ramadan: 'ramadan.js' };
+const SECTION_FILES = { azkar: 'azkar.js', adya: 'adya.js', munajat: 'munajat.js', ruqyah: 'ruqya.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js', ramadan: 'ramadan.js', rosario: 'rosario.js' };
 const sectionLoadPromises = {};
 
 function isSectionLoaded(sec) {
@@ -1226,8 +1254,7 @@ function getFolder(module, folderId) {
 }
 
 function getSectionEntries(module) {
-  const hiddenIds = (module && module.hiddenFromList) || [];
-  const groups = (module ? module.getGroups() : []).filter(function (g) { return hiddenIds.indexOf(g.id) < 0 || currentFolderId; });
+  const groups = module ? module.getGroups() : [];
   const folders = (module && module.folders) || [];
   if (currentFolderId) {
     const folder = getFolder(module, currentFolderId);
@@ -1478,16 +1505,6 @@ function renderButtonsGrid() {
     'background: linear-gradient(135deg, #14b8a6, #0369a1) !important; color: #ffffff !important;'
   ];
 
-  if (currentSection === 'azkar' && !currentFolderId && isAdminMode()) {
-    const pg = buildPendingAudioGroup();
-    const pb = document.createElement('button');
-    pb.type = 'button';
-    pb.onclick = () => openGroup(AUDIO_PENDING_ID);
-    pb.className = 'p-3.5 sm:p-5 rounded-2xl shadow-md flex justify-between items-center cursor-pointer text-right min-w-0 border border-white/10 text-white';
-    pb.style.cssText = 'background: linear-gradient(135deg, #d97706, #92400e) !important; color: #ffffff !important;';
-    pb.innerHTML = `<div class="min-w-0 flex-1 pointer-events-none"><h3 class="font-bold text-white text-sm sm:text-base leading-snug">🔊 ${isEs ? 'Audio pendiente (admin)' : 'صوت لم يُنجز بعد (للمشرف)'}</h3><p class="text-xs text-amber-100 mt-1">${pg.items.length} ${getCountUnit(isEs)}</p></div><span class="text-amber-200 font-bold text-sm sm:text-lg pointer-events-none mr-1 flex-shrink-0">${isEs ? '→' : '←'}</span>`;
-    grid.appendChild(pb);
-  }
 
   data.forEach((group, index) => {
     const title = isEs ? (group.titleEs || group.titleAr) : (group.titleAr || group.titleEs);
@@ -1520,7 +1537,7 @@ function renderButtonsGrid() {
 
 function openGroup(groupId, skipPushState = false, sectionHint = null) {
   if (!groupId) return;
-  if (groupId !== AUDIO_PENDING_ID && !findSectionGroup(groupId) && !allSectionsLoaded()) {
+  if (!findSectionGroup(groupId) && !allSectionsLoaded()) {
     const loading = sectionHint && SECTION_FILES[sectionHint] ? loadSection(sectionHint) : loadAllSections();
     loading.then(function () {
       if (findSectionGroup(groupId)) openGroup(groupId, skipPushState);
@@ -1530,13 +1547,11 @@ function openGroup(groupId, skipPushState = false, sectionHint = null) {
   }
   // Resolve from the active section first, then fall back to all registered modules.
   const activeModule = getSectionModule(currentSection);
-  const pendingAudio = groupId === AUDIO_PENDING_ID && isAdminMode();
-  const activeGroup = pendingAudio ? buildPendingAudioGroup()
-    : (activeModule && typeof activeModule.findGroup === 'function'
-      ? activeModule.findGroup(groupId)
-      : null);
+  const activeGroup = activeModule && typeof activeModule.findGroup === 'function'
+    ? activeModule.findGroup(groupId)
+    : null;
   const match = activeGroup
-    ? { group: activeGroup, section: pendingAudio ? 'azkar' : activeModule.id }
+    ? { group: activeGroup, section: activeModule.id }
     : findSectionGroup(groupId);
   if (!match || !match.group || !Array.isArray(match.group.items)) return;
   currentGroup = match.group;
@@ -1675,7 +1690,7 @@ function resetAllInGroup() {
 
 const EDITOR_REPO = 'Mundial-45/ZadALQulub';
 const EDITOR_BRANCH = 'main';
-const EDITOR_FILES = { azkar: 'azkar.js', adya: 'adya.js', ruqyah: 'ruqya.js', munajat: 'munajat.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js', ramadan: 'ramadan.js' };
+const EDITOR_FILES = { azkar: 'azkar.js', adya: 'adya.js', ruqyah: 'ruqya.js', munajat: 'munajat.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js', ramadan: 'ramadan.js', rosario: 'rosario.js' };
 let itemEditorState = null;
 let pendingItemEdits = loadPendingItemEdits();
 const PENDING_EDITS_KEY = 'zadAlQulubPendingEdits_v1';
@@ -1777,19 +1792,7 @@ function updatePendingEditsDock() {
 
 window.addEventListener('DOMContentLoaded', updatePendingEditsDock);
 
-let _editFromPendingAudio = false;
 function openItemEditor(index) {
-  // Desde la vista «Audio pendiente» se edita el elemento en su grupo real.
-  if (currentGroup && currentGroup.synthetic && currentGroup.items[index]) {
-    const it = currentGroup.items[index];
-    const m = getSectionModule('azkar');
-    const real = m && typeof m.findGroup === 'function' ? m.findGroup(it._g) : null;
-    const ri = real ? real.items.findIndex(x => Number(x.itemNumber) === Number(it.itemNumber)) : -1;
-    if (ri < 0) return;
-    _editFromPendingAudio = true;
-    currentGroup = real;
-    index = ri;
-  }
   if (!currentGroup || !currentGroup.items || !currentGroup.items[index]) return;
   const filePath = EDITOR_FILES[currentSection];
   if (!filePath) return showToast(currentLang === 'es' ? 'Esta sección no admite edición.' : 'لا يمكن تعديل هذا القسم.');
@@ -1884,11 +1887,6 @@ function openItemEditor(index) {
 function closeItemEditor() {
   const modal = document.getElementById('itemEditorModal'); if (modal) modal.classList.add('hidden');
   document.body.classList.remove('overflow-hidden'); itemEditorState = null;
-  if (_editFromPendingAudio) {
-    _editFromPendingAudio = false;
-    currentGroup = buildPendingAudioGroup();
-    if (typeof renderGroupItems === 'function') renderGroupItems();
-  }
 }
 
 function setItemEditorStatus(message, isError) {
@@ -2207,17 +2205,16 @@ function renderGroupItems() {
     card.id = `zikr-card-${index}`;
     card.className = 'card-paper-bg rounded-3xl p-6 shadow-lg border border-amber-200/80 dark:border-slate-700 space-y-5 transition-all duration-300' + (['asma', 'glosario'].includes(currentSection) ? ' guide-center' : '') + (['azkar', 'adya', 'ruqyah'].includes(currentSection) && !isQuranItem && !isInfoItem ? ' hadith-card' : '');
 
+    // El número de elemento (nombre del audio) solo se ve en modo administrador.
+    const hideNumberChip = !isAdminMode() && !!(labelModule && typeof labelModule.getItemLabel === 'function' || isRuqyahSection || isMunajatSection || isAzkarSection || isAdyaSection);
     card.innerHTML = `
-      ${isInfoItem && !item.note ? '' : `<div class="flex items-center justify-between text-xs font-bold border-b border-amber-200/60 dark:border-slate-700/60 pb-3">
-        ${isInfoItem ? '' : `<span class="text-emerald-800 dark:text-emerald-400 bg-emerald-100/80 dark:bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-300 dark:border-emerald-800">
+      ${(isInfoItem || hideNumberChip) && !item.note ? '' : `<div class="flex items-center justify-between text-xs font-bold border-b border-amber-200/60 dark:border-slate-700/60 pb-3">
+        ${isInfoItem || hideNumberChip ? '' : `<span class="text-emerald-800 dark:text-emerald-400 bg-emerald-100/80 dark:bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-300 dark:border-emerald-800">
           ${itemProgressStr}
         </span>`}
         ${item.note ? `<span class="bg-amber-100/80 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 px-3 py-1 rounded-full border border-amber-300 dark:border-amber-800">${isEs && item.noteEs ? item.noteEs : item.note}</span>` : ''}
       </div>`}
 
-      ${renderPendingOrigin(item, isEs)}
-      ${renderConfirmAudioBtn(item, index, isEs)}
-      ${renderAudioDoneBadge(item, isEs)}
       ${renderSharedTextNotice(item, isEs)}
       ${renderZikrNote(item.noteBefore, item.noteBeforeEs, isEs, 'before')}
             ${isEs ? `
@@ -2284,7 +2281,7 @@ function renderGroupItems() {
         <button type="button" onclick="toggleFavorite('${escapeJsStr(itemId)}')" class="p-2.5 rounded-xl ${isFav ? 'bg-rose-100 dark:bg-rose-950 text-rose-600' : 'bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200'} hover:bg-rose-100 dark:hover:bg-rose-900 transition cursor-pointer" title="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}" aria-label="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}">
           ${isFav ? '★' : '☆'}
         </button>
-        ${isAdminMode() && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan'].includes(currentSection) ? `
+        ${isAdminMode() && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan', 'rosario'].includes(currentSection) ? `
           <button type="button" onclick="openItemEditor(${index})" class="p-2.5 rounded-xl bg-amber-100 dark:bg-amber-950 hover:bg-amber-200 dark:hover:bg-amber-900 text-amber-800 dark:text-amber-200 transition cursor-pointer" title="${isEs ? 'Editar elemento' : 'تعديل الذكر'}">
             ✏️ ${isEs ? 'Editar' : 'تعديل'}
           </button>

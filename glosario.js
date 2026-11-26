@@ -438,7 +438,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/40257/"
       },
       {
-        "links": [{"section": "azkar", "group": "salat", "num": 99, "ar": "ذِكْرُ الرُّكُوعِ", "es": "Dhikr del rukūʿ"}],
+        "links": [{"section": "azkar", "group": "salat", "num": 92, "ar": "ذِكْرُ الرُّكُوعِ", "es": "Dhikr del rukūʿ"}],
         "itemNumber": 31,
         "text": "الرُّكُوعُ",
         "latin": "Rukūʿ",
@@ -449,7 +449,7 @@ const glosarioData = [
         "sourceUrl": "https://dorar.net/feqhia/941/"
       },
       {
-        "links": [{"section": "azkar", "group": "salat", "num": 107, "ar": "ذِكْرُ السُّجُودِ", "es": "Dhikr del sujūd"}],
+        "links": [{"section": "azkar", "group": "salat", "num": 100, "ar": "ذِكْرُ السُّجُودِ", "es": "Dhikr del sujūd"}],
         "itemNumber": 32,
         "text": "السُّجُودُ",
         "latin": "Sujūd",
@@ -513,7 +513,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/article/230686/"
       },
       {
-        "links": [{"section": "azkar", "group": "istighfar_tawbah", "ar": "الِاسْتِغْفَارُ وَالتَّوْبَةُ", "es": "El pedido de perdón (Istighfar) y el arrepentimiento"}],
+        "links": [{"section": "rosario", "group": "istighfar_tawbah", "ar": "الِاسْتِغْفَارُ وَالتَّوْبَةُ", "es": "El pedido de perdón (Istighfar) y el arrepentimiento"}],
         "itemNumber": 38,
         "text": "الِاسْتِغْفَارُ",
         "latin": "Istighfār",
@@ -524,7 +524,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/24902/"
       },
       {
-        "links": [{"section": "azkar", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
         "itemNumber": 39,
         "text": "التَّسْبِيحُ",
         "latin": "Tasbīḥ",
@@ -535,7 +535,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/256237/"
       },
       {
-        "links": [{"section": "azkar", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
         "itemNumber": 40,
         "text": "التَّحْمِيدُ",
         "latin": "Taḥmīd",
@@ -546,7 +546,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/126100/"
       },
       {
-        "links": [{"section": "azkar", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
         "itemNumber": 41,
         "text": "التَّهْلِيلُ",
         "latin": "Tahlīl",
@@ -557,7 +557,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/library/content/52/11722/"
       },
       {
-        "links": [{"section": "azkar", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
         "itemNumber": 42,
         "text": "التَّكْبِيرُ",
         "latin": "Takbīr",
@@ -709,7 +709,7 @@ const glosarioData = [
         "sourceUrl": "https://binbaz.org.sa/fatwas/11275/"
       },
       {
-        "links": [{"section": "azkar", "group": "istikhara", "num": 141, "ar": "دُعَاءُ الِاسْتِخَارَةِ", "es": "Súplica de la istijara"}],
+        "links": [{"section": "azkar", "group": "istikhara", "num": 135, "ar": "دُعَاءُ الِاسْتِخَارَةِ", "es": "Súplica de la istijara"}],
         "itemNumber": 121,
         "text": "الِاسْتِخَارَةُ",
         "latin": "Al-istikhāra",
@@ -780,7 +780,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/61655/"
       },
       {
-        "links": [{"section": "azkar", "group": "fadl_salah_ala_nabi", "ar": "فَضْلُ الصَّلَاةِ عَلَى النَّبِيِّ", "es": "Virtud de pedir bendiciones por el Profeta"}, {"section": "azkar", "group": "salat", "num": 119, "ar": "الصَّلَاةُ الْإِبْرَاهِيمِيَّةُ", "es": "La bendición ibrahimí (en la oración)"}],
+        "links": [{"section": "rosario", "group": "fadl_salah_ala_nabi", "ar": "فَضْلُ الصَّلَاةِ عَلَى النَّبِيِّ", "es": "Virtud de pedir bendiciones por el Profeta"}, {"section": "azkar", "group": "salat", "num": 110, "ar": "الصَّلَاةُ الْإِبْرَاهِيمِيَّةُ", "es": "La bendición ibrahimí (en la oración)"}],
         "itemNumber": 128,
         "text": "الصَّلَاةُ عَلَى النَّبِيِّ ﷺ",
         "latin": "Aṣ-ṣalāt ʿalā an-nabiyy",
@@ -861,7 +861,7 @@ const glosarioData = [
         "sourceUrl": "https://binbaz.org.sa/fatwas/11428/"
       },
       {
-        "links": [{"section": "azkar", "group": "salat", "num": 118, "ar": "التَّشَهُّدُ", "es": "At-Tashahhud"}],
+        "links": [{"section": "azkar", "group": "salat", "num": 109, "ar": "التَّشَهُّدُ", "es": "At-Tashahhud"}],
         "itemNumber": 167,
         "text": "التَّشَهُّدُ",
         "latin": "At-tashahhud",
@@ -1097,7 +1097,7 @@ const glosarioData = [
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
         "sourceUrl": "https://binbaz.org.sa/fatwas/4480/",
-        "xref": { "phrase": "دُعَاءِ الِاسْتِخَارَةِ الْمَأْثُورِ", "phraseEs": "la súplica transmitida por el Profeta ﷺ", "section": "azkar", "group": "istikhara", "num": 141 },
+        "xref": { "phrase": "دُعَاءِ الِاسْتِخَارَةِ الْمَأْثُورِ", "phraseEs": "la súplica transmitida por el Profeta ﷺ", "section": "azkar", "group": "istikhara", "num": 135 },
         "itemNumber": 202
       },
       {
@@ -1270,7 +1270,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/75596/"
       },
       {
-        "links": [{"section": "azkar", "group": "nawm", "num": 52, "ar": "آيَةُ الْكُرْسِيِّ", "es": "Ayat al-Kursi"}],
+        "links": [{"section": "azkar", "group": "nawm", "num": 50, "ar": "آيَةُ الْكُرْسِيِّ", "es": "Ayat al-Kursi"}],
         "itemNumber": 134,
         "text": "آيَةُ الْكُرْسِيِّ",
         "latin": "Āyat al-kursī",
@@ -1301,7 +1301,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/135818/"
       },
       {
-        "links": [{"section": "azkar", "group": "karb_khawf", "num": 155, "ar": "اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا", "es": "Allāh Allāh Rabbī lā ushriku bihi shayʾan"}],
+        "links": [{"section": "azkar", "group": "karb_khawf", "num": 141, "ar": "اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا", "es": "Allāh Allāh Rabbī lā ushriku bihi shayʾan"}],
         "itemNumber": 137,
         "text": "الْكَرْبُ",
         "latin": "Al-karb",
@@ -1312,7 +1312,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/293725/"
       },
       {
-        "links": [{"section": "azkar", "group": "karb_khawf", "num": 151, "ar": "الِاسْتِعَاذَةُ مِنَ الْهَمِّ وَالْحَزَنِ", "es": "Refugio contra la preocupación y la tristeza"}],
+        "links": [{"section": "azkar", "group": "karb_khawf", "num": 137, "ar": "الِاسْتِعَاذَةُ مِنَ الْهَمِّ وَالْحَزَنِ", "es": "Refugio contra la preocupación y la tristeza"}],
         "itemNumber": 138,
         "text": "الْهَمُّ وَالْحَزَنُ",
         "latin": "Al-hamm wa al-ḥazan",
@@ -2047,7 +2047,7 @@ const glosarioData = [
         "sourceUrl": "https://binbaz.org.sa/audios/1860/"
       },
       {
-        "links": [{"section": "azkar", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
         "itemNumber": 94,
         "text": "الْحَمْدُ لِلَّهِ",
         "latin": "Al-ḥamdu lillāh",
@@ -2058,7 +2058,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/126100/"
       },
       {
-        "links": [{"section": "azkar", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
         "itemNumber": 95,
         "text": "سُبْحَانَ اللَّهِ",
         "latin": "Subḥānallāh",
@@ -2069,7 +2069,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/256237/"
       },
       {
-        "links": [{"section": "azkar", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
         "itemNumber": 96,
         "text": "اللَّهُ أَكْبَرُ",
         "latin": "Allāhu akbar",
@@ -2100,7 +2100,7 @@ const glosarioData = [
         "sourceUrl": "https://binbaz.org.sa/fatwas/16839/"
       },
       {
-        "links": [{"section": "azkar", "group": "istighfar_tawbah", "ar": "الِاسْتِغْفَارُ وَالتَّوْبَةُ", "es": "El pedido de perdón (Istighfar) y el arrepentimiento"}],
+        "links": [{"section": "rosario", "group": "istighfar_tawbah", "ar": "الِاسْتِغْفَارُ وَالتَّوْبَةُ", "es": "El pedido de perdón (Istighfar) y el arrepentimiento"}],
         "itemNumber": 99,
         "text": "أَسْتَغْفِرُ اللَّهَ",
         "latin": "Astaghfirullāh",
@@ -2111,7 +2111,7 @@ const glosarioData = [
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/24902/"
       },
       {
-        "links": [{"section": "azkar", "group": "manzil", "num": 82, "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ (عِنْدَ الْخُرُوجِ)", "es": "Lā ḥawla wa lā quwwata illā billāh (al salir de casa)"}],
+        "links": [{"section": "azkar", "group": "manzil", "num": 173, "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ (عِنْدَ الْخُرُوجِ)", "es": "Lā ḥawla wa lā quwwata illā billāh (al salir de casa)"}],
         "itemNumber": 100,
         "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
         "latin": "Lā ḥawla wa lā quwwata illā billāh",
@@ -2194,7 +2194,7 @@ const glosarioData = [
         "sourceUrl": "https://audio.islamweb.net/audio/index.php?audioid=184345&page=FullContent"
       },
       {
-        "links": [{"section": "azkar", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
         "itemNumber": 129,
         "text": "لَا إِلَهَ إِلَّا اللَّهُ",
         "latin": "Lā ilāha illā Allāh",
@@ -2205,7 +2205,7 @@ const glosarioData = [
         "sourceUrl": "https://binbaz.org.sa/fatwas/15667/"
       },
       {
-        "links": [{"section": "azkar", "group": "karb_khawf", "num": 158, "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ", "es": "Hasbunā Allāh wa niʿma-l-wakīl"}],
+        "links": [{"section": "azkar", "group": "karb_khawf", "num": 144, "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ", "es": "Hasbunā Allāh wa niʿma-l-wakīl"}],
         "itemNumber": 130,
         "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
         "latin": "Ḥasbunā Allāhu wa niʿma al-wakīl",

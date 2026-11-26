@@ -28,7 +28,7 @@
     days: ['أَيَّامٌ', 'días'], noData: ['لَا بَيَانَاتٍ بَعْدُ', 'Aún no hay datos'], motto: ['الْمُدَاوَمَةُ خَيْرٌ مِنَ الْكَثْرَةِ', 'La constancia vale más que la cantidad'],
     confirmDel: ['هَلْ تُرِيدُ الْحَذْفَ؟', '¿Eliminar?'], moveUp: ['أَعْلَى', 'Subir'], moveDown: ['أَسْفَلَ', 'Bajar'],
     unavailable: ['هَذَا الْمُحْتَوَى غَيْرُ مُتَوَفِّرٍ', 'Este contenido no está disponible'], pageNo: ['رَقْمُ صَفْحَةِ الْمُصْحَفِ', 'N.º de página del Mushaf'],
-    cat: { azkar: ['الْأَذْكَارُ', 'Azkar'], adya: ['الْأَدْعِيَةُ', 'Súplicas'], munajat: ['الْمُنَاجَاةُ', 'Munajat'], ruqyah: ['الرُّقْيَةُ', 'Ruqya'], quran: ['الْقُرْآنُ الْكَرِيمُ', 'Corán'], tasbeeh: ['الْمِسْبَحَةُ', 'Misbaha'], custom: ['نَشَاطٌ حُرٌّ', 'Actividad libre'], glosario: ['الْمُعْجَمُ', 'Glosario'], situations: ['حَسَبَ الْحَالَةِ', 'Estado de ánimo'] },
+    cat: { azkar: ['الْأَذْكَارُ', 'Azkar'], rosario: ['الْمِسْبَحَةُ', 'Rosario'], adya: ['الْأَدْعِيَةُ', 'Súplicas'], munajat: ['الْمُنَاجَاةُ', 'Munajat'], ruqyah: ['الرُّقْيَةُ', 'Ruqya'], quran: ['الْقُرْآنُ الْكَرِيمُ', 'Corán'], tasbeeh: ['الْمِسْبَحَةُ', 'Misbaha'], custom: ['نَشَاطٌ حُرٌّ', 'Actividad libre'], glosario: ['الْمُعْجَمُ', 'Glosario'], situations: ['حَسَبَ الْحَالَةِ', 'Estado de ánimo'] },
     tpl: { brief: ['مُخْتَصَرٌ', 'Rutina breve'], balanced: ['مُتَوَازِنٌ', 'Rutina equilibrada'], extended: ['مُوَسَّعٌ', 'Rutina ampliada'] },
     defaultName: ['وِرْدِي', 'Mi rutina'], saved: ['تَمَّ الْحِفْظُ', 'Guardado'], todayLbl: ['الْيَوْمُ', 'Hoy'],
     wd: [['ح', 'ن', 'ث', 'ر', 'خ', 'ج', 'س'], ['D', 'L', 'M', 'X', 'J', 'V', 'S']]
@@ -63,7 +63,7 @@
     duha_prayer: A('duha_prayer', 'صَلَاةُ الضُّحَى', 'Oración de Ad-Duha', 'glosario', 'glosario_salat|196', 'duha'),
     salawat: A('salawat', 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', 'Bendecir al Profeta ﷺ', 'tasbeeh', 't7', 'duha', 1),
     dhuhr_adhkar: A('dhuhr_adhkar', 'أَذْكَارٌ مُخْتَارَةٌ', 'Azkar escogidos', 'azkar', 'azkar_bada_salah', 'after_dhuhr'),
-    tasbih_tahlil: A('tasbih_tahlil', 'التَّسْبِيحُ وَالتَّحْمِيدُ وَالتَّهْلِيلُ', 'Tasbih, tahmid y tahlil', 'azkar', 'fadl_tasbih_tahlil', 'after_dhuhr'),
+    tasbih_tahlil: A('tasbih_tahlil', 'التَّسْبِيحُ وَالتَّحْمِيدُ وَالتَّهْلِيلُ', 'Tasbih, tahmid y tahlil', 'rosario', 'fadl_tasbih_tahlil', 'after_dhuhr'),
     evening_adhkar: A('evening_adhkar', 'أَذْكَارُ الْمَسَاءِ', 'Azkar de la tarde', 'azkar', 'masaa', 'after_asr'),
     tahlil10_maghrib: A('tahlil10_maghrib', 'التَّهْلِيلُ عَشْرَ مَرَّاتٍ', 'Tahlil ×10 (tras el Maghrib)', 'tasbeeh', 't11', 'after_maghrib', 10),
     quran_night: A('quran_night', 'قِرَاءَةُ الْقُرْآنِ', 'Lectura del Corán', 'quran', 'home', 'after_maghrib'),
@@ -87,7 +87,7 @@
   R.uid = function (p) { return (p || 'u') + '_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
 
   /* ── Enlace con el contenido original ── */
-  R.modules = { azkar: 1, adya: 1, munajat: 1, ruqyah: 1 };
+  R.modules = { azkar: 1, adya: 1, munajat: 1, ruqyah: 1, rosario: 1 };
   R.findGroup = function (cat, id) {
     try { var m = getSectionModule(cat); return m && m.findGroup ? m.findGroup(id) : null; } catch (e) { return null; }
   };

@@ -3,7 +3,7 @@
 // Funciona en árabe (con o sin tashkil), español, transliteración y por número. No guarda nada.
 (function (global) {
   'use strict';
-  var SECS = ['azkar', 'adya', 'munajat', 'ruqyah', 'asma', 'glosario', 'qalb'];
+  var SECS = ['azkar', 'rosario', 'adya', 'munajat', 'ruqyah', 'asma', 'glosario', 'qalb'];
   var index = null, building = null, lastQuery = '', filter = 'all', shown = 40, timer = null, overlay = null;
 
   function isEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
@@ -32,11 +32,11 @@
   function kindOf(sec, item) {
     if (item && (item.isAyah || /^\s*[\uFD3F﴿]/.test(item.text || ''))) return 'ayah';
     if (sec === 'adya' || sec === 'munajat') return 'dua';
-    if (sec === 'azkar') return 'dhikr';
+    if (sec === 'azkar' || sec === 'rosario') return 'dhikr';
     return 'other';
   }
   var SEC_NAME = {
-    azkar: ['الأذكار', 'Adhkar'], adya: ['الأدعية', 'Súplicas'], munajat: ['المناجاة', 'Munayat'], ruqyah: ['الرقية', 'Ruqya'],
+    azkar: ['الأذكار', 'Adhkar'], rosario: ['المسبحة', 'Rosario'], adya: ['الأدعية', 'Súplicas'], munajat: ['المناجاة', 'Munayat'], ruqyah: ['الرقية', 'Ruqya'],
     asma: ['الأسماء الحسنى', 'Nombres de Allah'], glosario: ['المعجم', 'Glosario'], qalb: ['رحلة القلب', 'Viaje del corazón'], ramadan: ['رمضان', 'Ramadán']
   };
   var KIND_NAME = { topic: ['موضوع', 'Tema'], dua: ['دعاء', 'Súplica'], dhikr: ['ذكر', 'Dhikr'], ayah: ['آية', 'Aleya'], other: ['', ''] };

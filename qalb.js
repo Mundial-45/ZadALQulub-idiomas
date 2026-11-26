@@ -290,7 +290,7 @@ const qalbData = [
   "descEs": "Volver a Allah con remordimiento, abandono del pecado y propósito de no repetirlo",
   "duas": [
    [
-    "azkar",
+    "rosario",
     "istighfar_tawbah"
    ],
    [
@@ -791,7 +791,7 @@ const qalbData = [
   "descEs": "Un amor que se traduce en seguirlo, bendecirlo y mantener viva su sunna",
   "duas": [
    [
-    "azkar",
+    "rosario",
     "fadl_salah_ala_nabi"
    ],
    [
