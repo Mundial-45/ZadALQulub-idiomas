@@ -3834,17 +3834,20 @@ const azkarData = [
                         ]
                   },
                   {
-                        "itemNumber": 294,
-                        "tasbeehLinks": ["t2", "t3"],
-                        "text": "إِنَّ أَفْضَلَ الدُّعَاءِ الْحَمْدُ لِلَّهِ، وَأَفْضَلَ الذِّكْرِ لاَ إِلَهَ إِلاَّ اللَّهُ.",
-                        "latin": "Inna afḍala ad-duʿāʾi Al-ḥamdu lillāh, wa afḍala adh-dhikri Lā ilāha illā Allāh.",
-                        "explanationEs": "La mejor súplica es 'Al-hamdulillah' (Alabado sea Allah), y el mejor recuerdo es 'La ilaha illallah' (No hay más divinidad que Allah).",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20294.mp3"
-                        ]
+                    "itemNumber": 294,
+                    "tasbeehLinks": [
+                      "t3",
+                      "t2"
+                    ],
+                    "text": "وَقَالَ ﷺ: \n«أَفْضَلُ الذِّكْرِ لَا إِلَهَ إِلَّا اللَّهُ، وَأَفْضَلُ الدُّعَاءِ الْحَمْدُ لِلَّهِ».",
+                    "latin": "Wa-qāla ṣallā Allāhu ʿalayhi wa-sallam: afḍalu adh-dhikri lā ilāha illā Allāh, wa-afḍalu ad-duʿāʾi al-ḥamdu li-llāh.",
+                    "explanationEs": "Y dijo ﷺ: «La mejor forma de recordar a Allah es decir: “No hay divinidad excepto Allah”; y la mejor súplica es decir: “Alabado sea Allah”».",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20294.mp3"
+                    ]
                   },
                   {
                         "itemNumber": 295,
