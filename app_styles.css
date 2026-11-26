@@ -960,3 +960,12 @@ h1, h2, h3, #headerTitle,
 
 .zad-confirm-audio{background:#047857;color:#fff;border:0;border-radius:9999px;padding:.5rem 1rem;font-weight:700;font-size:.85rem;cursor:pointer}
 #homeView button.zad-confirm-audio,button.zad-confirm-audio{color:#fff}
+
+/* Rosario: botones de virtudes y enlace desde las tarjetas de azkar */
+.tasbeeh-virtue-btn { display:block; width:100%; padding:.8rem 1rem; border-radius:1rem; border:1px solid rgba(16,185,129,.35); background:rgba(236,253,245,.8); color:#065f46; font-weight:700; font-size:.95rem; text-align:center; cursor:pointer; transition:background .2s; }
+.tasbeeh-virtue-btn:hover { background:rgba(209,250,229,.95); }
+.dark .tasbeeh-virtue-btn { background:rgba(6,78,59,.35); color:#a7f3d0; border-color:rgba(52,211,153,.3); }
+.tasbeeh-flash { box-shadow:0 0 0 4px rgba(245,158,11,.75), 0 10px 25px rgba(0,0,0,.15) !important; }
+.zad-tlinks { display:flex; flex-wrap:wrap; gap:.4rem; justify-content:center; }
+.zad-tlink { font-size:.75rem; font-weight:700; color:#b45309; background:rgba(254,243,199,.7); border:1px solid rgba(217,119,6,.35); padding:.2rem .7rem; border-radius:999px; cursor:pointer; }
+.dark .zad-tlink { color:#fcd34d; background:rgba(120,53,15,.35); border-color:rgba(251,191,36,.3); }

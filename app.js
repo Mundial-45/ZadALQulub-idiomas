@@ -1213,12 +1213,21 @@ function getCountUnit(isEs) {
 
 // Carpetas: un módulo puede declarar `folders` [{id, titleAr, titleEs, children:[idsDeGrupo]}].
 // En la lista de la sección las carpetas aparecen como un solo botón que agrupa a sus hijos.
+function renderTasbeehLinks(item, isEs) {
+  if (!item || !Array.isArray(item.tasbeehLinks) || !item.tasbeehLinks.length) return '';
+  const n = item.tasbeehLinks.length;
+  return '<div data-no-share class="zad-tlinks">' + item.tasbeehLinks.map(function (id, i) {
+    return '<button type="button" class="zad-tlink" onclick="openTasbeehCounter(\'' + id + '\')">' + (isEs ? 'Contar en el rosario' : 'عُدَّ في المسبحة') + (n > 1 ? ' (' + (i + 1) + ')' : '') + ' ›</button>';
+  }).join('') + '</div>';
+}
+
 function getFolder(module, folderId) {
   return ((module && module.folders) || []).find(function (f) { return f.id === folderId; }) || null;
 }
 
 function getSectionEntries(module) {
-  const groups = module ? module.getGroups() : [];
+  const hiddenIds = (module && module.hiddenFromList) || [];
+  const groups = (module ? module.getGroups() : []).filter(function (g) { return hiddenIds.indexOf(g.id) < 0 || currentFolderId; });
   const folders = (module && module.folders) || [];
   if (currentFolderId) {
     const folder = getFolder(module, currentFolderId);
@@ -2228,6 +2237,7 @@ function renderGroupItems() {
         ${renderItemTable(item, false)}
       `}
       ${renderZikrNote(item.noteAfter, item.noteAfterEs, isEs, 'after')}
+      ${renderTasbeehLinks(item, isEs)}
       ${item.sourceUrl && currentSection !== 'glosario' ? `<div class="glos-source text-xs text-center text-slate-500 dark:text-slate-400" dir="${isEs ? 'ltr' : 'rtl'}">${isEs ? 'Fuente' : 'المصدر'}: <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer" class="underline text-emerald-700 dark:text-emerald-400">${isEs ? (item.sourceNameEs || item.sourceName || item.sourceUrl) : (item.sourceName || item.sourceUrl)}</a></div>` : ''}
 
       ${!isAdya && !isInfoItem && !noCounter ? `

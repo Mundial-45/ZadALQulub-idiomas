@@ -11,8 +11,42 @@ const tasbeehItems = [
   { id: 't8', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ ، سُبْحَانَ اللَّهِ الْعَظِيمِ', latin: 'Subḥān-Allāhi wa bi-ḥamdihi, Subḥān-Allāhil-ʿaẓīm', es: 'Glorificado sea Allah y con Su alabanza, Glorificado sea Allah el Grandioso' },
   { id: 't9', ar: 'حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ', latin: 'Ḥasbun-Allāhu wa niʿmal-wakīl', es: 'Allah nos basta, y excelente Protector' },
   { id: 't10', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلا إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ، اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh. Allāhumma-ghfir lī, \nwar-ḥamnī, wa ʿāfinī, wah-dinī, war-zuqnī', es: 'Glorificado sea Allah, alabado sea Allah, no hay más divinidad que Allah, Allah es el más Grande, y no hay poder ni fuerza sino en Allah. ¡Oh Allah! Perdóname, ten misericordia de mí, concédeme salud, guíame y provéeme' },
-  { id: 't11', ar: 'لا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', latin: 'Lā ilāha illā-Allāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamdu yuḥyī wa yumītu wa huwa ʿalā kulli shayʾin qadīr', es: 'No hay más divinidad que Allah, Único, sin asociado. Suyo es el dominio y Suya la alabanza; da la vida y da la muerte, y Él tiene poder sobre todas las cosas' }
+  { id: 't11', ar: 'لا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', latin: 'Lā ilāha illā-Allāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamdu yuḥyī wa yumītu wa huwa ʿalā kulli shayʾin qadīr', es: 'No hay más divinidad que Allah, Único, sin asociado. Suyo es el dominio y Suya la alabanza; da la vida y da la muerte, y Él tiene poder sobre todas las cosas' },
+  { id: 't12', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar', es: 'Glorificado sea Allah, alabado sea Allah, no hay más divinidad que Allah y Allah es el más Grande' },
+  { id: 't13', ar: 'سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ', latin: 'Subḥān-Allāhil-ʿaẓīmi wa bi-ḥamdih', es: 'Glorificado sea Allah el Grandioso, y con Su alabanza' },
+  { id: 't14', ar: 'اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي، وَارْزُقْنِي', latin: 'Allāhumma-ghfir lī, war-ḥamnī, wah-dinī, wa ʿāfinī, war-zuqnī', es: '¡Oh Allah! Perdóname, ten misericordia de mí, guíame, concédeme salud y provéeme' },
+  { id: 't15', ar: 'أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ القَيُّومُ وَأَتُوبُ إِلَيْهِ', latin: 'Astaghfirullāhal-ʿaẓīmal-ladhī lā ilāha illā huwal-ḥayyul-qayyūmu wa atūbu ilayh', es: 'Pido perdón a Allah el Grandioso, fuera del cual no hay más divinidad que Él, el Viviente, el Sustentador, y me arrepiento ante Él' },
+
 ];
+
+// Enlace desde una tarjeta de azkar a su contador en el rosario (item.tasbeehLinks = ['t12', ...]).
+function openTasbeehCounter(id) {
+  showTasbeeh();
+  setTimeout(function () {
+    var el = document.getElementById('tasbeeh-card-' + id);
+    if (!el) return;
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    el.classList.add('tasbeeh-flash');
+    setTimeout(function () { el.classList.remove('tasbeeh-flash'); }, 2200);
+  }, 60);
+}
+
+var TASBEEH_VIRTUE_GROUPS = [
+  { id: 'fadl_salah_ala_nabi', ar: 'فَضْلُ الصَّلَاةِ عَلَى النَّبِيِّ ﷺ', es: 'Virtud de pedir bendiciones por el Profeta' },
+  { id: 'istighfar_tawbah', ar: 'الِاسْتِغْفَارُ وَالتَّوْبَةُ', es: 'El pedido de perdón (Istighfar) y el arrepentimiento (Tawbah)' },
+  { id: 'fadl_tasbih_tahlil', ar: 'فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ', es: 'Las virtudes del Tasbih, Tahmid, Tahlil y Takbir' },
+  { id: 'kayfa_yusabbih_nabi', ar: 'كَيْفَ كَانَ النَّبِيُّ ﷺ يُسَبِّحُ', es: 'Cómo realizaba el Profeta el conteo de las glorificaciones' }
+];
+
+function renderTasbeehVirtues() {
+  var box = document.getElementById('tasbeehVirtues');
+  if (!box) return;
+  var isEs = currentLang === 'es';
+  box.innerHTML = '<h3 class="text-base font-bold text-slate-700 dark:text-slate-200 text-center mb-3">' + (isEs ? 'Virtudes del dhikr y el perdón' : 'فَضَائِلُ الذِّكْرِ وَالِاسْتِغْفَارِ') + '</h3>' +
+    '<div class="grid gap-3 sm:grid-cols-2">' + TASBEEH_VIRTUE_GROUPS.map(function (g) {
+      return '<button type="button" onclick="openGroup(\'' + g.id + '\', false, \'azkar\')" class="tasbeeh-virtue-btn">' + (isEs ? g.es : g.ar) + '</button>';
+    }).join('') + '</div>';
+}
 
 function showTasbeeh(skipPushState = false) {
   hideAllViews();
@@ -60,6 +94,7 @@ function renderTasbeehGrid() {
   const grid = document.getElementById('tasbeehGrid');
   if (!grid) return;
   grid.innerHTML = '';
+  renderTasbeehVirtues();
   const isEs = currentLang === 'es';
 
   tasbeehItems.forEach(item => {
