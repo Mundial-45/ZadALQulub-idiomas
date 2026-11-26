@@ -3486,7 +3486,8 @@ const azkarData = [
                     "noCounter": true,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2058.mp3"
-                    ]
+                    ],
+                    "audioConfirmed": true
                   },
                   {
                     "itemNumber": 271,
@@ -3498,7 +3499,8 @@ const azkarData = [
                     "noCounter": true,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2060.mp3"
-                    ]
+                    ],
+                    "audioConfirmed": true
                   }
             ]
       },
@@ -3509,14 +3511,19 @@ const azkarData = [
             "items": [
                   {
                     "itemNumber": 272,
-                    "text": "الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ،",
-                    "latin": "Al-ḥamdu lillāhi alladhī bi-niʿmatihi tatimmu aṣ-ṣāliḥāt",
-                    "explanationEs": "Alabado sea Allah, con Cuyo favor se completan las buenas obras",
+                    "text": "كَانَ النَّبِيُّ ﷺ إِذَا أَتَاهُ الأَمْرُ يَسُرُّهُ قَالَ: «الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ».",
+                    "latin": "Cuando al Profeta (paz y bendiciones de Allah sean con él) le llegaba algo alegre, decía: Al-ḥamdu lillāhi alladhī bi-niʿmatihi tatimmu aṣ-ṣāliḥāt",
+                    "explanationEs": "Cuando al Profeta (paz y bendiciones de Allah sean con él) le llegaba algo alegre, decía: Alabado sea Allah, con Cuyo favor se completan las buenas obras",
                     "count": 1,
                     "maxCount": 1,
                     "noCounter": true,
-                    "noteBefore": "كَانَ النَّبِيُّ ﷺ إِذَا أَتَاهُ الأَمْرُ يَسُرُّهُ قَالَ:",
-                    "noteBeforeEs": "Cuando al Profeta (paz y bendiciones de Allah sean con él) le llegaba algo alegre, decía:"
+                    "note": "",
+                    "audioUrl": "",
+                    "audioUrls": [],
+                    "noteBefore": "",
+                    "noteBeforeEs": "",
+                    "noteAfter": "",
+                    "noteAfterEs": ""
                   }
             ]
       },
@@ -3526,16 +3533,16 @@ const azkarData = [
             "titleEs": "Lo que dice quien siente un dolor en el cuerpo",
             "items": [
                   {
-                        "itemNumber": 273,
-                        "text": "ضَعْ يَدَكَ عَلَى الَّذِي تَأَلَّمَ مِنْ جَسَدِكَ وَقُلْ:\n\nبِسْمِ اللَّهِ\n\n(ثَلاَثاً)، وَقُلْ (سَبْعَ مَرَّاتٍ):\n\nأَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ.",
-                        "latin": "Ḍaʿ yadaka ʿalā alladhī taʾallama min jasadika wa qul: Bismillāh (thalāthan), wa qul (sabʿa marrāt): Aʿūdhu billāhi wa qudratihi min sharri mā ajidu wa uḥādhir.",
-                        "explanationEs": "Coloca tu mano sobre el lugar donde sientes dolor en tu cuerpo y di 'Bismillah' (En el nombre de Allah) tres veces, y luego di siete veces: 'Me refugio en Allah y en Su poder del mal que siento y al que temo'.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20273.mp3"
-                        ]
+                    "itemNumber": 273,
+                    "text": "ضَعْ يَدَكَ عَلَى الَّذِي تَأَلَّمَ مِنْ جَسَدِكَ وَقُلْ:\nبِسْمِ اللَّهِ. (ثَلاَث مَرَّاتٍ)\n\nوَقُلْ :\nأَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ. (سَبْعَ مَرَّاتٍ)",
+                    "latin": "Ḍaʿ yadaka ʿalā alladhī taʾallama min jasadika wa qul: Bismillāh (thalāthan), wa qul (sabʿa marrāt): Aʿūdhu billāhi wa qudratihi min sharri mā ajidu wa uḥādhir.",
+                    "explanationEs": "Coloca tu mano sobre el lugar donde sientes dolor en tu cuerpo y di 'Bismillah' (En el nombre de Allah) tres veces, y luego di siete veces: 'Me refugio en Allah y en Su poder del mal que siento y al que temo'.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20273.mp3"
+                    ]
                   }
             ]
       },
@@ -3583,16 +3590,16 @@ const azkarData = [
             "titleEs": "Lo que se dice al sacrificar un animal",
             "items": [
                   {
-                        "itemNumber": 276,
-                        "text": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ [اللَّهُمَّ مِنْكَ وَلَكَ] اللَّهُمَّ تَقَبَّلْ مِنِّي.",
-                        "latin": "Bismillāhi wallāhu akbar [Allāhumma minka wa lak] Allāhumma taqabbal minnī.",
-                        "explanationEs": "En el nombre de Allah, y Allah es el más Grande. [¡Oh Allah! De Ti proviene y a Ti se ofrece]. ¡Oh Allah! Acepta de mí.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20276.mp3"
-                        ]
+                    "itemNumber": 276,
+                    "text": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ، اللَّهُمَّ مِنْكَ وَلَكَ، اللَّهُمَّ تَقَبَّلْ مِنِّي.",
+                    "latin": "Bismillāhi wallāhu akbar [Allāhumma minka wa lak] Allāhumma taqabbal minnī.",
+                    "explanationEs": "En el nombre de Allah, y Allah es el más Grande. [¡Oh Allah! De Ti proviene y a Ti se ofrece]. ¡Oh Allah! Acepta de mí.",
+                    "count": 1,
+                    "maxCount": 1,
+                    "noCounter": true,
+                    "audioUrls": [
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20276.mp3"
+                    ]
                   }
             ]
       },
@@ -3611,7 +3618,8 @@ const azkarData = [
                     "noCounter": true,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya52.mp3"
-                    ]
+                    ],
+                    "audioConfirmed": true
                   }
             ]
       },
