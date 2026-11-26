@@ -629,7 +629,6 @@ const glosarioData = [
         "sourceUrl": "https://dorar.net/feqhia/2647/"
       },
       {
-        "links": [{"section": "azkar", "group": "hajj", "ar": "أَذْكَارُ الْحَجِّ وَالْعُمْرَةِ", "es": "Hajj y Umra"}],
         "itemNumber": 49,
         "text": "الْحَجُّ",
         "latin": "Ḥajj",

@@ -3465,113 +3465,7 @@ const azkarData = [
                     ]
                   }
             ]
-      },
-      {
-            "id": "hajj",
-            "titleAr": "أَذْكَارُ الْحَجِّ وَالْعُمْرَةِ",
-            "titleEs": "Hajj y Umra",
-            "items": [
-                  {
-                        "itemNumber": 263,
-                        "subtitleAr": "كَيْفَ يُلَبِّي المُحْرِمُ فِي الحَجِّ أَوْ العُمْرَةِ؟",
-                        "subtitleEs": "La Talbiyah durante el Hajj o la Umrah",
-                        "text": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ، وَالنِّعْمَةَ، لَكَ وَالْمُلْكُ، لاَ شَرِيكَ لَكَ.",
-                        "latin": "Labbayka Allāhumma labbayk, labbayka lā sharīka laka labbayk, inna al-ḥamda, wan-niʿmata, laka wal-mulk, lā sharīka lak.",
-                        "explanationEs": "Heme aquí, ¡oh Allah!, a Tu servicio. Heme aquí, no tienes asociados, heme aquí. Ciertamente la alabanza, las bendiciones y la soberanía Te pertenecen, no tienes asociados.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20263.opus"
-                        ]
-                  },
-                  {
-                        "itemNumber": 264,
-                        "subtitleAr": "التَّكْبِيرُ إِذَا أَتَى الرُّكْنَ الأَسْوَدَ",
-                        "subtitleEs": "Proclamar la grandeza de Allah al llegar a la Piedra Negra",
-                        "text": "طَافَ النَّبِيُّ ﷺ بِالْبَيْتِ عَلَى بَعِيرٍ كُلَّمَا أَتَى الرُّكْنَ أَشَارَ إِلَيْهِ بِشَيْءٍ عِنْدَهُ وَكَبَّرَ.",
-                        "latin": "Ṭāfa an-nabiyyu ṣallā Allāhu ʿalayhi wa sallama bil-bayti ʿalā baʿīrin kullamā atā ar-rukna ashāra ilayhi bi-shayʾin ʿindahu wa kabbar.",
-                        "explanationEs": "El Profeta (paz y bendiciones sean con él) realizó el Tawaf alrededor de la Kaaba sobre un camello; cada vez que llegaba a la esquina de la Piedra Negra, la señalaba con lo que tenía en la mano y decía 'Allahu Akbar'.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20264.opus"
-                        ]
-                  },
-                  {
-                    "itemNumber": 265,
-                    "subtitleAr": "الدُّعَاءُ بَيْنَ الرُّكْنِ اليَمَانِي وَالحَجَرِ الأَسْوَدِ",
-                    "subtitleEs": "Súplica entre la Esquina Yamani y la Piedra Negra",
-                    "text": "﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ۝﴾",
-                    "latin": "Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāba an-nār.",
-                    "explanationEs": "¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego.",
-                    "count": 1,
-                    "maxCount": 1,
-                    "noCounter": true,
-                    "note": "سورة البقرة الآية 201",
-                    "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-201.mp3"
-                    ]
-                  },
-                  {
-                        "itemNumber": 266,
-                        "subtitleAr": "دُعَاءُ الوُقُوفِ عَلَى الصَّفَا وَالمَرْوَةِ",
-                        "subtitleEs": "Súplica al subir a las colinas de As-Safa y Al-Marwah",
-                        "text": "قَرَأَ:\n\nإِنَّ ٱلصَّفَا وَٱلۡمَرۡوَةَ مِن شَعَآئِرِ ٱللَّهِۖ، أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ،\n\nفَبَدَأَ بِالصَّفَا فَرَقِيَ عَلَيْهِ حَتَّى رَأَى الْبَيْتَ، فَاسْتَقْبَلَ الْقِبْلَةَ، فَوَحَّدَ اللَّهَ وَكَبَّرَهُ وَقَالَ:\n\nلاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الأَحْزَابَ وَحْدَهُ،\n\nثُمَّ دَعَا بَيْنَ ذَلِكَ (ثَلاَثَ مَرَّاتٍ).",
-                        "latin": "Qaraʾa: Inna aṣ-ṣafā wal-marwata min shaʿāʾirillāh, abdaʾu bi-mā badaʾa Allāhu bih, fa-badaʾa biṣ-ṣafā fa-raqiya ʿalayhi ḥattā raʾā al-bayt, fas-taqbala al-qiblata, fa-waḥḥada Allāha wa kabbarah, wa qāl: Lā ilāha illā Allāhu waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamdu wa huwa ʿalā kulli shayʾin qadīr, lā ilāha illā Allāhu waḥdah, anjaza waʿdah, wa naṣara ʿabdah, wa hazama al-aḥzāba waḥdah, thumma daʿā bayna dhālik (thalātha marrāt).",
-                        "explanationEs": "Leyó: Ciertamente As-Safa y Al-Marwah son símbolos de Allah. Empiezo por aquello por lo que Allah empezó. Comenzó por As-Safa y subió hasta ver la Casa (la Kaaba); se orientó hacia la qibla, proclamó la unicidad de Allah y Su grandeza, y dijo: «No hay divinidad digna de adoración excepto Allah, Único, sin asociado. Suyo es el dominio y Suya es la alabanza, y Él tiene poder sobre todas las cosas. No hay divinidad digna de adoración excepto Allah, Único; cumplió Su promesa, ayudó a Su siervo y derrotó Él solo a los confederados». Luego suplicó entre esas invocaciones (tres veces). Hizo en Al-Marwah lo mismo que en As-Safa.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20266.mp3"
-                        ]
-                  },
-                  {
-                        "itemNumber": 267,
-                        "subtitleAr": "الدُّعَاءُ يَوْمَ عَرَفَةَ",
-                        "subtitleEs": "Súplica en el día de Arafah",
-                        "text": "قَالَ النَّبِيُّ ﷺ: \n«خَيْرُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ، وَخَيْرُ مَا قُلْتُ أَنَا وَالنَّبِيُّونَ مِنْ قَبْلِي:\n\nلاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.»",
-                        "latin": "Qāla an-nabiyyu ṣallā Allāhu ʿalayhi wa sallam: Khayru ad-duʿāʾi duʿāʾu yawmi ʿarafah, wa khayru mā qultu anā wan-nabiyyūna min qablī: Lā ilāha illā Allāhu waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamd, wa huwa ʿalā kulli shayʾin qadīr.",
-                        "explanationEs": "Dijo el Profeta (paz y bendiciones sean con él): La mejor súplica es la del día de Arafah, y lo mejor que he dicho yo y los profetas anteriores a mí es: 'No hay más divinidad que Allah, Único, sin asociados. Suyo es el reino y Suya es la alabanza, y Él es Omnipotente sobre todas las cosas'.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20267.mp3"
-                        ]
-                  },
-                  {
-                        "itemNumber": 268,
-                        "subtitleAr": "الذِّكْرُ عِنْدَ المَشْعَرِ الحَرَامِ",
-                        "subtitleEs": "Recuerdo en Al-Mash'ar Al-Haram (Muzdalifah)",
-                        "text": "رَكِبَ النَّبِيُّ ﷺ الْقَصْوَاءَ حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَاسْتَقْبَلَ الْقِبْلَةَ (فَدَعَاهُ، وَكَبَّرَهُ، وَهَلَّلَهُ، وَوَحَّدَهُ) فَلَمْ يَزَلْ وَاقِفاً حَتَّى أَسْفَرَ جِدّاً فَدَفَعَ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ.",
-                        "latin": "Rakiba an-nabiyyu ṣallā Allāhu ʿalayhi wa sallam al-qaṣwāʾa ḥattā atā al-mashʿara al-ḥarāma fas-taqbala al-qiblah (fa-daʿāh, wa kabbarah, wa hallalah, wa waḥḥadah) fa-lam yazal wāqifan ḥattā asfara jiddān fa-dafaʿa qabla an taṭluʿa ash-shams.",
-                        "explanationEs": "El Profeta (paz y bendiciones sean con él) montó su camella Al-Qaswa hasta llegar a Al-Mash'ar Al-Haram, se orientó a la Qibla, suplicó a Allah, enalteció Su grandeza, proclamó Su unicidad y permaneció allí hasta que aclaró bien el día, partiendo antes de que saliera el sol.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20268.mp3"
-                        ]
-                  },
-                  {
-                        "itemNumber": 269,
-                        "subtitleAr": "التَّكْبِيرُ عِنْدَ رَمْيِ الجِمَارِ مَعَ كُلِّ حَصَاةٍ",
-                        "subtitleEs": "Proclamar la grandeza de Allah al lanzar las piedras en los Jamarat",
-                        "text": "يُكَبِّرُ كُلَّمَا رَمَى بِحَصَاةٍ عِنْدَ الْجِمَارِ الثَّلاَثِ، ثُمَّ يَتَقَدَّمُ، وَيَقِفُ يَدْعُو مُسْتَقْبِلَ الْقِبْلَةِ، رَافِعاً يَدَيْهِ بَعْدَ الْجَمْرَةِ الأُولَى وَالثَّانِيَةِ. أَمَّا جَمْرَةُ الْعَقَبَةِ فَيَرْمِيهَا وَيُكَبِّرُ عِنْدَ كُلِّ حَصَاةٍ وَيَنْصَرِفُ وَلاَ يَقِفُ عِنْدَهَا.",
-                        "latin": "Yukabbiru kullamā ramā bi-ḥaṣātin ʿinda al-jimāri ath-thalāth, thumma yataqaddamu, wa yaqifu yadʿū mustaqbila al-qiblati, rāfiʿan yadayhi baʿda al-jamrati al-ūlā wath-thāniyah. Ammā jamratu al-ʿaqabati fa-yarmīhā wa yukabbiru ʿinda kulli ḥaṣātin wa yanṣarif wa lā yaqifu ʿindahā.",
-                        "explanationEs": "Dice 'Allahu Akbar' con cada guijarro que lanza en los tres pilares (Jamarat). Tras el primero y el segundo, avanza, se orienta a la Qibla con las manos levantadas y suplica. En cuanto al pilar grande (Jamrat Al-Aqabah), lanza las piedras diciendo 'Allahu Akbar' en cada una y se retira sin detenerse a suplicar.",
-                        "count": 1,
-                        "maxCount": 1,
-                        "noCounter": true,
-                        "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20269.mp3"
-                        ]
-                  }
-            ]
-      },
+      },
       {
             "id": "taajjub_amr_sarr",
             "titleAr": "دُعَاءُ التَّعَجُّبِ وَالأَمْرِ السَّارِّ",
@@ -4008,7 +3902,6 @@ const azkarData = [
       { id: 'folder_usra', titleAr: 'الْأُسْرَةُ وَالْمُنَاسَبَاتُ', titleEs: 'Familia y ocasiones', children: ['zawaj', 'awlad', 'dhabh_nahr', 'amr_yasurruh', 'taajjub_amr_sarr'] },
       { id: 'folder_muamala_adab', titleAr: 'الْمُعَامَلَةُ وَالْآدَابُ', titleEs: 'Trato y buenos modales', children: ['muamala', 'salam', 'utas', 'dua_liman_sababtah', 'madh_muslim', 'idha_zukkiya', 'anwa_khayr_adab'] },
       { id: 'folder_kawn', titleAr: 'الطَّبِيعَةُ وَالْمَخْلُوقَاتُ', titleEs: 'Naturaleza y criaturas', children: ['rih_matar', 'hayawan'] },
-      { id: 'folder_safar_hajj', titleAr: 'السَّفَرُ وَالْحَجُّ', titleEs: 'Viaje y peregrinación', children: ['safar_all', 'hajj'] },
       { id: 'folder_fadail_dhikr', titleAr: 'فَضَائِلُ الذِّكْرِ وَالِاسْتِغْفَارِ', titleEs: 'Virtudes del dhikr y el perdón', children: ['fadl_salah_ala_nabi', 'istighfar_tawbah', 'fadl_tasbih_tahlil', 'kayfa_yusabbih_nabi'] }
     ],
     getGroups: function () { return groups; },
