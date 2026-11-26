@@ -16,6 +16,8 @@ const tasbeehItems = [
   { id: 't13', ar: 'سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ', latin: 'Subḥān-Allāhil-ʿaẓīmi wa bi-ḥamdih', es: 'Glorificado sea Allah el Grandioso, y con Su alabanza' },
   { id: 't14', ar: 'اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي، وَارْزُقْنِي', latin: 'Allāhumma-ghfir lī, war-ḥamnī, wah-dinī, wa ʿāfinī, war-zuqnī', es: '¡Oh Allah! Perdóname, ten misericordia de mí, guíame, concédeme salud y provéeme' },
   { id: 't15', ar: 'أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ القَيُّومُ وَأَتُوبُ إِلَيْهِ', latin: 'Astaghfirullāhal-ʿaẓīmal-ladhī lā ilāha illā huwal-ḥayyul-qayyūmu wa atūbu ilayh', es: 'Pido perdón a Allah el Grandioso, fuera del cual no hay más divinidad que Él, el Viviente, el Sustentador, y me arrepiento ante Él' },
+  { id: 't16', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ', latin: 'Subḥān-Allāhi wa bi-ḥamdih', es: 'Glorificado sea Allah y con Su alabanza' },
+  { id: 't17', ar: 'سُبْحَانَ اللَّهِ الْعَظِيمِ', latin: 'Subḥān-Allāhil-ʿaẓīm', es: 'Glorificado sea Allah el Grandioso' }
 
 ];
 
