@@ -11,7 +11,7 @@ const adyaData = [
       "latin": "Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāban-nār.",
       "explanationEs": "«¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego».",
       "note": "سورة البقرة من الآية 201",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-201.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-201.opus"]
     },
     {
       "itemNumber": 2,
@@ -20,7 +20,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Danos paciencia, mantennos firmes y concédenos la victoria sobre los que niegan la verdad».",
       "note": "سورة البقرة من الآية 250",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-250.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-250.opus"
       ]
     },
     {
@@ -29,7 +29,7 @@ const adyaData = [
       "latin": "Rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā. Rabbanā wa lā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalal-ladhīna min qablinā. Rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih, waʿfu ʿannā waghfir lanā warḥamnā. Anta Mawlānā fanṣurnā ʿalal-qawmil-kāfirīn.",
       "explanationEs": "«¡Señor nuestro! No nos castigues si olvidamos o cometemos un error. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo superior a lo que podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, concédenos el triunfo sobre los que niegan la verdad».",
       "note": "سورة البقرة من الآية 286",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-286.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-286.opus"]
     },
     {
       "itemNumber": 4,
@@ -37,7 +37,7 @@ const adyaData = [
       latin: "Rabbanā lā tuzigh qulūbanā baʿda idh hadaytanā wa hab lanā min ladunka raḥmah, innaka Antal-Wahhāb.",
       explanationEs: "¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado y concédenos una misericordia de Tu parte. Tú eres el Dadivoso.",
       "note": "سورة آل عمران الآية 8",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-008.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-008.opus"]
     },
     {
       "itemNumber": 5,
@@ -46,7 +46,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! [Atestiguamos que] Tú reunirás a los seres humanos para un Día ineludible. Allah no falta jamás a Su promesa».",
       "note": "سورة آل عمران الآية 9",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-009.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-009.opus"
       ]
     },
     {
@@ -55,7 +55,7 @@ const adyaData = [
       "latin": "Rabbanā innanā āmannā faghfir lanā dhunūbanā wa qinā ʿadhāban-nār.",
       "explanationEs": "«¡Señor nuestro! Creemos en Ti. Perdónanos nuestros pecados y líbranos del castigo del Fuego».",
       "note": "سورة آل عمران من الآية 16",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-016.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-016.opus"]
     },
     {
       "itemNumber": 7,
@@ -63,7 +63,7 @@ const adyaData = [
       "latin": "Qāla Rabbi hab lī min ladunka dhurriyyatan ṭayyibah, innaka Samīʿud-duʿāʾ.",
       "explanationEs": "Dijo: «¡Señor mío! Concédeme una descendencia piadosa, Tú escuchas los ruegos».",
       "note": "سورة آل عمران من الآية 38",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-038.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-038.opus"]
     },
     {
       "itemNumber": 8,
@@ -71,7 +71,7 @@ const adyaData = [
       latin: "Rabbanā āmannā bimā anzalta wat-tabaʿnar-Rasūla fak-tubnā maʿash-shāhidīn.",
       explanationEs: "«¡Señor nuestro! Creemos en lo que has revelado y seguimos al Mensajero. Cuéntanos entre los que dan testimonio de fe».",
       "note": "سورة آل عمران الآية 53",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-053.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-053.opus"]
     },
     {
       "itemNumber": 9,
@@ -79,7 +79,7 @@ const adyaData = [
       "latin": "Rabbanā ghfir lanā dhunūbanā wa isrāfanā fī amrinā wa thabbit aqdāmanā wanṣurnā ʿalal-qawmil-kāfirīn.",
       "explanationEs": "«¡Señor nuestro! Perdona nuestros pecados y nuestros excesos. Afirma nuestros pasos y concédenos el triunfo sobre los que rechazan la verdad».",
       "note": "سورة آل عمران من الآية 147",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-147.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-147.opus"]
     },
     {
       "itemNumber": 10,
@@ -87,7 +87,7 @@ const adyaData = [
       "latin": "Rabbanā mā khalaqta hādhā bāṭilan, subḥānaka fa-qinā ʿadhāban-nār. Rabbanā innaka man tudkhilin-nāra faqad akhzaytahū wa mā liẓ-ẓālimīna min anṣār. Rabbanā innanā samiʿnā munādiyan yunādī lil-īmāni an āminū bi-rabbikum fa-āmannā. Rabbanā faghfir lanā dhunūbanā wa kaffir ʿannā sayyiʾātinā wa tawaffanā maʿal-abrār. Rabbanā wa ātinā mā waʿadtanā ʿalā rusulika wa lā tukhzinā yawmal-qiyāmah, innaka lā tukhliful-mīʿād.",
       "explanationEs": "«¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego. ¡Señor nuestro! A quien condenes al Fuego lo habrás deshonrado, y los opresores no tendrán quién los auxilie. ¡Señor nuestro! Hemos oído a quien convocaba a la fe, diciendo: ‘Crean en su Señor’, y creímos. ¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos. ¡Señor nuestro! Concédenos lo que has prometido a través de Tus Mensajeros y no nos humilles el Día de la Resurrección. Tú no faltas a Tu promesa».",
       "note": "سورة آل عمران من الآيات 191-194",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-191-194.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-191-194.opus"]
     },
     {
       "itemNumber": 11,
@@ -96,7 +96,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Creemos, cuéntanos entre quienes dan testimonio [de la verdad del Islam]».",
       "note": "سورة المائدة من الآية 83",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q005-083.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q005-083.opus"
       ]
     },
     {
@@ -105,7 +105,7 @@ const adyaData = [
       "latin": "rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.",
       "explanationEs": "«¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos».",
       "note": "سورة الأعراف من الآية 23",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.opus"]
     },
     {
       "itemNumber": 13,
@@ -113,7 +113,7 @@ const adyaData = [
       "latin": "Qālū Rabbanā lā tajʿalnā maʿal-qawmiẓ-ẓālimīn.",
       "explanationEs": "Dijeron: «¡Señor nuestro! No nos juntes con la gente que cometió injusticias».",
       "note": "سورة الأعراف من الآية 47",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-047.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-047.opus"]
     },
     {
       "itemNumber": 14,
@@ -121,7 +121,7 @@ const adyaData = [
       "latin": "Rabbanā afrigh ʿalaynā ṣabran wa tawaffanā muslimīn.",
       "explanationEs": "«¡Señor nuestro! Danos paciencia y haznos morir musulmanes, sometidos a Ti».",
       "note": "سورة الأعراف من الآية 126",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-126.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-126.opus"]
     },
     {
       "itemNumber": 15,
@@ -129,7 +129,7 @@ const adyaData = [
       "latin": "ḥasbiyallāhu lā ilāha illā Hū, ʿalayhi tawakkaltu wa Huwa Rabbul-ʿArshil-ʿAẓīm.",
       "explanationEs": "«Me es suficiente con Allah, no hay otra divinidad salvo Él, a Él me encomiendo y Él es el Señor del Trono grandioso».",
       "note": "سورة التوبة من الآية 129",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q009-129.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q009-129.opus"]
     },
     {
       "itemNumber": 16,
@@ -137,7 +137,7 @@ const adyaData = [
       "latin": "ʿalallāhi tawakkalnā. Rabbanā lā tajʿalnā fitnatan lil-qawmiẓ-ẓālimīn, wa najjinā bi-raḥmatika minal-qawmil-kāfirīn.",
       "explanationEs": "«En Allah nos encomendamos. ¡Señor nuestro! No permitas que los opresores nos sometan a una prueba y sálvanos, por Tu misericordia, de la gente que se niega a creer».",
       "note": "سورة يونس من الآيات 85-86",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-085-086.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-085-086.opus"]
     },
     {
       "itemNumber": 17,
@@ -145,7 +145,7 @@ const adyaData = [
       "latin": "Rabbi innī aʿūdhu bika an asʾalaka mā laysa lī bihī ʿilm, wa illā taghfir lī wa tarḥamnī akun minal-khāsirīn.",
       "explanationEs": "«¡Señor mío! Me refugio en Ti de pedirte algo de lo que no tengo conocimiento. Si no me perdonas y tienes misericordia de mí, seré de los perdedores».",
       "note": "سورة هود من الآية 47",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q011-047.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q011-047.opus"]
     },
     {
       "itemNumber": 18,
@@ -153,7 +153,7 @@ const adyaData = [
       "latin": "Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ.",
       "explanationEs": "¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica.",
       "note": "سورة إبراهيم الآية 40",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.opus"]
     },
     {
       "itemNumber": 19,
@@ -161,7 +161,7 @@ const adyaData = [
       "latin": "Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio.",
       "note": "سورة إبراهيم الآية 41",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"]
     },
     {
       "itemNumber": 20,
@@ -169,7 +169,7 @@ const adyaData = [
       "latin": "Rabbi adkhilnī mudkhala ṣidqin wa akhrijnī mukhraja ṣidqin wajʿal lī min ladunka sulṭānan-naṣīrā.",
       "explanationEs": "«¡Señor mío! Haz que mi entrada y mi salida sean sinceras, y concédeme una autoridad que me auxilie».",
       "note": "سورة الإسراء من الآية 80",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-080.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-080.opus"]
     },
     {
       "itemNumber": 21,
@@ -177,7 +177,7 @@ const adyaData = [
       "latin": "Rabbanā ātinā min ladunka raḥmatan wa hayyiʾ lanā min amrinā rashadā.",
       "explanationEs": "«¡Señor nuestro! Concédenos una misericordia de Tu parte y facilita nuestro asunto con rectitud».",
       "note": "سورة الكهف من الآية 10",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q018-010.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q018-010.opus"]
     },
     {
       "itemNumber": 22,
@@ -185,7 +185,7 @@ const adyaData = [
       "latin": "Rabbish-raḥ lī ṣadrī, wa yassir lī amrī, waḥ-lul ʿuqdatam-min-lisānī, yafqahū qawlī.",
       "explanationEs": "«¡Señor mío! Abre mi corazón, facilítame mi misión, desata el nudo de mi lengua para que comprendan mis palabras».",
       "note": "سورة طه من الآيات 25-28",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-025-028.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-025-028.opus"]
     },
     {
       "itemNumber": 23,
@@ -193,7 +193,7 @@ const adyaData = [
       "latin": "Fa-taʿālā Allāhu al-Maliku al-Ḥaqq, wa lā taʿjal bil-Qurʾāni min qabli an yuqḍā ilayka waḥyuh, wa qul Rabbi zidnī ʿilmā.",
       "explanationEs": "«Exaltado sea Allah, el Rey, la Verdad. No te apresures con el Corán antes de que se complete su revelación, y di: ¡Señor mío! Acrecienta mi conocimiento».",
       "note": "سورة طه الآية 114",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-114.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-114.opus"]
     },
     {
       "itemNumber": 24,
@@ -202,7 +202,7 @@ const adyaData = [
       "explanationEs": "«No hay otra divinidad excepto Tú. ¡Glorificado seas! En verdad, he sido de los injustos».",
       "note": "سورة الأنبياء من الآية 87",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"
       ]
     },
     {
@@ -211,7 +211,7 @@ const adyaData = [
       "latin": "Rabbi lā tadharnī fardan wa Anta khayrul-wārithīn.",
       "explanationEs": "«¡Señor mío! No me dejes solo [sin descendencia], aunque Tú eres el mejor de los herederos».",
       "note": "سورة الأنبياء من الآية 89",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-089.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-089.opus"]
     },
     {
       "itemNumber": 26,
@@ -219,7 +219,7 @@ const adyaData = [
       "latin": "Rabbi aʿūdhu bika min hamazātish-shayāṭīn, wa aʿūdhu bika rabbi an yaḥḍurūn.",
       "explanationEs": "«¡Señor mío! Me refugio en Ti de las sugestiones de los demonios y me refugio en Ti, Señor mío, de que se presenten ante mí».",
       "note": "سورة المؤمنون من الآيات 97-98",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-097-098.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-097-098.opus"]
     },
     {
       "itemNumber": 27,
@@ -227,7 +227,7 @@ const adyaData = [
       "latin": "Rabbanā āmannā faghfir lanā warḥamnā wa Anta khayrur-rāḥimīn.",
       "explanationEs": "«¡Señor nuestro! Creemos; perdónanos y ten misericordia de nosotros, pues Tú eres el mejor de los misericordiosos».",
       "note": "سورة المؤمنون من الآية 109",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-109.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-109.opus"]
     },
     {
       "itemNumber": 28,
@@ -235,7 +235,7 @@ const adyaData = [
       "latin": "Rabbi ghfir warḥam wa Anta khayrur-rāḥimīn.",
       "explanationEs": "«¡Señor mío! Perdona y ten misericordia, pues Tú eres el mejor de los misericordiosos».",
       "note": "سورة المؤمنون من الآية 118",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-118.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-118.opus"]
     },
     {
       "itemNumber": 29,
@@ -244,7 +244,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Sálvanos del castigo del Infierno, porque su castigo será permanente, será una morada terrible y un mal destino».",
       "note": "سورة الفرقان من الآيات 65-66",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q025-065-066.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q025-065-066.opus"
       ]
     },
     {
@@ -254,7 +254,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Tú lo abarcas todo con Tu misericordia y sabiduría. Perdona a quienes se arrepienten y siguen Tu camino, y presérvalos del castigo del Fuego. ¡Señor nuestro! Introdúcelos en los Jardines del Edén que les prometiste, junto a sus padres, esposas y descendientes que fueron piadosos y creyentes. Tú eres el Poderoso, el Sabio. Presérvalos de cometer pecados. Tú te apiadarás, cuando llegue el Día del Juicio, de aquel que haya sido preservado de cometer pecados. Ese será el gran éxito».",
       "note": "دعاء حملة العرش · سورة غافر من الآيات 7-9",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q040-007-009.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q040-007-009.opus"
       ]
     },
     {
@@ -264,7 +264,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Perdónanos, a nosotros y a nuestros hermanos que nos han precedido en la fe. No infundas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro!, Tú eres Compasivo, Misericordioso».",
       "note": "سورة الحشر من الآية 10",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q059-010.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q059-010.opus"
       ]
     }
      ]
@@ -289,7 +289,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Ciertamente, he sido muy injusto conmigo mismo, y nadie puede perdonar los pecados excepto Tú. Así que concédeme un perdón que provenga de Ti y ten misericordia de mí. En verdad, Tú eres el Indulgente, el Misericordioso.",
       "note": "رواه البخاري ومسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2033.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2033.opus"
       ]
     },
     {
@@ -299,7 +299,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Perdona mis errores y mi ignorancia, mis excesos en mis asuntos y aquello que Tú sabes mejor que yo.\n¡Oh, Allah! Perdona lo que hago en serio y en broma, mis equivocaciones y mis acciones intencionadas, pues todo ello forma parte de mí.\n¡Oh, Allah! Perdona lo que he hecho anteriormente y lo que haga después, lo que he ocultado y lo que he manifestado, y aquello que Tú sabes mejor que yo.\nTú eres Quien adelanta y Quien retrasa, y Tú tienes poder sobre todas las cosas.",
       "note": "رواه البخاري ومسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2034.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2034.opus"
       ]
     },
     {
@@ -309,7 +309,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Perdona todos mis pecados: los pequeños y los grandes, los primeros y los últimos, los cometidos públicamente y los cometidos en secreto.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2035.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2035.opus"
       ]
     },
     {
@@ -319,7 +319,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la pereza, de la cobardía y la avaricia, del peso de las deudas y de que los hombres me dominen.",
       "note": "رواه البخاري",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2036.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2036.opus"
       ]
     },
     {
@@ -329,7 +329,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Me refugio en Ti de la avaricia y de la cobardía. Me refugio en Ti de llegar a la etapa más débil y degradante de la vejez. Me refugio en Ti de las pruebas y tentaciones de esta vida mundanal, y me refugio en Ti del castigo de la tumba.",
       "note": "رواه البخاري",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2037.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2037.opus"
       ]
     },
     {
@@ -339,7 +339,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Me refugio en Ti de la pereza, de la decrepitud de la vejez, de los pecados y de las deudas; me refugio en Ti de las pruebas de la tumba y de su castigo, de las pruebas del Fuego y de su castigo, del mal de las tentaciones de la riqueza y de las pruebas de la pobreza, y me refugio en Ti de la prueba del Falso Mesías (Al-Masih Ad-Dajjal).\n\n¡Oh, Allah! Lava mis pecados con agua de nieve y granizo, purifica mi corazón de las faltas como se purifica la ropa blanca de la suciedad, y aleja entre mí y mis pecados tanto como has alejado el Oriente del Occidente.",
       "note": "رواه البخاري ومسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2038.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2038.opus"
       ]
     },
     {
@@ -349,7 +349,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah, Señor de los cielos, de la tierra y del Trono grandioso; Señor nuestro y Señor de todas las cosas! Tú haces brotar el grano y el hueso de los frutos, y revelaste la Torá, el Evangelio y el Furqán (el Criterio). Me refugio en Ti del mal de todas las cosas, pues Tú tienes pleno dominio sobre ellas. ¡Oh Allah! Tú eres el Primero y nada existe antes de Ti; Tú eres el Último y nada existe después de Ti; Tú eres el Manifiesto y nada está por encima de Ti; y Tú eres el Oculto y nada está más allá de Ti. Satisface nuestras deudas y líbranos de la pobreza.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2039.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2039.opus"
       ]
     },
     {
@@ -359,7 +359,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Me refugio en Ti del mal de lo que he hecho y del mal de lo que aún no he hecho.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2040.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2040.opus"
       ]
     },
     {
@@ -369,7 +369,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Corrige y mejora mi religión, que es la protección de todos mis asuntos. Corrige y mejora mi vida mundanal, en la que transcurre mi existencia. Corrige y mejora mi vida en el Más Allá, hacia la que será mi regreso.\n\nHaz que la vida sea para mí un incremento en todo bien, y haz que la muerte sea un descanso para mí de todo mal.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2041.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2041.opus"
       ]
     },
     {
@@ -379,7 +379,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Te pido la guía, la piedad, la castidad y la autosuficiencia que me permita prescindir de los demás.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2042.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2042.opus"
       ]
     },
     {
@@ -389,7 +389,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Me refugio en Ti de la incapacidad y la pereza, de la cobardía y la avaricia, de la decrepitud de la vejez y del castigo de la tumba.\n\n¡Oh, Allah! Concede a mi alma su piedad y purifícala, pues Tú eres el Mejor de quienes pueden purificarla. Tú eres su Protector y su Señor.\n\n¡Oh, Allah! Me refugio en Ti del conocimiento que no beneficia, de un corazón que no siente humildad ante Ti, de un alma que nunca se sacia y de una súplica que no es respondida.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2043.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2043.opus"
       ]
     },
     {
@@ -399,7 +399,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! A Ti me someto, en Ti creo, en Ti deposito mi confianza, hacia Ti me vuelvo arrepentido y por Ti contiendo.\n\n¡Oh, Allah! Me refugio en Tu poder y majestad para que no me desvíes del camino recto. No hay divinidad digna de adoración excepto Tú. Tú eres el Viviente que nunca muere, mientras que los genios y los seres humanos sí mueren.",
       "note": "رواه البخاري ومسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2044.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2044.opus"
       ]
     },
     {
@@ -409,7 +409,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Me refugio en Ti de que desaparezcan Tus bendiciones, de que cambie el bienestar con el que me has favorecido, de que Tu castigo me sobrevenga repentinamente y de todas las causas que puedan provocar Tu ira.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2045.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2045.opus"
       ]
     },
     {
@@ -419,7 +419,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Orientador de los corazones, orienta nuestros corazones hacia Tu obediencia.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2046.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2046.opus"
       ]
     },
     {
@@ -429,7 +429,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Señor de Yibril, Mikail e Israfil. Creador de los cielos y de la tierra, Conocedor de lo oculto y de lo manifiesto. Tú juzgas entre Tus siervos en aquello en lo que diferían. Guíame con Tu permiso hacia la verdad en aquello en lo que se discrepa.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2047.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2047.opus"
       ]
     },
     {
@@ -439,7 +439,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Tu complacencia de Tu ira, en Tu indulgencia frente a Tu castigo y me refugio en Ti de Ti. No puedo enumerar todos los elogios que Te corresponden; Tú eres tal como Te has elogiado a Ti mismo.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2048.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2048.opus"
       ]
     },
     {
@@ -449,7 +449,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Ti de las pruebas severas, de caer en la miseria, de un mal decreto y de la maliciosa alegría de los enemigos.",
       "note": "رواه البخاري ومسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2049.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2049.opus"
       ]
     },
     {
@@ -459,7 +459,7 @@ const adyaData = [
       "explanationEs": "«Oh Allah, pon en mi corazón luz, en mi lengua luz, en mi oído luz, en mi vista luz, por encima de mí luz, por debajo de mí luz, a mi derecha luz, a mi izquierda luz, delante de mí luz, detrás de mí luz, pon en mi alma luz, y aumenta mi luz».",
       "note": "رواه البخاري ومسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2050.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2050.opus"
       ]
     },
     {
@@ -469,7 +469,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te pido todo el bien, el presente y el futuro, lo que conozco y lo que ignoro. Me refugio en Ti de todo el mal, el presente y el futuro, lo que conozco y lo que ignoro. Te pido lo mejor de lo que Te pidió Tu siervo y Profeta, y me refugio en Ti del mal del que se refugió Tu siervo y Profeta. Te pido el Paraíso y lo que acerque a él de palabras o acciones, y me refugio en Ti del Fuego y lo que acerque a él. Y Te pido que hagas que cada decreto que hayas decretado para mí sea un bien.",
       "note": "رواه ابن ماجه (إسناد صحيح)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2051.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2051.opus"
       ]
     },
     {
@@ -479,7 +479,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Por Tu conocimiento de lo oculto y Tu poder sobre la creación, mantenme con vida mientras sepas que la vida es mejor para mí, y hazme morir cuando sepas que la muerte es mejor para mí. Te pido que Te tema en privado y en público, que diga la verdad tanto en la satisfacción como en la ira, y que mantenga la moderación tanto en la pobreza como en la riqueza. Te pido un deleite que no se agote, una alegría que nunca se extinga, estar complacido después del decreto, una vida apacible después de la muerte, el placer de contemplar Tu Rostro y el anhelo de encontrarte, sin adversidad perjudicial ni prueba que me haga extraviarme. ¡Oh Allah! Adórnanos con la belleza de la fe y haz que seamos guías bien guiados.",
       "note": "رواه النسائي (إسناد حسن)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2052.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2052.opus"
       ]
     },
     {
@@ -509,7 +509,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te pido firmeza en todos mis asuntos y determinación para seguir la rectitud. Te pido aquello que atrae Tu misericordia y aquello que conduce a Tu perdón. Te pido que me inspires gratitud por Tus bendiciones y excelencia en Tu adoración. Te pido un corazón sano y una lengua veraz. Te pido todo el bien que Tú conoces, me refugio en Ti de todo el mal que Tú conoces y Te pido perdón por aquello que Tú conoces. Ciertamente, Tú eres el Conocedor de lo oculto.",
       "note": "رواه الطبراني في الكبير",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2055.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2055.opus"
       ]
     },
     {
@@ -539,7 +539,7 @@ const adyaData = [
       "explanationEs": "¡Señor mío! Ayúdame y no ayudes contra mí. Concédeme la victoria y no concedas la victoria contra mí. Trama a mi favor y no contra mí. Guíame y facilita para mí el camino de la guía. Concédeme la victoria sobre quien me oprima.\n\n¡Señor mío! Haz que sea muy agradecido contigo, que Te recuerde constantemente, que Te tema profundamente, que Te obedezca plenamente, que sea humilde ante Ti, que vuelva a Ti con devoción y arrepentimiento.\n\n¡Señor mío! Acepta mi arrepentimiento, purifica mis faltas, responde a mi súplica, fortalece mis argumentos, endereza mi lengua, guía mi corazón y arranca de mi pecho todo rencor y resentimiento.",
       "note": "رواه الترمذي (إسناد صحيح)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2058.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2058.opus"
       ]
     },
     {
@@ -549,7 +549,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Tuya es toda alabanza.\n\n¡Oh, Allah! Nadie puede retener aquello que Tú has concedido, ni conceder aquello que Tú has retenido. Nadie puede guiar a quien Tú has extraviado, ni extraviar a quien Tú has guiado. Nadie puede dar aquello que Tú has negado, ni impedir aquello que Tú has concedido. Nadie puede acercar aquello que Tú has alejado, ni alejar aquello que Tú has acercado.\n\n¡Oh, Allah! Derrama sobre nosotros Tus bendiciones, Tu misericordia, Tu favor y Tu provisión.\n\n¡Oh, Allah! Te pido la dicha permanente, que nunca cambia ni desaparece.\n\n¡Oh, Allah! Te pido bienestar en tiempos de necesidad y seguridad en tiempos de temor.\n\n¡Oh, Allah! Me refugio en Ti del mal de aquello que nos has concedido y del mal de aquello que nos has negado.\n\n¡Oh, Allah! Haz que amemos la fe y embellece nuestros corazones con ella. Haz que detestemos la incredulidad, la perversidad y la desobediencia, y cuéntanos entre los bien encaminados.\n\n¡Oh, Allah! Haz que muramos siendo musulmanes, concédenos vivir como musulmanes y reúnenos con los justos, sin deshonra ni tribulación.\n\n¡Oh, Allah! Combate a los incrédulos que desmienten a Tus mensajeros y apartan a la gente de Tu camino. Haz que caigan sobre ellos Tu castigo y Tu tormento.\n\n¡Oh, Allah! Combate a los incrédulos de entre quienes recibieron el Libro. ¡Oh, Allah, Dios de la Verdad!",
       "note": "رواه الإمام أحمد (إسناد صحيح)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2059.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2059.opus"
       ]
     },
     {
@@ -559,7 +559,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Concede Tus bendiciones a Muhammad y a la familia de Muhammad, como las concediste a Ibrahim y a la familia de Ibrahim. Ciertamente, Tú eres Loable y Glorioso. ¡Oh Allah! Bendice a Muhammad y a la familia de Muhammad, como bendijiste a Ibrahim y a la familia de Ibrahim. Ciertamente, Tú eres Loable y Glorioso.",
       "note": "الصلاة الإبراهيمية",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2060.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2060.opus"
       ]
     },
     {
@@ -569,7 +569,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Guíame y dame acierto.",
       "note": "رواه مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2061.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2061.opus"
       ]
     },
     {
@@ -579,7 +579,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te pido hacer el bien, abandonar lo reprobable y amar a los pobres; que me perdones y tengas misericordia de mí; y si quieres someter a una gente a una prueba, llévame contigo sin haber caído en ella. Te pido Tu amor, el amor de quien Te ama y el amor de toda obra que acerque a Tu amor.",
       "note": "رواه الترمذي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2062.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2062.opus"
       ]
     },
     {
@@ -589,7 +589,7 @@ const adyaData = [
       "explanationEs": "¡Oh Tú que haces cambiar los corazones! Afianza mi corazón en Tu religión.",
       "note": "رواه الترمذي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2063.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2063.opus"
       ]
     },
     {
@@ -599,7 +599,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Ti del mal de mi oído, del mal de mi vista, del mal de mi lengua, del mal de mi corazón y del mal de mi deseo carnal.",
       "note": "رواه أبو داود والترمذي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2064.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2064.opus"
       ]
     },
     {
@@ -609,7 +609,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Dame vida mientras la vida sea un bien para mí, y hazme morir cuando la muerte sea un bien para mí.",
       "note": "متفق عليه",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2065.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2065.opus"
       ]
     },
     {
@@ -619,7 +619,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Ti del albarazo, de la locura, de la lepra y de las enfermedades graves.",
       "note": "رواه أبو داود والنسائي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2066.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2066.opus"
       ]
     },
     {
@@ -629,7 +629,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Ti de los malos modales, de las malas obras y de las malas pasiones.",
       "note": "رواه الترمذي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2067.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2067.opus"
       ]
     },
     {
@@ -639,7 +639,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la pobreza, de la escasez y de la humillación, y me refugio en Ti de oprimir o de ser oprimido.",
       "note": "رواه أبو داود والنسائي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2068.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2068.opus"
       ]
     },
     {
@@ -649,7 +649,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Permíteme disfrutar de mi oído y de mi vista, y haz que me duren hasta el final de mi vida; dame la victoria sobre quien me oprime y tómame el desquite sobre él.",
       "note": "رواه الترمذي",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2069.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2069.opus"
       ]
     },
     {
@@ -659,7 +659,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Haz que me beneficie de lo que me has enseñado, enséñame lo que me beneficie y acrecienta mi conocimiento.",
       "note": "رواه الترمذي وابن ماجه",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2070.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2070.opus"
       ]
     }
   ]
@@ -676,7 +676,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos».",
       "note": "آدم عليه السلام · سورة الأعراف من الآية 23",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.opus"
       ]
     },
     {
@@ -686,7 +686,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Me refugio en Ti de pedirte algo de lo que no tengo conocimiento. Si no me perdonas y tienes misericordia de mí, seré de los perdedores».",
       "note": "نوح عليه السلام · سورة هود من الآية 47",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q011-047.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q011-047.opus"
       ]
     },
     {
@@ -696,7 +696,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Hazme llegar a un destino bendito, pues Tú eres Quien mejor hace llegar a destino».",
       "note": "نوح عليه السلام · سورة المؤمنون من الآية 29",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-029.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-029.opus"
       ]
     },
     {
@@ -706,7 +706,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Mi pueblo me ha desmentido. Juzga definitivamente entre ellos y yo. Salva a los creyentes que están conmigo, y a mí con ellos».",
       "note": "نوح عليه السلام · سورة الشعراء من الآيات 117-118",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-117-118.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-117-118.opus"
       ]
     },
     {
@@ -716,7 +716,7 @@ const adyaData = [
       "explanationEs": "«¡Me han vencido, Te pido ayuda!»",
       "note": "نوح عليه السلام · سورة القمر من الآية 10",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q054-010.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q054-010.opus"
       ]
     },
     {
@@ -726,7 +726,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición.»",
       "note": "نوح عليه السلام · سورة نوح الآية 28",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.opus"
       ]
     },
     {
@@ -736,7 +736,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Acepta nuestra obra. Tú eres el que todo lo oye, todo lo sabe».",
       "note": "إبراهيم عليه السلام · سورة البقرة من الآية 127",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-127.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-127.opus"
       ]
     },
     {
@@ -746,7 +746,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga [como una nación de musulmanes]. Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso».",
       "note": "إبراهيم عليه السلام · سورة البقرة الآية 128",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-128.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-128.opus"
       ]
     },
     {
@@ -756,7 +756,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Haz que esta ciudad sea un lugar seguro, y protégeme junto a mi descendencia de caer en la adoración de ídolos».",
       "note": "إبراهيم عليه السلام · سورة إبراهيم من الآية 35",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-035.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-035.opus"
       ]
     },
     {
@@ -766,7 +766,7 @@ const adyaData = [
       "explanationEs": "¡Señor mío! Haz que yo mantenga la oración y también parte de mi descendencia. ¡Señor nuestro! Acepta mi súplica.",
       "note": "إبراهيم عليه السلام · سورة إبراهيم الآية 40",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.opus"
       ]
     },
     {
@@ -776,7 +776,7 @@ const adyaData = [
       "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio.",
       "note": "إبراهيم عليه السلام · سورة إبراهيم الآية 41",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"
       ]
     },
     {
@@ -786,8 +786,8 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Concédeme sabiduría y estar entre los justos. Concédeme tener una buena reputación entre las generaciones futuras. Hazme estar entre los que heredarán el Jardín de las Delicias, y no me humilles el Día de la Resurrección».",
       "note": "إبراهيم عليه السلام · سورة الشعراء الآيات 83، 84، 85، 87",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-083-085.mp3",
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-087.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-083-085.opus",
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-087.opus"
       ]
     },
     {
@@ -797,7 +797,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Concédeme un hijo justo».",
       "note": "إبراهيم عليه السلام · سورة الصافات الآية 100",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q037-100.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q037-100.opus"
       ]
     },
     {
@@ -807,7 +807,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! A Ti nos encomendamos, a Ti pedimos perdón y a Ti volveremos. ¡Señor nuestro! No permitas que los que se han negado a creer nos persigan, ni hagas de nosotros una causa por la cual se alejen [del Islam]. Perdónanos, ¡Señor nuestro! Tú eres el Poderoso, el Sabio».",
       "note": "إبراهيم عليه السلام والذين معه · سورة الممتحنة من الآيات 4-5",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q060-004-005.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q060-004-005.opus"
       ]
     },
     {
@@ -817,7 +817,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Protégenos, a mi familia y a mí, de lo que ellos hacen».",
       "note": "لوط عليه السلام · سورة الشعراء الآية 169",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-169.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-169.opus"
       ]
     },
     {
@@ -827,7 +827,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Concédeme la victoria sobre el pueblo corrupto».",
       "note": "لوط عليه السلام · سورة العنكبوت من الآية 30",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q029-030.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q029-030.opus"
       ]
     },
     {
@@ -837,7 +837,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Me has concedido autoridad y me has enseñado la interpretación de los sueños. ¡Creador de los cielos y la Tierra! Tú eres mi Protector en esta vida y en la otra, hazme morir sometido a Ti, y reúneme con los virtuosos».",
       "note": "يوسف عليه السلام · سورة يوسف الآية 101",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q012-101.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q012-101.opus"
       ]
     },
     {
@@ -847,7 +847,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Juzga entre nosotros y nuestro pueblo, Tú eres el mejor de los jueces».",
       "note": "شعيب عليه السلام · سورة الأعراف من الآية 89",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-089.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-089.opus"
       ]
     },
     {
@@ -857,7 +857,7 @@ const adyaData = [
       "explanationEs": "«[¡Oh, Allah! Tú bien sabes que] he sido probado con enfermedades, pero Tú eres el más Misericordioso».",
       "note": "أيوب عليه السلام · سورة الأنبياء من الآية 83",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-083.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-083.opus"
       ]
     },
     {
@@ -867,7 +867,7 @@ const adyaData = [
       "explanationEs": "«No hay otra divinidad excepto Tú. ¡Glorificado seas! En verdad, he sido de los injustos».",
       "note": "يونس عليه السلام · سورة الأنبياء من الآية 87",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"
       ]
     },
     {
@@ -877,7 +877,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Abre mi corazón, facilítame mi misión, desata el nudo de mi lengua para que comprendan mis palabras».",
       "note": "موسى عليه السلام · سورة طه من الآيات 25-28",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-025-028.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-025-028.opus"
       ]
     },
     {
@@ -887,7 +887,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! He sido injusto conmigo mismo; perdóname».",
       "note": "موسى عليه السلام · سورة القصص من الآية 16",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-016.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-016.opus"
       ]
     },
     {
@@ -897,7 +897,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Protégeme de los opresores».",
       "note": "موسى عليه السلام · سورة القصص من الآية 21",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-021.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-021.opus"
       ]
     },
     {
@@ -907,7 +907,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Realmente necesito cualquier gracia que me concedas».",
       "note": "موسى عليه السلام · سورة القصص من الآية 24",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-024.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-024.opus"
       ]
     },
     {
@@ -917,7 +917,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Perdona a mi hermano y a mí, y ten misericordia de nosotros. Tú eres el más Misericordioso».",
       "note": "موسى عليه السلام · سورة الأعراف من الآية 151",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-151.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-151.opus"
       ]
     },
     {
@@ -927,7 +927,7 @@ const adyaData = [
       "explanationEs": "«Tú eres nuestro protector, perdónanos y ten misericordia de nosotros. Tú eres el más Indulgente. Concédenos bienestar en esta vida y en la otra; nos hemos vuelto a Ti arrepentidos».",
       "note": "موسى عليه السلام · سورة الأعراف من الآيات 155-156",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-155-156.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-155-156.opus"
       ]
     },
     {
@@ -937,7 +937,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Haz que Te agradezca los favores que nos has concedido, tanto a mí como a mis padres, que haga obras de bien que Te complazcan, y cuéntame, por Tu misericordia, entre Tus siervos justos».",
       "note": "سليمان عليه السلام · سورة النمل من الآية 19",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q027-019.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q027-019.opus"
       ]
     },
     {
@@ -947,7 +947,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Perdóname y concédeme un reino [tan poderoso], que nadie pueda igualarlo después de mí; Tú eres el Dadivoso».",
       "note": "سليمان عليه السلام · سورة ص من الآية 35",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q038-035.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q038-035.opus"
       ]
     },
     {
@@ -957,7 +957,7 @@ const adyaData = [
       "explanationEs": "Dijo: «¡Señor mío! Concédeme una descendencia piadosa, Tú escuchas los ruegos».",
       "note": "زكريا عليه السلام · سورة آل عمران من الآية 38",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-038.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-038.opus"
       ]
     },
     {
@@ -967,7 +967,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! No me dejes solo [sin descendencia], aunque Tú eres el mejor de los herederos».",
       "note": "زكريا عليه السلام · سورة الأنبياء من الآية 89",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-089.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-089.opus"
       ]
     },
     {
@@ -977,7 +977,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Haz que mi entrada y mi salida sean sinceras, y concédeme una autoridad que me auxilie».",
       "note": "نبينا محمد ﷺ · سورة الإسراء من الآية 80",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-080.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-080.opus"
       ]
     },
     {
@@ -987,7 +987,7 @@ const adyaData = [
       "explanationEs": "«Exaltado sea Allah, el Rey, la Verdad. No te apresures con el Corán antes de que se complete su revelación, y di: ¡Señor mío! Acrecienta mi conocimiento».",
       "note": "نبينا محمد ﷺ · سورة طه من الآية 114",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-114.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-114.opus"
       ]
     },
     {
@@ -997,7 +997,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Me refugio en Ti de las sugestiones de los demonios y me refugio en Ti, Señor mío, de que se presenten ante mí».",
       "note": "نبينا محمد ﷺ · سورة المؤمنون من الآيات 97-98",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-097-098.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-097-098.opus"
       ]
     },
     {
@@ -1007,7 +1007,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Perdona y ten misericordia, pues Tú eres el mejor de los misericordiosos».",
       "note": "نبينا محمد ﷺ · سورة المؤمنون من الآية 118",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-118.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-118.opus"
       ]
     }
   ]
@@ -1024,7 +1024,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, si mi sustento está en el cielo, hazlo bajar; si está en la tierra, hazlo salir; si está lejos, acércalo; si está cerca, facilítalo; si es poco, multiplícalo; y si es mucho, bendícelo para mí.",
       "note": "دعاء جلب الرزق والبركة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20105.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20105.opus"
       ]
     },
     {
@@ -1034,7 +1034,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah, Soberano del dominio! Concedes el dominio a quien quieres y se lo quitas a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien. Ciertamente, Tú tienes poder sobre todas las cosas. ¡Misericordioso de esta vida y de la otra! Concedes ambas a quien quieres y se las niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga prescindir de la misericordia de cualquiera fuera de Ti.",
       "note": "دعاء قضاء الدين وتوسيع الرزق",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20106.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20106.opus"
       ]
     },
     {
@@ -1044,7 +1044,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah, Señor de los siete cielos y Señor del Trono inmenso, Señor nuestro y Señor de todas las cosas! Revelador de la Torá, el Evangelio y el Criterio (el Corán), Quien hiende el grano y las semillas, me refugio en Ti del mal de toda cosa cuya frente está bajo Tu dominio. Tú eres el Primero, nada hubo antes de Ti; Tú eres el Último, nada habrá después de Ti; Tú eres el Manifiesto, nada está por encima de Ti; y Tú eres el Oculto, nada está más allá de Ti. Paga nuestras deudas y líbranos de la pobreza.",
       "note": "دعاء قضاء الدين والفقر",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20107.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20107.opus"
       ]
     },
     {
@@ -1054,7 +1054,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, me refugio en Ti de la ansiedad y la tristeza, de la incapacidad y la pereza, de la cobardía y la tacañería, y del peso de las deudas y la opresión de los hombres.",
       "note": "رواه أبو داود",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20108.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20108.opus"
       ]
     },
     {
@@ -1064,7 +1064,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la pereza, de la vejez extrema, del pecado y de las deudas; de las pruebas y del castigo de la tumba; de las pruebas y del castigo del Fuego; y del mal de la prueba de la riqueza. Me refugio en Ti de la prueba de la pobreza y de la prueba del Falso Mesías.\n\n¡Oh Allah! Lava mis pecados con agua de nieve y granizo, purifica mi corazón de los pecados como limpias la vestidura blanca de la suciedad, y establece una gran distancia entre mí y mis pecados, como la que hay entre el Oriente y el Occidente.",
       "note": "صحيح البخاري",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2038.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2038.opus"
       ]
     },
     {
@@ -1084,7 +1084,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah, Dueño de todo el dominio! Concedes el dominio a quien quieres y se lo retiras a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien. Ciertamente, Tú tienes poder sobre todas las cosas.\n\n¡Oh Misericordioso de este mundo y del Más Allá, y Compasivo con ambos! Concedes sus bienes a quien quieres y se los niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga prescindir de la misericordia de cualquiera fuera de Ti.",
       "note": "دعاء توسيع الرزق (تكرار)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20111.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20111.opus"
       ]
     },
     {
@@ -1094,7 +1094,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, nadie puede impedir lo que Tú das, ni nadie puede dar lo que Tú impides, y la riqueza no beneficia a su dueño frente a Ti.",
       "note": "صحيح البخاري",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20112.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20112.opus"
       ]
     },
     {
@@ -1104,7 +1104,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Allah! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
       "note": "دعاء قضاء الدين",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2039.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2039.opus"
       ]
     },
     {
@@ -1114,7 +1114,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, perdóname, ten misericordia de mí, guíame, dame salud y concédeme sustento.",
       "note": "صحيح مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20114.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20114.opus"
       ]
     },
     {
@@ -1124,7 +1124,7 @@ const adyaData = [
       "explanationEs": "Entonces dije: «Pedid perdón a vuestro Señor, pues Él es sumamente Perdonador. Enviará sobre vosotros lluvias abundantes del cielo, os proveerá de bienes e hijos, y os concederá jardines y ríos».",
       "note": "سورة نوح الآيات 10-12",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-010-012.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-010-012.opus"
       ]
     },
     {
@@ -1134,7 +1134,7 @@ const adyaData = [
       "explanationEs": "«¡Oh Poseedor de la Majestad y la Generosidad!, ¡Oh Cumplidor de las necesidades!, ¡Oh el más Misericordioso de los misericordiosos!, ¡Oh Viviente, Oh Sustentador!, no hay divinidad excepto Tú, el Rey, la Verdad Evidente. \n\nOh Allah, Te alabo con abundante alabanza y Te agradezco con abundante agradecimiento, como corresponde a la majestad de Tu Rostro y a la grandeza de Tu soberanía. \n\nOh Allah, haz que me baste lo lícito que Tú me concedes para no recurrir a lo ilícito, y enriquéceme con Tu favor para no necesitar de nadie más que de Ti. \n\n¡Oh Allah, Oh Señor, Oh Viviente, Oh Sustentador!, ¡Oh Poseedor de la Majestad y la Generosidad!, Te pido por Tu Nombre Grandioso, el más Grande, que me concedas un sustento amplio, lícito y puro, por Tu misericordia, ¡Oh el más Misericordioso de los misericordiosos!».",
       "note": "دعاء قضاء الحاجات والرزق (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20116.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20116.opus"
       ]
     },
     {
@@ -1144,7 +1144,7 @@ const adyaData = [
       "explanationEs": "«Oh Allah, concédenos un sustento lícito, puro y bendito, tal como Amas y Te agrada, ¡Oh Señor de los mundos! Allah nos basta; Allah nos dará de Su favor, y ciertamente hacia Allah dirigimos nuestros deseos».",
       "note": "دعاء الرزق والتوكل (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20117.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20117.opus"
       ]
     },
     {
@@ -1154,7 +1154,7 @@ const adyaData = [
       "explanationEs": "Alabado sea Allah, Quien no olvida a quien Le recuerda. Alabado sea Allah, Quien no decepciona a quien deposita en Él su esperanza. Alabado sea Allah, Quien basta a quien confía en Él. Alabado sea Allah, Quien no abandona a quien confía en Él en manos de nadie más.\n\nAlabado sea Allah, Quien es nuestro apoyo cuando tenemos una mala opinión de nuestras propias obras. Alabado sea Allah, Quien es nuestra esperanza cuando se agotan nuestros recursos y se rompen todos nuestros vínculos.",
       "note": "حمد الله والتوكل عليه (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20118.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20118.opus"
       ]
     },
     {
@@ -1164,7 +1164,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! ¡Oh, Dueño de la inmensa misericordia! ¡Oh, Quien conoce todos los secretos, las intenciones ocultas, los pensamientos y las inquietudes del corazón! Nada se oculta a Ti.\nTe pedimos de Tu inmenso favor y de Tu misericordia, y consuelo y alivio procedentes del océano de Tu bondad.\nTú tienes en Tus manos todos los asuntos y las llaves de todas las cosas. Concédenos aquello que alegre nuestros ojos y nos haga innecesario pedir a nadie más que a Ti.\nCiertamente, Tú eres inmenso en generosidad y abundante en dádivas.\nEstamos de pie ante Tu puerta, esperando Tu inmensa y conocida generosidad.\n¡Oh Generoso! ¡Oh Misericordioso!",
       "note": "دعاء الفضل والفرج (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20119.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20119.opus"
       ]
     },
     {
@@ -1174,7 +1174,7 @@ const adyaData = [
       "explanationEs": "«Oh Allah, concédeme un conocimiento beneficioso, un sustento abundante y la curación de toda enfermedad y dolencia, ¡Oh Quien sustentas a quien quieres sin medida! Oh Compasivo de este mundo y del Más Allá, y Misericordioso de ambos, Oh Allah, ten misericordia de mí con una misericordia que me dispense de la de cualquier otro que no seas Tú».",
       "note": "دعاء العلم والرزق والشفاء (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20120.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20120.opus"
       ]
     },
     {
@@ -1184,7 +1184,7 @@ const adyaData = [
       "explanationEs": "¡Dios mío! Te suplico con la súplica de quien se encuentra en una necesidad extrema, cuya fuerza se ha debilitado y cuyos recursos son escasos; con la súplica de quien se ahoga, desesperado, afligido y pobre, y no encuentra a nadie salvo a Ti que lo libre de la situación en la que se encuentra.\n\n¡Oh Viviente, oh Sustentador! En Tu misericordia busco auxilio: arregla todos mis asuntos y no me dejes a merced de mí mismo ni un abrir y cerrar de ojos.",
       "note": "دعاء المضطر والغريق (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20121.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20121.opus"
       ]
     },
     {
@@ -1194,7 +1194,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, haz que nos baste lo lícito que Tú nos concedes para no recurrir a lo prohibido, y cuida de nosotros, pues Tú eres el más misericordioso de los misericordiosos.",
       "note": "دعاء الاستغناء بالحلال (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20122.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20122.opus"
       ]
     },
     {
@@ -1204,7 +1204,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te pido de Tu favor y de Tu misericordia, pues nadie los posee salvo Tú.",
       "note": "رواه الطبراني في الكبير، وصححه الألباني في صحيح الجامع (1278)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20123.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20123.opus"
       ]
     },
     {
@@ -1214,7 +1214,7 @@ const adyaData = [
       "explanationEs": "«Oh Allah, Oh Proveedor de quienes Le piden, Oh Misericordioso con los necesitados, Oh Poseedor de la fuerza inquebrantable, Oh el Mejor de los socorredores, Oh Protector de los creyentes, Oh Auxiliador de quienes buscan auxilio, Solo a Ti adoramos y solo a Ti pedimos ayuda. Oh Allah, Te pido un sustento amplio y puro de Tu provisión».",
       "note": "دعاء الرزق الواسع (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20124.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20124.opus"
       ]
     },
     {
@@ -1224,7 +1224,7 @@ const adyaData = [
       "explanationEs": "Oh Quien pasa por alto los tropiezos, Oh Quien satisface las necesidades, satisface mi necesidad, alivia mi angustia y susténtame de donde no lo espero.",
       "note": "دعاء قضاء الحاجة والرزق غير المحتسب (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20125.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20125.opus"
       ]
     },
     {
@@ -1234,7 +1234,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, concédeme un sustento amplio, lícito y puro sin fatiga, acepta mi súplica sin rechazo, y me refugio en Ti de la pobreza y de la deuda.",
       "note": "دعاء الرزق الميسر والوقاية من الفقر (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20126.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20126.opus"
       ]
     }
   ]
@@ -1251,7 +1251,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Agrácianos con cónyuges y descendientes que sean un motivo de alegría y tranquilidad para nosotros, y haz que seamos un ejemplo para los que tienen temor (de Allah)».",
       "note": "سورة الفرقان من الآية 74",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q025-074.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q025-074.opus"
       ]
     },
     {
@@ -1261,7 +1261,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te invoco por Tu nombre, el Uno, el Único, el Singular, el Autosuficiente, y Te invoco por Tu Nombre Supremo, por el cual, cuando se Te invoca, respondes y, cuando se Te pide, concedes. Te pido que me favorezcas concediendo rectitud y bienestar a mi familia y a mi descendencia.",
       "note": "دعاء الصلاح للأسرة باسم الله الأعظم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20128.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20128.opus"
       ]
     },
     {
@@ -1271,7 +1271,7 @@ const adyaData = [
       "explanationEs": "«Oh Allah, prolonga sus vidas con salud y bienestar en Tu obediencia y complacencia. Oh Allah, concédeles salud en sus cuerpos, en su oído, en su vista, en sus almas y en sus miembros, y haz que estén entre los preservados de las aflicciones por Tu misericordia, ¡Oh el más Misericordioso de los misericordiosos!».",
       "note": "دعاء العافية والصحة للأبناء (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20129.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20129.opus"
       ]
     },
     {
@@ -1281,7 +1281,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Haz que sean felices, piadosos, puros, ricos, generosos, indulgentes, misericordiosos, sabios y sanos. Pon el temor de Ti en sus corazones y haz que tengan siempre presente que Tú los oyes y los ves, en sus palabras, acciones, movimientos y reposo. Señor mío, concede a cada uno de ellos aquello que desea y anhela, siempre que sea de lo que amas y Te complace.",
       "note": "دعاء الصلاح والسعادة والتقوى (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20130.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20130.opus"
       ]
     },
     {
@@ -1291,7 +1291,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Haz que amen la fe y embellécela en sus corazones; haz que detesten la incredulidad, la inmoralidad y la desobediencia, y haz que se encuentren entre los bien guiados. Todo ello como favor y bendición de Tu parte, pues Tú eres el mejor de los proveedores.",
       "note": "دعاء الهداية والإيمان (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20131.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20131.opus"
       ]
     },
     {
@@ -1301,7 +1301,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, haznos de quienes confían en Ti y les eres suficiente, Te piden guía y los guías, Te piden perdón y los perdonas, Te piden auxilio y los auxilias, y Te invocan y les respondes.",
       "note": "دعاء التوكل والإجابة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20132.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20132.opus"
       ]
     },
     {
@@ -1311,7 +1311,7 @@ const adyaData = [
       "explanationEs": "Señor mío, aleja de ellos el mal y la inmoralidad, y hazlos de Tus siervos sinceros.",
       "note": "دعاء الحفظ من الفواحش (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20133.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20133.opus"
       ]
     },
     {
@@ -1321,7 +1321,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te encomiendo a mi descendencia y a mi familia, ¡oh Aquel junto a Quien nunca se pierden los depósitos confiados! Protégelos y concédeles bienestar frente a toda calamidad y dolencia, frente a las enfermedades y sus males, frente a los peligros que sobrevienen durante la noche y el día, frente al mal de ojo de todo envidioso, al rencor de todo resentido y a las malas compañías. ¡Oh Allah! Protégelos por delante y por detrás, por la derecha y por la izquierda, por encima y por debajo.",
       "note": "دعاء الاستيداع والحفظ الشامل للأسرة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20134.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20134.opus"
       ]
     },
     {
@@ -1331,7 +1331,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Inspíranos lo correcto en nuestros asuntos, facilítanos encontrar una respuesta en cada cuestión, sálvanos de todas las formas de castigo, ilumina nuestros rostros el día en que el Juicio sea difícil, adorna nuestras reuniones con los mejores compañeros y haz que nuestras súplicas sean respondidas.",
       "note": "دعاء التوفيق والنجاة يوم الحساب (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20135.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20135.opus"
       ]
     },
     {
@@ -1341,7 +1341,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Señor mío! Haz que sepa agradecerte los favores que nos has concedido, tanto a mí como a mis padres, y que pueda realizar obras buenas que Te complazcan. Concédeme una descendencia piadosa. Me arrepiento a Ti [de mis pecados] y soy de los musulmanes",
       "note": "سورة الأحقاف من الآية 15",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20136.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20136.opus"
       ]
     },
     {
@@ -1351,7 +1351,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te suplicamos por Tu Nombre grandioso, el más grandioso, por el cual, cuando se Te invoca, respondes y, cuando se Te pide, concedes; y por todos Tus bellos nombres, los que conocemos y los que desconocemos: responde a nuestras súplicas, cumple nuestros deseos, satisface nuestras necesidades, alivia nuestras aflicciones, perdona nuestros pecados, cubre nuestros defectos, acepta nuestro arrepentimiento, concédenos bienestar y perdónanos, mejora la situación de nuestras familias y de nuestra descendencia, y ten misericordia de nosotros con Tu inmensa misericordia, una misericordia que nos haga prescindir de la misericordia de cualquiera fuera de Ti.",
       "note": "دعاء الشمول والرحمة الواسعة للأسرة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20137.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20137.opus"
       ]
     }
   ]
@@ -1368,7 +1368,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos». (Al-A'raf: 23)",
       "note": "سورة الأعراف الآية 23",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.opus"
       ]
     },
     {
@@ -1377,7 +1377,7 @@ const adyaData = [
       latin: "Rabbi innī ẓalamtu nafsī fagh-fir lī.",
       explanationEs: "Dijo: «¡Señor mío! He sido injusto conmigo mismo, perdóname.» Y Él lo perdonó, porque Él es el Indulgente, el Misericordioso. (Al-Qasas: 16)",
       "note": "سورة القصص من الآية 16",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-016.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-016.opus"]
     },
     {
       "itemNumber": 140,
@@ -1386,7 +1386,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga (como una nación de musulmanes). Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso». (Al-Baqarah: 128)",
       "note": "سورة البقرة الآية 128",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-128.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-128.opus"
       ]
     },
     {
@@ -1396,7 +1396,7 @@ const adyaData = [
       "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 41)",
       "note": "سورة إبراهيم الآية 41",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"
       ]
     },
     {
@@ -1406,7 +1406,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Creemos en Ti. Perdónanos nuestros pecados y líbranos del castigo del Fuego». (Ali 'Imran: 16)",
       "note": "سورة آل عمران الآية 16",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-016.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-016.opus"
       ]
     },
     {
@@ -1416,7 +1416,7 @@ const adyaData = [
       "explanationEs": "¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos. (Ali 'Imran: 193)",
       "note": "سورة آل عمران من الآية 193",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-193.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-193.opus"
       ]
     },
     {
@@ -1426,7 +1426,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Creemos en Ti; perdónanos y ten misericordia de nosotros. Tú eres el mejor de los misericordiosos.» (Al-Mu'minun: 109)",
       "note": "سورة المؤمنون الآية 109",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-109.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-109.opus"
       ]
     },
     {
@@ -1436,7 +1436,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Perfecciona nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso». (At-Tahrim: 8)",
       "note": "سورة التحريم من الآية 8",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q066-008.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q066-008.opus"
       ]
     },
     {
@@ -1446,7 +1446,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición.» (Nuh: 28)",
       "note": "سورة نوح من الآية 28",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.opus"
       ]
     },
     {
@@ -1455,7 +1455,7 @@ const adyaData = [
       latin: "Lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
       explanationEs: "«No hay otra divinidad excepto Tú; ¡glorificado seas! Ciertamente he sido de los injustos.» (Al-Anbiya: 87)",
       "note": "سورة الأنبياء الآية 87",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"]
     },
     {
       "itemNumber": 148,
@@ -1464,7 +1464,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Perdona a mi hermano y a mí, y ten misericordia de nosotros. Tú eres el más Misericordioso». (Al-A'raf: 151)",
       "note": "سورة الأعراف الآية 151",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-151.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-151.opus"
       ]
     },
     {
@@ -1484,7 +1484,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, he sido muy injusto conmigo mismo, y nadie perdona los pecados sino Tú, así que perdóname con un perdón de Tu parte y ten misericordia de mí, pues Tú eres el Indulgente, el Misericordioso.",
       "note": "صحيح البخاري ومسلم (دعاء أبي بكر الصديق)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2033.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2033.opus"
       ]
     },
     {
@@ -1494,7 +1494,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Perdona mi error y mi ignorancia, mis excesos en mis asuntos y aquello que Tú conoces mejor que yo. ¡Oh Allah! Perdona lo que hago en serio y en broma, mis errores y lo que hago deliberadamente; todo eso está en mí. ¡Oh Allah! Perdona lo que hice antes y lo que haga después, lo que oculté y lo que manifesté, y aquello que Tú conoces mejor que yo. Tú eres Quien adelanta y Quien retrasa, y Tú tienes poder sobre todas las cosas.",
       "note": "صحيح البخاري ومسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2034.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2034.opus"
       ]
     },
     {
@@ -1504,7 +1504,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, perdóname, ten misericordia de mí, dame salud, guíame y concédeme sustento.",
       "note": "أحاديث الدعاء في كتب السنة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20114.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20114.opus"
       ]
     },
     {
@@ -1514,7 +1514,7 @@ const adyaData = [
       "explanationEs": "¡Señor mío! Perdóname y acepta mi arrepentimiento, pues ciertamente Tú eres Quien acepta el arrepentimiento, el Misericordioso.",
       "note": "سنن أبي داود",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20153.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20153.opus"
       ]
     },
     {
@@ -1524,7 +1524,7 @@ const adyaData = [
       "explanationEs": "Pido perdón a Allah y me arrepiento ante Él.",
       "note": "ثابت بالإكثار عنه ﷺ",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20154.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20154.opus"
       ]
     },
     {
@@ -1534,7 +1534,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, Te pido perdón por cada pecado que cometí, y me arrepiento ante Ti con un arrepentimiento sincero y recto.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20155.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20155.opus"
       ]
     },
     {
@@ -1544,7 +1544,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, perdona todos mis pecados, los pequeños y los grandes, los primeros y los últimos, los secretos y los públicos.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20156.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20156.opus"
       ]
     },
     {
@@ -1554,7 +1554,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, acepta mi arrepentimiento, lava mi pecado, perdona mi tropiezo y ten piedad de mi debilidad.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20157.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20157.opus"
       ]
     },
     {
@@ -1564,7 +1564,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, no hagas de mis pecados una barrera entre mí y Tu misericordia, y ábreme las puertas del arrepentimiento y el perdón.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20158.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20158.opus"
       ]
     },
     {
@@ -1574,7 +1574,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, concédeme un corazón arrepentido, una lengua que Te recuerde y una obra justa y aceptada.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20159.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20159.opus"
       ]
     },
     {
@@ -1584,7 +1584,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, ayúdame a abandonar los pecados, haz que ame la fe y la obediencia, y haz que deteste la incredulidad, la inmoralidad y la desobediencia.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20160.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20160.opus"
       ]
     },
     {
@@ -1594,7 +1594,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, ciertamente sabes lo oculto y lo manifiesto de mí, así que perdona lo que sé y lo que no sé.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20161.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20161.opus"
       ]
     },
     {
@@ -1604,7 +1604,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, no me encomiendes a mí mismo ni por un parpadeo, rectifica todos mis asuntos y perdona lo pasado de mis pecados.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20162.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20162.opus"
       ]
     },
     {
@@ -1614,7 +1614,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, hazme de los que se arrepienten con frecuencia y hazme de los purificados.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20163.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20163.opus"
       ]
     },
     {
@@ -1624,7 +1624,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, sella mi vida con el arrepentimiento sincero, el perdón amplio, la misericordia y un buen final.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20164.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20164.opus"
       ]
     },
     {
@@ -1634,7 +1634,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Perdona cualquier negligencia en la que haya incurrido respecto a los derechos que Te corresponden y a los derechos de Tus siervos, y ayúdame a devolver a cada uno lo que le corresponde.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20165.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20165.opus"
       ]
     },
     {
@@ -1644,7 +1644,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, cambia mis malas acciones por buenas obras, rectifica mi corazón y mi obra, y guíame hacia Tu camino recto.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20166.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20166.opus"
       ]
     },
     {
@@ -1654,7 +1654,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, espero Tu misericordia, así que no me prives de Tu perdón y pasa por alto mis faltas con Tu indulgencia y generosidad.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20167.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20167.opus"
       ]
     },
     {
@@ -1664,7 +1664,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Concédeme un remordimiento sincero por mis pecados, la firme resolución de no volver a cometerlos y la constancia en Tu obediencia.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20168.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20168.opus"
       ]
     },
     {
@@ -1674,7 +1674,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, haz que mi arrepentimiento sea sincero por Tu Rostro Noble, y aléjame de las causas y caminos del pecado.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20169.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20169.opus"
       ]
     },
     {
@@ -1684,7 +1684,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Perdóname a mí, a mis padres, a mi familia, a los creyentes y a las creyentes, tanto a los vivos como a los fallecidos.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20170.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20170.opus"
       ]
     },
     {
@@ -1694,7 +1694,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, oculta mis defectos, da paz a mis temores, perdona mis faltas y ten piedad de mi debilidad.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20171.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20171.opus"
       ]
     },
     {
@@ -1704,7 +1704,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, concédeme tener una buena opinión de Ti, la esperanza en Tu misericordia y el temor a desobedecerte.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20172.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20172.opus"
       ]
     },
     {
@@ -1714,7 +1714,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, si mis pecados son muchos, Tu perdón es más grandioso; y si mi negligencia es grande, Tu misericordia es más amplia, así que perdóname y ten piedad de mí.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20173.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20173.opus"
       ]
     },
     {
@@ -1724,7 +1724,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, hazme de aquellos que cuando pecan piden perdón, cuando se arrepienten se mantienen firmes y cuando se les bendice dan las gracias.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20174.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20174.opus"
       ]
     },
     {
@@ -1734,7 +1734,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Perdóname, ten misericordia de mí y acepta mi arrepentimiento. Ciertamente, Tú eres Quien acepta el arrepentimiento, el Misericordioso.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20175.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20175.opus"
       ]
     },
     {
@@ -1744,7 +1744,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, purifica mi corazón de los pecados, perdona mi negligencia y rectifica mi intención y mis obras.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20176.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20176.opus"
       ]
     },
     {
@@ -1754,7 +1754,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Concédeme un arrepentimiento tras el cual no vuelva a cometer pecados, y mantenme firme en Tu obediencia mientras viva.",
       "note": "صيغة عامة مقترحة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20177.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20177.opus"
       ]
     }
 	]
@@ -1770,7 +1770,7 @@ const adyaData = [
       latin: "Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       explanationEs: "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 41)",
       "note": "سورة إبراهيم الآية 41",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"]
     },
     {
       "itemNumber": 179,
@@ -1779,7 +1779,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Ten misericordia de ellos como ellos la tuvieron conmigo cuando me criaron siendo niño». (Al-Isra: 24)",
       "note": "سورة الإسراء من الآية 24",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-024.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-024.opus"
       ]
     },
     {
@@ -1789,7 +1789,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición.» (Nuh: 28)",
       "note": "سورة نوح من الآية 28",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.opus"
       ]
     },
     {
@@ -1799,7 +1799,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Perdona a mis padres y ten misericordia de ellos, así como me criaron cuando era pequeño.\n\n¡Oh, Allah! Tú, que extiendes Tus manos con generosidad y dádivas, concede a mis padres de Tu inmenso favor y de Tu ilimitada generosidad aquello que ensanche sus corazones para adorarte, obedecerte, encontrar consuelo en Ti y obrar de manera que estés complacido con ellos.\n\nBendice sus vidas, enriquécelos con Tu favor y ayúdalos en sus desplazamientos, viajes, idas y regresos. Prolonga sus vidas y concédeles salud y bienestar en sus cuerpos y en su religión.\n\nY haz que sus últimas palabras en este mundo sean: «No hay divinidad digna de adoración excepto Allah; Muhammad es el Mensajero de Allah».",
       "note": "دعاء بالصحة وطول العمر والبركة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20181.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20181.opus"
       ]
     },
     {
@@ -1809,7 +1809,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah, Dueño de la Majestad y la Generosidad! ¡Oh, Viviente, Sustentador de toda existencia! Te invocamos por Tu Nombre Supremo, por el cual, cuando se Te invoca, respondes, para que concedas a mis padres abundancia de Tus bendiciones, misericordia y provisión.\n\n¡Oh, Allah! Cúbrelos con salud y bienestar, y concede que sus vidas culminen con Tu perdón, de modo que sus pecados no les perjudiquen.\n\n¡Oh, Allah! Protégelos de todo terror y dificultad antes de alcanzar el Paraíso, por Tu misericordia, ¡Oh, el Más Misericordioso de quienes muestran misericordia!",
       "note": "دعاء البركة والعافية باسم الله الأعظم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20182.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20182.opus"
       ]
     },
     {
@@ -1819,7 +1819,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Concédeles a mis padres una vida tranquila, un sustento abundante y obras piadosas. Concédeles el Paraíso y todo aquello que los acerque a él, ya sean palabras o acciones. Aléjalos del Fuego y de todo aquello que los acerque a él, ya sean palabras o acciones.",
       "note": "دعاء للرزق والجنة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20183.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20183.opus"
       ]
     },
     {
@@ -1829,7 +1829,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Haz que mis padres estén entre quienes Te recuerdan, Te agradecen y Te obedecen. ¡Oh, Allah! Concédeles la felicidad por medio de su temor reverencial y su devoción hacia Ti.",
       "note": "دعاء الذكر والشكر (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20184.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20184.opus"
       ]
     },
     {
@@ -1839,7 +1839,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Llena sus momentos con Tu recuerdo.\n\n¡Oh, Allah! Acepta su arrepentimiento y responde a sus súplicas.\n\n¡Oh, Allah! Nos refugiamos en Ti de que lleguen a la etapa más débil y avanzada de la vejez.\n\n¡Oh, Allah! Haz que sus obras culminen con buenas acciones, e incluye a mi madre y a mi padre entre los setenta mil que entrarán en el Paraíso sin rendir cuentas ni recibir castigo.",
       "note": "دعاء بحسن الخاتمة والقبول (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20185.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20185.opus"
       ]
     },
     {
@@ -1849,7 +1849,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, protege a mi madre y a mi padre y no me muestres ningún mal en ellos.",
       "note": "دعاء الحفظ من المكروه (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20186.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20186.opus"
       ]
     },
     {
@@ -1859,7 +1859,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, auméntales vida y salud, aléjalos de las fatigas del mundo, y del suplicio de las lágrimas de angustia. Oh Allah, da a sus corazones un descanso amplio y concédeles felicidad eterna.",
       "note": "دعاء السعادة وراحة القلب (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20187.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20187.opus"
       ]
     },
     {
@@ -1869,7 +1869,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te encomiendo la sonrisa de mi padre, el corazón de mi madre y la felicidad de ambos. Te encomiendo lo más preciado que poseo. Protégelos bajo Tu mirada, que nunca duerme, y aparta de mis padres el peso y la amargura de la vida.",
       "note": "دعاء الاستيداع والحفظ الشامل (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20188.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20188.opus"
       ]
     },
     {
@@ -1879,7 +1879,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Protege sus corazones, su salud y su bienestar. Prolonga sus vidas y protégelos, Señor mío, bajo Tu mirada protectora que nunca duerme.",
       "note": "دعاء الصحة وطول العمر (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20189.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20189.opus"
       ]
     },
     {
@@ -1889,7 +1889,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Aumenta la posición de mi madre y de mi padre cuando se inclinen en la oración, aumenta su amor cuando se incorporen de la inclinación, aumenta su sinceridad cuando se postren y concédeles éxito y facilidad. No los prives de Tu Paraíso.",
       "note": "دعاء العبادة والقبول (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20190.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20190.opus"
       ]
     },
     {
@@ -1899,7 +1899,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Protege a mi madre y a mi padre allá donde los lleven sus pasos. ¡Oh, Allah! Te confío sus vidas, su salud y su felicidad, pues junto a Ti, Señor mío, nada de lo que se confía se pierde.",
       "note": "دعاء الحفظ في الحل والترحال (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20191.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20191.opus"
       ]
     },
     {
@@ -1909,7 +1909,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, Te he confiado a quienes son más caros para mí que mi propia vida. Protégelos y concédeles más vida sobre su vida y más salud sobre su salud.",
       "note": "دعاء الاستيداع والمحبة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20192.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20192.opus"
       ]
     },
     {
@@ -1919,7 +1919,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te encomiendo el corazón de mi madre y el de mi padre. Protégelos de cualquier dolor, por pequeño que sea.",
       "note": "دعاء حفظ القلوب من الألم (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20193.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20193.opus"
       ]
     },
     {
@@ -1929,7 +1929,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, concede paz y felicidad que rocen el corazón de mi madre, y misericordia y perdón que rocen el alma de mi padre.",
       "note": "دعاء الراحة والرحمة للوالدين (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20194.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20194.opus"
       ]
     },
     {
@@ -1939,7 +1939,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, Tú eres Generoso, Indulgente y amas el perdón, así que perdona a mis padres.",
       "note": "دعاء العفو والمغفرة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20195.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20195.opus"
       ]
     },
     {
@@ -1949,7 +1949,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, perdona a mis padres todos sus pecados pasados, protégelos en lo que queda de sus vidas y concédeles una obra pura con la que estés complacido.",
       "note": "دعاء المغفرة والعمل الزكي (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20196.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20196.opus"
       ]
     },
     {
@@ -1959,7 +1959,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, no dejes ningún pecado de ellos sin perdonar, ni preocupación suya sin aliviar, ni necesidad mundana que les convenga sin satisfacer.",
       "note": "دعاء قضاء الحوائج وتفريج الهموم (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20197.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20197.opus"
       ]
     },
     {
@@ -1969,7 +1969,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Perdona a mis padres, ten misericordia de ellos y absuélvelos. ¡Oh, Allah! Haz que seamos de las personas más queridas para ellos y de los hijos que más cerca estén de sus corazones. Hónranos permitiéndonos preguntar por ellos con cariño y preocuparnos por su bienestar. ¡Oh, Allah! No permitas que nada nos distraiga de ellos, ni el dinero, ni los cónyuges, ni los hijos. ¡Oh, Allah! Concédenos la virtud de tratarlos con bondad y honrarlos durante sus vidas y después de su fallecimiento.",
       "note": "دعاء بر الوالدين وعدم الانشغال عنهما (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20198.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20198.opus"
       ]
     },
     {
@@ -1979,7 +1979,7 @@ const adyaData = [
       "explanationEs": "«Oh Allah, no los prives de la amplitud de Tu misericordia, de la plenitud de Tu bienestar ni de la abundancia de Tu concesión; no les niegues Tus dones por el mal que pueda haber en ellos, y no apartes de ellos Tu Noble Rostro, por Tu misericordia, ¡Oh el más Misericordioso de los misericordiosos!».",
       "note": "دعاء سعة الرحمة والعطاء (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20199.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20199.opus"
       ]
     },
     {
@@ -1989,7 +1989,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, perdona a nuestros padres, ten misericordia de ellos y pasa por alto sus faltas, tanto en vida como después de su muerte.",
       "note": "دعاء شامل للأحياء والأموات (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20200.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20200.opus"
       ]
     },
     {
@@ -1999,7 +1999,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, perdónalos, concédeles salud, absuélvelos y purifícalos de los pecados y faltas como se limpia el vestido blanco de la suciedad.",
       "note": "دعاء النقاء والمغفرة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20201.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20201.opus"
       ]
     },
     {
@@ -2009,7 +2009,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, recompensa su bondad con más bondad, y sus faltas con perdón y absolución.",
       "note": "دعاء الجزاء بالإحسان (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20202.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20202.opus"
       ]
     },
     {
@@ -2019,7 +2019,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Viviente, Sustentador de toda existencia! ¡Oh, Luz, Santísimo! ¡Oh, Allah, el Viviente y el Misericordioso!\n\nPerdona a mis padres los pecados que atraen las calamidades, los que provocan arrepentimiento, los que retienen el sustento, los que quebrantan las protecciones, los que hacen perder la esperanza, los que aceleran el final de la vida, los que hacen que las súplicas sean rechazadas, los que retienen la lluvia del cielo, los que oscurecen los corazones y los que dejan al descubierto lo que estaba oculto.\n\n¡Oh, Allah! Te suplico a Ti, que alivias las preocupaciones, apartas las angustias y respondes a las súplicas de quienes se encuentran en extrema necesidad. Tú eres el Misericordioso en esta vida y en la otra, y el Compasivo en ambas. Te pido que tengas misericordia de mis padres con una misericordia procedente de Ti, tan inmensa que no necesiten la misericordia de nadie más que de Ti. ¡Oh, el Más Misericordioso de los misericordiosos!",
       "note": "دعاء الكرب والمغفرة الواسعة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20203.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20203.opus"
       ]
     },
     {
@@ -2029,7 +2029,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! No permitas que haya en los corazones de mis padres ni el más mínimo peso de tristeza o preocupación. Señor mío, llena sus corazones de felicidad para que mi corazón también sea feliz. ¡Oh, Generoso! ¡Oh, Allah!",
       "note": "دعاء إزالة الهم والحزن عن الوالدين (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20204.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20204.opus"
       ]
     },
     {
@@ -2039,7 +2039,7 @@ const adyaData = [
       "explanationEs": "\n¡Oh, Quien alivia las preocupaciones y disipa las angustias! Alivia las preocupaciones de mis padres, facilita sus asuntos, ten misericordia de su debilidad y de su falta de recursos, y concédeles sustento, Señor de todos los mundos.\n\n¡Oh, el Más Amoroso! ¡Oh, el Generoso! ¡Oh, Poderoso y Dominador de los cielos y de la Tierra! ¡Oh, Guía de los corazones, guía los corazones de mis padres! ¡Oh, Quien socorre a quienes necesitan ayuda, socórrelos! ¡Socórrelos! ¡Socórrelos!\n\n¡Oh, Allah! Ayúdanos a honrar y tratar bien a nuestros padres, hasta que ellos estén satisfechos con nosotros y Tú estés complacido con nosotros. Ayúdanos también a tratarlos con bondad y excelencia durante su vejez.",
       "note": "دعاء تفريج الهم والإعانة على البر (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20205.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20205.opus"
       ]
     },
     {
@@ -2049,7 +2049,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Alivia la preocupación de aquel de mis padres que esté angustiado, libera de su deuda a aquel que esté endeudado y devuelve la salud a aquel que esté enfermo. ¡Oh Allah! Haz que mis padres estén entre los más felices.",
       "note": "دعاء تفريج الهم والدين والشفاء (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20206.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20206.opus"
       ]
     },
     {
@@ -2059,7 +2059,7 @@ const adyaData = [
       "explanationEs": "\n¡Oh, Allah! No permitas que se unan para mis padres la tristeza de esta vida y la desgracia de la otra vida. Por Tu misericordia, ¡oh, el Más Misericordioso de quienes muestran misericordia!\n¡Oh, Allah, Te imploramos Tu misericordia! ¡Tu misericordia, oh Allah!\n¡Oh, Allah! Concédenos a nosotros y a ellos un buen final.",
       "note": "دعاء حسن الخاتمة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20207.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20207.opus"
       ]
     },
     {
@@ -2069,7 +2069,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Sé suficiente para mis padres frente a todo aquello que les preocupa. ¡Oh Allah! Provéelos de piedad, perdona sus pecados y guíalos hacia el bien adondequiera que se dirijan. Facilítales el camino de la facilidad y apártalos de las dificultades. Concédeles alivio y una salida ante cada preocupación y angustia de esta vida y de la otra. Provéeles de sustento y perdona sus pecados.",
       "note": "دعاء الكفاية والتيسير (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20208.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20208.opus"
       ]
     },
     {
@@ -2079,7 +2079,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, aparta de ellos toda prueba, Oh Conocedor de lo oculto, Oh Apartador de calamidades. Socórrelos, sé clemente con ellos y ampáralos con Tu auxilio.",
       "note": "دعاء كشف البلوى والإغاثة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20209.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20209.opus"
       ]
     },
     {
@@ -2089,7 +2089,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, alivia a mis padres de todo lo que angustie sus pechos, agote su paciencia, reduzca sus recursos y debilite sus fuerzas.",
       "note": "دعاء تفريج الضيق وضعف الحيلة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20210.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20210.opus"
       ]
     },
     {
@@ -2099,7 +2099,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Tú, en cuyas manos está facilitar toda dificultad, cumplir la promesa y hacer realidad la advertencia, y que cada día estás ocupado en un asunto nuevo.\n\nTe suplico, ¡oh, Allah!, que saques a mis padres de la angustia y la estrechez y los conduzcas hacia los caminos más amplios y fáciles. Te suplico también que apartes de ellos todo aquello que no pueden soportar.",
       "note": "دعاء تسهيل الشدائد وإخراج الكرب (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20211.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20211.opus"
       ]
     }
 	]
@@ -2116,7 +2116,7 @@ const adyaData = [
       "explanationEs": "«¡Señor mío! Ten misericordia de ellos como ellos la tuvieron conmigo cuando me criaron siendo niño». (Al-Isra: 24)",
       "note": "سورة الإسراء من الآية 24",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-024.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-024.opus"
       ]
     },
     {
@@ -2125,7 +2125,7 @@ const adyaData = [
       latin: "Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī Rabbanā wa taqabbal duʿāʾ. Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       explanationEs: "¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica. ¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 40-41)",
       "note": "سورة إبراهيم الآيات 40-41",
-      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040-041.mp3"]
+      "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040-041.opus"]
     },
     {
       "itemNumber": 214,
@@ -2134,7 +2134,7 @@ const adyaData = [
       "explanationEs": "¡Señor mío! Inspírame para que Te agradezca las bendiciones que me has concedido a mí y a mis padres, para que realice buenas obras que sean de Tu agrado, e introdúceme, por Tu misericordia, entre Tus siervos virtuosos.",
       "note": "سورة النمل من الآية 19",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q027-019.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q027-019.opus"
       ]
     },
     {
@@ -2144,7 +2144,7 @@ const adyaData = [
       "explanationEs": "«¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego». (Al-Baqarah: 201)",
       "note": "سورة البقرة الآية 201",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-201.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-201.opus"
       ]
     },
     {
@@ -2154,7 +2154,7 @@ const adyaData = [
       "explanationEs": "¡Señor nuestro! No nos castigues si olvidamos algo o cometemos un error. ¡Señor nuestro! No nos impongas una carga pesada como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas aquello que no podemos soportar. Absuelve nuestros pecados, perdónanos y ten misericordia de nosotros. Tú eres nuestro Protector, así que concédenos la victoria frente a la gente incrédula.",
       "note": "سورة البقرة من الآية 286",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-286.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-286.opus"
       ]
     },
     {
@@ -2164,7 +2164,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Haz que las brisas del Paraíso soplen sobre ellos, ¡oh, el Más Misericordioso de quienes tienen misericordia!",
       "note": "دعاء بالرحمة والنسيم في القبر (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20217.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20217.opus"
       ]
     },
   {
@@ -2174,7 +2174,7 @@ const adyaData = [
     "explanationEs": "Oh Allah, así como nos has enviado Tu lluvia de bien, envía sobre las tumbas de quienes partieron las nubes de Tu misericordia, y concédeles con cada gota descanso y perdón, ¡oh, Señor de los mundos!",
     "note": "دعاء عند نزول المطر للمتوفين (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20218.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20218.opus"
     ]
   },
   {
@@ -2184,7 +2184,7 @@ const adyaData = [
     "explanationEs": "¡Señor mío! Riega la tierra de quienes nos han dejado con gotas de Tu bondad. Riega las tumbas de mis padres con los ríos de Tu Paraíso y concede a ambos, con cada gota de lluvia, descanso y perdón, ¡oh, Señor de los mundos!",
     "note": "دعاء سقيا القبر والرحمة (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20219.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20219.opus"
     ]
   },
   {
@@ -2194,7 +2194,7 @@ const adyaData = [
     "explanationEs": "Oh Allah, sacia las tumbas de aquellos cuyos recursos en este mundo se han terminado y hazlos de los honrados y colmados de bendiciones.",
     "note": "دعاء للمتوفين بالكرامة والنعيم (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20220.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20220.opus"
     ]
   },
   {
@@ -2204,7 +2204,7 @@ const adyaData = [
     "explanationEs": "Oh Allah, ten misericordia de aquellos cuya partida nuestras mentes no pueden asimilar, y haz que sus tumbas sean luz y resplandor hasta el Día de la Resurrección.",
     "note": "دعاء للنور والضياء في القبر (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20221.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20221.opus"
     ]
   },
   {
@@ -2214,7 +2214,7 @@ const adyaData = [
     "explanationEs": "Oh Allah, ten misericordia de mi padre y de mi madre y recompénsalos por cada dolor con un Paraíso tan vasto como los cielos y la tierra.",
     "note": "دعاء التعويض بالجنة (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20222.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20222.opus"
     ]
   },
   {
@@ -2224,7 +2224,7 @@ const adyaData = [
     "explanationEs": "¡Oh, Allah! Haz que las tumbas de mi madre y de mi padre sean dos jardines y dos vergeles, en una dicha eterna y en una morada de eternidad, por Tu misericordia, ¡oh el más Misericordioso de los misericordiosos!",
     "note": "دعاء بالنعيم الخالد (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20223.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20223.opus"
     ]
   },
   {
@@ -2234,7 +2234,7 @@ const adyaData = [
     "explanationEs": "Oh Allah, pon a la derecha de mis padres una luz, para que los resucites seguros y tranquilos en una luz procedente de Tu luz.",
     "note": "دعاء بالاستقرار والنور يوم القيامة (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20224.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20224.opus"
     ]
   },
   {
@@ -2244,7 +2244,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Amplía la tumba de mi padre hasta donde alcance su vista y extiéndele un lecho de los lechos del Paraíso. Protege a mi madre del castigo y de la soledad de la tumba, y llena las tumbas de ambos de satisfacción, luz, amplitud y alegría.",
     "note": "دعاء شامل لفسحة القبر والأنس (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20225.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20225.opus"
     ]
   },
   {
@@ -2254,7 +2254,7 @@ const adyaData = [
     "explanationEs": "¡Oh, Allah! Si mis padres fueron de quienes hicieron el bien, aumenta sus recompensas y sus buenas obras; y si cometieron faltas, pasa por alto sus pecados y perdónalos.\n\n¡Oh, Allah! No nos prives de su recompensa, no permitas que caigamos en pruebas y extravíos después de su partida, y perdónanos a nosotros y a ellos.\n\nHaz que entren en el Paraíso sin rendir cuentas y sin sufrir ningún castigo previo, y convierte sus tumbas en jardines de los jardines del Paraíso.",
     "note": "دعاء بالتجاوز ودخول الجنة بغير حساب (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20226.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20226.opus"
     ]
   },
   {
@@ -2264,7 +2264,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! En este bendito viernes, ten misericordia de mi madre y de mi padre, perdónalos y míralos con Tu mirada de bondad y generosidad. Eleva sus rangos entre los guiados y amplía sus tumbas.",
     "note": "دعاء يوم الجمعة للوالدين (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20227.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20227.opus"
     ]
   },
   {
@@ -2274,7 +2274,7 @@ const adyaData = [
     "explanationEs": "Oh Allah, concédeles una morada mejor que la suya y una familia mejor que la suya; introdúcelos en el Paraíso y protégelos del castigo de la tumba y del Fuego.",
     "note": "دعاء التبديل والوقاية من العذاب",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20228.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20228.opus"
     ]
   },
   {
@@ -2284,7 +2284,7 @@ const adyaData = [
     "explanationEs": "Oh Allah, ten misericordia de ellos sobre la tierra, debajo de la tierra y el Día en que comparezcan ante Ti. Oh Allah, protégelos de Tu castigo el Día en que resucites a Tus siervos.",
     "note": "دعاء الوقاية يوم البعث (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20229.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20229.opus"
     ]
   },
   {
@@ -2294,7 +2294,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah, Dueño de la Majestad y la Generosidad! ¡Oh, Viviente, Sustentador de toda existencia! Te invocamos por Tu Nombre más grandioso: colma a mis padres de Tus bendiciones, misericordia y sustento; cúbrelos de bienestar y salud, sella sus vidas con el perdón y protégelos de todo temor antes de entrar en el Paraíso, por Tu misericordia, ¡oh, el Más Misericordioso!",
     "note": "دعاء الجامعة والبركة باسم الله الأعظم",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20230.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20230.opus"
     ]
   },
   {
@@ -2304,7 +2304,7 @@ const adyaData = [
     "explanationEs": "¡Oh, Allah! Perdona a mis padres, concédeles bienestar y absuélvelos de sus faltas. Honra su morada, ensancha su lugar de descanso y lávalos con agua, nieve y granizo. Purifícalos de sus pecados y faltas como se purifica una vestidura blanca de toda suciedad.",
     "note": "صحيح مسلم",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20231.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20231.opus"
     ]
   },
   {
@@ -2314,7 +2314,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! En los últimos diez días de Ramadán, ten misericordia de mi madre y de mi padre. Haz que el almizcle sea la fragancia de la tierra de sus tumbas y que la seda sea su lecho, y concédeles morada en los Jardines de las Delicias.",
     "note": "دعاء العشر الأواخر من رمضان (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20232.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20232.opus"
     ]
   },
   {
@@ -2324,7 +2324,7 @@ const adyaData = [
     "explanationEs": "¡Oh, Allah! Ten misericordia y perdona a todos aquellos que nos han dejado y cuya partida nos ha causado un profundo dolor.\n\n¡Oh, Allah! Sé su compañía y consuelo en sus tumbas, y haz que habiten seguros y tranquilos en las moradas de Tu Paraíso, ¡oh, Señor de los mundos!",
     "note": "دعاء عام للموتى والطمأنينة (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20233.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20233.opus"
     ]
   },
   {
@@ -2334,7 +2334,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Ten misericordia de mi madre, perdónala e introdúcela en Tu Paraíso junto a los veraces, los piadosos y los virtuosos. Ten misericordia de mi padre, acepta su arrepentimiento y acoge nuestras súplicas por él. Y concédenos volver a encontrarnos con ambos en los Jardines de las Delicias.",
     "note": "دعاء بالجمع في الجنة والرؤية (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20234.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20234.opus"
     ]
   },
   {
@@ -2344,7 +2344,7 @@ const adyaData = [
     "explanationEs": "¡Oh, Allah! Perdona a mi madre y a mi padre, ten misericordia de ambos y absuélvelos de sus faltas. Concédeles una morada en la inmensidad de Tus jardines del Paraíso y no permitas que, en la otra vida, formen parte de quienes se han perjudicado a sí mismos. Por Tu misericordia, ¡oh, el Más Generoso de los generosos!",
     "note": "دعاء العفو والفسحة في الجنة (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20235.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20235.opus"
     ]
   },
   {
@@ -2354,7 +2354,7 @@ const adyaData = [
     "explanationEs": "¡Oh, Allah! Trata a mi padre y a mi madre conforme a lo que Tú mereces por Tu grandeza y misericordia, y no conforme a lo que ellos merecen por sus propias obras.\n\n¡Oh, Allah! Recompénsalos por sus buenas acciones con aún más bondad, y perdona sus malas acciones con Tu indulgencia y Tu perdón.",
     "note": "دعاء الجزاء بالخير والعفو (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20236.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20236.opus"
     ]
   },
   {
@@ -2364,7 +2364,7 @@ const adyaData = [
     "explanationEs": "¡Oh, Allah! Ten misericordia de un alma que ha ascendido hasta Ti y entre la cual y nosotros ya no queda más que la súplica.\n\n¡Oh, Allah! Ten misericordia de ella, perdónala y mírala con Tu mirada de bondad y generosidad, ¡oh, Señor de todos los mundos!",
     "note": "دعاء للروح الصاعدة والرحمة (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20237.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20237.opus"
     ]
   },
   {
@@ -2374,7 +2374,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! En este virtuoso Día de Arafat, Te suplico por mis padres: Señor mío, concédeles una morada mejor que la suya y una familia mejor que la suya. Hazlos entrar en el Paraíso y protégelos del castigo de la tumba y del tormento del Fuego.",
     "note": "دعاء يوم عرفة للوالدين (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20238.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20238.opus"
     ]
   },
   {
@@ -2384,7 +2384,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! En este día virtuoso, Te pido que colmes de bien a mis padres si fueron de los bienhechores y que pases por alto sus faltas si obraron mal. Hazlos entrar en el Paraíso sin rendir cuentas y sin que hayan sufrido un castigo previo.",
     "note": "دعاء الإحسان والتجاوز (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20239.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20239.opus"
     ]
   },
   {
@@ -2394,7 +2394,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Ten misericordia de mis padres, perdónalos y concédeles Tu complacencia: una complacencia que les otorgue la plenitud de Tu beneplácito y los haga entrar en la morada de Tu honor y seguridad, y en los lugares de Tu perdón y absolución.",
     "note": "دعاء الرضوان والدار الأبدية (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20240.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20240.opus"
     ]
   },
   {
@@ -2404,7 +2404,7 @@ const adyaData = [
     "explanationEs": "Señor mío, en este día en el que Te enorgulleces de Tus siervos, perdona a mis padres con un perdón integral que borre sus faltas pasadas y la persistencia en sus errores. Ten misericordia de ellos con una misericordia que ilumine su lecho en sus tumbas y los ponga a salvo el Día del Gran Terror, cuando sean resucitados.",
     "note": "دعاء الغفران الأبدي والأمان (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20241.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20241.opus"
     ]
   },
   {
@@ -2414,7 +2414,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Concédeles el Paraíso y aléjalos del Fuego. Haz que nuestro Profeta, Tu elegido, interceda por ellos; reúnelos bajo su estandarte y dales de beber de su noble mano un sorbo delicioso tras el cual nunca volverán a sentir sed.",
     "note": "دعاء الشفاعة والشرب من الحوض (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20242.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20242.opus"
     ]
   },
   {
@@ -2424,7 +2424,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Amplía las tumbas de ambos hasta donde alcance su vista. Haz descender sobre ellas claridad, luz, amplitud y alegría; dales espacio e ilumínalas para ellos con Tu misericordia, ¡oh, el Más Misericordioso de quienes tienen misericordia!",
     "note": "دعاء ضياء القبر وسعته (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20243.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20243.opus"
     ]
   },
   {
@@ -2434,7 +2434,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Haz que ocupen las moradas de los veraces, los mártires y los virtuosos; ¡qué excelentes compañeros son estos! ¡Oh Allah! Concede a mi padre una morada bendita; Tú eres el mejor de quienes dan alojamiento.",
     "note": "دعاء المنازل المباركة والمرافقة الصالحة (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20244.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20244.opus"
     ]
   },
   {
@@ -2444,7 +2444,7 @@ const adyaData = [
     "explanationEs": "¡Señor mío! Completa nuestra alegría en este día virtuoso concediendo perdón y beneplácito a nuestros padres, ¡Señor de los mundos!",
     "note": "دعاء الفرح بالمغفرة في العيد (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20245.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20245.opus"
     ]
   },
   {
@@ -2454,7 +2454,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Ha llegado la festividad y sentimos la ausencia de nuestros padres. Compénsanos por su pérdida, reconforta nuestro dolor, perdónalos y concédenos verlos en sueños con el aspecto más hermoso y en la mejor apariencia.",
     "note": "دعاء العيد للآباء ورؤيتهم في المنام (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20246.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20246.opus"
     ]
   },
   {
@@ -2464,7 +2464,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Haz entrar a nuestros padres en los Jardines del Firdaws más elevado y haz que celebren allí su festividad, ¡oh, el Más Generoso de los generosos!",
     "note": "دعاء الفردوس الأعلى في العيد (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20247.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20247.opus"
     ]
   },
   {
@@ -2474,7 +2474,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Acompaña a mi madre en su soledad, en su desamparo y en su lejanía; y traslada a mi padre de la morada de los gusanos y la estrechez de la tumba a los Jardines de la Eternidad.",
     "note": "دعاء الأنس في القبر والنقل للخلود (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20248.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20248.opus"
     ]
   },
   {
@@ -2484,7 +2484,7 @@ const adyaData = [
     "explanationEs": "¡Oh Allah! Haz que las dos tumbas sean jardines de los jardines del Paraíso y no dos fosas de las fosas del Fuego. Trata a mis padres conforme a lo que corresponde a Tu generosidad y misericordia, y no conforme a lo que ellos merecerían por sus obras. ¡Oh, Generoso, oh, Misericordioso!",
     "note": "دعاء الروضة والرحمة (صيغة عامة مقترحة)",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20249.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20249.opus"
     ]
   }
 	]
@@ -2501,7 +2501,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, Tú sabes y ellos no saben. Oh Allah, da descanso a mi corazón, facilítame las cosas y dame paciencia. Me refugio en Ti de la angustia del corazón y la falta de aire. Oh Allah, acaricia mi corazón con una misericordia de Tu parte y no dejes en mí una tristeza que me perturbe.",
       "note": "دعاء لراحة القلب والسكن (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20250.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20250.opus"
       ]
     },
     {
@@ -2511,7 +2511,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Ciertamente, soy Tu siervo, hijo de Tu siervo y de Tu sierva. Mi frente está en Tu mano; Tu decreto se cumple sobre mí y Tu juicio sobre mí es justo. Te suplico por cada uno de los nombres que Te pertenecen, con los que Te has nombrado a Ti mismo, que has revelado en Tu Libro, que has enseñado a alguna de Tus criaturas o que has reservado en el conocimiento de lo oculto que solo Tú posees, que hagas del Noble Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la desaparición de mis preocupaciones.",
       "note": "دعاء تفريج الهم والحزن من السنة",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
       ]
     },
     {
@@ -2521,7 +2521,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la pereza, de la cobardía y la avaricia, del peso de las deudas y de que los hombres me dominen.",
       "note": "صحيح البخاري",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2036.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2036.opus"
       ]
     },
     {
@@ -2531,7 +2531,7 @@ const adyaData = [
       "explanationEs": "No hay divinidad digna de adoración excepto Allah, el Grandioso, el Indulgente. No hay divinidad digna de adoración excepto Allah, Señor del Grandioso Trono. No hay divinidad digna de adoración excepto Allah, Señor de los cielos, Señor de la tierra y Señor del Noble Trono.",
       "note": "صحيح البخاري وصحيح مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20253.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20253.opus"
       ]
     },
     {
@@ -2541,7 +2541,7 @@ const adyaData = [
       "explanationEs": "No hay más divinidad que Tú, ¡Glorificado seas! Ciertamente he sido de los injustos.",
       "note": "دعوة ذي النون (يونس عليه السلام)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"
       ]
     },
     {
@@ -2551,7 +2551,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, Tu misericordia espero, así que no me encomiendes a mí mismo ni por un parpadeo, y rectifica todos mis asuntos. No hay más divinidad que Tú.",
       "note": "من دعوات المكروب",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20255.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20255.opus"
       ]
     },
     {
@@ -2561,7 +2561,7 @@ const adyaData = [
       "explanationEs": "Allah, Allah es mi Señor; no Le asocio nada en absoluto.",
       "note": "دعاء لتفريج الضيق",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
       ]
     },
     {
@@ -2571,7 +2571,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah, Señor de los siete cielos y Señor del Trono grandioso, Señor nuestro y Señor de todas las cosas! Revelador de la Torá, el Evangelio y el Criterio. Haces germinar el grano y el hueso del dátil. Me refugio en Ti del mal de toda criatura cuyas riendas Tú sujetas. Tú eres el Primero, y nada hubo antes de Ti; y Tú eres el Último, y nada habrá después de Ti; Tú eres el Manifiesto, y nada está por encima de Ti; y Tú eres el Oculto, y nada está más allá de Ti. Paga nuestras deudas y líbranos de la pobreza.",
       "note": "صحيح مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20257.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20257.opus"
       ]
     },
     {
@@ -2581,7 +2581,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te pido porque a Ti pertenece toda alabanza; no hay divinidad digna de adoración excepto Tú, el Dadivoso, Originador de los cielos y de la tierra, Dueño de la Majestad y el Honor. ¡Oh Viviente, oh Sustentador! En verdad, Te suplico...\n\n(Después, pide lo que desees.)",
       "note": "الدعاء باسم الله الأعظم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20258.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20258.opus"
       ]
     },
     {
@@ -2601,7 +2601,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah, Soberano de toda autoridad! Concedes el poder a quien quieres y se lo retiras a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien y Tú tienes poder sobre todas las cosas. ¡Misericordioso de esta vida y de la otra, y Compasivo en ambas! Las concedes a quien quieres y se las niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga no necesitar la misericordia de nadie más que la Tuya.",
       "note": "دعاء قضاء الدين والهم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20260.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20260.opus"
       ]
     },
     {
@@ -2611,7 +2611,7 @@ const adyaData = [
       "explanationEs": "¡Socórreme, socórreme, oh Poderoso, oh Digno de alabanza, oh Dueño del Trono glorioso! Aparta de mí el mal de todo tirano obstinado. ¡Oh Allah! Tú sabes que, pese a mis malas acciones, mi injusticia y mis excesos, no Te he atribuido hijo, asociado, compañera ni semejante alguno. Si me castigas, soy Tu siervo; y si me perdonas, Tú eres el Poderoso, el Sabio.",
       "note": "دعاء وتضرع لرفع البلاء (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20261.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20261.opus"
       ]
     },
     {
@@ -2621,7 +2621,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Nuestra necesidad nos ha acuciado y nadie salvo Tú puede remediarla; ¡alíviala, oh Quien disipa las preocupaciones! No hay divinidad digna de adoración excepto Tú. ¡Glorificado seas! En verdad, he sido de los injustos. ¡Oh Allah, sé suficiente para mí en aquello que me preocupa! ¡Oh Allah, que detuviste la mano de Ibrahim para que no sacrificara a su hijo y elevaste la posición de Yusuf por encima de sus hermanos y de su familia!",
       "note": "دعاء الكرب والضرورة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20262.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20262.opus"
       ]
     },
     {
@@ -2631,7 +2631,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Soy débil, fortaléceme; estoy abatido, dame dignidad; soy pobre, provéeme. Te pido lo mejor de todos los asuntos, sus mejores desenlaces y todo bien que estos puedan reunir.",
       "note": "دعاء طلب القوة والرزق وخير الأمور (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20263.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20263.opus"
       ]
     },
     {
@@ -2641,7 +2641,7 @@ const adyaData = [
       "explanationEs": "Allah me basta para aquello que me preocupa; Allah me basta contra quien me oprime, contra quien me envidia y contra quien trama el mal contra mí. Allah me bastará en el momento de la muerte y en el paso por el Puente. No hay divinidad digna de adoración excepto Él; en Él deposito mi confianza y Él es el Señor del Trono grandioso.",
       "note": "دعاء الكفاية والتحصين (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20264.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20264.opus"
       ]
     },
     {
@@ -2651,7 +2651,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Protégeme de aquello que me preocupa y también de aquello a lo que no presto atención. ¡Oh Allah! Provéeme de temor reverencial hacia Ti, perdona mis pecados y guíame hacia el bien allí donde me dirija.\n\n¡Oh Allah! Facilítame el camino de la facilidad y apártame del camino de la dificultad.\n\n¡Oh Allah! Concédeme, ante todo aquello que me preocupa y me angustia, tanto en los asuntos de mi vida terrenal como en los de mi vida futura, un alivio y una salida. Provéeme de donde no espero, perdona mis pecados, fortalece en mi corazón mi esperanza en Ti y haz que mi esperanza esté depositada únicamente en Ti, para que no espere de nadie más que de Ti.\n\n¡Oh Tú, que no necesitas a ninguna de Tus criaturas, mientras que ninguna de Tus criaturas puede prescindir de Ti! ¡Oh Único! ¡Oh Absoluto! A Ti llega toda esperanza y nadie más que Tú merece ser esperado.",
       "note": "دعاء الفرج والتيسير الشامل (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20265.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20265.opus"
       ]
     },
     {
@@ -2661,7 +2661,7 @@ const adyaData = [
       "explanationEs": "¡Oh Poderoso! ¡Concédeme poder y honor! ¡Oh Quien me basta! ¡Sé suficiente para mí! ¡Oh Fuerte! ¡Dame fuerza! ¡Oh Sutil y Benevolente! Sé bondadoso conmigo en todos mis asuntos y trátame con benevolencia ante todo aquello que me ha sucedido.",
       "note": "دعاء اللطف والتأييد (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20266.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20266.opus"
       ]
     },
     {
@@ -2671,7 +2671,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Te pido una paz sin turbación después de ella, una satisfacción sin descontento después de ella y una alegría sin tristeza después de ella.\n\n¡Oh Allah! Llena mi corazón de todo aquello que sea bueno para mí.\n\n¡Oh Allah! Haz que mi camino sea fácil y que mis próximos días sean mejores que los anteriores.",
       "note": "دعاء السلام والرضا والأيام القادمة (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20267.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20267.opus"
       ]
     },
     {
@@ -2681,7 +2681,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! De Ti busco ayuda y en Ti deposito mi confianza. ¡Oh Allah! Haz que las dificultades de mis asuntos se sometan a mí, alivia su dificultad y concédeme todo el bien, incluso más de lo que pido. Aparta de mí todo mal. Señor mío, ensancha mi pecho, facilita mis asuntos. ¡Oh Generoso!",
       "note": "دعاء التسهيل وانشراح الصدر (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20268.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20268.opus"
       ]
     },
     {
@@ -2691,7 +2691,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah, Tú que apartaste la aflicción de Ayyub! ¡Oh Tú, que respondes a la súplica de quienes se encuentran en apuros y disipas la angustia de los afligidos! Te pido que alivies mi preocupación. ¡Oh Quien disipa la angustia, concédeme en mis asuntos alivio y una salida! ¡Oh Tú, que escuchas toda queja y apartas toda aflicción!",
       "note": "دعاء كشف الغم وتفريج الكرب (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20269.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20269.opus"
       ]
     },
     {
@@ -2701,7 +2701,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Concédeme una buena porción de esta vida y las delicias de la otra, y facilítame todo asunto difícil. ¡Señor mío! Concédeme días hermosos, noticias alegres, tranquilidad de corazón y éxito procedente de Ti. Ciertamente, Tú tienes poder sobre todas las cosas.",
       "note": "دعاء التيسير وراحة البال (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20270.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20270.opus"
       ]
     },
     {
@@ -2711,7 +2711,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Tú eres mi Señor; nada de lo que hay en mi corazón está oculto para Ti. ¡Oh Allah! Concédeme tranquilidad procedente de Ti y haz que encuentre en Ti toda suficiencia.\n\nSeñor mío, me refugio en Ti del estrechamiento del pecho y de ese sentimiento del que no consigo hablar y que nadie comprende, excepto Tú.\n\n¡Oh Allah! Da descanso a mi corazón de una manera que solo Tú conoces. No permitas que tenga que expresar mi tristeza ante quien no se preocupa por mí ni siente temor por mi dolor.\n\n¡Oh Allah! Te confío todos los asuntos de mi vida terrenal.",
       "note": "دعاء الطمأنينة وتفويض الأمور (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20271.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20271.opus"
       ]
     },
     {
@@ -2721,7 +2721,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Repara lo que está roto en mí, pues llevo dentro heridas que nadie puede ver, excepto Tú; heridas profundamente arraigadas en mi alma, que me arrebatan las sonrisas y la serenidad de mis días. Nadie puede llegar hasta ellas excepto Tú, ¡oh Allah!",
       "note": "دعاء جبر القلوب والكسور (صيغة عامة مقترحة)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20272.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20272.opus"
       ]
     }
   ]
@@ -2738,7 +2738,7 @@ const adyaData = [
       "explanationEs": "¡Oh, Allah! Ciertamente, soy Tu siervo, hijo de Tu siervo y de Tu sierva. Mi frente está en Tu mano; Tu decreto se cumple sobre mí y Tu juicio sobre mí es justo. Te suplico por cada uno de los nombres que Te pertenecen, con los que Te has nombrado a Ti mismo, que has revelado en Tu Libro, que has enseñado a alguna de Tus criaturas o que has reservado en el conocimiento de lo oculto que solo Tú posees, que hagas del Noble Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la desaparición de mis preocupaciones.",
       "note": "رواه أحمد وصححه الألباني",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
       ]
     },
     {
@@ -2748,7 +2748,7 @@ const adyaData = [
       "explanationEs": "Oh Allah, Tu misericordia espero, así que no me encomiendes a mí mismo ni por un parpadeo, y rectifica todos mis asuntos. No hay más divinidad que Tú.",
       "note": "دعوات المكروب (رواه أحمد وأبو داود)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20255.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20255.opus"
       ]
     },
     {
@@ -2758,7 +2758,7 @@ const adyaData = [
       "explanationEs": "No hay divinidad digna de adoración excepto Allah, el Grandioso, el Indulgente. No hay divinidad digna de adoración excepto Allah, Señor del Grandioso Trono. No hay divinidad digna de adoración excepto Allah, Señor de los cielos, Señor de la tierra y Señor del Noble Trono.",
       "note": "صحيح البخاري وصحيح مسلم",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20253.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20253.opus"
       ]
     },
     {
@@ -2768,7 +2768,7 @@ const adyaData = [
       "explanationEs": "Allah, Allah es mi Señor; no Le asocio nada.",
       "note": "كلمات الكرب (رواه أحمد وأبو داود وابن ماجه)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
       ]
     },
     {
@@ -2778,7 +2778,7 @@ const adyaData = [
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la pereza, de la cobardía y la avaricia, del peso de las deudas y de que los hombres me dominen.",
       "note": "صحيح البخاري",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2036.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2036.opus"
       ]
     },
     {
@@ -2788,7 +2788,7 @@ const adyaData = [
       "explanationEs": "No hay más divinidad que Tú, ¡Glorificado seas! Ciertamente he sido de los injustos.",
       "note": "دعوة ذي النون في بطن الحوت (رواه الترمذي)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"
       ]
     },
     {
@@ -2798,7 +2798,7 @@ const adyaData = [
       "explanationEs": "No hay divinidad digna de adoración excepto Allah, el Generoso, el Clemente. ¡Glorificado y bendito sea Allah, Señor del Trono grandioso! Y toda alabanza pertenece a Allah, Señor de los mundos.",
       "note": "أدعية الكرب والشدة عن علي بن أبي طالب (مسند أحمد والنسائي)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20279.mp3"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20279.opus"
       ]
     },
   {
@@ -2807,7 +2807,7 @@ const adyaData = [
     "latin": "Yā Rabbī, anā taʿibtu wa mā lī ghayruk, farrij hammī, wa yassir amrī, waftaḥ lī bāban min ʿindika mā kuntu atawaqqaʿuh.",
     "explanationEs": "¡Señor mío! Estoy cansado y no tengo a nadie más que a Ti. Alivia mis preocupaciones, facilita mis asuntos y ábreme una puerta de Tu parte que jamás habría imaginado.",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20280.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20280.opus"
     ]
   },
   {
@@ -2816,7 +2816,7 @@ const adyaData = [
     "latin": "Yā Rabbī, idhā insaddat kullul-abwābi fī wajhī, iftaḥ lī bāba raḥmatik, wa idhā ʿajaztu ʿan ījādil-ḥall, fadabbir lī amrī fa-anta khayrul-mudabbirīn.",
     "explanationEs": "¡Señor mío! Cuando todas las puertas se cierren ante mí, ábreme la puerta de Tu misericordia. Y cuando sea incapaz de encontrar una solución, ocúpate de mis asuntos, pues Tú eres el mejor de los que disponen y organizan.",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20281.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20281.opus"
     ]
   },
   {
@@ -2825,7 +2825,7 @@ const adyaData = [
     "latin": "Yā Rabbī, innī astawdiʿuka mustaqbalī wa ayyāmī wa aḥlāmī, falā tajʿal khawfī akbara min yaqīnī bik, waktub lī al-khayra ḥaythu kān.",
     "explanationEs": "¡Señor mío! Te encomiendo mi futuro, mis días y mis sueños. No permitas que mi miedo sea más grande que mi certeza en Ti, y decrétame el bien dondequiera que se encuentre.",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20282.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20282.opus"
     ]
   },
   {
@@ -2834,7 +2834,7 @@ const adyaData = [
     "latin": "Yā Rabbī, anta taʿlamu mā fī qalbī, wa taʿlamu mā waqaʿa ʿalayya, fa-anṣifnī, wa rudda lī ḥaqqī, wajbur khāṭirī, wa lā tajʿaliẓ-ẓulma yaksiru qalbī.",
     "explanationEs": "¡Señor mío! Tú conoces lo que hay en mi corazón y sabes lo que me ha sucedido. Haz justicia conmigo, devuélveme mis derechos, consuela mi corazón y no permitas que la injusticia lo rompa.",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20283.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20283.opus"
     ]
   },
   {
@@ -2843,7 +2843,7 @@ const adyaData = [
     "latin": "Yā Rabbī, lā urīdu illā farajan yuṭamʾinu qalbī, wa khayran yunsīnī marārata mā maḍā, wa ʿiwaḍan jamīlan mink.",
     "explanationEs": "¡Señor mío! No deseo más que un alivio que tranquilice mi corazón, un bien que me haga olvidar la amargura del pasado y una hermosa compensación procedente de Ti.",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20284.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20284.opus"
     ]
   },
   {
@@ -2852,7 +2852,7 @@ const adyaData = [
     "latin": "Yā Rabbī, qawwinī ḥīna aḍʿafu, wa ṭamʾin qalbī ḥīna akhāfu, wa lā tuḥammilnī mā lā ṭāqata lī bih, wa kun maʿī fī kulli laḥẓah.",
     "explanationEs": "¡Señor mío! Dame fuerzas cuando me debilite, tranquiliza mi corazón cuando tenga miedo, no me impongas aquello que no puedo soportar y acompáñame en cada instante.",
     "audioUrls": [
-      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20285.mp3"
+      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20285.opus"
     ]
   }
     ]
@@ -3005,7 +3005,7 @@ const adyaData = [
           "explanationEs": "¡Señor nuestro! Perdónanos a nosotros y a nuestros hermanos que nos precedieron en la fe, y no pongas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro! Tú eres Compasivo, Misericordioso. (Al-Hashr: 10)",
           "note": "سورة الحشر الآية 10",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q059-010.mp3"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q059-010.opus"
           ]
         },
         {
@@ -3017,7 +3017,7 @@ const adyaData = [
           "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca la cuenta. Súplica del profeta Ibrahim (que la paz sea con él). (Ibrahim: 41)",
           "note": "سورة إبراهيم الآية 41",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.mp3"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"
           ]
         },
         {
@@ -3029,7 +3029,7 @@ const adyaData = [
           "explanationEs": "¡Señor mío! Perdóname a mí, a mis padres, a quien entre en mi casa siendo creyente, y a los creyentes y las creyentes. Súplica del profeta Nuh (que la paz sea con él). (Nuh: 28)",
           "note": "سورة نوح من الآية 28",
           "audioUrls": [
-            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.mp3"
+            "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.opus"
           ]
         },
         {

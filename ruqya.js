@@ -13,7 +13,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya1.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya1.opus"
             ]
           },
           {
@@ -25,7 +25,7 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "سورة الفاتحة",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.opus"
             ]
           },
           {
@@ -37,7 +37,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآية 255",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
             ]
           },
           {
@@ -49,7 +49,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
             ]
           },
           {
@@ -61,7 +61,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الإخلاص",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
             ]
           },
           {
@@ -73,7 +73,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الفلق",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
             ]
           },
           {
@@ -85,7 +85,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الناس",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
             ]
           },
           {
@@ -96,7 +96,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya8.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya8.opus"
             ]
           },
           {
@@ -107,7 +107,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya9.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya9.opus"
             ]
           },
           {
@@ -118,7 +118,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya10.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya10.opus"
             ]
           },
           {
@@ -129,7 +129,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya11.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya11.opus"
             ]
           },
           {
@@ -147,8 +147,8 @@ const ruqyahData = [
             "count": 10,
             "maxCount": 10,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya12-1.mp3",
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya12-2.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya12-1.opus",
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya12-2.opus"
             ]
           },
           {
@@ -159,7 +159,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya13.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya13.opus"
             ]
           },
           {
@@ -171,7 +171,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya14.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya14.opus"
             ]
           },
           {
@@ -182,7 +182,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya15.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya15.opus"
             ]
           },
           {
@@ -194,7 +194,7 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "تُقَالُ سَبْعَ مَرَّاتٍ عِنْدَ عِيَادَةِ الْمَرِيضِ (رَوَاهُ أَبُو دَاوُدَ وَالتِّرْمِذِيُّ)",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.opus"
             ]
           }
         ]
@@ -212,7 +212,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya1.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya1.opus"
             ]
           },
           {
@@ -224,7 +224,7 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "سورة الفاتحة",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.opus"
             ]
           },
           {
@@ -235,9 +235,9 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة البقرة الآية 102",
-            "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3",
+            "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus"
             ]
           },
           {
@@ -245,12 +245,12 @@ const ruqyahData = [
             "text": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ۝﴾",
             "latin": "Allāhu lā ilāha illā huwal-ḥayyul-qayyūm, lā taʾkhudhuhu sinatun wa lā nawm, lahū mā fis-samāwāti wa mā fil-arḍ, man dhal-ladhī yashfaʿu ʿindahū illā bi-idhnihi, yaʿlamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shayʾin min ʿilmihi illā bimā shāʾ, wasiʿa kursiyyuhus-samāwāti wal-arḍ, wa lā yaʾūduhu ḥifẓuhumā, wa huwal-ʿaliyyul-ʿaẓīm.",
             "explanationEs": "Allah, no existe divinidad alguna excepto Él, el Viviente, el Sustentador de toda la creación. No Lo afectan somnolencia ni sueño. Suyo es cuanto hay en los cielos y la Tierra. ¿Quién podrá interceder ante Él si no es con Su permiso? Él conoce lo que hay delante de ellos y lo que hay detrás de ellos, y nadie abarca de Su conocimiento salvo lo que Él quiere. Su Kursi (escabel) abarca los cielos y la Tierra, y la custodia de ambos no Lo agobia. Él es el Sublime, el Grandioso.",
-            "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.mp3",
+            "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus",
             "count": 1,
             "maxCount": 1,
             "note": "آية الكرسي",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
             ]
           },
           {
@@ -262,7 +262,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
             ]
           },
           {
@@ -274,7 +274,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الأعراف الآيات 117-122",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.opus"
             ]
           },
           {
@@ -287,7 +287,7 @@ const ruqyahData = [
             "note": "سورة يونس الآيات 79-82",
             "audioUrl": "",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.opus"
             ]
           },
           {
@@ -299,7 +299,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة طه من الآية 69",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.opus"
             ]
           },
           {
@@ -311,7 +311,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الكافرون",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.opus"
             ]
           },
           {
@@ -323,7 +323,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الإخلاص",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
             ]
           },
           {
@@ -335,7 +335,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الفلق",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
             ]
           },
           {
@@ -347,7 +347,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الناس",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
             ]
           },
           {
@@ -358,7 +358,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya8.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya8.opus"
             ]
           },
           {
@@ -369,7 +369,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya13.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya13.opus"
             ]
           },
           {
@@ -380,7 +380,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya31.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya31.opus"
             ]
           },
           {
@@ -391,7 +391,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya10.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya10.opus"
             ]
           },
           {
@@ -402,7 +402,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya9.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya9.opus"
             ]
           },
           {
@@ -413,7 +413,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya11.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya11.opus"
             ]
           },
           {
@@ -431,8 +431,8 @@ const ruqyahData = [
             "count": 10,
             "maxCount": 10,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya12-1.mp3",
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya12-2.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya12-1.opus",
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya12-2.opus"
             ]
           },
           {
@@ -444,7 +444,7 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "تُقَالُ سَبْعَ مَرَّاتٍ عِنْدَ عِيَادَةِ الْمَرِيضِ (رَوَاهُ أَبُو دَاوُدَ وَالتِّرْمِذِيُّ)",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.opus"
             ]
           }
         ]
@@ -462,7 +462,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya1.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya1.opus"
             ]
           },
           {
@@ -474,7 +474,7 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "سورة الفاتحة",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.opus"
             ]
           },
           {
@@ -485,9 +485,9 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة البقرة الآية 102",
-            "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3",
+            "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus"
             ]
           },
           {
@@ -495,12 +495,12 @@ const ruqyahData = [
             "text": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ۝﴾",
             "latin": "Allāhu lā ilāha illā huwal-ḥayyul-qayyūm, lā taʾkhudhuhu sinatun wa lā nawm, lahū mā fis-samāwāti wa mā fil-arḍ, man dhal-ladhī yashfaʿu ʿindahū illā bi-idhnihi, yaʿlamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shayʾin min ʿilmihi illā bimā shāʾ, wasiʿa kursiyyuhus-samāwāti wal-arḍ, wa lā yaʾūduhu ḥifẓuhumā, wa huwal-ʿaliyyul-ʿaẓīm.",
             "explanationEs": "Allah, no existe divinidad alguna excepto Él, el Viviente, el Sustentador de toda la creación. No Lo afectan somnolencia ni sueño. Suyo es cuanto hay en los cielos y la Tierra. ¿Quién podrá interceder ante Él si no es con Su permiso? Él conoce lo que hay delante de ellos y lo que hay detrás de ellos, y nadie abarca de Su conocimiento salvo lo que Él quiere. Su Kursi (escabel) abarca los cielos y la Tierra, y la custodia de ambos no Lo agobia. Él es el Sublime, el Grandioso.",
-            "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.mp3",
+            "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus",
             "count": 1,
             "maxCount": 1,
             "note": "آية الكرسي",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
             ]
           },
           {
@@ -512,7 +512,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
             ]
           },
           {
@@ -524,7 +524,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الأعراف الآيات 117-122",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.opus"
             ]
           },
           {
@@ -537,7 +537,7 @@ const ruqyahData = [
             "note": "سورة يونس الآيات 79-82",
             "audioUrl": "",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.opus"
             ]
           },
           {
@@ -549,7 +549,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة طه من الآية 69",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.opus"
             ]
           },
           {
@@ -561,7 +561,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الكافرون",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.opus"
             ]
           },
           {
@@ -573,7 +573,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الإخلاص",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
             ]
           },
           {
@@ -585,7 +585,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الفلق",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
             ]
           },
           {
@@ -597,7 +597,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الناس",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
             ]
           },
           {
@@ -609,7 +609,7 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "مَنْ نَزَلَ مَنْزِلًا فَقَالَهَا لَمْ يَضُرَّهُ شَيْءٌ حَتَّى يَرْتَحِلَ مِنْهُ (رَوَاهُ مُسْلِمٌ)",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya31.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya31.opus"
             ]
           },
           {
@@ -620,7 +620,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya10.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya10.opus"
             ]
           },
           {
@@ -631,7 +631,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya13.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya13.opus"
             ]
           },
           {
@@ -643,7 +643,7 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "دُعَاءٌ عَلَّمَهُ جِبْرِيلُ النَّبِيَّ ﷺ لَمَّا كَادَتْهُ الشَّيَاطِينُ (رَوَاهُ أَحْمَدُ)",
             "audioUrls": [
-              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya52.mp3"
+              "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya52.opus"
             ]
           }
         ]
