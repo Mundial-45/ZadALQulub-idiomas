@@ -2931,7 +2931,8 @@ const adyaData = [
           "subtitleEs": "Súplica del enfermo terminal o que pierde la esperanza de vida",
           "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لاَ إِلَهَ إِلاَّ اللَّهُ لَهُ المُلْكُ وَلَهُ الْحَمْدُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ.",
           "latin": "Lā ilāha illā Allāhu wallāhu akbar, lā ilāha illā Allāhu waḥdah, lā ilāha illā Allāhu waḥdahu lā sharīka lah, lā ilāha illā Allāhu lahu al-mulku wa lahu al-ḥamd, lā ilāha illā Allāhu wa lā ḥawla wa lā quwwata illā billāh.",
-          "explanationEs": "No hay más divinidad que Allah y Allah es el más Grande. No hay más divinidad que Allah, Único. No hay más divinidad que Allah, Único, sin asociados. No hay más divinidad que Allah, Suyo es el reino y Suya es la alabanza. No hay más divinidad que Allah y no hay fuerza ni poder sino en Allah.",
+          "explanationEs": "No hay más divinidad que Allah y Allah es el más Grande. No hay más divinidad que Allah, Único. No hay más divinidad que Allah, Único, sin asociados. No hay más divinidad que Allah, Suyo es el reino y Suya es la alabanza. No hay más divinidad que Allah y no hay fuerza ni poder sino en Allah. Quien lo diga durante su enfermedad y muera, el Fuego no lo devorará.",
+          "note": "رواه الترمذي وابن ماجه، وصححه الألباني",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20378.opus"
           ]
@@ -2960,7 +2961,7 @@ const adyaData = [
           "subtitleAr": "بَعْدَ الِانْتِهَاءِ مِنَ الدَّفْنِ",
           "subtitleEs": "Al terminar el entierro",
           "text": "اسْتَغْفِرُوا لِأَخِيكُمْ، وَسَلُوا لَهُ بِالتَّثْبِيتِ، فَإِنَّهُ الْآنَ يُسْأَلُ.",
-          "latin": "Istaghfirū li-akhīkum, wa-salū lahu bit-tathbīt, fa-innahu l-āna yus'al.",
+          "latin": "Istaghfirū li-akhīkum, wa-salū lahu bit-tathbīt, fa-innahu l-āna yusʾal.",
           "explanationEs": "Cuando el Profeta ﷺ terminaba de enterrar a un difunto, se detenía junto a su tumba y decía: «Pedid perdón para vuestro hermano y pedid para él firmeza, pues ahora está siendo interrogado». Ibn Baz y al-Albani lo consideran válido.",
           "note": "رواه أبو داود (3221) وصححه الألباني"
         },
@@ -2982,7 +2983,7 @@ const adyaData = [
           "subtitleEs": "Al visitar los cementerios",
           "text": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ. أَنْتُمْ لَنَا فَرَطٌ، وَنَحْنُ لَكُمْ تَبَعٌ. أَسْأَلُ اللَّهَ الْعَافِيَةَ لَنَا وَلَكُمْ.",
           "latin": "As-salāmu ʿalaykum ahla ad-diyāri mina al-muʾminīna wa-l-muslimīn, wa-innā in shāʾa Allāhu bikum lāḥiqūn. Antum lanā faraṭun wa-naḥnu lakum tabaʿun. Asʾalu Allāha al-ʿāfiyata lanā wa-lakum.",
-          "explanationEs": "La paz sea con ustedes, habitantes de estas moradas, creyentes y musulmanes. Si Allah quiere, nos reuniremos con ustedes. Ustedes nos precedieron y nosotros los seguiremos. Pido a Allah bienestar para nosotros y para ustedes.",
+          "explanationEs": "La paz sea con vosotros, habitantes de estas moradas, creyentes y musulmanes. Si Allah quiere, nos reuniremos con vosotros. Vosotros nos habéis precedido y nosotros os seguiremos. Pido a Allah bienestar para nosotros y para vosotros.",
           "note": "رواه مسلم",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20368.opus"
@@ -3132,6 +3133,7 @@ const adyaData = [
           "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْراً مِنْهَا.",
           "latin": "Innā lillāhi wa innā ilayhi rājiʿūn, Allāhummaʾ-jurnī fī muṣībatī, wa akhlif lī khayran minhā.",
           "explanationEs": "Ciertamente pertenecemos a Allah y a Él hemos de retornar. ¡Oh Allah! Recompénsame en mi desgracia y reemplázamela por algo mejor.",
+          "note": "رواه مسلم",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20380.opus"
           ]
@@ -3142,7 +3144,8 @@ const adyaData = [
           "subtitleEs": "Súplica de pésame o condolencia",
           "text": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى... فَلْتَصْبِرْ وَلْتَحْتَسِبْ. \n\nأَعْظَمَ اللَّهُ أَجْرَكَ، وَأَحْسَنَ عَزَاءَكَ، وَغَفَرَ لِمَيِّتِكَ.",
           "latin": "Inna lillāhi mā akhadha, wa lahu mā aʿṭā, wa kullu shayʾin ʿindahu bi-ajalin musammā... fal-taṣbir wal-taḥtasib. \n\nAʿẓama Allāhu ajrak, wa aḥsana ʿazāʾak, wa ghafara li-mayyitik.",
-          "explanationEs": "Ciertamente a Allah pertenece lo que toma y lo que da, y todo para Él tiene un plazo fijado... Ten paciencia y busca la recompensa divina. \n\nQue Allah engrandezca tu recompensa, consolide tu consuelo y perdone a tu difunto.",
+          "explanationEs": "Ciertamente a Allah pertenece lo que toma y lo que da, y todo para Él tiene un plazo fijado... Ten paciencia y busca la recompensa divina. \n\nQue Allah engrandezca tu recompensa, te conceda un buen consuelo y perdone a tu difunto.",
+          "note": "الجزء الأول متفق عليه، والدعاء الثاني ذكره النووي في الأذكار",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20381.opus"
           ]

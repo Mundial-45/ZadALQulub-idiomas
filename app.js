@@ -2187,7 +2187,11 @@ function renderGroupItems() {
     const isAdyaSection = currentSection === 'adya';
     const isInfoItem = !!item.isInfo;
     const noCounter = !!item.noCounter;
-    const displayedItemNumber = Number(item.itemNumber) || (index + 1);
+    // Público: posición en la lista abierta (1…n, sin contar avisos). Administrador: itemNumber global (= nombre del audio).
+    const positionInList = currentGroup.items.slice(0, index + 1).filter(x => !x.isInfo).length || (index + 1);
+    const displayedItemNumber = (typeof isAdminMode === 'function' && isAdminMode())
+      ? (Number(item.itemNumber) || (index + 1))
+      : positionInList;
     const labelModule = getSectionModule(currentSection);
     const itemProgressStr = (labelModule && typeof labelModule.getItemLabel === 'function')
       ? labelModule.getItemLabel(isEs, displayedItemNumber)
@@ -2205,8 +2209,7 @@ function renderGroupItems() {
     card.id = `zikr-card-${index}`;
     card.className = 'card-paper-bg rounded-3xl p-6 shadow-lg border border-amber-200/80 dark:border-slate-700 space-y-5 transition-all duration-300' + (['asma', 'glosario'].includes(currentSection) ? ' guide-center' : '') + (['azkar', 'adya', 'ruqyah'].includes(currentSection) && !isQuranItem && !isInfoItem ? ' hadith-card' : '');
 
-    // El número de elemento (nombre del audio) solo se ve en modo administrador.
-    const hideNumberChip = !isAdminMode() && !!(labelModule && typeof labelModule.getItemLabel === 'function' || isRuqyahSection || isMunajatSection || isAzkarSection || isAdyaSection);
+    const hideNumberChip = false;
     card.innerHTML = `
       ${(isInfoItem || hideNumberChip) && !item.note ? '' : `<div class="flex items-center justify-between text-xs font-bold border-b border-amber-200/60 dark:border-slate-700/60 pb-3">
         ${isInfoItem || hideNumberChip ? '' : `<span class="text-emerald-800 dark:text-emerald-400 bg-emerald-100/80 dark:bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-300 dark:border-emerald-800">
