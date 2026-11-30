@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'zad-v258';
+const CACHE_VERSION = 'zad-v259';
 // Al cambiar archivos de la app, subir CACHE_VERSION para que los móviles descarguen la versión nueva.
 
 const CORE_CACHE = CACHE_VERSION + '-core';
@@ -25,7 +25,7 @@ const CORE_FILES = [
   'global-search.js',
   'credits.js',
   'i18n.js',
-  'azkar_i18n.js', 'adya_i18n.js', 'adab_i18n.js', 'ruqya_i18n.js', 'munajat_i18n.js', 'asma_i18n.js', 'glosario_i18n.js', 'qalb_i18n.js', 'rosario_i18n.js', 'routine_i18n.js',
+  'azkar_i18n.js', 'adya_i18n.js', 'adab_i18n.js', 'ruqya_i18n.js', 'munajat_i18n.js', 'asma_i18n.js', 'glosario_i18n.js', 'qalb_i18n.js', 'rosario_i18n.js', 'routine_i18n.js', 'ui_i18n.js',
   'quran.js',
   'quran3.js',
   'quran3_ayas.js',
