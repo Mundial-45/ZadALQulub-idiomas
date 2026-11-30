@@ -283,7 +283,10 @@ function applyLanguageUI() {
     renderGroupItems();
   }
   if (!document.getElementById('categoryListView').classList.contains('hidden')) {
-    document.getElementById('sectionTitle').innerText = currentSection === 'azkar' ? t.azkarSectionTitle : t.adyaSectionTitle;
+    const folderNow = (currentFolderId && typeof getFolder === 'function') ? getFolder(getSectionModule(currentSection), currentFolderId) : null;
+    document.getElementById('sectionTitle').innerText = folderNow
+      ? (isEs ? (folderNow.titleEs || folderNow.titleAr) : (folderNow.titleAr || folderNow.titleEs))
+      : (currentSection === 'azkar' ? t.azkarSectionTitle : t.adyaSectionTitle);
     renderButtonsGrid();
   }
   if (!document.getElementById('tasbeehView').classList.contains('hidden') && typeof renderTasbeehGrid === 'function') renderTasbeehGrid();
@@ -1209,7 +1212,7 @@ function loadSection(sec) {
     sectionLoadPromises[sec] = new Promise(function (resolve) {
       const script = document.createElement('script');
       script.src = SECTION_FILES[sec];
-      script.onload = function () { applyAudioOverrides(sec); resolve(); };
+      script.onload = function () { applyAudioOverrides(sec); if (typeof applyContentLang === 'function') { try { applyContentLang(); } catch (e) {} } resolve(); };
       script.onerror = function () { delete sectionLoadPromises[sec]; resolve(); };
       document.head.appendChild(script);
     });

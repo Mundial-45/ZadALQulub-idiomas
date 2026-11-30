@@ -328,33 +328,30 @@
   }
 
   // ---------- Contenido traducido (azkar) superpuesto sobre los campos *Es ----------
-  var FIELDS_ITEM = { subtitleEs: 'subtitle', explanationEs: 'explanation', noteBeforeEs: 'noteBefore', noteAfterEs: 'noteAfter' };
-  function applyContent(groups, data, l) {
+  // ZAD_AZKAR_I18N.T = { "texto en español": { fr: "...", en: "..." } } : se busca por el propio texto español,
+  // así los textos repetidos se traducen una sola vez y no depende de la numeración.
+  var FIELDS_ITEM = ['subtitleEs', 'explanationEs', 'noteBeforeEs', 'noteAfterEs'];
+  function pick(T, es, l) { var e = T && es && T[es]; return (e && e[l]) || es; }
+  function applyContent(groups, T, l) {
     if (!groups) return;
     groups.forEach(function (g) {
-      if (!g.__es) { g.__es = { titleEs: g.titleEs }; }
-      var gd = data && data[l] && data[l].groups && data[l].groups[g.id];
-      g.titleEs = (gd && gd.title) || g.__es.titleEs;
+      if (!g.__es) g.__es = { titleEs: g.titleEs };
+      g.titleEs = pick(T, g.__es.titleEs, l);
       (g.items || []).forEach(function (it) {
-        if (!it.__es) { it.__es = {}; for (var k in FIELDS_ITEM) it.__es[k] = it[k]; }
-        var idt = gd && gd.items && gd.items[it.itemNumber];
-        for (var f in FIELDS_ITEM) {
-          var v = idt && idt[FIELDS_ITEM[f]];
-          if (v) it[f] = v; else if (it.__es[f] !== undefined) it[f] = it.__es[f];
-        }
+        if (!it.__es) { it.__es = {}; FIELDS_ITEM.forEach(function (k) { it.__es[k] = it[k]; }); }
+        FIELDS_ITEM.forEach(function (k) { if (it.__es[k] !== undefined) it[k] = pick(T, it.__es[k], l); });
       });
     });
   }
   window.applyContentLang = function () {
-    var l = lang(); var useL = (l === 'fr' || l === 'en') ? l : null;
-    var data = window.ZAD_AZKAR_I18N || null;
-    if (typeof azkarData !== 'undefined') applyContent(azkarData, useL ? data : null, useL || 'es');
+    var l = lang(); var useL = (l === 'fr' || l === 'en') ? l : 'es';
+    var T = (window.ZAD_AZKAR_I18N && window.ZAD_AZKAR_I18N.T) || null;
+    if (typeof azkarData !== 'undefined') applyContent(azkarData, T, useL);
     var mod = window.ZadSectionModules && window.ZadSectionModules.azkar;
     if (mod && mod.folders) {
       mod.folders.forEach(function (f) {
         if (!f.__es) f.__es = f.titleEs;
-        var t = useL && data && data[useL] && data[useL].folders && data[useL].folders[f.id];
-        f.titleEs = t || f.__es;
+        f.titleEs = pick(T, f.__es, useL);
       });
     }
   };
