@@ -419,7 +419,7 @@ function extractBaseAudioList(audioValue) {
   const values = Array.isArray(audioValue) ? audioValue : [audioValue];
   let explicitMultiplier = null;
 
-  const baseCycle = values.flatMap(value => {
+  const baseCycle = [].concat.apply([], values.map(value => {
     if (typeof value !== 'string' || !value.trim()) return [];
     const tokens = value.split(/[\s,]+/).map(url => url.trim()).filter(Boolean);
     return tokens.map(token => {
@@ -433,7 +433,7 @@ function extractBaseAudioList(audioValue) {
       }
       return cleanUrl;
     });
-  }).filter(Boolean);
+  })).filter(Boolean);
 
   return { urls: baseCycle, multiplier: explicitMultiplier };
 }
@@ -687,6 +687,10 @@ function applyXrefs(html, item, field) {
 function global_openAzkar() { if (typeof window.openAzkarSection === 'function') window.openAzkarSection(); }
 function openXref(el) {
   const sec = el.dataset.xs, grp = el.dataset.xg, num = parseInt(el.dataset.xn, 10);
+  if (el.dataset.xsura && typeof window.q3GoSura === 'function') {
+    window.q3GoSura(parseInt(el.dataset.xsura, 10));
+    return;
+  }
   if (!grp) {
     if (sec === 'quran' && typeof showQuranView === 'function') showQuranView();
     else if (sec === 'azkar' && typeof global_openAzkar === 'function') global_openAzkar();
@@ -718,7 +722,7 @@ document.addEventListener('click', function (e) {
 let _sharedIdx = null;
 function sharedTextNorm(s) {
   return String(s || '').normalize('NFD').replace(/[\u0300-\u036f\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
-    .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^\p{L}\p{N}]/gu, '');
+    .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^؀-ۿA-Za-z0-9À-ɏ]/g, '');
 }
 function renderSharedTextNotice(item, isEs) {
   if (typeof isAdminMode !== 'function' || !isAdminMode() || !item || item.isInfo || !currentSection) return '';
@@ -760,6 +764,7 @@ function renderItemLinks(item, isEs) {
   return `<div class="zad-links" dir="${isEs ? 'ltr' : 'rtl'}">` + ls.map(l => {
     const sn = (names[l.section] || ['', ''])[isEs ? 1 : 0];
     const label = isEs ? (l.es || l.ar) : (l.ar || l.es);
+    if (l.sura) return `<a href="#" class="zad-xref zad-chip" data-xs="quran" data-xsura="${l.sura}">📖 ${isEs ? 'Leer en el Mushaf' : 'اقرأ في المصحف'}: ${label}</a>`;
     return `<a href="#" class="zad-xref zad-chip" data-xs="${l.section}" data-xg="${l.group}"${l.num ? ` data-xn="${l.num}"` : ''}>↗ ${pre} ${sn}: ${label}${l.num ? ` (${isEs ? 'n.º ' : 'رقم '}${l.num})` : ''}</a>`;
   }).join('') + '</div>';
 }
@@ -1132,8 +1137,8 @@ function hideAllViews() {
   releasePausedAudio();
   scrollYBeforeViewChange = window.scrollY || window.pageYOffset || 0;
   setTimeout(updateKeepScreenOn, 0);
-  ['homeView', 'categoryListView', 'detailView', 'tasbeehView', 'favoritesView', 'quranView', 'quranSurahsView', 'quranAhzabView', 'quranReaderView'].forEach(id => {
-    document.getElementById(id)?.classList.add('hidden');
+  ['homeView', 'categoryListView', 'detailView', 'tasbeehView', 'favoritesView', 'quranView', 'quranSurahsView', 'quranAhzabView', 'quranReaderView', 'fiqhView'].forEach(id => {
+    (function(e){if(e){e.classList.add('hidden'); if (id === 'fiqhView') e.style.display = 'none';}})(document.getElementById(id));
   });
 }
 
@@ -1147,7 +1152,7 @@ function goHome(skipPushState = false) {
   }
   currentFolderId = null;
   hideAllViews();
-  document.getElementById('homeView')?.classList.remove('hidden');
+  (function(e){if(e)e.classList.remove('hidden');})(document.getElementById('homeView'));
   currentSection = null;
   currentGroup = null;
   if (!skipPushState && window.history && window.history.pushState) {
@@ -1292,7 +1297,7 @@ function showSection(sec, skipPushState = false, folderId = null) {
   currentSection = sec;
   currentFolderId = folderId && getFolder(getSectionModule(sec), folderId) ? folderId : null;
   hideAllViews();
-  document.getElementById('categoryListView')?.classList.remove('hidden');
+  (function(e){if(e)e.classList.remove('hidden');})(document.getElementById('categoryListView'));
   const t = uiTexts[currentLang];
   const titleEl = document.getElementById('sectionTitle');
   if (titleEl) {
@@ -1559,7 +1564,7 @@ function openGroup(groupId, skipPushState = false, sectionHint = null) {
   applyPendingEditsToGroup(currentGroup, currentSection);
 
   hideAllViews();
-  document.getElementById('detailView')?.classList.remove('hidden');
+  (function(e){if(e)e.classList.remove('hidden');})(document.getElementById('detailView'));
 
   const isEs = currentLang === 'es';
   const groupTitle = isEs ? (currentGroup.titleEs || currentGroup.titleAr) : (currentGroup.titleAr || currentGroup.titleEs);
@@ -1978,7 +1983,7 @@ function readEditorSourceString(literal) {
 }
 
 function getEditorObjectText(objectSource) {
-  const match = objectSource.match(/["']?text["']?\s*:\s*("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')/s);
+  const match = objectSource.match(/["']?text["']?\s*:\s*("(?:\\[\s\S]|[^"\\])*"|'(?:\\[\s\S]|[^'\\])*')/);
   return match ? readEditorSourceString(match[1]) : null;
 }
 
@@ -1986,7 +1991,7 @@ function locateEditorItemRange(source, groupId, originalItem, occurrence) {
   const ranges = scanEditorObjectRanges(source);
   const groupCandidates = ranges.filter(function (range) {
     const snippet = source.slice(range.start, range.end);
-    const idMatch = snippet.match(/["']?id["']?\s*:\s*("(?:\\\\.|[^"\\\\])*"|'(?:\\\\.|[^'\\\\])*')/s);
+    const idMatch = snippet.match(/["']?id["']?\s*:\s*("(?:\\\\[\s\S]|[^"\\\\])*"|'(?:\\\\[\s\S]|[^'\\\\])*')/);
     return !!(idMatch && readEditorSourceString(idMatch[1]) === groupId && /["']?items["']?\s*:/.test(snippet));
   }).sort(function (a, b) { return (a.end - a.start) - (b.end - b.start); });
   if (!groupCandidates.length) throw new Error('No se encontró el grupo ' + groupId + ' en el archivo.');
@@ -2115,6 +2120,24 @@ async function publishPendingChanges(event) {
 }
 
 // Nota que sale antes o después del zikr dentro de su tarjeta (campos noteBefore/noteAfter y sus versiones en español).
+function renderProof(item, isEs) {
+  const p = item && item.proof;
+  if (!p || !p.ar) return '';
+  const esc = function (v) { return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+  const isQuran = p.type === 'quran';
+  const title = isEs ? (isQuran ? 'Evidencia en el Corán' : 'Evidencia en la Sunna') : (isQuran ? 'الدليل من القرآن' : 'الدليل من السنة');
+  const ref = isEs ? (p.refEs || p.refAr) : p.refAr;
+  const grade = isEs ? (p.gradeEs || p.gradeAr) : p.gradeAr;
+  return '<details data-no-share class="zad-proof">' +
+    '<summary>' + esc(title) + '</summary>' +
+    '<div class="zad-proof-body">' +
+      '<div class="zad-proof-ar custom-text-size quran-font" dir="rtl">' + esc(p.ar) + '</div>' +
+      (isEs && p.es ? '<div class="zad-proof-es es-text-style">' + esc(p.es) + '</div>' : '') +
+      (ref ? '<div class="zad-proof-ref" dir="' + (isEs ? 'ltr' : 'rtl') + '">' + esc(ref) + '</div>' : '') +
+      (grade ? '<div class="zad-proof-grade" dir="' + (isEs ? 'ltr' : 'rtl') + '">' + esc(grade) + '</div>' : '') +
+    '</div></details>';
+}
+
 function renderZikrNote(arText, esText, isEs, kind) {
   const useEs = !!(isEs && esText);
   const txt = useEs ? esText : arText;
@@ -2236,6 +2259,7 @@ function renderGroupItems() {
         ${item.explanationAr ? `<div class="guide-ar-expl whitespace-pre-line" dir="rtl">${applyXrefs(applyXref(formatQuotedText(item.explanationAr), item), item, 'explanationAr')}</div>` : ''}
         ${renderItemTable(item, false)}
       `}
+      ${renderProof(item, isEs)}
       ${renderZikrNote(item.noteAfter, item.noteAfterEs, isEs, 'after')}
       ${renderTasbeehLinks(item, isEs)}
       ${item.sourceUrl && currentSection !== 'glosario' ? `<div class="glos-source text-xs text-center text-slate-500 dark:text-slate-400" dir="${isEs ? 'ltr' : 'rtl'}">${isEs ? 'Fuente' : 'المصدر'}: <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer" class="underline text-emerald-700 dark:text-emerald-400">${isEs ? (item.sourceNameEs || item.sourceName || item.sourceUrl) : (item.sourceName || item.sourceUrl)}</a></div>` : ''}
@@ -2245,7 +2269,8 @@ function renderGroupItems() {
           ${(() => {
             const _tot = stageInfo ? stageInfo.max : initialMax, _rem = stageInfo ? stageInfo.remaining : currentCount;
             const _off = isDone ? 0 : Math.round(282.7 * (_tot > 0 ? Math.min(1, Math.max(0, _rem / _tot)) : 1) * 10) / 10;
-            return `<button type="button" onclick="decrementCounter(${index})" class="dhikr-counter-btn ${isDone ? 'is-done' : ''}">
+            const _pct = isDone ? 100 : Math.round((1 - (_tot > 0 ? Math.min(1, Math.max(0, _rem / _tot)) : 1)) * 100);
+            return `<button type="button" onclick="decrementCounter(${index})" style="--p:${_pct}%" class="dhikr-counter-btn ${isDone ? 'is-done' : ''}">
             <svg class="zad-ring-svg" viewBox="0 0 100 100" aria-hidden="true"><circle class="zad-ring-track" cx="50" cy="50" r="45" fill="none" stroke-width="5"/><circle class="zad-ring-bar" cx="50" cy="50" r="45" fill="none" stroke-width="5" stroke-linecap="round" stroke-dasharray="282.7" stroke-dashoffset="${_off}" transform="rotate(-90 50 50)"/></svg>
             <span class="zad-ring-num">${isDone ? '✓' : _rem}</span>
             <span class="zad-ring-cap">${isDone ? t.completedItem : t.pressToCount}</span>
@@ -2306,7 +2331,7 @@ function showFavorites(skipPushState = false) {
     return;
   }
   hideAllViews();
-  document.getElementById('favoritesView')?.classList.remove('hidden');
+  (function(e){if(e)e.classList.remove('hidden');})(document.getElementById('favoritesView'));
   loadFavorites();
   const container = document.getElementById('favoritesContainer');
   if (!container) return;

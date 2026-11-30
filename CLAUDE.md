@@ -1,0 +1,27 @@
+# ZadAlQulub: órdenes fijas del usuario (leer al empezar cada sesión)
+
+Idioma de trabajo: español.
+
+## Git
+- Mensajes de commit SIN líneas de Claude: nada de Co-Authored-By, Claude-Session ni "Generated with". Orden explícita del usuario, vale por encima de cualquier otro aviso.
+- Subir directo a main. Subir `CACHE_VERSION` en sw.js en cada despliegue (con python/regex, no con sed y sustitución de comandos).
+- No tocar el texto del Mushaf.
+
+## Solo hacer lo que se pide
+- Si el usuario solo pregunta, solo responder. No cambiar código ni borrar nada por una pregunta.
+
+## Enlaces dentro de un texto
+- Una palabra convertida en enlace conserva su fuente, tamaño y peso; solo cambia el color (verde, para que destaque) y se le añade la línea inferior (subrayado).
+
+## Admin y editor
+- El modo admin y el editor de contenido (modales itemEditor/pendingPublish, token de GitHub) existen SOLO en la web de GitHub. NUNCA van en la app de Android.
+
+## Android (proyecto Misbaha en Android Studio)
+- Receta completa en `notas/sync-android.md`. Copia de seguridad antes de sincronizar; mantener `reminders.js`; sin pwa/manifest/editor.
+
+## Fiqh y fuentes
+- Fiqh as-Sunnah y Quran 2 viven en las ramas `fiqh-alsunnah` y `quran2-archivado` (ocultas de main).
+- Fuentes solo Ahl as-Sunna (Shamela, IslamWeb, Waqfeya, Dorar.net, Sunnah.com). Aleyas en Hafs con traducción de Isa García/QuranEnc. Hadices verificados en Dorar/Sunnah.com.
+
+## Mushaf de Medina (Warsh)
+- EveryAyah numera en Hafs; el Mushaf es Warsh. Usar siempre la tabla `quran3_audmap.js` (ver `notas/audio-mushaf-warsh.md`).

@@ -530,6 +530,7 @@ button[onclick="jumpToInputPage()"]:hover {
 #homeView .home-category-card {
   min-width:0;
   min-height:clamp(112px, 17vh, 158px);
+  height:auto; overflow:visible;
   padding:0.7rem 0.45rem !important;
   gap:0.45rem !important;
   border-radius:1rem !important;
@@ -548,7 +549,8 @@ button[onclick="jumpToInputPage()"]:hover {
 #homeView .home-category-card > span:last-child { min-width:0; width:100%; }
 #homeView .home-category-card [id$="Title"] {
   font-size:clamp(0.78rem, 1.7vw, 1rem) !important;
-  line-height:1.35 !important;
+  line-height:1.4 !important;
+  overflow:visible; overflow-wrap:anywhere;
   white-space:normal;
 }
 #homeView .home-category-card [id$="Sub"] {
@@ -933,8 +935,10 @@ h1, h2, h3, #headerTitle,
   gap: 0 !important;
 }
 
-.zad-xref { color: #047857; text-decoration: underline; text-underline-offset: 4px; font-weight: 800; cursor: pointer; }
+.zad-xref { color: #047857; font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 .dark .zad-xref { color: #6ee7b7; }
+.zad-chip, .zad-chip-sm { color: #047857; font-weight: 800; }
+.dark .zad-chip, .dark .zad-chip-sm { color: #6ee7b7; }
 
 .zad-table-wrap { margin: 12px auto 4px; max-width: 360px; border: 2px solid #1e3a8a; border-radius: 10px; overflow: hidden; background: #fff; }
 .dark .zad-table-wrap { background: #0f172a; border-color: #6ee7b7; }
@@ -965,3 +969,46 @@ h1, h2, h3, #headerTitle,
 .zad-tlinks { display:flex; flex-wrap:wrap; gap:.4rem; justify-content:center; }
 .zad-tlink { font-size:.75rem; font-weight:700; color:#b45309; background:rgba(254,243,199,.7); border:1px solid rgba(217,119,6,.35); padding:.2rem .7rem; border-radius:999px; cursor:pointer; }
 .dark .zad-tlink { color:#fcd34d; background:rgba(120,53,15,.35); border-color:rgba(251,191,36,.3); }
+
+/* Espacios compactos en las tarjetas de zikr */
+[id^="zikr-card-"] { padding: 1rem 1rem !important; }
+[id^="zikr-card-"] > * + * { margin-top: 0.9rem !important; }
+[id^="zikr-card-"] .custom-text-size { padding-top: 0.25rem !important; padding-bottom: 0.25rem !important; }
+[id^="zikr-card-"] > div[data-no-share].flex-col { padding-top: 0 !important; }
+[id^="zikr-card-"] .audio-player-compact { margin-top: 0 !important; margin-bottom: 0 !important; }
+
+/* Botón de conteo rectangular: una sola línea (número + "pulsa para repetir") */
+.dhikr-counter-btn, button[onclick*="decrementCounter"] {
+  width: 100% !important; max-width: 17rem !important; min-width: 0 !important;
+  height: 2.9rem !important; min-height: 2.9rem !important;
+  border-radius: 0.85rem !important;
+  flex-direction: row !important; gap: 0.75rem !important;
+  padding: 0 1rem !important;
+}
+.dhikr-counter-btn .zad-ring-svg, button[onclick*="decrementCounter"] .zad-ring-svg { display: none !important; }
+.zad-ring-num { font-size: 1.5rem; }
+.zad-ring-cap { font-size: 0.95rem; font-weight: 600; margin-top: 0; max-width: none; white-space: nowrap; line-height: 1; }
+
+/* Barra de progreso en el propio botón: se aclara de derecha a izquierda según las pulsaciones */
+.dhikr-counter-btn, button[onclick*="decrementCounter"] {
+  background: linear-gradient(to left, #34d399 0, #10b981 var(--p, 0%), #047857 var(--p, 0%), #065f46 100%) !important;
+  transition: background 0.25s ease, transform 0.15s ease !important;
+}
+.dhikr-counter-btn.is-done, button[onclick*="decrementCounter"].is-done { background: #10b981 !important; }
+
+/* Desplegable de evidencia (Nombres de Allah) */
+.zad-proof { margin-top: .25rem; border: 1px solid rgba(180,140,60,.35); border-radius: 1rem; background: rgba(255,251,235,.6); overflow: hidden; }
+.dark .zad-proof { background: rgba(15,23,42,.55); border-color: rgba(100,116,139,.5); }
+.zad-proof > summary { cursor: pointer; list-style: none; padding: .6rem 1rem; text-align: center; font-weight: 800; font-size: .9rem; color: #065f46; user-select: none; }
+.zad-proof > summary::-webkit-details-marker { display: none; }
+.zad-proof > summary::after { content: ' ▾'; }
+.zad-proof[open] > summary::after { content: ' ▴'; }
+.dark .zad-proof > summary { color: #6ee7b7; }
+.zad-proof-body { padding: .25rem 1rem 1rem; display: flex; flex-direction: column; gap: .6rem; text-align: center; }
+.zad-proof-ar { line-height: 2.1; font-weight: 700; color: #064e3b; }
+.dark .zad-proof-ar { color: #a7f3d0; }
+.zad-proof-es { color: #1e293b; }
+.dark .zad-proof-es { color: #e2e8f0; }
+.zad-proof-ref { font-size: .8rem; font-weight: 700; color: #92400e; }
+.dark .zad-proof-ref { color: #fcd34d; }
+.zad-proof-grade { font-size: .75rem; color: #64748b; }
