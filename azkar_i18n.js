@@ -443,10 +443,6 @@ window.ZAD_AZKAR_I18N = { T: {
 "fr": "Ô Allah ! Seigneur de Jibril, de Mikail et d'Israfil. Créateur des cieux et de la terre, Connaisseur de l'invisible et du visible. Tu juges entre Tes serviteurs sur ce en quoi ils divergeaient. Guide-moi, avec Ta permission, vers la vérité dans ce sur quoi on diverge ; Tu guides qui Tu veux vers un chemin droit. (Muslim)",
 "en": "O Allah! Lord of Jibril, Mikail and Israfil. Creator of the heavens and the earth, Knower of the unseen and the seen. You judge between Your servants in what they used to differ about. Guide me, by Your permission, to the truth in what is disputed; You guide whom You will to a straight path. (Muslim)"
 },
-"Allah es el Más Grande, inmensamente grande; la alabanza abundante pertenece a Allah; glorificado sea Allah al amanecer y al atardecer.\nAllah es el Más Grande, inmensamente grande; la alabanza abundante pertenece a Allah; glorificado sea Allah al amanecer y al atardecer.\nAllah es el Más Grande, inmensamente grande; la alabanza abundante pertenece a Allah; glorificado sea Allah al amanecer y al atardecer.\nMe refugio en Allah del Shaytán: de su soplo, su insuflación y sus insinuaciones.": {
-"fr": "Allah est le Plus Grand, immensément grand ; la louange abondante appartient à Allah ; gloire à Allah matin et soir.\nAllah est le Plus Grand, immensément grand ; la louange abondante appartient à Allah ; gloire à Allah matin et soir.\nAllah est le Plus Grand, immensément grand ; la louange abondante appartient à Allah ; gloire à Allah matin et soir.\nJe cherche refuge auprès d'Allah contre Satan : contre son souffle, son insufflation et ses insinuations.",
-"en": "Allah is the Greatest, immensely great; abundant praise belongs to Allah; glory be to Allah morning and evening.\nAllah is the Greatest, immensely great; abundant praise belongs to Allah; glory be to Allah morning and evening.\nAllah is the Greatest, immensely great; abundant praise belongs to Allah; glory be to Allah morning and evening.\nI seek refuge in Allah from Shaytan: from his blowing, his inspiration and his whisperings."
-},
 "Oh Allah, Tuya es la alabanza. Tú sostienes los cielos y la tierra y a quienes hay en ellos.\nTuya es la alabanza. Tuyo es el dominio de los cielos y la tierra y de quienes hay en ellos.\nTuya es la alabanza. Tú eres la luz de los cielos y la tierra y de quienes hay en ellos.\nTuya es la alabanza. Tú eres el Rey de los cielos y de la tierra.\nTuya es la alabanza. Tú eres la Verdad; Tu promesa es verdad; el encuentro contigo es verdad; Tu palabra es verdad; el Paraíso es verdad; el Fuego es verdad; los profetas son verdad; Muhammad ﷺ es verdad; y la Hora es verdad.\nOh Allah, me someto a Ti, creo en Ti, confío en Ti, vuelvo arrepentido a Ti; con Tu ayuda argumento y a Ti recurro para juzgar.\nPerdóname lo que hice antes y lo que hice después, lo que oculté y lo que manifesté.\nTú eres Quien adelanta y Quien retrasa. No hay divinidad excepto Tú, y no hay poder ni fuerza sino por Allah.": {
 "fr": "Ô Allah, à Toi la louange. Tu soutiens les cieux, la terre et ceux qui s'y trouvent.\nÀ Toi la louange. À Toi la souveraineté des cieux, de la terre et de ceux qui s'y trouvent.\nÀ Toi la louange. Tu es la lumière des cieux, de la terre et de ceux qui s'y trouvent.\nÀ Toi la louange. Tu es le Roi des cieux et de la terre.\nÀ Toi la louange. Tu es la Vérité ; Ta promesse est vérité ; la rencontre avec Toi est vérité ; Ta parole est vérité ; le Paradis est vérité ; le Feu est vérité ; les prophètes sont vérité ; Muhammad ﷺ est vérité ; et l'Heure est vérité.\nÔ Allah, je me soumets à Toi, je crois en Toi, je m'en remets à Toi, je reviens à Toi repentant ; avec Ton aide je plaide et c'est à Toi que j'ai recours pour juger.\nPardonne-moi ce que j'ai fait avant et ce que j'ai fait après, ce que j'ai caché et ce que j'ai manifesté.\nTu es Celui qui avance et Celui qui retarde. Il n'y a de divinité que Toi, et il n'y a de puissance ni de force qu'en Allah.",
 "en": "O Allah, to You belongs all praise. You are the Sustainer of the heavens and the earth and all who are in them.\nTo You belongs all praise. Yours is the dominion of the heavens and the earth and all who are in them.\nTo You belongs all praise. You are the light of the heavens and the earth and all who are in them.\nTo You belongs all praise. You are the King of the heavens and the earth.\nTo You belongs all praise. You are the Truth; Your promise is true; meeting You is true; Your word is true; Paradise is true; the Fire is true; the prophets are true; Muhammad ﷺ is true; and the Hour is true.\nO Allah, I submit to You, I believe in You, I rely on You, I turn back to You in repentance; with Your help I argue and to You I turn for judgment.\nForgive me what I did before and what I did after, what I concealed and what I made public.\nYou are the One who brings forward and the One who puts back. There is no deity but You, and there is no power and no might except with Allah."
@@ -667,10 +663,6 @@ window.ZAD_AZKAR_I18N = { T: {
 "fr": "Invocation de la prière d'orientation ou de consultation (Al-Istikhara)",
 "en": "Supplication of the prayer for guidance or consultation (Al-Istikhara)"
 },
-"¡Oh, Allah! Te pido que elijas por mí mediante Tu conocimiento, y Te pido capacidad mediante Tu poder, y Te suplico que me concedas de Tu inmenso favor. Ciertamente, Tú tienes poder y yo no tengo poder; Tú sabes y yo no sé, y Tú eres el Conocedor de todo lo oculto.\n¡Oh, Allah! Si sabes que este asunto -(mencionando aquí la necesidad concreta por la que se pide orientación)- es bueno para mí en mi religión, en mi sustento y en el desenlace de mis asuntos, decrétalo para mí, facilítamelo y después bendíceme en ello.\nY si sabes que este asunto es malo para mí en mi religión, en mi sustento y en el desenlace de mis asuntos, apártalo de mí y apártame de él. Decreta para mí el bien dondequiera que se encuentre y después haz que quede satisfecho con él.": {
-"fr": "Ô Allah ! Je Te demande de choisir pour moi par Ta science, je Te demande la capacité par Ta puissance, et je Te supplie de m'accorder de Ton immense faveur. Tu as certes le pouvoir et je n'ai aucun pouvoir ; Tu sais et je ne sais pas, et Tu es le Connaisseur de tout l'invisible.\nÔ Allah ! Si Tu sais que cette affaire -(mentionner ici le besoin précis pour lequel on demande conseil)- est bonne pour moi dans ma religion, ma subsistance et l'issue de mes affaires, décrète-la pour moi, facilite-la-moi, puis bénis-la pour moi.\nEt si Tu sais que cette affaire est mauvaise pour moi dans ma religion, ma subsistance et l'issue de mes affaires, détourne-la de moi et détourne-moi d'elle. Décrète pour moi le bien où qu'il soit, puis fais que j'en sois satisfait.",
-"en": "O Allah! I ask You to choose for me through Your knowledge, I ask You for ability through Your power, and I beg You to grant me of Your immense bounty. You indeed have power and I have no power; You know and I do not know, and You are the Knower of all the unseen.\nO Allah! If You know that this matter -(mention here the specific need for which guidance is sought)- is good for me in my religion, my livelihood and the outcome of my affairs, decree it for me, make it easy for me and then bless me in it.\nAnd if You know that this matter is bad for me in my religion, my livelihood and the outcome of my affairs, turn it away from me and turn me away from it. Decree the good for me wherever it may be and then make me content with it."
-},
 "Angustia, aflicción y miedo": {
 "fr": "Angoisse, affliction et peur",
 "en": "Distress, affliction and fear"
@@ -678,10 +670,6 @@ window.ZAD_AZKAR_I18N = { T: {
 "Súplica ante la preocupación y la tristeza": {
 "fr": "Invocation en cas de souci et de tristesse",
 "en": "Supplication for worry and sadness"
-},
-"¡Oh Allah! Ciertamente soy Tu siervo, hijo de Tu siervo, hijo de Tu sierva. Mi frente está en Tu mano, Tu juicio sobre mí es ejecutable y Tu decreto sobre mí es justo. Te pido por cada nombre que Te pertenece, con el que Te has nombrado a Ti mismo, o has revelado en Tu Libro, o has enseñado a alguno de Tus seres creados, o Te has reservado en el conocimiento de lo oculto junto a Ti, que hagas del Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la liberación de mi preocupación.": {
-"fr": "Ô Allah ! Je suis certes Ton serviteur, fils de Ton serviteur, fils de Ta servante. Mon toupet est dans Ta main, Ton jugement sur moi s'exécute et Ton décret sur moi est juste. Je Te demande par chaque nom qui T'appartient, par lequel Tu T'es nommé Toi-même, ou que Tu as révélé dans Ton Livre, ou que Tu as enseigné à l'une de Tes créatures, ou que Tu as gardé pour Toi dans la science de l'invisible, de faire du Coran le printemps de mon cœur, la lumière de ma poitrine, la dissipation de ma tristesse et la délivrance de mon souci.",
-"en": "O Allah! I am Your servant, son of Your servant, son of Your maidservant. My forelock is in Your hand, Your judgment over me is certain and Your decree over me is just. I ask You by every name that belongs to You, by which You have named Yourself, or revealed in Your Book, or taught to any of Your creation, or kept to Yourself in the knowledge of the unseen with You, to make the Quran the spring of my heart, the light of my chest, the removal of my sadness and the release of my worry."
 },
 "¡Oh Allah! Me refugio en Ti de la ansiedad y de la tristeza, de la incapacidad y de la pereza, de la tacañería y de la cobardía, del peso de las deudas y de la opresión de los hombres.": {
 "fr": "Ô Allah ! Je cherche refuge auprès de Toi contre l'angoisse et la tristesse, l'incapacité et la paresse, l'avarice et la lâcheté, le poids des dettes et l'oppression des hommes.",
@@ -767,10 +755,6 @@ window.ZAD_AZKAR_I18N = { T: {
 "fr": "Il cherche refuge auprès d'Allah et s'abstient de donner suite aux doutes qui lui viennent.",
 "en": "He seeks refuge in Allah and refrains from entertaining the doubts that come to him."
 },
-"Dice: Creo en Allah y en Sus mensajeros.": {
-"fr": "Il dit : Je crois en Allah et en Ses messagers.",
-"en": "He says: I believe in Allah and in His messengers."
-},
 "Lee las palabras del Altísimo: Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas.": {
 "fr": "Il lit la parole du Très-Haut : Il est le Premier et le Dernier, l'Apparent et le Caché. Il est Omniscient.",
 "en": "He recites the words of the Most High: He is the First and the Last, the Manifest and the Hidden. He knows all things."
@@ -778,10 +762,6 @@ window.ZAD_AZKAR_I18N = { T: {
 "Súplica contra las distracciones y susurros en la oración y la lectura": {
 "fr": "Invocation contre les distractions et les insinuations pendant la prière et la lecture",
 "en": "Supplication against distractions and whisperings during prayer and recitation"
-},
-"Dice: Me refugio en Allah de Shaitán el maldito.": {
-"fr": "Il dit : Je cherche refuge auprès d'Allah contre Satan le maudit.",
-"en": "He says: I seek refuge in Allah from Shaytan the accursed."
 },
 "(y escupe suavemente a tu izquierda tres veces).": {
 "fr": "(et il crache légèrement sur sa gauche trois fois).",
@@ -798,10 +778,6 @@ window.ZAD_AZKAR_I18N = { T: {
 "La llamada a la oración (el Adhán ahuyenta a Shaitán).": {
 "fr": "L'appel à la prière (l'adhan éloigne Satan).",
 "en": "The call to prayer (the adhan drives Shaytan away)."
-},
-"Los adhkar y la recitación del Corán ahuyentan al Shaytán.": {
-"fr": "Les adhkar et la récitation du Coran éloignent Satan.",
-"en": "The adhkar and the recitation of the Quran drive Shaytan away."
 },
 "Dificultades, deudas y pecados": {
 "fr": "Difficultés, dettes et péchés",
@@ -1227,10 +1203,6 @@ window.ZAD_AZKAR_I18N = { T: {
 "fr": "Ce que fait celui qui reçoit un heureux événement",
 "en": "What one does upon receiving happy news"
 },
-"Cuando al Profeta (paz y bendiciones de Allah sean con él) le llegaba algo alegre, decía: Alabado sea Allah, con Cuyo favor se completan las buenas obras": {
-"fr": "Lorsqu'une chose joyeuse parvenait au Prophète (paix et bénédictions d'Allah sur lui), il disait : Louange à Allah, par la faveur de qui les bonnes œuvres s'accomplissent",
-"en": "When something joyful came to the Prophet (peace and blessings of Allah be upon him), he would say: Praise be to Allah, by whose favor good deeds are completed"
-},
 "Exclamaciones ante el asombro o una noticia grata": {
 "fr": "Exclamations devant l'étonnement ou une bonne nouvelle",
 "en": "Exclamations at amazement or good news"
@@ -1266,10 +1238,6 @@ window.ZAD_AZKAR_I18N = { T: {
 "Lo que se dice durante una reunión o asamblea": {
 "fr": "Ce que l'on dit pendant une réunion ou une assemblée",
 "en": "What is said during a gathering or assembly"
-},
-"Se contaba que el Mensajero de Allah decía cien veces en una misma reunión antes de levantarse: 'Señor mío perdóname y acepta mi arrepentimiento, ciertamente Tú eres el Indulgente, el Absolvedor'.": {
-"fr": "On rapportait que le Messager d'Allah disait cent fois dans une même réunion avant de se lever : « Mon Seigneur, pardonne-moi et accepte mon repentir, Tu es certes l'Indulgent, le Grand Pardonneur. »",
-"en": "It was narrated that the Messenger of Allah would say a hundred times in a single gathering before standing up: “My Lord, forgive me and accept my repentance, You are indeed the Forgiving, the Oft-Forgiving.”"
 },
 "(Se dice 100 veces)": {
 "fr": "(On le dit 100 fois)",
@@ -1370,10 +1338,6 @@ window.ZAD_AZKAR_I18N = { T: {
 "Súplica por alguien a quien hayas insultado o injuriado": {
 "fr": "Invocation pour quelqu'un que tu as insulté ou injurié",
 "en": "Supplication for someone you have insulted or abused"
-},
-"Dijo el Profeta (paz y bendiciones sean con él): ¡Oh Allah! A cualquier creyente al que haya insultado, haz que eso sea para él un motivo de cercanía a Ti en el Día de la Resurrección.": {
-"fr": "Le Prophète (paix et bénédictions sur lui) a dit : Ô Allah ! Pour tout croyant que j'ai insulté, fais-en pour lui une cause de rapprochement de Toi le Jour de la Résurrection.",
-"en": "The Prophet (peace and blessings be upon him) said: O Allah! For any believer I have insulted, make that a means of drawing nearer to You for him on the Day of Resurrection."
 },
 "Lo que se dice al elogiar a otro creyente": {
 "fr": "Ce que l'on dit en faisant l'éloge d'un autre croyant",
@@ -1490,5 +1454,37 @@ window.ZAD_AZKAR_I18N = { T: {
 "Dijo el Mensajero de Allah (paz y bendiciones de Allah sean con él): Cuando escuchéis el ladrido de los perros o el rebuzno de los asnos por la noche, refugiaos en Allah de ellos, pues ven lo que vosotros no veis.": {
 "fr": "Le Messager d'Allah (paix et bénédictions d'Allah sur lui) a dit : Lorsque vous entendez l'aboiement des chiens ou le braiment des ânes la nuit, cherchez refuge auprès d'Allah contre eux, car ils voient ce que vous ne voyez pas.",
 "en": "The Messenger of Allah (peace and blessings of Allah be upon him) said: When you hear the barking of dogs or the braying of donkeys at night, seek refuge in Allah from them, for they see what you do not see."
+},
+"Creo en Allah y en Sus mensajeros.": {
+"fr": "Je crois en Allah et en Ses messagers.",
+"en": "I believe in Allah and in His messengers."
+},
+"Señor mío, perdóname y acepta mi arrepentimiento, ciertamente Tú eres el Indulgente, el Absolvedor.": {
+"fr": "Mon Seigneur, pardonne-moi et accepte mon repentir, Tu es certes l'Indulgent, le Grand Pardonneur.",
+"en": "My Lord, forgive me and accept my repentance, You are indeed the Forgiving, the Oft-Forgiving."
+},
+"¡Oh Allah! A cualquier creyente al que haya insultado, haz que eso sea para él un motivo de cercanía a Ti en el Día de la Resurrección.": {
+"fr": "Ô Allah ! Pour tout croyant que j'ai insulté, fais-en pour lui une cause de rapprochement de Toi le Jour de la Résurrection.",
+"en": "O Allah! For any believer I have insulted, make that a means of drawing nearer to You for him on the Day of Resurrection."
+},
+"¡Oh Allah! Ciertamente soy Tu siervo, hijo de Tu siervo, hijo de Tu sierva. Mi frente está en Tu mano, Tu juicio se cumple sobre mí y Tu decreto sobre mí es justo. Te pido por cada nombre que Te pertenece, con el que Te has nombrado a Ti mismo, o has revelado en Tu Libro, o has enseñado a alguno de Tus seres creados, o Te has reservado en el conocimiento de lo oculto junto a Ti, que hagas del Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la liberación de mi preocupación.": {
+"fr": "Ô Allah ! Je suis certes Ton serviteur, fils de Ton serviteur, fils de Ta servante. Mon toupet est dans Ta main, Ton jugement s'accomplit sur moi et Ton décret sur moi est juste. Je Te demande par chaque nom qui T'appartient, par lequel Tu T'es nommé Toi-même, ou que Tu as révélé dans Ton Livre, ou que Tu as enseigné à l'une de Tes créatures, ou que Tu as gardé pour Toi dans la science de l'invisible, de faire du Coran le printemps de mon cœur, la lumière de ma poitrine, la dissipation de ma tristesse et la délivrance de mon souci.",
+"en": "O Allah! I am Your servant, son of Your servant, son of Your maidservant. My forelock is in Your hand, Your judgment takes effect upon me and Your decree over me is just. I ask You by every name that belongs to You, by which You have named Yourself, or revealed in Your Book, or taught to any of Your creation, or kept to Yourself in the knowledge of the unseen with You, to make the Quran the spring of my heart, the light of my chest, the removal of my sadness and the release of my worry."
+},
+"¡Oh, Allah! Te pido que elijas por mí mediante Tu conocimiento, y Te pido capacidad mediante Tu poder, y Te suplico que me concedas de Tu inmenso favor. Ciertamente, Tú tienes poder y yo no tengo poder; Tú sabes y yo no sé, y Tú eres el Conocedor de todo lo oculto.\n¡Oh, Allah! Si sabes que este asunto -(mencionando aquí la necesidad concreta por la que se pide orientación)- es bueno para mí en mi religión, en mi sustento y en el desenlace de mis asuntos, decrétalo para mí, facilítamelo y después bendíceme en ello.\nY si sabes que este asunto es malo para mí en mi religión, en mi sustento y en el desenlace de mis asuntos, apártalo de mí y apártame de él. Decreta para mí el bien dondequiera que se encuentre y después hazme quedar satisfecho con él.": {
+"fr": "Ô Allah ! Je Te demande de choisir pour moi par Ta science, je Te demande la capacité par Ta puissance, et je Te supplie de m'accorder de Ton immense faveur. Tu as certes le pouvoir et je n'ai aucun pouvoir ; Tu sais et je ne sais pas, et Tu es le Connaisseur de tout l'invisible.\nÔ Allah ! Si Tu sais que cette affaire -(mentionner ici le besoin précis pour lequel on demande conseil)- est bonne pour moi dans ma religion, ma subsistance et l'issue de mes affaires, décrète-la pour moi, facilite-la-moi, puis bénis-la pour moi.\nEt si Tu sais que cette affaire est mauvaise pour moi dans ma religion, ma subsistance et l'issue de mes affaires, détourne-la de moi et détourne-moi d'elle. Décrète pour moi le bien où qu'il soit, puis fais que j'en sois satisfait.",
+"en": "O Allah! I ask You to choose for me through Your knowledge, I ask You for ability through Your power, and I beg You to grant me of Your immense bounty. You indeed have power and I have no power; You know and I do not know, and You are the Knower of all the unseen.\nO Allah! If You know that this matter -(mention here the specific need for which guidance is sought)- is good for me in my religion, my livelihood and the outcome of my affairs, decree it for me, make it easy for me and then bless me in it.\nAnd if You know that this matter is bad for me in my religion, my livelihood and the outcome of my affairs, turn it away from me and turn me away from it. Decree the good for me wherever it may be and then make me content with it."
+},
+"Cuando al Profeta (paz y bendiciones de Allah sean con él) le llegaba algo alegre, decía: Alabado sea Allah, con Cuyo favor se completan las buenas obras.": {
+"fr": "Lorsqu'une chose joyeuse parvenait au Prophète (paix et bénédictions d'Allah sur lui), il disait : Louange à Allah, par la faveur de qui les bonnes œuvres s'accomplissent.",
+"en": "When something joyful came to the Prophet (peace and blessings of Allah be upon him), he would say: Praise be to Allah, by whose favor good deeds are completed."
+},
+"Allah es el Más Grande, inmensamente grande; la alabanza abundante pertenece a Allah; glorificado sea Allah al amanecer y al atardecer.\nAllah es el Más Grande, inmensamente grande; la alabanza abundante pertenece a Allah; glorificado sea Allah al amanecer y al atardecer.\nAllah es el Más Grande, inmensamente grande; la alabanza abundante pertenece a Allah; glorificado sea Allah al amanecer y al atardecer.\nMe refugio en Allah del Shaitán: de su soplo, su insuflación y sus insinuaciones.": {
+"fr": "Allah est le Plus Grand, immensément grand ; la louange abondante appartient à Allah ; gloire à Allah matin et soir.\nAllah est le Plus Grand, immensément grand ; la louange abondante appartient à Allah ; gloire à Allah matin et soir.\nAllah est le Plus Grand, immensément grand ; la louange abondante appartient à Allah ; gloire à Allah matin et soir.\nJe cherche refuge auprès d'Allah contre Satan : contre son souffle, son insufflation et ses insinuations.",
+"en": "Allah is the Greatest, immensely great; abundant praise belongs to Allah; glory be to Allah morning and evening.\nAllah is the Greatest, immensely great; abundant praise belongs to Allah; glory be to Allah morning and evening.\nAllah is the Greatest, immensely great; abundant praise belongs to Allah; glory be to Allah morning and evening.\nI seek refuge in Allah from Shaytan: from his blowing, his inspiration and his whisperings."
+},
+"Los adhkar y la recitación del Corán ahuyentan al Shaitán.": {
+"fr": "Les adhkar et la récitation du Coran éloignent Satan.",
+"en": "The adhkar and the recitation of the Quran drive Shaytan away."
 }
 } };
