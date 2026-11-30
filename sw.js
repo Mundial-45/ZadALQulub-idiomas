@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'zad-v247';
+const CACHE_VERSION = 'zad-v248';
 // Al cambiar archivos de la app, subir CACHE_VERSION para que los móviles descarguen la versión nueva.
 
 const CORE_CACHE = CACHE_VERSION + '-core';
@@ -31,6 +31,8 @@ const CORE_FILES = [
   'quran3_ayas.js',
   'quran3_audmap.js',
   'quran_tarjama_es.js',
+  'quran_tarjama_fr.js',
+  'quran_tarjama_en.js',
   'quran_tafsir_ar.js',
   'tasbeeh.js',
   'azkar.js',

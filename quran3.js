@@ -29,6 +29,7 @@
   function trEs() { return appEs(); }
   function appEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
   function isEs() { return trEs(); }
+  function tlang() { var l = typeof appLang !== 'undefined' ? appLang : 'es'; return l === 'fr' || l === 'en' ? l : 'es'; }
   function adminOk() { return true; } // Mushaf de Medina: público
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -255,14 +256,19 @@
   function showInfo() {
     var es = trEs(), B = $('q3ShB');
     $('q3Sheet').style.direction = es ? 'ltr' : 'rtl';
-    $('q3ShT').textContent = es ? 'Información' : 'معلومات'; $('q3ShP').style.display = 'none'; ayStop();
+    $('q3ShT').textContent = es ? ({ es: 'Información', fr: 'Informations', en: 'Information' })[tlang()] : 'معلومات'; $('q3ShP').style.display = 'none'; ayStop();
     B.className = 'sh-b' + (es ? '' : ' ar'); B.scrollTop = 0;
-    B.textContent = es
+    var L_ = tlang();
+    B.textContent = es && L_ === 'fr'
+      ? 'Maintenez appuyé sur un verset pour voir sa traduction (FR) ou son tafsir (AR).\n\nLa traduction de la Montada Islamic Foundation suit la numérotation de Hafs, alors que ce Mushaf est en Warsh. C\'est pourquoi certains versets ne coïncident pas en numéro : dans ce cas, les versets Hafs correspondant à chaque verset Warsh sont affichés ensemble. Le sens, lui, coïncide.\n\nLe tafsir en arabe est « al-Mukhtasar fi Tafsir al-Qur\'an al-Karim », du Markaz Tafsir.\n\nPages du Mushaf : Mushaf de Médine, riwaya Warsh \'an Nafi\', du Complexe du Roi Fahd pour l\'impression du Noble Coran (Médine). Les pages proviennent de son édition officielle en PDF ; elles ont seulement été découpées et compressées pour l\'application, sans modifier le texte.'
+      : es && L_ === 'en'
+      ? 'Press and hold a verse to see its translation (EN) or its tafsir (AR).\n\nThe Hilali & Khan translation follows the Hafs numbering, while this Mushaf is in Warsh. That is why some verses do not match in number: in those cases the Hafs verses corresponding to each Warsh verse are shown together. The meaning does match.\n\nThe Arabic tafsir is "Al-Mukhtasar fi Tafsir al-Qur\'an al-Karim", by Markaz Tafsir.\n\nMushaf pages: Medina Mushaf, Warsh \'an Nafi\' narration, from the King Fahd Complex for the Printing of the Holy Quran (Medina). The pages come from its official PDF edition; they were only cropped and compressed for the app, without altering the text.'
+      : es
       ? 'Mantén pulsada una ayah para ver su traducción (ES) o su tafsir (AR).\n\nLa traducción de Muhammad Isa García sigue la numeración de Hafs, mientras que este Mushaf es de Warsh. Por eso algunas ayahs no coinciden en número: en esos casos se muestran juntas las ayas Hafs que corresponden a cada aya Warsh. El significado (ma\'na) sí coincide.\n\nEl tafsir en árabe es «al-Mujtasar fi Tafsir al-Qur\'an al-Karim», del Markaz Tafsir.\n\nPáginas del Mushaf: Mushaf de Medina, riwaya Warsh \'an Nafi\', del Complejo del Rey Fahd para la impresión del Noble Corán (Medina). Las páginas proceden de su edición oficial en PDF; solo se recortaron y comprimieron para la app, sin modificar el texto.'
       : 'اضغط مطولًا على الآية لعرض ترجمتها (ES) أو تفسيرها (AR).\n\nترجمة محمد عيسى غارسيا مبنية على ترقيم حفص، بينما هذا المصحف برواية ورش، ولذلك قد لا تتطابق أرقام بعض الآيات؛ وفي هذه الحالة تُعرض آيات حفص المقابلة لكل آية في ورش معًا، والمعنى متطابق.\n\nالتفسير العربي هو «المختصر في تفسير القرآن الكريم» لمركز تفسير للدراسات القرآنية.\n\nصفحات المصحف: مصحف المدينة النبوية برواية ورش عن نافع، من إصدار مجمع الملك فهد لطباعة المصحف الشريف بالمدينة المنورة. الصفحات مأخوذة من نسخته الرسمية (PDF) وجرى قصّها وضغطها لتناسب التطبيق دون أي تغيير في نص المصحف.';
     $('q3ShC').textContent = 'QuranEnc.com'; sheet(true);
   }
-  function syncLang() { var b = $('q3RLang'); if (b) b.textContent = trEs() ? 'ES' : 'AR'; }
+  function syncLang() { var b = $('q3RLang'); if (b) b.textContent = trEs() ? tlang().toUpperCase() : 'AR'; }
   function sheet(open) { var e = $('q3Sheet'); if (e) e.classList.toggle('open', !!open); if (!open) ayStop(); }
   function ayaAtPoint(page, y, x) {
     if (!flat) { flat = []; window.Q3_AYAS.forEach(function (su, si) { su.forEach(function (v, ai) { flat.push([Math.floor(v / 1000000), Math.floor(v / 1000) % 1000, v % 1000, si, ai]); }); }); }
@@ -273,32 +279,32 @@
     return flat.length - 1;
   }
   function loadTr(cb) {
-    var es = trEs(), name = es ? 'Q2_TR_ES' : 'Q2_TF_AR';
+    var es = trEs(), tl = tlang().toUpperCase(), name = es ? 'Q2_TR_' + tl : 'Q2_TF_AR';
     if (window[name]) { cb(window[name]); return; }
-    var sc = document.createElement('script'); sc.src = es ? 'quran_tarjama_es.js' : 'quran_tafsir_ar.js';
+    var sc = document.createElement('script'); sc.src = es ? 'quran_tarjama_' + tlang() + '.js' : 'quran_tafsir_ar.js';
     sc.onload = function () { cb(window[name] || null); };
     sc.onerror = function () { cb(null); };
     document.head.appendChild(sc);
   }
   function showAyaInfo(idx) {
     var f = flat[idx], es = trEs(), sr = Q3S[f[3]];
-    var title = (es ? sr.nameEs : sr.nameAr) + ' · ' + (es ? 'Ayah ' : 'آية ') + (f[4] + 1);
+    var title = (es ? sr.nameEs : sr.nameAr) + ' · ' + (es ? (tlang() === 'es' ? 'Ayah ' : tlang() === 'fr' ? 'Verset ' : 'Verse ') : 'آية ') + (f[4] + 1);
     var bx = $('q3Pages').childNodes[f[0] - 1].childNodes[3];
     var prev = idx > 0 ? window.Q3_AYAS[flat[idx - 1][3]][flat[idx - 1][4]] : 0;
     glow(bx, window.Q3_AYAS[f[3]][f[4]]);
     var T = $('q3ShT'), B = $('q3ShB'), C = $('q3ShC');
     ayStop(); aySi = f[3]; ayN = f[4] + 1;
     var P = $('q3ShP'); P.style.display = 'flex';
-    $('q3ShRep').textContent = es ? 'Repetir' : 'إعادة'; $('q3ShPlay').textContent = es ? 'Play' : 'تشغيل'; $('q3ShStop').textContent = es ? 'Stop' : 'إيقاف';
+    $('q3ShRep').textContent = es ? ({ es: 'Repetir', fr: 'Répéter', en: 'Repeat' })[tlang()] : 'إعادة'; $('q3ShPlay').textContent = es ? 'Play' : 'تشغيل'; $('q3ShStop').textContent = es ? 'Stop' : 'إيقاف';
     $('q3ShRep').classList.toggle('on', ayRep);
     T.textContent = title; B.className = 'sh-b' + (es ? '' : ' ar'); $('q3Sheet').style.direction = es ? 'ltr' : 'rtl'; B.textContent = '…'; B.scrollTop = 0; C.textContent = ''; sheet(true);
     loadTr(function (data) {
       var rec = data && data[f[3]] && data[f[3]][f[4]];
       B.textContent = ''; B.scrollTop = 0;
-      if (!rec) { B.textContent = es ? 'Traducción no disponible.' : 'التفسير غير متوفر بعد.'; return; }
+      if (!rec) { B.textContent = es ? ({ es: 'Traducción no disponible.', fr: 'Traduction non disponible.', en: 'Translation not available.' })[tlang()] : 'التفسير غير متوفر بعد.'; return; }
       B.appendChild(document.createTextNode(rec[0]));
       if (rec[1]) { var ft = mk('div', 'sh-f'); ft.textContent = rec[1]; B.appendChild(ft); }
-      C.textContent = es ? 'Traducción: Muhammad Isa García · QuranEnc.com · v1.0.2' : 'المختصر في تفسير القرآن الكريم · مركز تفسير للدراسات القرآنية · QuranEnc.com';
+      C.textContent = es ? ({ es: 'Traducción: Muhammad Isa García · QuranEnc.com · v1.0.2', fr: 'Traduction : Montada Islamic Foundation · QuranEnc.com · v1.0.0', en: 'Translation: Hilali & Khan · QuranEnc.com · v1.1.3' })[tlang()] : 'المختصر في تفسير القرآن الكريم · مركز تفسير للدراسات القرآنية · QuranEnc.com';
     });
   }
   function setupLongPress() {
