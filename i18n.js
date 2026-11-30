@@ -343,6 +343,11 @@
       (g.items || []).forEach(function (it) {
         if (!it.__es) { it.__es = {}; FIELDS_ITEM.forEach(function (k) { it.__es[k] = it[k]; }); }
         FIELDS_ITEM.forEach(function (k) { if (it.__es[k] !== undefined) it[k] = pick(T, it.__es[k], l); });
+        if (it.proof) {
+          var pf = it.proof;
+          if (!pf.__es) pf.__es = { es: pf.es, refEs: pf.refEs, gradeEs: pf.gradeEs };
+          ['es', 'refEs', 'gradeEs'].forEach(function (k) { if (pf.__es[k] !== undefined) pf[k] = pick(T, pf.__es[k], l); });
+        }
         if (it.xref && it.xref.phraseEs) { if (!it.xref.__es) it.xref.__es = it.xref.phraseEs; it.xref.phraseEs = pick(T, it.xref.__es, l); }
         if (it.table) {
           var tb = it.table;
