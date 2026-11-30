@@ -262,6 +262,8 @@
     [/^Invocaciones encontradas \((\d+)\):$/, 'Invocations trouvées ($1) :', 'Invocations found ($1):'],
     [/^(\d+) consejos$/, '$1 conseils', '$1 tips']
   ];
+  window.ZAD_I18N_HAS = function (k) { return Object.prototype.hasOwnProperty.call(D, k); };
+  window.ZAD_I18N_PAT = function (re, fr, en) { PAT.push([re, fr, en]); };
   function tr(s) {
     var l = lang(); if (l !== 'fr' && l !== 'en') return null;
     var t = s.trim(); if (!t) return null;

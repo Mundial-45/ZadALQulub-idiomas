@@ -113,7 +113,7 @@
     var box = mk('div', 'rt-eve'); box.setAttribute('role', 'status');
     var x = mk('button', 'rt-ev-x', '✕'); x.type = 'button'; x.setAttribute('aria-label', es() ? 'Cerrar' : 'إغلاق');
     x.onclick = function () { try { localStorage.setItem(K_EVE, evKey()); } catch (e) {} box.remove(); };
-    box.appendChild(mk('div', 'rt-ev-t', es() ? n.es : n.ar)); box.appendChild(x);
+    box.appendChild(mk('div', 'rt-ev-t', es() ? R.zt(n.es) : n.ar)); box.appendChild(x);
     var row = mk('div', 'rt-ev-r'); row.appendChild(mk('span', '', es() ? 'Recordármelo en:' : 'ذَكِّرْنِي بَعْدَ:'));
     [1, 2, 3].forEach(function (h) {
       var s = mk('button', 'rt-ev-s', es() ? h + ' h' : h + ' ' + (h === 1 ? 'سَاعَةٍ' : h === 2 ? 'سَاعَتَيْنِ' : 'سَاعَاتٍ')); s.type = 'button';
@@ -152,11 +152,11 @@
   /* ───────── Utilidades de fecha ───────── */
   function dateLabels() {
     var d = new Date(), e = es(), g = '', h = '';
-    try { g = d.toLocaleDateString(e ? 'es-ES' : 'ar', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', numberingSystem: 'latn' }); } catch (x) { g = d.toDateString(); }
-    try { h = new Intl.DateTimeFormat(e ? 'es-u-ca-islamic-umalqura' : 'ar-SA-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric' }).format(d); } catch (x) { h = ''; }
+    try { g = d.toLocaleDateString(e ? R.loc() : 'ar', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', numberingSystem: 'latn' }); } catch (x) { g = d.toDateString(); }
+    try { h = new Intl.DateTimeFormat(e ? R.loc() + '-u-ca-islamic-umalqura' : 'ar-SA-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric' }).format(d); } catch (x) { h = ''; }
     return [g, h];
   }
-  function monthName(y, m) { try { return new Date(y, m, 1).toLocaleDateString(es() ? 'es-ES' : 'ar', { month: 'long', year: 'numeric', numberingSystem: 'latn' }); } catch (e) { return y + '-' + (m + 1); } }
+  function monthName(y, m) { try { return new Date(y, m, 1).toLocaleDateString(es() ? R.loc() : 'ar', { month: 'long', year: 'numeric', numberingSystem: 'latn' }); } catch (e) { return y + '-' + (m + 1); } }
 
   /* ───────── Pantalla principal ───────── */
   function header(title, backFn, extra) {
@@ -192,7 +192,7 @@
     var b2 = mk('button', 'rt-btn', t('history')); b2.type = 'button'; b2.onclick = function () { go('history'); };
     nav.appendChild(b1); nav.appendChild(b2); view.appendChild(nav);
 
-    var names = mk('div', 'rt-note', (e ? r.name.es : r.name.ar) || r.name.ar); view.appendChild(names);
+    var names = mk('div', 'rt-note', (e ? R.zt(r.name.es) : r.name.ar) || r.name.ar); view.appendChild(names);
 
     var any = false;
     R.GROUPS.forEach(function (g) {
@@ -241,7 +241,7 @@
   function refreshProgress() {
     var r = routine(), key = today(), sm = P.summary(LOG, key, r), e = es();
     var c = view.querySelector('#rtCnt'), p = view.querySelector('#rtPct'), f = view.querySelector('#rtFill');
-    if (c) c.textContent = sm.done + ' / ' + sm.total + ' ' + (e ? 'actividades completadas' : 'نَشَاطًا مُنْجَزًا');
+    if (c) c.textContent = sm.done + ' / ' + sm.total + ' ' + (e ? R.zt('actividades completadas') : 'نَشَاطًا مُنْجَزًا');
     if (p) p.textContent = sm.pct + '%'; if (f) f.style.width = sm.pct + '%';
     R.GROUPS.forEach(function (g) {
       var gs = P.groupSummary(LOG, key, r, g.id), gp = view.querySelector('[data-gp="' + g.id + '"]'), gi = view.querySelector('[data-gi="' + g.id + '"]');
@@ -262,7 +262,7 @@
     view.appendChild(mk('div', 'rt-sec', t('routines')));
     D.routines.forEach(function (x) {
       var c = mk('div', 'rt-card'); var rw = mk('div', 'rt-row');
-      var rb = mk('button', 'rt-btn' + (x.id === D.active ? ' gold' : ''), (e ? x.name.es : x.name.ar) || x.name.ar); rb.type = 'button'; rb.style.flex = '1';
+      var rb = mk('button', 'rt-btn' + (x.id === D.active ? ' gold' : ''), (e ? R.zt(x.name.es) : x.name.ar) || x.name.ar); rb.type = 'button'; rb.style.flex = '1';
       rb.onclick = function () { D.active = x.id; persist(); render(); }; rw.appendChild(rb);
       var rn = mk('button', 'rt-mini', '✎'); rn.type = 'button'; rn.title = t('rename'); rn.onclick = function () {
         var nm = prompt(t('rename'), (e ? x.name.es : x.name.ar)); if (nm && nm.trim()) { x.name.ar = nm.trim(); x.name.es = nm.trim(); persist(); render(); }
@@ -284,7 +284,7 @@
     tr.appendChild(nb); tp.appendChild(tr); view.appendChild(tp);
 
     // Actividades por momento
-    view.appendChild(mk('div', 'rt-sec', (e ? r.name.es : r.name.ar) + ' — ' + t('acts')));
+    view.appendChild(mk('div', 'rt-sec', (e ? R.zt(r.name.es) : r.name.ar) + ' — ' + t('acts')));
     R.GROUPS.forEach(function (g) {
       var box = mk('div', 'rt-card'); box.appendChild(mk('div', 'rt-sec', R.groupTitle(g))); box.firstChild.style.margin = '0 0 .3rem';
       var list = mk('div', ''); list.dataset.g = g.id;
@@ -389,7 +389,7 @@
       w.category = cat.value; w.groupId = gs.value; w.repetitions = Math.max(1, parseInt(rp.value, 10) || 1); w.enabled = cb.checked;
       w.title = { ar: ti.value.trim(), es: te.value.trim() };
       if (R.modules[w.category]) w.contentId = sel.value || null; else if (w.category === 'quran') w.contentId = page.value ? 'page:' + parseInt(page.value, 10) : 'home'; else if (w.category === 'tasbeeh') w.contentId = sel.value || 'home'; else if (w.category === 'glosario') w.contentId = keepId || w.contentId; else w.contentId = null; /* situations: sin contenido fijo, la persona elige su estado */
-      if (!w.title.ar && !w.title.es) { R.toast(es() ? 'Escribe un nombre' : 'اكْتُبِ اسْمًا لِلنَّشَاطِ'); return; }
+      if (!w.title.ar && !w.title.es) { R.toast(es() ? R.zt('Escribe un nombre') : 'اكْتُبِ اسْمًا لِلنَّشَاطِ'); return; }
       if (!w.title.ar) w.title.ar = w.title.es; if (!w.title.es) w.title.es = w.title.ar;
       if (tcb) { if (tcb.checked) { var p = (tm.value || '09:00').split(':'); D.reminders.custom[w.id] = { on: true, h: +p[0], m: +p[1], t: w.title }; askNotif(); } else delete D.reminders.custom[w.id]; }
       if (isNew) { r.acts.push(w); } else { r.acts[r.acts.indexOf(a)] = w; }
@@ -411,7 +411,7 @@
     try { if (typeof Notification === 'undefined') { R.toast(es() ? 'Este navegador no admite notificaciones' : 'الإشعارات غير مدعومة'); return false; } if (Notification.permission === 'default') Notification.requestPermission(); return true; } catch (e) { return false; }
   }
   function pushRem(it, s) {
-    if (BR) { try { BR.setReminder(it.id, !!s.on, s.h, s.m, es() ? it.tEs : it.tAr, es() ? it.bEs : it.bAr); } catch (e) {} }
+    if (BR) { try { BR.setReminder(it.id, !!s.on, s.h, s.m, es() ? R.zt(it.tEs) : it.tAr, es() ? R.zt(it.bEs) : it.bAr); } catch (e) {} }
   }
   function renderReminders() {
     var e = es(); view.appendChild(mk('div', 'rt-sec', t('reminders')));
@@ -436,7 +436,7 @@
       if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
       var d = S.load(), n = new Date(), hm = n.getHours() * 60 + n.getMinutes(), key = P.key(n), fired = {}; try { fired = JSON.parse(sessionStorage.getItem('zad_rt_fired') || '{}'); } catch (e) {}
       var fire = function (id, ti, bo, s) { if (!s.on || s.h * 60 + s.m !== hm || fired[id] === key) return; fired[id] = key; new Notification(ti, { body: bo, icon: 'Iconos/apple-touch-icon.png' }); };
-      REM.forEach(function (it) { var s = d.reminders[it.id]; if (s) fire(it.id, es() ? it.tEs : it.tAr, es() ? it.bEs : it.bAr, s); });
+      REM.forEach(function (it) { var s = d.reminders[it.id]; if (s) fire(it.id, es() ? R.zt(it.tEs) : it.tAr, es() ? R.zt(it.bEs) : it.bAr, s); });
       Object.keys(d.reminders.custom || {}).forEach(function (id) { var s = d.reminders.custom[id]; if (s) fire('c' + id, (s.t && (es() ? s.t.es : s.t.ar)) || 'وردي', t('title'), s); });
       sessionStorage.setItem('zad_rt_fired', JSON.stringify(fired));
     } catch (e) {}
@@ -452,7 +452,7 @@
     wk.forEach(function (d) {
       var c = mk('div', 'rt-bc'); c.appendChild(mk('span', '', d.pct == null ? '–' : d.pct + '%'));
       var tb = mk('div', 'rt-bt'), bv = mk('div', 'rt-bv'); bv.style.height = (d.pct || 0) + '%'; tb.appendChild(bv); c.appendChild(tb);
-      c.appendChild(mk('span', '', R.STR.wd[e ? 1 : 0][d.date.getDay()])); bars.appendChild(c);
+      c.appendChild(mk('span', '', (e && R.WD[typeof appLang !== 'undefined' ? appLang : ''] || R.STR.wd[e ? 1 : 0])[d.date.getDay()])); bars.appendChild(c);
     });
     bars.style.direction = 'ltr'; view.appendChild(bars);
     // Mes
@@ -462,7 +462,7 @@
     pv.onclick = function () { monthRef.m--; if (monthRef.m < 0) { monthRef.m = 11; monthRef.y--; } render(); };
     nx.onclick = function () { monthRef.m++; if (monthRef.m > 11) { monthRef.m = 0; monthRef.y++; } render(); };
     nav.appendChild(pv); nav.appendChild(mk('b', '', monthName(monthRef.y, monthRef.m))); nav.appendChild(nx); nav.style.direction = 'ltr'; view.appendChild(nav);
-    var cal = mk('div', 'rt-cal rt-card'); R.STR.wd[e ? 1 : 0].forEach(function (w) { cal.appendChild(mk('div', 'rt-wd', w)); });
+    var cal = mk('div', 'rt-cal rt-card'); (e && R.WD[typeof appLang !== 'undefined' ? appLang : ''] || R.STR.wd[e ? 1 : 0]).forEach(function (w) { cal.appendChild(mk('div', 'rt-wd', w)); });
     var days = P.month(LOG, monthRef.y, monthRef.m), first = days[0].date.getDay();
     for (var i = 0; i < first; i++) cal.appendChild(mk('div', 'rt-cd x'));
     days.forEach(function (d) {

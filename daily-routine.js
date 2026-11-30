@@ -38,8 +38,13 @@
   R.t = function (k) {
     var v = R.STR[k]; if (!v) return k;
     var es = (typeof currentLang !== 'undefined' && currentLang === 'es');
-    return Array.isArray(v) ? v[es ? 1 : 0] : v;
+    var o = Array.isArray(v) ? v[es ? 1 : 0] : v;
+    return (es && typeof o === 'string' && window.zadTr) ? window.zadTr(o) : o;
   };
+  function zt(s) { return (window.zadTr && s) ? window.zadTr(s) : s; }
+  R.zt = zt;
+  R.loc = function () { var l = typeof appLang !== 'undefined' ? appLang : 'es'; return l === 'fr' ? 'fr-FR' : (l === 'en' ? 'en-GB' : 'es-ES'); };
+  R.WD = { fr: ['D', 'L', 'M', 'M', 'J', 'V', 'S'], en: ['S', 'M', 'T', 'W', 'T', 'F', 'S'] };
   R.isEs = function () { return typeof currentLang !== 'undefined' && currentLang === 'es'; };
 
   /* ── Momentos del día ── */
@@ -207,7 +212,7 @@
     e.o = e.o || {}; e.o[a.id] = (e.o[a.id] || 0) + n; R.Storage.saveLog(L);
   };
   R.actCountToday = function (r, a) { return R.Progress.count(R.Storage.log(), R.Progress.key(), r.id, a.id); };
-  R.notify = function (a) { R.toast((R.isEs() ? '✓ Marcado en tu rutina: ' : '✓ تَمَّ تَسْجِيلُ الْإِنْجَازِ فِي وِرْدِكَ: ') + R.actTitle(a)); };
+  R.notify = function (a) { R.toast((R.isEs() ? zt('✓ Marcado en tu rutina: ') : '✓ تَمَّ تَسْجِيلُ الْإِنْجَازِ فِي وِرْدِكَ: ') + R.actTitle(a)); };
   // Un grupo de azkar completado en su sección marca la actividad enlazada
   R.autoDone = function (cat, gid) {
     try {
@@ -254,14 +259,14 @@
         b.style.cssText = 'width:100%;text-align:center;font-weight:800;padding:.45rem;border-radius:.8rem;background:rgba(251,191,36,.18)';
         if (x.a.open) {
           var oc = R.openCount(x.r, x.a), dn = cur >= 1;
-          b.textContent = (R.isEs() ? 'Hoy en tu rutina: ' : 'الْيَوْمَ فِي وِرْدِكَ: ') + oc + (dn ? ' ✓' : '');
+          b.textContent = (R.isEs() ? zt('Hoy en tu rutina: ') : 'الْيَوْمَ فِي وِرْدِكَ: ') + oc + (dn ? ' ✓' : '');
           var bt = document.createElement('button'); bt.type = 'button';
           bt.style.cssText = 'display:block;margin:.4rem auto 0;padding:.35rem .9rem;border-radius:.7rem;border:0;font-weight:800;font-family:inherit;background:#059669;color:#fff;cursor:pointer';
           bt.textContent = dn ? (R.isEs() ? 'Quitar la marca' : 'إِزَالَةُ الْعَلَامَةِ') : (R.isEs() ? '✓ Marcar como hecho' : '✓ تَحْدِيدُ كَمُنْجَزٍ');
           bt.onclick = function (ev) { ev.stopPropagation(); R.setActCount(x.r, x.a, dn ? 0 : 1); if (!dn) R.notify(x.a); try { renderTasbeehGrid(); } catch (e) {} };
           b.appendChild(bt);
         } else
-        b.textContent = (R.isEs() ? 'Hoy en tu rutina: ' : 'الْيَوْمَ فِي وِرْدِكَ: ') + cur + ' / ' + reps + (cur >= reps ? ' ✓' : '');
+        b.textContent = (R.isEs() ? zt('Hoy en tu rutina: ') : 'الْيَوْمَ فِي وِرْدِكَ: ') + cur + ' / ' + reps + (cur >= reps ? ' ✓' : '');
         el.insertBefore(b, el.firstChild);
       } catch (e) {}
       return r;
@@ -281,6 +286,6 @@
     };
   })();
   R.toast = function (m) { try { showToast(m); } catch (e) {} };
-  R.actTitle = function (a) { return (R.isEs() ? (a.title.es || a.title.ar) : (a.title.ar || a.title.es)) || ''; };
-  R.groupTitle = function (g) { return R.isEs() ? g.es : g.ar; };
+  R.actTitle = function (a) { return (R.isEs() ? zt(a.title.es || a.title.ar) : (a.title.ar || a.title.es)) || ''; };
+  R.groupTitle = function (g) { return R.isEs() ? zt(g.es) : g.ar; };
 })(window);
