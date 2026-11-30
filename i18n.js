@@ -330,7 +330,7 @@
   // ---------- Contenido traducido (azkar) superpuesto sobre los campos *Es ----------
   // ZAD_AZKAR_I18N.T = { "texto en español": { fr: "...", en: "..." } } : se busca por el propio texto español,
   // así los textos repetidos se traducen una sola vez y no depende de la numeración.
-  var FIELDS_ITEM = ['subtitleEs', 'explanationEs', 'noteBeforeEs', 'noteAfterEs', 'noteEs'];
+  var FIELDS_ITEM = ['subtitleEs', 'explanationEs', 'noteBeforeEs', 'noteAfterEs', 'noteEs', 'sourceNameEs'];
   function pick(T, es, l) { var e = T && es && T[es]; return (e && e[l]) || es; }
   function applyContent(groups, T, l) {
     if (!groups) return;
@@ -340,6 +340,13 @@
       (g.items || []).forEach(function (it) {
         if (!it.__es) { it.__es = {}; FIELDS_ITEM.forEach(function (k) { it.__es[k] = it[k]; }); }
         FIELDS_ITEM.forEach(function (k) { if (it.__es[k] !== undefined) it[k] = pick(T, it.__es[k], l); });
+        if (it.xref && it.xref.phraseEs) { if (!it.xref.__es) it.xref.__es = it.xref.phraseEs; it.xref.phraseEs = pick(T, it.xref.__es, l); }
+        if (it.table) {
+          var tb = it.table;
+          if (!tb.__es) tb.__es = { t: tb.titleEs, h: (tb.headEs || []).slice() };
+          if (tb.__es.t) tb.titleEs = pick(T, tb.__es.t, l);
+          if (tb.__es.h.length) tb.headEs = tb.__es.h.map(function (h) { return pick(T, h, l); });
+        }
       });
     });
   }
@@ -351,6 +358,7 @@
     if (typeof ruqyahData !== 'undefined') applyContent(ruqyahData, T, useL);
     if (typeof munajatData !== 'undefined') applyContent(munajatData, T, useL);
     if (typeof asmaData !== 'undefined') applyContent(asmaData, T, useL);
+    if (typeof glosarioData !== 'undefined') applyContent(glosarioData, T, useL);
     var mod = window.ZadSectionModules && window.ZadSectionModules.azkar;
     if (mod && mod.folders) {
       mod.folders.forEach(function (f) {
