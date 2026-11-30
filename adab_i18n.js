@@ -12,9 +12,9 @@ window.ZAD_ADAB_I18N={
 "fr": "La sincérité envers Allah",
 "en": "Sincerity towards Allah"
 },
-"Recordar a Allah buscando solo Su complacencia: la sinceridad es la primera condición para que una obra sea aceptada. Y no se debe abandonar el dhikr por miedo a la ostentación.": {
-"fr": "Invoquer Allah en ne recherchant que Son agrément : la sincérité est la première condition pour qu'une œuvre soit acceptée. Et il ne faut pas abandonner le dhikr par crainte de l'ostentation.",
-"en": "Remember Allah seeking only His pleasure: sincerity is the first condition for a deed to be accepted. And one should not abandon dhikr for fear of showing off."
+"Recordar a Allah buscando solo Su complacencia: la sinceridad es condición para que una obra sea aceptada. Y no se debe abandonar el dhikr por miedo a la ostentación.": {
+"fr": "Invoquer Allah en ne recherchant que Son agrément : la sincérité est une condition pour qu'une œuvre soit acceptée. Et il ne faut pas abandonner le dhikr par crainte de l'ostentation.",
+"en": "Remember Allah seeking only His pleasure: sincerity is a condition for a deed to be accepted. And one should not abandon dhikr for fear of showing off."
 },
 "IslamWeb": {
 "fr": "IslamWeb",
