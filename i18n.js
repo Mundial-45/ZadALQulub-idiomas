@@ -348,6 +348,8 @@
     var T = (window.ZAD_AZKAR_I18N && window.ZAD_AZKAR_I18N.T) || null;
     if (typeof azkarData !== 'undefined') applyContent(azkarData, T, useL);
     if (typeof adyaData !== 'undefined') applyContent(adyaData, T, useL);
+    if (typeof ruqyahData !== 'undefined') applyContent(ruqyahData, T, useL);
+    if (typeof munajatData !== 'undefined') applyContent(munajatData, T, useL);
     var mod = window.ZadSectionModules && window.ZadSectionModules.azkar;
     if (mod && mod.folders) {
       mod.folders.forEach(function (f) {
