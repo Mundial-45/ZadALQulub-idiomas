@@ -224,6 +224,11 @@
   ].join('\n');
 
   function isEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
+  // fr/en: traduce un texto en español con adab_i18n.js (si falta, queda en español)
+  function X(s) {
+    var l = typeof appLang !== 'undefined' ? appLang : 'es', t = window.ZAD_ADAB_I18N;
+    return (s && t && (l === 'fr' || l === 'en') && t[s] && t[s][l]) || s;
+  }
   function sec() { return typeof currentSection !== 'undefined' ? currentSection : null; }
 
   function mk(tag, cls, text) {
@@ -283,32 +288,32 @@
     var back = mk('button', 'adab-back', es ? 'Volver' : 'رجوع');
     back.type = 'button';
     back.onclick = function () { window.history.back(); };
-    var title = mk('h2', 'adab-title', es ? data.titleEs : data.titleAr);
+    var title = mk('h2', 'adab-title', es ? X(data.titleEs) : data.titleAr);
     head.appendChild(back);
     head.appendChild(title);
     head.appendChild(mk('div')).style.width = '4rem';
     view.appendChild(head);
-    view.appendChild(mk('p', 'adab-intro', es ? data.introEs : data.introAr));
+    view.appendChild(mk('p', 'adab-intro', es ? X(data.introEs) : data.introAr));
 
     data.cards.forEach(function (c) {
       var card = mk('div', 'adab-card');
-      card.appendChild(mk('h3', '', es ? c.tEs : c.tAr));
+      card.appendChild(mk('h3', '', es ? X(c.tEs) : c.tAr));
       var arEl = mk('div', 'adab-ar custom-text-size'); linkedText(arEl, c.ar, c.links); card.appendChild(arEl);
       if (es && c.latin) card.appendChild(mk('div', 'adab-latin latin-text-style', c.latin));
-      if (es) { var esEl = mk('div', 'adab-es es-text-style'); linkedText(esEl, c.es, c.linksEs); card.appendChild(esEl); }
+      if (es) { var esEl = mk('div', 'adab-es es-text-style'); linkedText(esEl, X(c.es), (c.linksEs || []).map(function (l) { return { phrase: X(l.phrase), show: X(l.show), sura: l.sura }; })); card.appendChild(esEl); }
       var srcs = (c.src || []).concat(c.srcExtra || []);
       if (srcs.length) {
         var box = mk('div', 'adab-src');
-        box.appendChild(mk('span', '', es ? 'Fuente: ' : 'المصدر: '));
+        box.appendChild(mk('span', '', es ? X('Fuente: ') : 'المصدر: '));
         srcs.forEach(function (s) {
-          var a = mk('a', '', es ? s.e : s.n);
+          var a = mk('a', '', es ? X(s.e) : s.n);
           a.href = s.u; a.target = '_blank'; a.rel = 'noopener';
           box.appendChild(a);
         });
         card.appendChild(box);
       }
       if (c.link === 'thanaa') {
-        var go = mk('button', 'adab-go', es ? 'Ver las fórmulas de alabanza (الثناء) ←' : 'عَرْضُ صِيَغِ الثَّنَاءِ ←');
+        var go = mk('button', 'adab-go', es ? X('Ver las fórmulas de alabanza (الثناء) ←') : 'عَرْضُ صِيَغِ الثَّنَاءِ ←');
         go.type = 'button';
         go.onclick = function () { openThanaa(); };
         card.appendChild(go);
@@ -366,7 +371,7 @@
     btn.type = 'button';
     var left = mk('div');
     left.style.textAlign = es ? 'left' : 'right';
-    left.appendChild(mk('span', '', es ? data.titleEs : data.titleAr));
+    left.appendChild(mk('span', '', es ? X(data.titleEs) : data.titleAr));
     left.appendChild(mk('small', '', data.cards.length + (es ? ' consejos' : ' نَصَائِحَ')));
     btn.appendChild(left);
     btn.appendChild(mk('span', '', es ? '→' : '←'));
@@ -391,7 +396,7 @@
           btn.type = 'button';
           var left = mk('div');
           left.style.textAlign = es ? 'left' : 'right';
-          left.appendChild(mk('span', '', es ? data.titleEs : data.titleAr));
+          left.appendChild(mk('span', '', es ? X(data.titleEs) : data.titleAr));
           left.appendChild(mk('small', '', data.cards.length + (es ? ' consejos' : ' نَصَائِحَ')));
           btn.appendChild(left);
           btn.appendChild(mk('span', '', es ? '→' : '←'));

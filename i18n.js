@@ -330,7 +330,7 @@
   // ---------- Contenido traducido (azkar) superpuesto sobre los campos *Es ----------
   // ZAD_AZKAR_I18N.T = { "texto en español": { fr: "...", en: "..." } } : se busca por el propio texto español,
   // así los textos repetidos se traducen una sola vez y no depende de la numeración.
-  var FIELDS_ITEM = ['subtitleEs', 'explanationEs', 'noteBeforeEs', 'noteAfterEs'];
+  var FIELDS_ITEM = ['subtitleEs', 'explanationEs', 'noteBeforeEs', 'noteAfterEs', 'noteEs'];
   function pick(T, es, l) { var e = T && es && T[es]; return (e && e[l]) || es; }
   function applyContent(groups, T, l) {
     if (!groups) return;
@@ -347,6 +347,7 @@
     var l = lang(); var useL = (l === 'fr' || l === 'en') ? l : 'es';
     var T = (window.ZAD_AZKAR_I18N && window.ZAD_AZKAR_I18N.T) || null;
     if (typeof azkarData !== 'undefined') applyContent(azkarData, T, useL);
+    if (typeof adyaData !== 'undefined') applyContent(adyaData, T, useL);
     var mod = window.ZadSectionModules && window.ZadSectionModules.azkar;
     if (mod && mod.folders) {
       mod.folders.forEach(function (f) {
