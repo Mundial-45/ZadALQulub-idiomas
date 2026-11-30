@@ -350,6 +350,7 @@
     if (typeof adyaData !== 'undefined') applyContent(adyaData, T, useL);
     if (typeof ruqyahData !== 'undefined') applyContent(ruqyahData, T, useL);
     if (typeof munajatData !== 'undefined') applyContent(munajatData, T, useL);
+    if (typeof asmaData !== 'undefined') applyContent(asmaData, T, useL);
     var mod = window.ZadSectionModules && window.ZadSectionModules.azkar;
     if (mod && mod.folders) {
       mod.folders.forEach(function (f) {
