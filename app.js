@@ -1,10 +1,13 @@
 // app.js - Controlador principal de la aplicación / زَادُ الْقُلُوبِ
 
 // El enlace puede llevar el idioma: ?lang=es o ?lang=ar. Se guarda para las próximas visitas.
-let currentLang = (function () {
+// Idioma elegido: 'ar', 'es', 'fr' o 'en'. Para el resto del código, currentLang es solo 'ar' o 'es'
+// (fr y en usan la maquetación latina de 'es' y se superponen traducciones desde i18n.js).
+let appLang = (function () {
+  const valid = ['ar', 'es', 'fr', 'en'];
   try {
     const fromLink = new URLSearchParams(window.location.search).get('lang');
-    if (fromLink === 'es' || fromLink === 'ar') {
+    if (valid.indexOf(fromLink) !== -1) {
       safeSetStorage('app_lang', fromLink);
       // Se quita ?lang de la barra para que al recargar mande el idioma elegido con el botón.
       const url = new URL(window.location.href);
@@ -13,8 +16,10 @@ let currentLang = (function () {
       return fromLink;
     }
   } catch (e) {}
-  return safeGetStorage('app_lang') || 'ar';
+  const saved = safeGetStorage('app_lang');
+  return valid.indexOf(saved) !== -1 ? saved : 'ar';
 })();
+let currentLang = appLang === 'ar' ? 'ar' : 'es';
 
 const uiTexts = {
   ar: {
@@ -163,18 +168,27 @@ function safeSetStorage(key, val) {
   try { localStorage.setItem(key, val); } catch (e) {}
 }
 
-function toggleLanguage() {
-  currentLang = currentLang === 'ar' ? 'es' : 'ar';
-  safeSetStorage('app_lang', currentLang);
+function setAppLang(lang) {
+  if (['ar', 'es', 'fr', 'en'].indexOf(lang) === -1) return;
+  appLang = lang;
+  currentLang = lang === 'ar' ? 'ar' : 'es';
+  safeSetStorage('app_lang', lang);
+  if (typeof applyContentLang === 'function') applyContentLang();
   applyLanguageUI();
+}
+
+// El botón 🌐 abre el selector de idiomas (i18n.js). Sin él, alterna árabe/español.
+function toggleLanguage() {
+  if (typeof showLangMenu === 'function') return showLangMenu();
+  setAppLang(currentLang === 'ar' ? 'es' : 'ar');
 }
 
 function applyLanguageUI() {
   const isEs = currentLang === 'es';
-  const t = uiTexts[currentLang];
+  const t = (typeof getUiTexts === 'function') ? getUiTexts() : uiTexts[currentLang];
 
   document.documentElement.dir = isEs ? 'ltr' : 'rtl';
-  document.documentElement.lang = currentLang;
+  document.documentElement.lang = appLang;
 
   const infoBtn = document.getElementById('transliterationInfoBtn');
   if (infoBtn) {
@@ -183,7 +197,7 @@ function applyLanguageUI() {
     else infoBtn.classList.add('hidden');
   }
 
-  document.getElementById('langBtnText').innerText = isEs ? 'AR' : 'ES';
+  document.getElementById('langBtnText').innerText = appLang.toUpperCase();
   document.getElementById('headerTitle').innerText = t.headerTitle + adminTitleSuffix();
   document.title = (isAdminMode() ? '[ADMIN] ' : '') + 'زاد القلوب - Zad Al-Qulub';
   document.getElementById('headerSubtitle').innerText = t.headerSubtitle;
@@ -398,7 +412,7 @@ function getPlayButtonInner(playing) {
 function setPlayButtonState(index, playing) {
   const btn = document.getElementById('audioPlay-' + index);
   if (!btn) return;
-  const state = (playing ? 'playing' : 'paused') + '-' + currentLang;
+  const state = (playing ? 'playing' : 'paused') + '-' + appLang;
   if (btn.dataset.state === state) return;
   btn.dataset.state = state;
   btn.innerHTML = getPlayButtonInner(playing);
@@ -1298,7 +1312,7 @@ function showSection(sec, skipPushState = false, folderId = null) {
   currentFolderId = folderId && getFolder(getSectionModule(sec), folderId) ? folderId : null;
   hideAllViews();
   (function(e){if(e)e.classList.remove('hidden');})(document.getElementById('categoryListView'));
-  const t = uiTexts[currentLang];
+  const t = (typeof getUiTexts === 'function') ? getUiTexts() : uiTexts[currentLang];
   const titleEl = document.getElementById('sectionTitle');
   if (titleEl) {
     const sectionModule = getSectionModule(sec);
@@ -1670,7 +1684,7 @@ function decrementCounter(index, isFromAudio = false) {
           }
         }, 300);
       } else {
-        showToast(uiTexts[currentLang].completedGroup);
+        showToast((typeof getUiTexts === 'function' ? getUiTexts() : uiTexts[currentLang]).completedGroup);
       }
     }
   }
@@ -2154,7 +2168,7 @@ function renderGroupItems() {
   const isEs = currentLang === 'es';
   const activeSectionModule = getSectionModule(currentSection);
   const isAdya = !!(activeSectionModule && activeSectionModule.isDevotional);
-  const t = uiTexts[currentLang];
+  const t = (typeof getUiTexts === 'function') ? getUiTexts() : uiTexts[currentLang];
 
   const progressBarContainer = document.getElementById('progressBarContainer');
   const resetAllBtn = document.getElementById('resetAllBtn');
@@ -2337,7 +2351,7 @@ function showFavorites(skipPushState = false) {
   if (!container) return;
   container.innerHTML = '';
   const isEs = currentLang === 'es';
-  const t = uiTexts[currentLang];
+  const t = (typeof getUiTexts === 'function') ? getUiTexts() : uiTexts[currentLang];
 
   if (!favorites.length) {
     container.innerHTML = `
