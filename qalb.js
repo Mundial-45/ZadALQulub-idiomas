@@ -2176,7 +2176,7 @@ const QALB_LABELS = {"1": "ay", "2": "ay", "3": "ay", "4": "hd", "5": "hd", "6":
           if (anchor) c.insertBefore(d, anchor); else c.appendChild(d);
         });
         if (cg.stage && PRACTICE[cg.stage]) {
-          var pit = cg.items.findIndex(function (x) { return x.subtitleEs === 'Para practicar'; });
+          var pit = cg.items.findIndex(function (x) { return (x.__es ? x.__es.subtitleEs : x.subtitleEs) === 'Para practicar'; });
           var pc = pit >= 0 && document.getElementById('zikr-card-' + pit);
           if (pc && !pc.querySelector('.qalb-practice')) {
             var pnl = buildPractice(cg.stage, PRACTICE[cg.stage]), pa = pc.querySelector('[data-no-share]:not(.qalb-practice)');
