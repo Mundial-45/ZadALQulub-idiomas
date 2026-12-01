@@ -132,7 +132,7 @@
       card.type = 'button';
       var left = mk('div');
       left.appendChild(mk('span', '', es ? (g.titleEs || g.titleAr) : g.titleAr));
-      left.appendChild(mk('small', '', (SEC_NAMES[p[0]] ? SEC_NAMES[p[0]][es ? 1 : 0] : p[0]) + ' · ' + (g.items ? g.items.length : 0) + (es ? ' elementos' : ' عَنَاصِر')));
+      left.appendChild(mk('small', '', (function (t) { return es && window.zadTr ? window.zadTr(t) : t; })((SEC_NAMES[p[0]] ? SEC_NAMES[p[0]][es ? 1 : 0] : p[0]) + ' · ' + (g.items ? g.items.length : 0) + (es ? ' elementos' : ' عَنَاصِر'))));
       card.appendChild(left);
       card.appendChild(mk('span', '', es ? '→' : '←'));
       card.onclick = function () { openGroup(p[1], false, p[0]); };

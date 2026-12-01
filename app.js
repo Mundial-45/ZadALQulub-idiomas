@@ -777,10 +777,11 @@ function renderItemLinks(item, isEs) {
   const ls = item && item.links;
   if (!Array.isArray(ls) || !ls.length) return '';
   const names = { azkar: ['الأذكار', 'Adhkar'], adya: ['الأدعية', 'Súplicas'], ruqyah: ['الرقية', 'Ruqya'], munajat: ['المناجاة', 'Munayat'], asma: ['الأسماء الحسنى', 'Nombres de Allah'] };
-  const pre = isEs ? 'Ver en' : 'انظر في';
+  const T = x => (isEs && typeof window.zadTr === 'function') ? window.zadTr(x) : x;
+  const pre = isEs ? T('Ver en') : 'انظر في';
   return `<div class="zad-links" dir="${isEs ? 'ltr' : 'rtl'}">` + ls.map(l => {
-    const sn = (names[l.section] || ['', ''])[isEs ? 1 : 0];
-    const label = isEs ? (l.es || l.ar) : (l.ar || l.es);
+    const sn = T((names[l.section] || ['', ''])[isEs ? 1 : 0]);
+    const label = isEs ? T(l.es || l.ar) : (l.ar || l.es);
     if (l.sura) return `<a href="#" class="zad-xref zad-chip" data-xs="quran" data-xsura="${l.sura}">📖 ${isEs ? 'Leer en el Mushaf' : 'اقرأ في المصحف'}: ${label}</a>`;
     return `<a href="#" class="zad-xref zad-chip" data-xs="${l.section}" data-xg="${l.group}"${l.num ? ` data-xn="${l.num}"` : ''}>↗ ${pre} ${sn}: ${label}${l.num ? ` (${isEs ? 'n.º ' : 'رقم '}${l.num})` : ''}</a>`;
   }).join('') + '</div>';
