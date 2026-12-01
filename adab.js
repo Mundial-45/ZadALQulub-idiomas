@@ -287,7 +287,7 @@
     var es = isEs();
     view.innerHTML = '';
     var head = mk('div', 'adab-head');
-    var back = mk('button', 'adab-back', es ? 'Volver' : 'رجوع');
+    var back = mk('button', 'adab-back', es ? X('Volver') : 'رجوع');
     back.type = 'button';
     back.onclick = function () { window.history.back(); };
     var title = mk('h2', 'adab-title', es ? X(data.titleEs) : data.titleAr);
@@ -363,7 +363,7 @@
     var left = mk('div');
     left.style.textAlign = es ? 'left' : 'right';
     left.appendChild(mk('span', '', es ? X(data.titleEs) : data.titleAr));
-    left.appendChild(mk('small', '', data.cards.length + (es ? ' consejos' : ' نَصَائِحَ')));
+    left.appendChild(mk('small', '', data.cards.length + (es ? X(' consejos') : ' نَصَائِحَ')));
     btn.appendChild(left);
     btn.appendChild(mk('span', '', es ? '→' : '←'));
     btn.onclick = function () { openAdab(s); };
@@ -388,7 +388,7 @@
           var left = mk('div');
           left.style.textAlign = es ? 'left' : 'right';
           left.appendChild(mk('span', '', es ? X(data.titleEs) : data.titleAr));
-          left.appendChild(mk('small', '', data.cards.length + (es ? ' consejos' : ' نَصَائِحَ')));
+          left.appendChild(mk('small', '', data.cards.length + (es ? X(' consejos') : ' نَصَائِحَ')));
           btn.appendChild(left);
           btn.appendChild(mk('span', '', es ? '→' : '←'));
           btn.onclick = function () { openAdab('azkar'); };
