@@ -21,7 +21,8 @@
   P(/^Práctica de esta etapa: terminada ✓$/, 'Pratique de cette étape : terminée ✓', 'Practice for this stage: completed ✓');
   P(/^Práctica: pendiente$/, 'Pratique : en attente', 'Practice: pending');
   P(/^Práctica: hecha ✓$/, 'Pratique : faite ✓', 'Practice: done ✓');
-  P(/^Contar en el rosario(?: \((\d+)\))? ›$/, 'Compter au chapelet$1 ›', 'Count on the tasbih$1 ›');
+  P(/^Contar en el rosario ›$/, 'Compter au chapelet ›', 'Count on the tasbih ›');
+  P(/^Contar en el rosario \((\d+)\) ›$/, 'Compter au chapelet ($1) ›', 'Count on the tasbih ($1) ›');
   P(/^✏️ Editar$/, '✏️ Modifier', '✏️ Edit');
   P(/^Sin resultados para «(.*)»$/, 'Aucun résultat pour « $1 »', 'No results for “$1”');
   P(/^Mostrar más \((\d+)\)$/, 'Afficher plus ($1)', 'Show more ($1)');
