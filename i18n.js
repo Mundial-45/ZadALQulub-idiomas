@@ -338,8 +338,10 @@
     if (!groups) return;
     groups.forEach(function (g) {
       if (!g.__es) g.__es = { titleEs: g.titleEs, descEs: g.descEs };
-      g.titleEs = pick(T, g.__es.titleEs, l);
-      if (g.__es.descEs) g.descEs = pick(T, g.__es.descEs, l);
+      var dT = (l === 'fr' || l === 'en') ? g['title' + (l === 'fr' ? 'Fr' : 'En')] : undefined;
+      var dD = (l === 'fr' || l === 'en') ? g['desc' + (l === 'fr' ? 'Fr' : 'En')] : undefined;
+      g.titleEs = (dT !== undefined && dT !== '') ? dT : pick(T, g.__es.titleEs, l);
+      if (g.__es.descEs) g.descEs = (dD !== undefined && dD !== '') ? dD : pick(T, g.__es.descEs, l);
       (g.items || []).forEach(function (it) {
         if (!it.__es) { it.__es = {}; FIELDS_ITEM.forEach(function (k) { it.__es[k] = it[k]; }); }
         FIELDS_ITEM.forEach(function (k) {
@@ -379,11 +381,27 @@
     if (typeof glosarioData !== 'undefined') applyContent(glosarioData, T, useL);
     if (typeof qalbData !== 'undefined') applyContent(qalbData, T, useL);
     if (typeof rosarioData !== 'undefined') applyContent(rosarioData, T, useL);
+    if (typeof ahwalData !== 'undefined') applyContent(ahwalData, T, useL);
     var mod = window.ZadSectionModules && window.ZadSectionModules.azkar;
     if (mod && mod.folders) {
       mod.folders.forEach(function (f) {
         if (!f.__es) f.__es = f.titleEs;
         f.titleEs = pick(T, f.__es, useL);
+      });
+    }
+    // Situaciones: carpetas (título/subtítulo) y subtítulos de grupo con traducción directa en el propio archivo.
+    var ah = window.ZadSectionModules && window.ZadSectionModules.ahwal;
+    if (ah) {
+      var sfx = useL === 'fr' ? 'Fr' : (useL === 'en' ? 'En' : '');
+      (ah.folders || []).forEach(function (f) {
+        if (!f.__es) f.__es = { t: f.titleEs, s: f.subtitleEs };
+        f.titleEs = (sfx && f['title' + sfx]) || f.__es.t;
+        f.subtitleEs = (sfx && f['subtitle' + sfx]) || f.__es.s;
+      });
+      if (ah.subtitles) Object.keys(ah.subtitles).forEach(function (k) {
+        var a = ah.subtitles[k];
+        if (!a.__es) a.__es = a[1];
+        a[1] = (useL === 'fr' && a[2]) || (useL === 'en' && a[3]) || a.__es;
       });
     }
   };

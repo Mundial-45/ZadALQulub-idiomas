@@ -8,6 +8,7 @@
   P(/^Súplicas · (\d+) elementos$/, 'Invocations · $1 éléments', 'Supplications · $1 items');
   P(/^Munajat · (\d+) elementos$/, 'Munajat · $1 éléments', 'Munajat · $1 items');
   P(/^Ruqya · (\d+) elementos$/, 'Roqya · $1 éléments', 'Ruqyah · $1 items');
+  P(/^📖 Leer en el Mushaf: (.+)$/, '📖 Lire dans le Mushaf : $1', '📖 Read in the Mushaf: $1');
   P(/^Nombres de Allah · (\d+) elementos$/, 'Noms d’Allah · $1 éléments', 'Names of Allah · $1 items');
   P(/^Glosario · (\d+) elementos$/, 'Glossaire · $1 éléments', 'Glossary · $1 items');
   P(/^Viaje del corazón · (\d+) elementos$/, 'Voyage du cœur · $1 éléments', 'Journey of the heart · $1 items');
@@ -47,6 +48,7 @@
   A('Marcar práctica como hecha', 'Marquer la pratique comme faite', 'Mark practice as done'); A('✓ Hecha · Desmarcar', '✓ Faite · Décocher', '✓ Done · Unmark');
   A('Guardado ✓', 'Enregistré ✓', 'Saved ✓'); A('Borrador sin guardar', 'Brouillon non enregistré', 'Unsaved draft'); A('Sin respuesta', 'Sans réponse', 'No answer');
   A('Escribe primero y luego elige', 'Écris d’abord, puis choisis', 'Write first, then choose'); A('No hay nada que guardar', 'Rien à enregistrer', 'Nothing to save'); A('Respuestas borradas', 'Réponses supprimées', 'Answers deleted');
+  A('Súplicas según mi situación', 'Invocations selon ma situation', 'Supplications for my situation');
   A('Estoy preocupado', 'Je suis inquiet', 'I am worried'); A('Tengo miedo', 'J’ai peur', 'I am afraid'); A('Estoy enfermo', 'Je suis malade', 'I am ill');
   A('Necesito paciencia', 'J’ai besoin de patience', 'I need patience'); A('Busco sustento', 'Je cherche ma subsistance', 'I am seeking provision');
   A('Quiero arrepentirme', 'Je veux me repentir', 'I want to repent'); A('Necesito protección', 'J’ai besoin de protection', 'I need protection');
