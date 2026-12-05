@@ -4,6 +4,8 @@ const munajatData = [
     id: "munajat_intro",
     titleAr: "مُقَدِّمَةٌ",
     titleEs: "Introducción",
+    titleFr: "Introduction",
+    titleEn: "Introduction",
     items: [
       {
         "isInfo": true,
@@ -19,6 +21,8 @@ const munajatData = [
     id: "alabanza",
     titleAr: "الْحَمْدُ وَالشُّكْرُ",
     titleEs: "Alabanza y Gratitud",
+    titleFr: "Louange et gratitude",
+    titleEn: "Praise and Gratitude",
     items: [
       {
         "itemNumber": 1,
@@ -186,6 +190,8 @@ const munajatData = [
     id: "atributos",
     titleAr: "التَّسْبِيحُ وَصِفَاتُ اللَّهِ",
     titleEs: "Glorificación y Atributos de Allah",
+    titleFr: "Glorification et attributs d'Allah",
+    titleEn: "Glorification and Attributes of Allah",
     items: [
       {
         "itemNumber": 21,
@@ -361,6 +367,8 @@ const munajatData = [
     id: "perdon",
     titleAr: "الِاسْتِغْفَارُ",
     titleEs: "Petición de perdón (istigfar)",
+    titleFr: "Demande de pardon (istighfar)",
+    titleEn: "Asking forgiveness (istighfar)",
     items: [
   {
     "itemNumber": 42,
@@ -448,6 +456,8 @@ const munajatData = [
     id: "arrepentimiento",
     titleAr: "التَّوْبَةُ وَتَطْهِيرُ النَّفْسِ",
     titleEs: "Arrepentimiento y purificación del alma",
+    titleFr: "Repentir et purification de l'âme",
+    titleEn: "Repentance and Purification of the Soul",
     items: [
   {
     "itemNumber": 52,
@@ -551,6 +561,8 @@ const munajatData = [
     id: "confianza",
     titleAr: "التَّوَكُّلُ وَالِافْتِقَارُ إِلَى اللَّهِ",
     titleEs: "Confianza en Allah y necesidad de Él",
+    titleFr: "Confiance en Allah et besoin de Lui",
+    titleEn: "Trust in Allah and Need of Him",
     items: [
   {
     "itemNumber": 64,
@@ -704,6 +716,8 @@ const munajatData = [
     id: "amor",
     titleAr: "الْمَحَبَّةُ وَالشَّوْقُ وَالْأُنْسُ بِاللَّهِ",
     titleEs: "Amor, anhelo e intimidad con Allah",
+    titleFr: "Amour, désir ardent et intimité avec Allah",
+    titleEn: "Love, Longing and Intimacy with Allah",
     items: [
   {
     "itemNumber": 82,
@@ -833,6 +847,8 @@ const munajatData = [
     id: "esperanza",
     titleAr: "الرَّجَاءُ وَالْخَوْفُ",
     titleEs: "Esperanza en la misericordia y temor de Allah",
+    titleFr: "Espoir en la miséricorde et crainte d'Allah",
+    titleEn: "Hope in Mercy and Fear of Allah",
     items: [
   {
     "itemNumber": 97,
@@ -1000,6 +1016,8 @@ const munajatData = [
     id: "alivio",
     titleAr: "الِاسْتِغَاثَةُ وَتَفْرِيجُ الْكُرُوبِ",
     titleEs: "Auxilio y alivio de la angustia",
+    titleFr: "Secours et soulagement de l'angoisse",
+    titleEn: "Relief and Deliverance from Distress",
     items: [
   {
     "itemNumber": 117,
@@ -1139,6 +1157,8 @@ const munajatData = [
     id: "sustento",
     titleAr: "الرِّزْقُ وَقَضَاءُ الدَّيْنِ",
     titleEs: "Sustento, bienes y deudas",
+    titleFr: "Subsistance, biens et dettes",
+    titleEn: "Provision, Wealth and Debts",
     items: [
       {
         "itemNumber": 133,
@@ -1228,6 +1248,8 @@ const munajatData = [
     id: "familia",
     titleAr: "الْأَهْلُ وَالْوَالِدَانِ وَالْأَوْلَادُ",
     titleEs: "Familia, padres e hijos",
+    titleFr: "Famille, parents et enfants",
+    titleEn: "Family, Parents and Children",
     items: [
       {
         "itemNumber": 143,
@@ -1315,6 +1337,8 @@ const munajatData = [
     id: "salud",
     titleAr: "الشِّفَاءُ وَالْعَافِيَةُ",
     titleEs: "Salud y enfermedad",
+    titleFr: "Santé et maladie",
+    titleEn: "Health and Illness",
     items: [
       {
         "itemNumber": 153,
@@ -1404,6 +1428,8 @@ const munajatData = [
     id: "guia",
     titleAr: "الْهِدَايَةُ وَالِاسْتِقَامَةُ وَحُسْنُ الْخُلُقِ",
     titleEs: "Guía, rectitud y buen carácter",
+    titleFr: "Guidance, droiture et bon caractère",
+    titleEn: "Guidance, Uprightness and Good Character",
     items: [
       {
         "itemNumber": 163,
@@ -1507,6 +1533,8 @@ const munajatData = [
     id: "refugio",
     titleAr: "الِاسْتِعَاذَةُ وَالْحِفْظُ وَدُعَاءُ اللَّيْلِ",
     titleEs: "Refugio, protección y súplicas de la noche",
+    titleFr: "Refuge, protection et invocations de la nuit",
+    titleEn: "Refuge, Protection and Night Supplications",
     items: [
       {
         "itemNumber": 175,
@@ -1594,6 +1622,8 @@ const munajatData = [
     id: "final",
     titleAr: "حُسْنُ الْخَاتِمَةِ وَالْآخِرَةُ",
     titleEs: "Buen final, muerte y Más Allá",
+    titleFr: "Belle fin, mort et au-delà",
+    titleEn: "Good End, Death and the Hereafter",
     items: [
   {
     "itemNumber": 185,
@@ -1681,6 +1711,8 @@ const munajatData = [
     id: "comunidad",
     titleAr: "الصَّلَاةُ عَلَى النَّبِيِّ وَالدُّعَاءُ لِلْأُمَّةِ",
     titleEs: "Bendición al Profeta y súplicas por la comunidad",
+    titleFr: "Bénédiction sur le Prophète et invocations pour la communauté",
+    titleEn: "Blessings upon the Prophet and Supplications for the Community",
     items: [
       {
         "itemNumber": 195,

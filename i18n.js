@@ -329,9 +329,9 @@
     mo.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['title', 'aria-label', 'placeholder'] });
   }
 
-  // ---------- Contenido traducido (azkar) superpuesto sobre los campos *Es ----------
-  // ZAD_AZKAR_I18N.T = { "texto en español": { fr: "...", en: "..." } } : se busca por el propio texto español,
-  // así los textos repetidos se traducen una sola vez y no depende de la numeración.
+  // ---------- Contenido traducido superpuesto sobre los campos *Es ----------
+  // La traducción fr/en va guardada DIRECTAMENTE en cada dato (titleFr/titleEn, explanationFr/explanationEn, noteFr…, proof.esFr/refFr/gradeFr…).
+  // Ya no hay diccionarios de contenido: si falta el campo fr/en, se muestra el español.
   var FIELDS_ITEM = ['subtitleEs', 'explanationEs', 'noteBeforeEs', 'noteAfterEs', 'noteEs', 'sourceNameEs', 'sharhEs', 'sharhLabEs'];
   function pick(T, es, l) { var e = T && es && T[es]; return (e && e[l]) || es; }
   function applyContent(groups, T, l) {
@@ -356,16 +356,21 @@
           ['es', 'refEs', 'gradeEs'].forEach(function (k) {
             if (pf.__es[k] === undefined) return;
             // La prueba coránica (proof.es) puede traer su traducción directa en proof.esFr / proof.esEn.
-            var d2 = (k === 'es' && (l === 'fr' || l === 'en')) ? pf['es' + (l === 'fr' ? 'Fr' : 'En')] : undefined;
+            var d2 = (l === 'fr' || l === 'en') ? pf[(k === 'es' ? 'es' : k.slice(0, -2)) + (l === 'fr' ? 'Fr' : 'En')] : undefined;
             pf[k] = (d2 !== undefined && d2 !== '') ? d2 : pick(T, pf.__es[k], l);
           });
         }
-        if (it.xref && it.xref.phraseEs) { if (!it.xref.__es) it.xref.__es = it.xref.phraseEs; it.xref.phraseEs = pick(T, it.xref.__es, l); }
+        if (it.xref && it.xref.phraseEs) {
+          if (!it.xref.__es) it.xref.__es = it.xref.phraseEs;
+          var dx = (l === 'fr' || l === 'en') ? it.xref['phrase' + (l === 'fr' ? 'Fr' : 'En')] : undefined;
+          it.xref.phraseEs = (dx !== undefined && dx !== '') ? dx : pick(T, it.xref.__es, l);
+        }
         if (it.table) {
           var tb = it.table;
           if (!tb.__es) tb.__es = { t: tb.titleEs, h: (tb.headEs || []).slice() };
-          if (tb.__es.t) tb.titleEs = pick(T, tb.__es.t, l);
-          if (tb.__es.h.length) tb.headEs = tb.__es.h.map(function (h) { return pick(T, h, l); });
+          var sx = (l === 'fr' || l === 'en') ? (l === 'fr' ? 'Fr' : 'En') : '';
+          if (tb.__es.t) tb.titleEs = (sx && tb['title' + sx]) || pick(T, tb.__es.t, l);
+          if (tb.__es.h.length) tb.headEs = (sx && tb['head' + sx]) || tb.__es.h.map(function (h) { return pick(T, h, l); });
         }
       });
     });
@@ -382,13 +387,15 @@
     if (typeof qalbData !== 'undefined') applyContent(qalbData, T, useL);
     if (typeof rosarioData !== 'undefined') applyContent(rosarioData, T, useL);
     if (typeof ahwalData !== 'undefined') applyContent(ahwalData, T, useL);
-    var mod = window.ZadSectionModules && window.ZadSectionModules.azkar;
-    if (mod && mod.folders) {
+    Object.keys(window.ZadSectionModules || {}).forEach(function (mk) {
+      var mod = window.ZadSectionModules[mk];
+      if (!mod || !mod.folders || mk === 'ahwal') return;
       mod.folders.forEach(function (f) {
         if (!f.__es) f.__es = f.titleEs;
-        f.titleEs = pick(T, f.__es, useL);
+        var df = (useL === 'fr' || useL === 'en') ? f['title' + (useL === 'fr' ? 'Fr' : 'En')] : undefined;
+        f.titleEs = (df !== undefined && df !== '') ? df : pick(T, f.__es, useL);
       });
-    }
+    });
     // Situaciones: carpetas (título/subtítulo) y subtítulos de grupo con traducción directa en el propio archivo.
     var ah = window.ZadSectionModules && window.ZadSectionModules.ahwal;
     if (ah) {

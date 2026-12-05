@@ -4,6 +4,8 @@ const ruqyahData = [
         "id": "ruqyah_shariyah_healing",
         "titleAr": "الرُّقْيَةُ الشَّرْعِيَّةُ لِلشِّفَاءِ",
         "titleEs": "Ruqyah Shariyah para la Curación",
+        "titleFr": "Ruqyah chariyah pour la guérison",
+        "titleEn": "Sharʿi Ruqyah for Healing",
         "items": [
           {
             "itemNumber": 1,
@@ -264,6 +266,8 @@ const ruqyahData = [
         "id": "ruqyah_shariyah_complete_healing",
         "titleAr": "الرُّقْيَةُ الشَّرْعِيَّةُ لِعِلَاجِ السِّحْرِ وَالْمَسِّ وَالْعَيْنِ وَالْحَسَدِ",
         "titleEs": "Ruqyah Shariyah Completa para el Tratamiento de la Brujería, la Posesión, el Mal de Ojo y la Envidia",
+        "titleFr": "Ruqyah chariyah complète pour le traitement de la sorcellerie, de la possession, du mauvais œil et de l'envie",
+        "titleEn": "Complete Sharʿi Ruqyah for the Treatment of Sorcery, Possession, the Evil Eye and Envy",
         "items": [
           {
             "itemNumber": 17,
@@ -595,6 +599,8 @@ const ruqyahData = [
         "id": "ruqyah_bayt",
         "titleAr": "رُقْيَةُ الْبَيْتِ",
         "titleEs": "Ruqya de la casa",
+        "titleFr": "Ruqya de la maison",
+        "titleEn": "Ruqyah of the House",
         "items": [
           {
             "itemNumber": 37,

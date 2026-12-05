@@ -4,6 +4,8 @@ const adyaData = [
   id: 'adya_quraniya',
   titleAr: 'الْأَدْعِيَةُ الْقُرْآنِيَّةُ',
   titleEs: 'Súplicas del Corán',
+  titleFr: "Invocations du Coran",
+  titleEn: "Supplications from the Quran",
   items: [
     {
       "itemNumber": 1,
@@ -51,6 +53,8 @@ const adyaData = [
       text: "﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ ٨﴾",
       latin: "Rabbanā lā tuzigh qulūbanā baʿda idh hadaytanā wa hab lanā min ladunka raḥmah, innaka Antal-Wahhāb.",
       explanationEs: "«¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado y concédenos una misericordia de Tu parte. Tú eres el Dadivoso.»",
+      explanationFr: "Seigneur ! Ne fais pas dévier nos cœurs après nous avoir guidés ; donne- nous Ta grâce, car c’est Toi le Suprême Donateur ! — Fondation Montada",
+      explanationEn: "“Our Lord, do not let our hearts deviate after You have guided us, and grant us Your mercy; for You are the Munificent Bestower. — Translation by Rowwad Translation Center",
       "note": "سورة آل عمران الآية 8",
       "noteEs": "Corán 3:8",
       "noteFr": "Coran 3:8",
@@ -103,6 +107,8 @@ const adyaData = [
       text: "﴿رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلۡتَ وَٱتَّبَعۡنَا ٱلرَّسُولَ فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ ٥٣﴾",
       latin: "Rabbanā āmannā bimā anzalta wat-tabaʿnar-Rasūla fak-tubnā maʿash-shāhidīn.",
       explanationEs: "«¡Señor nuestro! Creemos en lo que has revelado y seguimos al Mensajero. Cuéntanos entre los que dan testimonio de fe».",
+      explanationFr: "« Seigneur ! Nous avons cru à ce que Tu as fait descendre (en révélation) et nous avons suivi le Messager. Inscris-nous donc au nombre des témoins. » — Fondation Montada",
+      explanationEn: "“Our Lord, we believe in what You have sent down and we follow the messenger; so count us among those who bear witness [to the truth].” — Translation by Rowwad Translation Center",
       "note": "سورة آل عمران الآية 53",
       "noteEs": "Corán 3:53",
       "noteFr": "Coran 3:53",
@@ -426,6 +432,8 @@ const adyaData = [
     id: 'adya_nabawiya',
   titleAr: 'أَدْعِيَةٌ نَبَوِيَّةٌ مَأْثُورَةٌ',
   titleEs: 'Súplicas Proféticas (Del Hadiz)',
+  titleFr: "Invocations prophétiques (du Hadith)",
+  titleEn: "Prophetic Supplications (from the Hadith)",
   items: [
     {
       "itemNumber": 32,
@@ -1018,6 +1026,8 @@ const adyaData = [
   id: 'adya_anbiya',
   titleAr: 'أَدْعِيَةُ الْأَنْبِيَاءِ',
   titleEs: 'Súplicas de los Profetas',
+  titleFr: "Invocations des Prophètes",
+  titleEn: "Supplications of the Prophets",
   items: [
     {
       "itemNumber": 71,
@@ -1536,6 +1546,8 @@ const adyaData = [
   id: 'adya_hamd_shukr',
   titleAr: 'أَدْعِيَةُ الْحَمْدِ وَالشُّكْرِ',
   titleEs: 'Súplicas de Alabanza y Gratitud',
+  titleFr: "Invocations de louange et de gratitude",
+  titleEn: "Supplications of Praise and Gratitude",
   items: [
     {
       "itemNumber": 382,
@@ -1753,6 +1765,8 @@ const adyaData = [
   id: 'adya_rizq',
   titleAr: 'أَدْعِيَةُ الرِّزْقِ وَقَضَاءِ الدَّيْنِ',
   titleEs: 'Súplicas para el Sustento y las Deudas',
+  titleFr: "Invocations pour la subsistance et les dettes",
+  titleEn: "Supplications for Provision and Debts",
   items: [
     {
       "itemNumber": 105,
@@ -2090,6 +2104,8 @@ const adyaData = [
   id: 'adya_usra_abnaa',
   titleAr: 'أَدْعِيَةُ الْأُسْرَةِ وَالْأَبْنَاءِ',
   titleEs: 'Súplicas para la Familia y los Hijos',
+  titleFr: "Invocations pour la famille et les enfants",
+  titleEn: "Supplications for Family and Children",
   items: [
     {
       "itemNumber": 127,
@@ -2262,6 +2278,8 @@ const adyaData = [
   id: 'adya_tawba_maghfirah',
   titleAr: 'أَدْعِيَةُ التَّوْبَةِ وَالْمَغْفِرَةِ',
   titleEs: 'Súplicas para el Arrepentimiento y el Perdón',
+  titleFr: "Invocations pour le repentir et le pardon",
+  titleEn: "Supplications for Repentance and Forgiveness",
   items: [
     {
       "itemNumber": 138,
@@ -2283,6 +2301,8 @@ const adyaData = [
       text: "﴿رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي﴾",
       latin: "Rabbi innī ẓalamtu nafsī fagh-fir lī.",
       explanationEs: "Dijo: «¡Señor mío! He sido injusto conmigo mismo, perdóname.» Y Él lo perdonó, porque Él es el Indulgente, el Misericordioso. (Al-Qasas: 16)",
+      explanationFr: "« Seigneur, je me suis lésé moi-même, veuille me pardonner. » Et Il lui pardonna. Car Il est l’Absoluteur, le Tout Miséricordieux. — Fondation Montada",
+      explanationEn: "Dijo: «¡Señor mío! He sido injusto conmigo mismo, perdóname.» Y Él lo perdonó, porque Él es el Indulgente, el Misericordioso. (Al-Qasas: 16)",
       "note": "سورة القصص من الآية 16",
       "noteEs": "Corán 28:16 (fragmento)",
       "noteFr": "Coran 28:16 (extrait)",
@@ -2399,6 +2419,8 @@ const adyaData = [
       text: "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       latin: "Lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
       explanationEs: "«No hay otra divinidad excepto Tú; ¡glorificado seas! Ciertamente he sido de los injustos.» (Al-Anbiya: 87)",
+      explanationFr: "« Il n'y a d'autre divinité que Toi ; gloire à Toi ! J'ai certes été parmi les injustes. » (Al-Anbiya : 87)",
+      explanationEn: "“There is no deity except You; glory be to You! Indeed, I have been among the wrongdoers.” (Al-Anbiya: 87)",
       "note": "سورة الأنبياء الآية 87",
       "noteEs": "Corán 21:87",
       "noteFr": "Coran 21:87",
@@ -2861,12 +2883,16 @@ const adyaData = [
   id: 'adya_walidayn_ahya',
   titleAr: 'أَدْعِيَةٌ لِلْوَالِدَيْنِ الْأَحْيَاءِ',
   titleEs: 'Súplicas para los Padres Vivos',
+  titleFr: "Invocations pour les parents vivants",
+  titleEn: "Supplications for Living Parents",
   items: [
     {
       "itemNumber": 178,
       text: "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       latin: "Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       explanationEs: "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 41)",
+      explanationFr: "« Seigneur ! Accorde-moi le pardon ainsi qu’à mes parents et aux croyants le jour où seront dressés les comptes. » — Fondation Montada",
+      explanationEn: "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 41)",
       "note": "سورة إبراهيم الآية 41",
       "noteEs": "Corán 14:41",
       "noteFr": "Coran 14:41",
@@ -3374,6 +3400,8 @@ const adyaData = [
   id: 'adya_walidayn_mutawaffiyn',
   titleAr: 'أَدْعِيَةُ الْوَالِدَيْنِ الْمُتَوَفَّيْنِ',
   titleEs: 'Súplicas para los Padres Fallecidos',
+  titleFr: "Invocations pour les parents défunts",
+  titleEn: "Supplications for Deceased Parents",
   items: [
     {
       "itemNumber": 212,
@@ -3395,6 +3423,8 @@ const adyaData = [
       text: "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠ رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       latin: "Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī Rabbanā wa taqabbal duʿāʾ. Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       explanationEs: "¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica. ¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 40-41)",
+      explanationFr: "« Ô Seigneur ! Fais que je sois assidu à accomplir la Çalât et qu’une bonne partie de mes descendants (le soit aussi), Seigneur, exauce mes prières ! Seigneur ! Accorde-moi le pardon ainsi qu’à mes parents et aux croyants le jour où seront dressés les comptes. » — Fondation Montada",
+      explanationEn: "¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica. ¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 40-41)",
       "note": "سورة إبراهيم الآيات 40-41",
       "noteEs": "Corán 14:40-41",
       "noteFr": "Coran 14:40-41",
@@ -3947,6 +3977,8 @@ const adyaData = [
   id: 'adya_hamm_huzn',
   titleAr: 'أَدْعِيَةُ الْهَمِّ وَالْحَزَنِ',
   titleEs: 'Súplicas para la Ansiedad y la Tristeza',
+  titleFr: "Invocations pour l'anxiété et la tristesse",
+  titleEn: "Supplications for Anxiety and Sadness",
   items: [
     {
       "itemNumber": 250,
@@ -4299,6 +4331,8 @@ const adyaData = [
   id: 'adya_karb_shidda',
   titleAr: 'أَدْعِيَةُ الْكَرْبِ وَالشِّدَّةِ',
   titleEs: 'Súplicas para la Angustia y la Dificultad',
+  titleFr: "Invocations pour la détresse et la difficulté",
+  titleEn: "Supplications for Distress and Hardship",
   items: [
     {
       "itemNumber": 273,
@@ -4477,6 +4511,8 @@ const adyaData = [
   id: 'adya_ihtidar',
   titleAr: 'عِنْدَ الِاحْتِضَارِ وَالْوَفَاةِ',
   titleEs: 'Cuando alguien está a punto de morir y al fallecer',
+  titleFr: "Lorsque quelqu'un est sur le point de mourir et au moment du décès",
+  titleEn: "When someone is about to die and at the moment of death",
   items: [
         {
           "itemNumber": 359,
@@ -4608,6 +4644,8 @@ const adyaData = [
   id: 'adya_ba3d_dafn',
   titleAr: 'بَعْدَ الدَّفْنِ وَعِنْدَ الْقَبْرِ',
   titleEs: 'Después del entierro y junto a la tumba',
+  titleFr: "Après l'enterrement et près de la tombe",
+  titleEn: "After the burial and beside the grave",
   items: [
         {
           "itemNumber": 365,
@@ -4688,6 +4726,8 @@ const adyaData = [
   id: 'adya_lilmawta',
   titleAr: 'لِلْمَوْتَى دَائِمًا',
   titleEs: 'Súplicas por los difuntos, en todo momento',
+  titleFr: "Invocations pour les défunts, à tout moment",
+  titleEn: "Supplications for the deceased, at any time",
   items: [
         {
           "itemNumber": 369,
@@ -4824,6 +4864,8 @@ const adyaData = [
   id: 'adya_atfal_mawta',
   titleAr: 'لِلْأَطْفَالِ الَّذِينَ مَاتُوا قَبْلَ الْبُلُوغِ',
   titleEs: 'Por los niños fallecidos antes de la pubertad',
+  titleFr: "Pour les enfants décédés avant la puberté",
+  titleEn: "For children who died before puberty",
   items: [
         {
           "itemNumber": 375,
@@ -4885,6 +4927,8 @@ const adyaData = [
   id: 'adya_musiba',
   titleAr: 'الْمُصِيبَةُ وَالتَّعْزِيَةُ',
   titleEs: 'La desgracia y el pésame',
+  titleFr: "Le malheur et les condoléances",
+  titleEn: "Misfortune and condolences",
   items: [
         {
           "itemNumber": 380,
@@ -4930,6 +4974,8 @@ const adyaData = [
   id: 'adya_qunut',
   titleAr: 'أَدْعِيَةُ الْقُنُوتِ',
   titleEs: 'Dua al-Qunut',
+  titleFr: "Dua al-Qunut",
+  titleEn: "Dua al-Qunut",
   items: [
       {
         "itemNumber": 286,
@@ -5752,7 +5798,7 @@ const adyaAhwalGroups = [
   { id: "sit_anger", isSituation: true, titleAr: "أَنَا غَاضِبٌ", titleEs: "Estoy enfadado", refs: ["azkar|muamala|211", "azkar|waswasa|149", "azkar|waswasa|150", "azkar|waswasa|151", "azkar|waswasa|152", "azkar|waswasa|153", "azkar|waswasa|154", "azkar|waswasa|155", "azkar|himayat_din|166", "munajat|refugio|175", "munajat|refugio|176"], items: [] },
   { id: "sit_travel", isSituation: true, titleAr: "أُرِيدُ أَنْ أُسَافِرَ", titleEs: "Voy de viaje", refs: ["azkar|safar_all|186", "azkar|safar_all|187", "azkar|safar_all|188", "azkar|safar_all|189", "azkar|safar_all|190", "azkar|safar_all|191", "azkar|safar_all|192", "azkar|safar_all|193", "azkar|safar_all|194", "azkar|safar_all|195", "azkar|safar_all|196", "azkar|safar_all|197", "munajat|refugio|183", "azkar|istikhara|135"], items: [] },
   { id: "sit_debt", isSituation: true, titleAr: "عَلَيَّ دَيْنٌ وَضِيقٌ مَالِيٌّ", titleEs: "Deudas y apuros económicos", refs: ["azkar|shadaid|156", "azkar|shadaid|157", "adya|adya_rizq|105", "adya|adya_rizq|112", "adya|adya_rizq|114", "adya|adya_rizq|117", "adya|adya_rizq|119", "adya|adya_rizq|122", "adya|adya_rizq|123", "adya|adya_rizq|126", "munajat|sustento|134", "munajat|sustento|136", "munajat|sustento|137", "munajat|sustento|139"], items: [] },
-  { id: "sit_study", isSituation: true, titleAr: "أَطْلُبُ الْعِلْمَ", titleEs: "Estudio y conocimiento", refs: ["adya|adya_quraniya|22", "azkar|sabah|20", "adya|adya_rizq|120", "adya|adya_anbiya|82", "munajat|confianza|73"], items: [] },
+  { id: "sit_study", isSituation: true, titleAr: "أَطْلُبُ الْعِلْمَ", titleEs: "Estudio y conocimiento", titleFr: "Étude et savoir", titleEn: "Study and knowledge", refs: ["adya|adya_quraniya|22", "azkar|sabah|20", "adya|adya_rizq|120", "adya|adya_anbiya|82", "munajat|confianza|73"], items: [] },
   { id: "sit_injustice", isSituation: true, titleAr: "أَنَا مَظْلُومٌ", titleEs: "Sufro una injusticia", refs: ["azkar|karb_khawf|139", "azkar|karb_khawf|141", "adya|adya_karb_shidda|279", "adya|adya_karb_shidda|280", "adya|adya_karb_shidda|281", "munajat|alivio|120", "munajat|alivio|121", "munajat|alivio|123", "munajat|confianza|64", "munajat|confianza|65", "munajat|confianza|66", "munajat|confianza|67"], items: [] }
 ];
 

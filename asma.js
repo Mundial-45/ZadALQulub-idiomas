@@ -4,6 +4,8 @@
         "id": "asma_intro",
         "titleAr": "مُقَدِّمَةٌ",
         "titleEs": "Introducción",
+        "titleFr": "Introduction",
+        "titleEn": "Introduction",
         "items": [
           {
             "isInfo": true,
@@ -19,6 +21,8 @@
         "id": "asma_1_25",
         "titleAr": "الْأَسْمَاءُ مِنْ 1 إِلَى 25",
         "titleEs": "Nombres 1–25",
+        "titleFr": "Noms 1–25",
+        "titleEn": "Names 1–25",
         "items": [
           {
             "itemNumber": 1,
@@ -39,7 +43,9 @@
               "esFr": "Je suis Allah. Il n’est de divinité en droit d’être adorée que Moi. Veille à me vouer un culte exclusif et sincère et à accomplir la prière afin d’y mentionner Mon nom et de te souvenir de Moi. — Traduction de Rashid Maash",
               "esEn": "‘Indeed, I am Allah; none has the right to be worshiped except Me, so worship Me and establish prayer to remember Me. — Translation by Rowwad Translation Center",
               "refAr": "[طه: 14]",
-              "refEs": "Corán 20:14 (Ṭāhā)"
+              "refEs": "Corán 20:14 (Ṭāhā)",
+              "refFr": "Coran 20:14 (Ṭāhā)",
+              "refEn": "Quran 20:14 (Ṭāhā)"
             }
           },
           {
@@ -61,7 +67,9 @@
               "esFr": "Dis : « Allah est la seule et unique divinité. — Traduction de Rashid Maash",
               "esEn": "Say: “He is Allah, the One; — Translation by Rowwad Translation Center",
               "refAr": "[الإخلاص: 1]",
-              "refEs": "Corán 112:1 (Al-Ikhlāṣ)"
+              "refEs": "Corán 112:1 (Al-Ikhlāṣ)",
+              "refFr": "Coran 112:1 (Al-Ikhlāṣ)",
+              "refEn": "Quran 112:1 (Al-Ikhlāṣ)"
             }
           },
           {
@@ -83,7 +91,9 @@
               "esFr": "Glorifie le nom de ton Seigneur, le Très Haut, — Traduction de Rashid Maash",
               "esEn": "Glorify the name of your Lord, the Most High, — Translation by Rowwad Translation Center",
               "refAr": "[الأعلى: 1]",
-              "refEs": "Corán 87:1 (Al-Aʿlā)"
+              "refEs": "Corán 87:1 (Al-Aʿlā)",
+              "refFr": "Coran 87:1 (Al-A‘lā)",
+              "refEn": "Quran 87:1 (Al-A‘lā)"
             }
           },
           {
@@ -105,7 +115,9 @@
               "esFr": "Lis ! Ton Seigneur est toute bonté, — Traduction de Rashid Maash",
               "esEn": "Read, and your Lord is the Most Generous, — Translation by Rowwad Translation Center",
               "refAr": "[العلق: 3]",
-              "refEs": "Corán 96:3 (Al-ʿAlaq)"
+              "refEs": "Corán 96:3 (Al-ʿAlaq)",
+              "refFr": "Coran 96:3 (Al-‘Alaq)",
+              "refEn": "Quran 96:3 (Al-‘Alaq)"
             }
           },
           {
@@ -127,7 +139,9 @@
               "esFr": "Votre Dieu est un dieu unique. Il n’est de divinité digne d’être adorée que Lui, le Tout Miséricordieux, le Très Miséricordieux. — Traduction de Rashid Maash",
               "esEn": "And your god is one God. None has the right to be worshiped except Him – the Most Compassionate, the Most Merciful. — Translation by Rowwad Translation Center",
               "refAr": "[البقرة: 163]",
-              "refEs": "Corán 2:163 (Al-Baqarah)"
+              "refEs": "Corán 2:163 (Al-Baqarah)",
+              "refFr": "Coran 2:163 (Al-Baqarah)",
+              "refEn": "Quran 2:163 (Al-Baqarah)"
             }
           },
           {
@@ -149,7 +163,9 @@
               "esFr": "Il est le Premier et le Dernier, l’Apparent et l’Occulte, et Il a une parfaite connaissance de toute chose. — Traduction de Rashid Maash",
               "esEn": "He is the First and the Last, the Manifest and the Hidden, and He is All-Knowing of everything. — Translation by Rowwad Translation Center",
               "refAr": "[الحديد: 3]",
-              "refEs": "Corán 57:3 (Al-Ḥadīd)"
+              "refEs": "Corán 57:3 (Al-Ḥadīd)",
+              "refFr": "Coran 57:3 (Al-Ḥadīd)",
+              "refEn": "Quran 57:3 (Al-Ḥadīd)"
             }
           },
           {
@@ -171,7 +187,9 @@
               "esFr": "Il est le Premier et le Dernier, l’Apparent et l’Occulte, et Il a une parfaite connaissance de toute chose. — Traduction de Rashid Maash",
               "esEn": "He is the First and the Last, the Manifest and the Hidden, and He is All-Knowing of everything. — Translation by Rowwad Translation Center",
               "refAr": "[الحديد: 3]",
-              "refEs": "Corán 57:3 (Al-Ḥadīd)"
+              "refEs": "Corán 57:3 (Al-Ḥadīd)",
+              "refFr": "Coran 57:3 (Al-Ḥadīd)",
+              "refEn": "Quran 57:3 (Al-Ḥadīd)"
             }
           },
           {
@@ -193,7 +211,9 @@
               "esFr": "Il est le Premier et le Dernier, l’Apparent et l’Occulte, et Il a une parfaite connaissance de toute chose. — Traduction de Rashid Maash",
               "esEn": "He is the First and the Last, the Manifest and the Hidden, and He is All-Knowing of everything. — Translation by Rowwad Translation Center",
               "refAr": "[الحديد: 3]",
-              "refEs": "Corán 57:3 (Al-Ḥadīd)"
+              "refEs": "Corán 57:3 (Al-Ḥadīd)",
+              "refFr": "Coran 57:3 (Al-Ḥadīd)",
+              "refEn": "Quran 57:3 (Al-Ḥadīd)"
             }
           },
           {
@@ -215,7 +235,9 @@
               "esFr": "Il est le Premier et le Dernier, l’Apparent et l’Occulte, et Il a une parfaite connaissance de toute chose. — Traduction de Rashid Maash",
               "esEn": "He is the First and the Last, the Manifest and the Hidden, and He is All-Knowing of everything. — Translation by Rowwad Translation Center",
               "refAr": "[الحديد: 3]",
-              "refEs": "Corán 57:3 (Al-Ḥadīd)"
+              "refEs": "Corán 57:3 (Al-Ḥadīd)",
+              "refFr": "Coran 57:3 (Al-Ḥadīd)",
+              "refEn": "Quran 57:3 (Al-Ḥadīd)"
             }
           },
           {
@@ -237,7 +259,9 @@
               "esFr": "C’est Lui le vrai Dieu, le Créateur qui tire toute chose du néant en lui donnant la forme qu’Il veut. Il possède les noms les plus sublimes. Tout ce qui se trouve dans les cieux et sur la terre célèbre Sa gloire. Il est le Tout-Puissant, l’infiniment Sage. — Traduction de Rashid Maash",
               "esEn": "He is Allah, the Creator, the Maker, the Fashioner. He has the most beautiful names. All that is in the heavens and earth glorifies Him, for He is the All-Mighty, the All-Wise. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 24]",
-              "refEs": "Corán 59:24 (Al-Ḥashr)"
+              "refEs": "Corán 59:24 (Al-Ḥashr)",
+              "refFr": "Coran 59:24 (Al-Ḥashr)",
+              "refEn": "Quran 59:24 (Al-Ḥashr)"
             }
           },
           {
@@ -259,7 +283,9 @@
               "esFr": "Nous L’implorions humblement sur terre. Il est le Bienfaiteur, le Très Miséricordieux. » — Traduction de Rashid Maash",
               "esEn": "Indeed, we used to call upon Him before. He is indeed the Most Kind, the Most Merciful.” — Translation by Rowwad Translation Center",
               "refAr": "[الطور: 28]",
-              "refEs": "Corán 52:28 (Aṭ-Ṭūr)"
+              "refEs": "Corán 52:28 (Aṭ-Ṭūr)",
+              "refFr": "Coran 52:28 (Aṭ-Ṭūr)",
+              "refEn": "Quran 52:28 (Aṭ-Ṭūr)"
             }
           },
           {
@@ -281,7 +307,9 @@
               "esFr": "Votre création et votre résurrection à tous ne Lui sont pas plus difficiles que celles d’un seul être. Allah entend tout et voit tout. — Traduction de Rashid Maash",
               "esEn": "Your creation and resurrection is only like that of a single soul. Indeed, Allah is All-Hearing, All Seeing. — Translation by Rowwad Translation Center",
               "refAr": "[لقمان: 28]",
-              "refEs": "Corán 31:28 (Luqmān)"
+              "refEs": "Corán 31:28 (Luqmān)",
+              "refFr": "Coran 31:28 (Luqmān)",
+              "refEn": "Quran 31:28 (Luqmān)"
             }
           },
           {
@@ -303,7 +331,9 @@
               "esFr": "célèbre, par les louanges, la gloire de ton Seigneur et implore Son pardon. Il accepte toujours le repentir de Ses serviteurs dévoués. — Traduction de Rashid Maash",
               "esEn": "then glorify the praise of your Lord, and ask His forgiveness. Indeed, He is ever Accepting of Repentance. — Translation by Rowwad Translation Center",
               "refAr": "[النصر: 3]",
-              "refEs": "Corán 110:3 (An-Naṣr)"
+              "refEs": "Corán 110:3 (An-Naṣr)",
+              "refFr": "Coran 110:3 (An-Naṣr)",
+              "refEn": "Quran 110:3 (An-Naṣr)"
             }
           },
           {
@@ -325,7 +355,9 @@
               "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
               "esEn": "He is Allah; none has the right to be worshiped except Him, the Sovereign, the Most Holy, the Most Perfect, the Granter of Security, the Watcher over all, the All-Mighty, the Compeller, the Supreme. Glory be to Allah far above what they associate with Him. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 23]",
-              "refEs": "Corán 59:23 (Al-Ḥashr)"
+              "refEs": "Corán 59:23 (Al-Ḥashr)",
+              "refFr": "Coran 59:23 (Al-Ḥashr)",
+              "refEn": "Quran 59:23 (Al-Ḥashr)"
             }
           },
           {
@@ -347,7 +379,9 @@
               "esFr": "Il n’est pas d’homme qui ne soit surveillé. — Traduction de Rashid Maash",
               "esEn": "there is no soul except that there is a watcher over it. — Translation by Rowwad Translation Center",
               "refAr": "[الطارق: 4]",
-              "refEs": "Corán 86:4 (Aṭ-Ṭāriq)"
+              "refEs": "Corán 86:4 (Aṭ-Ṭāriq)",
+              "refFr": "Coran 86:4 (Aṭ-Ṭāriq)",
+              "refEn": "Quran 86:4 (Aṭ-Ṭāriq)"
             }
           },
           {
@@ -369,7 +403,9 @@
               "esFr": "Lorsqu’un salut vous est adressé, adressez en retour une salutation plus chaleureuse ou contentez-vous simplement de rendre le salut. Allah tient le compte de toute chose. — Traduction de Rashid Maash",
               "esEn": "When you are given a greeting, respond with a better greeting or return the same. Indeed, Allah is the Reckoner of all things. — Translation by Rowwad Translation Center",
               "refAr": "[النساء: 86]",
-              "refEs": "Corán 4:86 (An-Nisāʾ)"
+              "refEs": "Corán 4:86 (An-Nisāʾ)",
+              "refFr": "Coran 4:86 (An-Nisā’)",
+              "refEn": "Quran 4:86 (An-Nisā’)"
             }
           },
           {
@@ -391,7 +427,9 @@
               "esFr": "Il n’avait pourtant aucun pouvoir sur eux, mais Nous voulions distinguer ceux qui avaient foi en l’au-delà de ceux que la vie après la mort laissait sceptiques. Ton Seigneur veille à toute chose. — Traduction de Rashid Maash",
               "esEn": "even though he had no authority over them, except that We might distinguish those who believe in the Hereafter from those who are in doubt about it. Your Lord is Watchful over all things.” — Translation by Rowwad Translation Center",
               "refAr": "[سبأ: 21]",
-              "refEs": "Corán 34:21 (Sabaʾ)"
+              "refEs": "Corán 34:21 (Sabaʾ)",
+              "refFr": "Coran 34:21 (Saba’)",
+              "refEn": "Quran 34:21 (Saba’)"
             }
           },
           {
@@ -413,7 +451,9 @@
               "esFr": "Abraham dit : « Que la paix soit avec toi ! J’implorerai pour toi le pardon de mon Seigneur qui s’est toujours montré d’une grande bonté envers moi. — Traduction de Rashid Maash",
               "esEn": "Abraham said, “Peace be on you. I will seek my Lord’s forgiveness for you. Indeed, He is Most Gracious to me. — Translation by Rowwad Translation Center",
               "refAr": "[مريم: 47]",
-              "refEs": "Corán 19:47 (Maryam)"
+              "refEs": "Corán 19:47 (Maryam)",
+              "refFr": "Coran 19:47 (Maryam)",
+              "refEn": "Quran 19:47 (Maryam)"
             }
           },
           {
@@ -435,7 +475,9 @@
               "esFr": "Il en est ainsi parce qu’Allah est la véritable divinité et qu’Il est Celui qui redonnera vie aux morts et qui a pouvoir sur toute chose, — Traduction de Rashid Maash",
               "esEn": "That is because Allah is the Truth; He alone gives life to the dead, and He is the Most Capable of all things. — Translation by Rowwad Translation Center",
               "refAr": "[الحج: 6]",
-              "refEs": "Corán 22:6 (Al-Ḥajj)"
+              "refEs": "Corán 22:6 (Al-Ḥajj)",
+              "refFr": "Coran 22:6 (Al-Ḥajj)",
+              "refEn": "Quran 22:6 (Al-Ḥajj)"
             }
           },
           {
@@ -457,7 +499,9 @@
               "esFr": "Ce Jour-là, Allah leur donnera leur pleine et juste rétribution. Ils sauront alors qu’Allah est la véritable divinité et qu’Il est toute justice. — Traduction de Rashid Maash",
               "esEn": "On that Day, Allah will give them the full recompense that they deserve, and they will know that it is Allah Who is the Ultimate Truth. — Translation by Rowwad Translation Center",
               "refAr": "[النور: 25]",
-              "refEs": "Corán 24:25 (An-Nūr)"
+              "refEs": "Corán 24:25 (An-Nūr)",
+              "refFr": "Coran 24:25 (An-Nūr)",
+              "refEn": "Quran 24:25 (An-Nūr)"
             }
           },
           {
@@ -479,7 +523,9 @@
               "esFr": "Ils répondirent : « Gloire à Toi ! Nous ne savons que ce que Tu nous as enseigné. C’est Toi, en vérité, l’Omniscient, l’infiniment Sage. » — Traduction de Rashid Maash",
               "esEn": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.” — Translation by Rowwad Translation Center",
               "refAr": "[البقرة: 32]",
-              "refEs": "Corán 2:32 (Al-Baqarah)"
+              "refEs": "Corán 2:32 (Al-Baqarah)",
+              "refFr": "Coran 2:32 (Al-Baqarah)",
+              "refEn": "Quran 2:32 (Al-Baqarah)"
             }
           },
           {
@@ -501,7 +547,9 @@
               "esFr": "Si, par vos aumônes, vous faites à Allah un prêt sincère, Il vous accordera une récompense décuplée et Son pardon. Allah est Très Reconnaissant et Longanime. — Traduction de Rashid Maash",
               "esEn": "If you lend Allah a goodly loan, He will multiply it for you and forgive you, for Allah is Most Appreciative, Most Forbearing, — Translation by Rowwad Translation Center",
               "refAr": "[التغابن: 17]",
-              "refEs": "Corán 64:17 (At-Taghābun)"
+              "refEs": "Corán 64:17 (At-Taghābun)",
+              "refFr": "Coran 64:17 (At-Taghābun)",
+              "refEn": "Quran 64:17 (At-Taghābun)"
             }
           },
           {
@@ -523,7 +571,9 @@
               "esFr": "Ô hommes ! C’est vous qui avez besoin d’Allah qui, pour Sa part, peut parfaitement se passer de vous et qui est digne de toute louange. — Traduction de Rashid Maash",
               "esEn": "O people, it is you who are in need of Allah, whereas Allah is the Self-Sufficient, the Praiseworthy. — Translation by Rowwad Translation Center",
               "refAr": "[فاطر: 15]",
-              "refEs": "Corán 35:15 (Fāṭir)"
+              "refEs": "Corán 35:15 (Fāṭir)",
+              "refFr": "Coran 35:15 (Fāṭir)",
+              "refEn": "Quran 35:15 (Fāṭir)"
             }
           },
           {
@@ -545,7 +595,9 @@
               "esFr": "Allah ! point d’autre divinité que Lui, le Vivant, l’Éternel Veilleur sur Toute chose (Al-Qayyûm). — Fondation Montada",
               "esEn": "Allah: None has the right to be worshiped except Him, the Ever-Living, the All-Sustaining. — Translation by Rowwad Translation Center",
               "refAr": "[آل عمران: 2]",
-              "refEs": "Corán 3:2 (Āli ʿImrān)"
+              "refEs": "Corán 3:2 (Āli ʿImrān)",
+              "refFr": "Coran 3:2 (Āli ‘Imrān)",
+              "refEn": "Quran 3:2 (Āli ‘Imrān)"
             }
           },
           {
@@ -567,7 +619,9 @@
               "esFr": "Allah ! point d’autre divinité que Lui, le Vivant, l’Éternel Veilleur sur Toute chose (Al-Qayyûm). — Fondation Montada",
               "esEn": "Allah: None has the right to be worshiped except Him, the Ever-Living, the All-Sustaining. — Translation by Rowwad Translation Center",
               "refAr": "[آل عمران: 2]",
-              "refEs": "Corán 3:2 (Āli ʿImrān)"
+              "refEs": "Corán 3:2 (Āli ʿImrān)",
+              "refFr": "Coran 3:2 (Āli ‘Imrān)",
+              "refEn": "Quran 3:2 (Āli ‘Imrān)"
             }
           }
         ]
@@ -576,6 +630,8 @@
         "id": "asma_26_50",
         "titleAr": "الْأَسْمَاءُ مِنْ 26 إِلَى 50",
         "titleEs": "Nombres 26–50",
+        "titleFr": "Noms 26–50",
+        "titleEn": "Names 26–50",
         "items": [
           {
             "itemNumber": 26,
@@ -596,7 +652,9 @@
               "esFr": "Il règne en Maître absolu sur Ses créatures. Il est le Dieu infiniment Sage qui connaît les réalités les mieux cachées. — Traduction de Rashid Maash",
               "esEn": "He is the Vanquisher over His slaves, and He is the All-Wise, the All-Aware. — Translation by Rowwad Translation Center",
               "refAr": "[الأنعام: 18]",
-              "refEs": "Corán 6:18 (Al-Anʿām)"
+              "refEs": "Corán 6:18 (Al-Anʿām)",
+              "refFr": "Coran 6:18 (Al-An‘ām)",
+              "refEn": "Quran 6:18 (Al-An‘ām)"
             }
           },
           {
@@ -618,7 +676,9 @@
               "esFr": "C’est Lui le vrai Dieu, le Créateur qui tire toute chose du néant en lui donnant la forme qu’Il veut. Il possède les noms les plus sublimes. Tout ce qui se trouve dans les cieux et sur la terre célèbre Sa gloire. Il est le Tout-Puissant, l’infiniment Sage. — Traduction de Rashid Maash",
               "esEn": "He is Allah, the Creator, the Maker, the Fashioner. He has the most beautiful names. All that is in the heavens and earth glorifies Him, for He is the All-Mighty, the All-Wise. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 24]",
-              "refEs": "Corán 59:24 (Al-Ḥashr)"
+              "refEs": "Corán 59:24 (Al-Ḥashr)",
+              "refFr": "Coran 59:24 (Al-Ḥashr)",
+              "refEn": "Quran 59:24 (Al-Ḥashr)"
             }
           },
           {
@@ -640,7 +700,9 @@
               "esFr": "Ton Seigneur, en vérité, est le Créateur de toute chose, l’Omniscient. — Traduction de Rashid Maash",
               "esEn": "Indeed, your Lord is the Absolute Creator, the All-Knowing. — Translation by Rowwad Translation Center",
               "refAr": "[الحجر: 86]",
-              "refEs": "Corán 15:86 (Al-Ḥijr)"
+              "refEs": "Corán 15:86 (Al-Ḥijr)",
+              "refFr": "Coran 15:86 (Al-Ḥijr)",
+              "refEn": "Quran 15:86 (Al-Ḥijr)"
             }
           },
           {
@@ -662,7 +724,9 @@
               "esFr": "Il est aussi des hommes qui se sacrifient pour plaire à Allah. Or, Allah est infiniment Bon envers Ses dévoués serviteurs. — Traduction de Rashid Maash",
               "esEn": "But there are some people who sell their souls to seek Allah’s pleasure, and Allah is Most Gracious to His slaves. — Translation by Rowwad Translation Center",
               "refAr": "[البقرة: 207]",
-              "refEs": "Corán 2:207 (Al-Baqarah)"
+              "refEs": "Corán 2:207 (Al-Baqarah)",
+              "refFr": "Coran 2:207 (Al-Baqarah)",
+              "refEn": "Quran 2:207 (Al-Baqarah)"
             }
           },
           {
@@ -684,7 +748,9 @@
               "esFr": "Le Tout Clément, le Tout Miséricordieux. — Fondation Montada",
               "esEn": "the Most Compassionate, the Most Merciful, — Translation by Rowwad Translation Center",
               "refAr": "[الفاتحة: 3]",
-              "refEs": "Corán 1:3 (Al-Fātiḥah)"
+              "refEs": "Corán 1:3 (Al-Fātiḥah)",
+              "refFr": "Coran 1:3 (Al-Fātiḥah)",
+              "refEn": "Quran 1:3 (Al-Fātiḥah)"
             }
           },
           {
@@ -706,7 +772,9 @@
               "esFr": "Le Tout Clément, le Tout Miséricordieux. — Fondation Montada",
               "esEn": "the Most Compassionate, the Most Merciful, — Translation by Rowwad Translation Center",
               "refAr": "[الفاتحة: 3]",
-              "refEs": "Corán 1:3 (Al-Fātiḥah)"
+              "refEs": "Corán 1:3 (Al-Fātiḥah)",
+              "refFr": "Coran 1:3 (Al-Fātiḥah)",
+              "refEn": "Quran 1:3 (Al-Fātiḥah)"
             }
           },
           {
@@ -728,7 +796,9 @@
               "esFr": "C’est Allah, en vérité, qui est le Dispensateur de toute grâce et le Détenteur de la force et de la toute-puissance. — Traduction de Rashid Maash",
               "esEn": "Indeed, it is Allah Who is the All-Provider, Lord of Power, the Mighty. — Translation by Rowwad Translation Center",
               "refAr": "[الذاريات: 58]",
-              "refEs": "Corán 51:58 (Adh-Dhāriyāt)"
+              "refEs": "Corán 51:58 (Adh-Dhāriyāt)",
+              "refFr": "Coran 51:58 (Adh-Dhāriyāt)",
+              "refEn": "Quran 51:58 (Adh-Dhāriyāt)"
             }
           },
           {
@@ -750,7 +820,9 @@
               "esFr": "Il ne t’est plus permis de prendre d’autres femmes, quand bien même celles-ci te plairaient - sauf parmi tes esclaves -, ni de remplacer celle que tu serais amené à répudier. Allah est le témoin vigilant de toute chose. — Traduction de Rashid Maash",
               "esEn": "It is not lawful for you [O Prophet] to marry more women henceforth, nor can you replace any of them with others, even if their beauty may please you, except those bondwomen whom you own. And Allah is ever Watchful over all things. — Translation by Rowwad Translation Center",
               "refAr": "[الأحزاب: 52]",
-              "refEs": "Corán 33:52 (Al-Aḥzāb)"
+              "refEs": "Corán 33:52 (Al-Aḥzāb)",
+              "refFr": "Coran 33:52 (Al-Aḥzāb)",
+              "refEn": "Quran 33:52 (Al-Aḥzāb)"
             }
           },
           {
@@ -772,7 +844,9 @@
               "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
               "esEn": "He is Allah; none has the right to be worshiped except Him, the Sovereign, the Most Holy, the Most Perfect, the Granter of Security, the Watcher over all, the All-Mighty, the Compeller, the Supreme. Glory be to Allah far above what they associate with Him. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 23]",
-              "refEs": "Corán 59:23 (Al-Ḥashr)"
+              "refEs": "Corán 59:23 (Al-Ḥashr)",
+              "refFr": "Coran 59:23 (Al-Ḥashr)",
+              "refEn": "Quran 59:23 (Al-Ḥashr)"
             }
           },
           {
@@ -794,7 +868,9 @@
               "esFr": "Votre création et votre résurrection à tous ne Lui sont pas plus difficiles que celles d’un seul être. Allah entend tout et voit tout. — Traduction de Rashid Maash",
               "esEn": "Your creation and resurrection is only like that of a single soul. Indeed, Allah is All-Hearing, All Seeing. — Translation by Rowwad Translation Center",
               "refAr": "[لقمان: 28]",
-              "refEs": "Corán 31:28 (Luqmān)"
+              "refEs": "Corán 31:28 (Luqmān)",
+              "refFr": "Coran 31:28 (Luqmān)",
+              "refEn": "Quran 31:28 (Luqmān)"
             }
           },
           {
@@ -816,7 +892,9 @@
               "esFr": "Allah n’a nul besoin de vous châtier si vous vous montrez reconnaissants et devenez croyants. Allah est Très Reconnaissant et Omniscient. — Traduction de Rashid Maash",
               "esEn": "Why would Allah punish you, if you are grateful and faithful? Allah is ever Appreciative, All-Knowing. — Translation by Rowwad Translation Center",
               "refAr": "[النساء: 147]",
-              "refEs": "Corán 4:147 (An-Nisāʾ)"
+              "refEs": "Corán 4:147 (An-Nisāʾ)",
+              "refFr": "Coran 4:147 (An-Nisā’)",
+              "refEn": "Quran 4:147 (An-Nisā’)"
             }
           },
           {
@@ -838,7 +916,9 @@
               "esFr": "Si, par vos aumônes, vous faites à Allah un prêt sincère, Il vous accordera une récompense décuplée et Son pardon. Allah est Très Reconnaissant et Longanime. — Traduction de Rashid Maash",
               "esEn": "If you lend Allah a goodly loan, He will multiply it for you and forgive you, for Allah is Most Appreciative, Most Forbearing, — Translation by Rowwad Translation Center",
               "refAr": "[التغابن: 17]",
-              "refEs": "Corán 64:17 (At-Taghābun)"
+              "refEs": "Corán 64:17 (At-Taghābun)",
+              "refFr": "Coran 64:17 (At-Taghābun)",
+              "refEn": "Quran 64:17 (At-Taghābun)"
             }
           },
           {
@@ -860,7 +940,9 @@
               "esFr": "Maître absolu des cieux et de la terre. Mais Allah est, de toute chose, le témoin vigilant. — Traduction de Rashid Maash",
               "esEn": "to Whom belongs the dominion of the heavens and earth, and Allah is Witness over all things. — Translation by Rowwad Translation Center",
               "refAr": "[البروج: 9]",
-              "refEs": "Corán 85:9 (Al-Burūj)"
+              "refEs": "Corán 85:9 (Al-Burūj)",
+              "refFr": "Coran 85:9 (Al-Burūj)",
+              "refEn": "Quran 85:9 (Al-Burūj)"
             }
           },
           {
@@ -882,7 +964,9 @@
               "esFr": "Allah est le Maître dont nul ne peut se passer. — Traduction de Rashid Maash",
               "esEn": "Allah, the Eternal Refuge. — Translation by Rowwad Translation Center",
               "refAr": "[الإخلاص: 2]",
-              "refEs": "Corán 112:2 (Al-Ikhlāṣ)"
+              "refEs": "Corán 112:2 (Al-Ikhlāṣ)",
+              "refFr": "Coran 112:2 (Al-Ikhlāṣ)",
+              "refEn": "Quran 112:2 (Al-Ikhlāṣ)"
             }
           },
           {
@@ -904,7 +988,9 @@
               "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité digne d’être adorée que Lui. Il connaît le monde visible comme le monde invisible. Il est le Tout Miséricordieux, le Très Miséricordieux. — Traduction de Rashid Maash",
               "esEn": "He is Allah; none has the right to be worshiped except Him, Knower of the unseen and the seen; He is the Most Compassionate, the Most Merciful. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 22]",
-              "refEs": "Corán 59:22 (Al-Ḥashr)"
+              "refEs": "Corán 59:22 (Al-Ḥashr)",
+              "refFr": "Coran 59:22 (Al-Ḥashr)",
+              "refEn": "Quran 59:22 (Al-Ḥashr)"
             }
           },
           {
@@ -926,7 +1012,9 @@
               "esFr": "C’est Lui qui vous forme à Son gré dans les matrices de vos mères. Il n’est de divinité en droit d’être adorée que Lui, le Tout-Puissant, l’infiniment Sage. — Traduction de Rashid Maash",
               "esEn": "It is He Who shapes you in the wombs as He wills. None has the right to be worshiped except Him, the All-Mighty, the All-Wise. — Translation by Rowwad Translation Center",
               "refAr": "[آل عمران: 6]",
-              "refEs": "Corán 3:6 (Āli ʿImrān)"
+              "refEs": "Corán 3:6 (Āli ʿImrān)",
+              "refFr": "Coran 3:6 (Āli ‘Imrān)",
+              "refEn": "Quran 3:6 (Āli ‘Imrān)"
             }
           },
           {
@@ -948,7 +1036,9 @@
               "esFr": "Rends donc gloire au nom de ton Seigneur, le Très Grand ! — Fondation Montada",
               "esEn": "So glorify the Name of your Lord, the Most Great. — Translation by Rowwad Translation Center",
               "refAr": "[الواقعة: 74]",
-              "refEs": "Corán 56:74 (Al-Wāqiʿah)"
+              "refEs": "Corán 56:74 (Al-Wāqiʿah)",
+              "refFr": "Coran 56:74 (Al-Wāqi‘ah)",
+              "refEn": "Quran 56:74 (Al-Wāqi‘ah)"
             }
           },
           {
@@ -970,7 +1060,9 @@
               "esFr": "A ceux-là, Allah accordera certainement Son pardon. Allah est Très Indulgent et Très Clément. — Traduction de Rashid Maash",
               "esEn": "They are those whom Allah may pardon, for Allah is Ever-Pardoning, All-Forgiving. — Translation by Rowwad Translation Center",
               "refAr": "[النساء: 99]",
-              "refEs": "Corán 4:99 (An-Nisāʾ)"
+              "refEs": "Corán 4:99 (An-Nisāʾ)",
+              "refFr": "Coran 4:99 (An-Nisā’)",
+              "refEn": "Quran 4:99 (An-Nisā’)"
             }
           },
           {
@@ -992,7 +1084,9 @@
               "esFr": "Ils répondirent : « Gloire à Toi ! Nous ne savons que ce que Tu nous as enseigné. C’est Toi, en vérité, l’Omniscient, l’infiniment Sage. » — Traduction de Rashid Maash",
               "esEn": "They said, “Glory be to You! We have no knowledge except what You have taught us. Indeed, it is You Who are the All-Knowing, the All-Wise.” — Translation by Rowwad Translation Center",
               "refAr": "[البقرة: 32]",
-              "refEs": "Corán 2:32 (Al-Baqarah)"
+              "refEs": "Corán 2:32 (Al-Baqarah)",
+              "refFr": "Coran 2:32 (Al-Baqarah)",
+              "refEn": "Quran 2:32 (Al-Baqarah)"
             }
           },
           {
@@ -1014,7 +1108,9 @@
               "esFr": "Il en est ainsi car Allah est la seule véritable divinité, tandis que ce qu’ils invoquent en dehors de Lui n’est que vanité, et qu’Allah est le Très Haut, le Très Grand. — Traduction de Rashid Maash",
               "esEn": "That is because Allah is the Truth, and what they supplicate other than Him is false, and it is Allah Who is the Most High, the All-Great. — Translation by Rowwad Translation Center",
               "refAr": "[لقمان: 30]",
-              "refEs": "Corán 31:30 (Luqmān)"
+              "refEs": "Corán 31:30 (Luqmān)",
+              "refFr": "Coran 31:30 (Luqmān)",
+              "refEn": "Quran 31:30 (Luqmān)"
             }
           },
           {
@@ -1036,7 +1132,9 @@
               "esFr": "le Seigneur des cieux, de la terre et de ce qui se trouve entre eux, le Tout-Puissant, le Tout-Clément. » — Traduction de Rashid Maash",
               "esEn": "Lord of the heavens and earth and all that is between them, the All-Mighty, Most Forgiving.” — Translation by Rowwad Translation Center",
               "refAr": "[ص: 66]",
-              "refEs": "Corán 38:66 (Ṣād)"
+              "refEs": "Corán 38:66 (Ṣād)",
+              "refFr": "Coran 38:66 (Ṣād)",
+              "refEn": "Quran 38:66 (Ṣād)"
             }
           },
           {
@@ -1058,7 +1156,9 @@
               "esFr": "Noé dit : « Montez à bord. Qu’au nom d’Allah, l’Arche fende les flots et arrive à bon port. Mon Seigneur, en vérité, est Très Clément et Très Miséricordieux. » — Traduction de Rashid Maash",
               "esEn": "Noah said, “Board it; in the name of Allah it sails and anchors. My Lord is All-Forgiving, Most Merciful.” — Translation by Rowwad Translation Center",
               "refAr": "[هود: 41]",
-              "refEs": "Corán 11:41 (Hūd)"
+              "refEs": "Corán 11:41 (Hūd)",
+              "refFr": "Coran 11:41 (Hūd)",
+              "refEn": "Quran 11:41 (Hūd)"
             }
           },
           {
@@ -1080,7 +1180,9 @@
               "esFr": "Ô hommes ! C’est vous qui avez besoin d’Allah qui, pour Sa part, peut parfaitement se passer de vous et qui est digne de toute louange. — Traduction de Rashid Maash",
               "esEn": "O people, it is you who are in need of Allah, whereas Allah is the Self-Sufficient, the Praiseworthy. — Translation by Rowwad Translation Center",
               "refAr": "[فاطر: 15]",
-              "refEs": "Corán 35:15 (Fāṭir)"
+              "refEs": "Corán 35:15 (Fāṭir)",
+              "refFr": "Coran 35:15 (Fāṭir)",
+              "refEn": "Quran 35:15 (Fāṭir)"
             }
           },
           {
@@ -1102,7 +1204,9 @@
               "esFr": "Dis-leur encore : « Notre Seigneur nous rassemblera, puis tranchera en toute équité nos différends, Lui le Juge Suprême, l’Omniscient. » — Traduction de Rashid Maash",
               "esEn": "Say, “Our Lord will gather us together, then He will rightly judge between us, for He is the All-Knowing Judge.” — Translation by Rowwad Translation Center",
               "refAr": "[سبأ: 26]",
-              "refEs": "Corán 34:26 (Sabaʾ)"
+              "refEs": "Corán 34:26 (Sabaʾ)",
+              "refFr": "Coran 34:26 (Saba’)",
+              "refEn": "Quran 34:26 (Saba’)"
             }
           },
           {
@@ -1124,7 +1228,9 @@
               "esFr": "Celui qui a pu créer cet être n’est-Il pas capable de ressusciter les morts ?! — Traduction de Rashid Maash",
               "esEn": "Is not He able to bring the dead back to life? — Translation by Rowwad Translation Center",
               "refAr": "[القيامة: 40]",
-              "refEs": "Corán 75:40 (Al-Qiyāmah)"
+              "refEs": "Corán 75:40 (Al-Qiyāmah)",
+              "refFr": "Coran 75:40 (Al-Qiyāmah)",
+              "refEn": "Quran 75:40 (Al-Qiyāmah)"
             }
           }
         ]
@@ -1133,6 +1239,8 @@
         "id": "asma_51_81",
         "titleAr": "الْأَسْمَاءُ مِنْ 51 إِلَى 81",
         "titleEs": "Nombres 51–81",
+        "titleFr": "Noms 51–81",
+        "titleEn": "Names 51–81",
         "items": [
           {
             "itemNumber": 51,
@@ -1153,7 +1261,9 @@
               "esFr": "Il règne en Maître absolu sur Ses créatures. Il est le Dieu infiniment Sage qui connaît les réalités les mieux cachées. — Traduction de Rashid Maash",
               "esEn": "He is the Vanquisher over His slaves, and He is the All-Wise, the All-Aware. — Translation by Rowwad Translation Center",
               "refAr": "[الأنعام: 18]",
-              "refEs": "Corán 6:18 (Al-Anʿām)"
+              "refEs": "Corán 6:18 (Al-Anʿām)",
+              "refFr": "Coran 6:18 (Al-An‘ām)",
+              "refEn": "Quran 6:18 (Al-An‘ām)"
             }
           },
           {
@@ -1175,7 +1285,9 @@
               "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
               "esEn": "He is Allah; none has the right to be worshiped except Him, the Sovereign, the Most Holy, the Most Perfect, the Granter of Security, the Watcher over all, the All-Mighty, the Compeller, the Supreme. Glory be to Allah far above what they associate with Him. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 23]",
-              "refEs": "Corán 59:23 (Al-Ḥashr)"
+              "refEs": "Corán 59:23 (Al-Ḥashr)",
+              "refFr": "Coran 59:23 (Al-Ḥashr)",
+              "refEn": "Quran 59:23 (Al-Ḥashr)"
             }
           },
           {
@@ -1197,7 +1309,9 @@
               "esFr": "Tout ce qui se trouve dans les cieux et sur la terre célèbre la gloire d’Allah qui règne en Maître absolu sur la Création. Il est digne de toutes les louanges et Il a pouvoir sur toute chose. — Traduction de Rashid Maash",
               "esEn": "All that is in the heavens and all that is in the earth glorifies Allah. To Him belongs the dominion, and to Him belongs all praise, and He is Most Capable of all things. — Translation by Rowwad Translation Center",
               "refAr": "[التغابن: 1]",
-              "refEs": "Corán 64:1 (At-Taghābun)"
+              "refEs": "Corán 64:1 (At-Taghābun)",
+              "refFr": "Coran 64:1 (At-Taghābun)",
+              "refEn": "Quran 64:1 (At-Taghābun)"
             }
           },
           {
@@ -1219,7 +1333,9 @@
               "esFr": "Que ceux de Mes serviteurs qui t’interrogent sur Moi sachent que Je suis tout proche et que J’exauce quiconque M’invoque sincèrement. Qu’ils suivent donc la voie du salut en se soumettant à Mes commandements et en croyant en Moi. — Traduction de Rashid Maash",
               "esEn": "When My slaves ask you concerning Me, I am indeed near. I respond to the call of the supplicant when he calls upon Me; so they should respond to Me and believe in Me, so that they may be guided. — Translation by Rowwad Translation Center",
               "refAr": "[البقرة: 186]",
-              "refEs": "Corán 2:186 (Al-Baqarah)"
+              "refEs": "Corán 2:186 (Al-Baqarah)",
+              "refFr": "Coran 2:186 (Al-Baqarah)",
+              "refEn": "Quran 2:186 (Al-Baqarah)"
             }
           },
           {
@@ -1241,7 +1357,9 @@
               "esFr": "Les impies ne mesurent pas la vraie grandeur d’Allah qui, en vérité, est Fort et Tout-Puissant. — Traduction de Rashid Maash",
               "esEn": "They have not revered Allah the reverence He deserves. Indeed, Allah is All-Powerful, All-Mighty. — Translation by Rowwad Translation Center",
               "refAr": "[الحج: 74]",
-              "refEs": "Corán 22:74 (Al-Ḥajj)"
+              "refEs": "Corán 22:74 (Al-Ḥajj)",
+              "refFr": "Coran 22:74 (Al-Ḥajj)",
+              "refEn": "Quran 22:74 (Al-Ḥajj)"
             }
           },
           {
@@ -1263,7 +1381,9 @@
               "esFr": "Si Allah avait voulu se donner un enfant, Il l’aurait choisi parmi Ses créatures comme Il l’entend. Gloire à Lui ! Il est le Dieu unique qui a soumis l’ensemble de la Création à Son pouvoir. — Traduction de Rashid Maash",
               "esEn": "If Allah had willed to take for Himself a son, He could have chosen whatever He wished from among what He creates. Glory be to Him. He is Allah, the One, the Subjugator. — Translation by Rowwad Translation Center",
               "refAr": "[الزمر: 4]",
-              "refEs": "Corán 39:4 (Az-Zumar)"
+              "refEs": "Corán 39:4 (Az-Zumar)",
+              "refFr": "Coran 39:4 (Az-Zumar)",
+              "refEn": "Quran 39:4 (Az-Zumar)"
             }
           },
           {
@@ -1285,7 +1405,9 @@
               "esFr": "Il en est ainsi car Allah est la seule véritable divinité, tandis que ce qu’ils invoquent en dehors de Lui n’est que vanité, et qu’Allah est le Très Haut, le Très Grand. — Traduction de Rashid Maash",
               "esEn": "That is because Allah is the Truth, and what they supplicate other than Him is false, and it is Allah Who is the Most High, the All-Great. — Translation by Rowwad Translation Center",
               "refAr": "[لقمان: 30]",
-              "refEs": "Corán 31:30 (Luqmān)"
+              "refEs": "Corán 31:30 (Luqmān)",
+              "refFr": "Coran 31:30 (Luqmān)",
+              "refEn": "Quran 31:30 (Luqmān)"
             }
           },
           {
@@ -1307,7 +1429,9 @@
               "esFr": "Ô homme ! Qu’est-ce qui a bien pu t’abuser au sujet de ton noble Seigneur — Traduction de Rashid Maash",
               "esEn": "O mankind, what has lured you away from your Lord, the Most Generous, — Translation by Rowwad Translation Center",
               "refAr": "[الإنفطار: 6]",
-              "refEs": "Corán 82:6 (Al-Infiṭār)"
+              "refEs": "Corán 82:6 (Al-Infiṭār)",
+              "refFr": "Coran 82:6 (Al-Infiṭār)",
+              "refEn": "Quran 82:6 (Al-Infiṭār)"
             }
           },
           {
@@ -1329,7 +1453,9 @@
               "esFr": "Les hommes ne sauraient l’embrasser du regard, tandis que Lui-même embrasse les regards de Sa science. Il est Celui qui connaît les réalités les plus subtiles et les mieux cachées. — Traduction de Rashid Maash",
               "esEn": "No vision can encompass Him, but He encompasses all vision, and He is the Most Subtle, the All-Aware. — Translation by Rowwad Translation Center",
               "refAr": "[الأنعام: 103]",
-              "refEs": "Corán 6:103 (Al-Anʿām)"
+              "refEs": "Corán 6:103 (Al-Anʿām)",
+              "refFr": "Coran 6:103 (Al-An‘ām)",
+              "refEn": "Quran 6:103 (Al-An‘ām)"
             }
           },
           {
@@ -1351,7 +1477,9 @@
               "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
               "esEn": "He is Allah; none has the right to be worshiped except Him, the Sovereign, the Most Holy, the Most Perfect, the Granter of Security, the Watcher over all, the All-Mighty, the Compeller, the Supreme. Glory be to Allah far above what they associate with Him. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 23]",
-              "refEs": "Corán 59:23 (Al-Ḥashr)"
+              "refEs": "Corán 59:23 (Al-Ḥashr)",
+              "refFr": "Coran 59:23 (Al-Ḥashr)",
+              "refEn": "Quran 59:23 (Al-Ḥashr)"
             }
           },
           {
@@ -1373,7 +1501,9 @@
               "esFr": "Il connaît le monde visible comme le monde invisible. Il est le Très Grand, le Transcendant. — Traduction de Rashid Maash",
               "esEn": "He is the Knower of the unseen and the seen, the All-Great, the Most Exalted. — Translation by Rowwad Translation Center",
               "refAr": "[الرعد: 9]",
-              "refEs": "Corán 13:9 (Ar-Raʿd)"
+              "refEs": "Corán 13:9 (Ar-Raʿd)",
+              "refFr": "Coran 13:9 (Ar-Ra‘d)",
+              "refEn": "Quran 13:9 (Ar-Ra‘d)"
             }
           },
           {
@@ -1395,7 +1525,9 @@
               "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
               "esEn": "He is Allah; none has the right to be worshiped except Him, the Sovereign, the Most Holy, the Most Perfect, the Granter of Security, the Watcher over all, the All-Mighty, the Compeller, the Supreme. Glory be to Allah far above what they associate with Him. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 23]",
-              "refEs": "Corán 59:23 (Al-Ḥashr)"
+              "refEs": "Corán 59:23 (Al-Ḥashr)",
+              "refFr": "Coran 59:23 (Al-Ḥashr)",
+              "refEn": "Quran 59:23 (Al-Ḥashr)"
             }
           },
           {
@@ -1417,7 +1549,9 @@
               "esFr": "C’est Allah, en vérité, qui est le Dispensateur de toute grâce et le Détenteur de la force et de la toute-puissance. — Traduction de Rashid Maash",
               "esEn": "Indeed, it is Allah Who is the All-Provider, Lord of Power, the Mighty. — Translation by Rowwad Translation Center",
               "refAr": "[الذاريات: 58]",
-              "refEs": "Corán 51:58 (Adh-Dhāriyāt)"
+              "refEs": "Corán 51:58 (Adh-Dhāriyāt)",
+              "refFr": "Coran 51:58 (Adh-Dhāriyāt)",
+              "refEn": "Quran 51:58 (Adh-Dhāriyāt)"
             }
           },
           {
@@ -1439,7 +1573,9 @@
               "esFr": "Aux Thamoud, Nous avons envoyé l’un des leurs, Sâlih, qui leur dit : « Mon peuple, adorez Allah ! Vous n’avez d’autre divinité que Lui. C’est Lui qui vous a tirés de la terre et vous a permis de peupler ses contrées. Implorez Son pardon et revenez à Lui repentants. Mon Seigneur est si proche de Ses serviteurs, si prompt à exaucer leurs prières. » — Traduction de Rashid Maash",
               "esEn": "To the people of Thamūd, We sent their brother Sālih. He said, “O my people, worship Allah; you have no god except Him. It is He Who brought you into being from the earth and settled you therein. So seek His forgiveness then turn to Him in repentance, for My Lord is Ever Near, All-Responsive.” — Translation by Rowwad Translation Center",
               "refAr": "[هود: 61]",
-              "refEs": "Corán 11:61 (Hūd)"
+              "refEs": "Corán 11:61 (Hūd)",
+              "refFr": "Coran 11:61 (Hūd)",
+              "refEn": "Quran 11:61 (Hūd)"
             }
           },
           {
@@ -1461,7 +1597,9 @@
               "esFr": "le Maître du Trône à la gloire infinie, — Traduction de Rashid Maash",
               "esEn": "the Lord of the Glorious Throne; — Translation by Rowwad Translation Center",
               "refAr": "[البروج: 15]",
-              "refEs": "Corán 85:15 (Al-Burūj)"
+              "refEs": "Corán 85:15 (Al-Burūj)",
+              "refFr": "Coran 85:15 (Al-Burūj)",
+              "refEn": "Quran 85:15 (Al-Burūj)"
             }
           },
           {
@@ -1483,7 +1621,9 @@
               "esFr": "Ils doutent pourtant de la rencontre de leur Seigneur, alors que Sa science embrasse toute chose et que Son pouvoir est sans limite. — Traduction de Rashid Maash",
               "esEn": "Indeed, they are in doubt concerning the meeting with their Lord; He truly encompasses all things. — Translation by Rowwad Translation Center",
               "refAr": "[فصلت: 54]",
-              "refEs": "Corán 41:54 (Fuṣṣilat)"
+              "refEs": "Corán 41:54 (Fuṣṣilat)",
+              "refFr": "Coran 41:54 (Fuṣṣilat)",
+              "refEn": "Quran 41:54 (Fuṣṣilat)"
             }
           },
           {
@@ -1505,7 +1645,9 @@
               "esFr": "C’est Lui le vrai Dieu, le Créateur qui tire toute chose du néant en lui donnant la forme qu’Il veut. Il possède les noms les plus sublimes. Tout ce qui se trouve dans les cieux et sur la terre célèbre Sa gloire. Il est le Tout-Puissant, l’infiniment Sage. — Traduction de Rashid Maash",
               "esEn": "He is Allah, the Creator, the Maker, the Fashioner. He has the most beautiful names. All that is in the heavens and earth glorifies Him, for He is the All-Mighty, the All-Wise. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 24]",
-              "refEs": "Corán 59:24 (Al-Ḥashr)"
+              "refEs": "Corán 59:24 (Al-Ḥashr)",
+              "refFr": "Coran 59:24 (Al-Ḥashr)",
+              "refEn": "Quran 59:24 (Al-Ḥashr)"
             }
           },
           {
@@ -1527,7 +1669,9 @@
               "esFr": "dans un séjour véritablement merveilleux, auprès d’un Roi omnipotent. — Traduction de Rashid Maash",
               "esEn": "seated in honor in the presence of the Most Powerful Sovereign. — Translation by Rowwad Translation Center",
               "refAr": "[القمر: 55]",
-              "refEs": "Corán 54:55 (Al-Qamar)"
+              "refEs": "Corán 54:55 (Al-Qamar)",
+              "refFr": "Coran 54:55 (Al-Qamar)",
+              "refEn": "Quran 54:55 (Al-Qamar)"
             }
           },
           {
@@ -1549,7 +1693,9 @@
               "esFr": "Quiconque est la cause d’une bonne action obtiendra une part de la rétribution et quiconque est la cause d’une mauvaise action se chargera d’une part du péché. Allah veille à toute chose. — Traduction de Rashid Maash",
               "esEn": "Whoever intercedes in a good cause will have a share in its reward, but whoever intercedes in an evil cause will have a share in its burden. And Allah is ever Watchful over all things. — Translation by Rowwad Translation Center",
               "refAr": "[النساء: 85]",
-              "refEs": "Corán 4:85 (An-Nisāʾ)"
+              "refEs": "Corán 4:85 (An-Nisāʾ)",
+              "refFr": "Coran 4:85 (An-Nisā’)",
+              "refEn": "Quran 4:85 (An-Nisā’)"
             }
           },
           {
@@ -1571,7 +1717,9 @@
               "esFr": "Exalté soit Allah, le seul et véritable Souverain ! Il n’est de divinité digne d’être adorée que Lui, Maître du Trône sublime. — Traduction de Rashid Maash",
               "esEn": "Exalted is Allah, the True Sovereign! None has the right to be worshiped except Him, the Lord of the Honorable Throne. — Translation by Rowwad Translation Center",
               "refAr": "[المؤمنون: 116]",
-              "refEs": "Corán 23:116 (Al-Muʾminūn)"
+              "refEs": "Corán 23:116 (Al-Muʾminūn)",
+              "refFr": "Coran 23:116 (Al-Mu’minūn)",
+              "refEn": "Quran 23:116 (Al-Mu’minūn)"
             }
           },
           {
@@ -1593,7 +1741,9 @@
               "esFr": "dans un séjour véritablement merveilleux, auprès d’un Roi omnipotent. — Traduction de Rashid Maash",
               "esEn": "seated in honor in the presence of the Most Powerful Sovereign. — Translation by Rowwad Translation Center",
               "refAr": "[القمر: 55]",
-              "refEs": "Corán 54:55 (Al-Qamar)"
+              "refEs": "Corán 54:55 (Al-Qamar)",
+              "refFr": "Coran 54:55 (Al-Qamar)",
+              "refEn": "Quran 54:55 (Al-Qamar)"
             }
           },
           {
@@ -1615,7 +1765,9 @@
               "esFr": "Mais s’ils persistent, alors sachez qu’Allah est votre Maître. Quel bon Maître et quel excellent Protecteur ! — Traduction de Rashid Maash",
               "esEn": "But if they turn away, then know that Allah is your Protector. What an excellent Protector and an excellent Helper! — Translation by Rowwad Translation Center",
               "refAr": "[الأنفال: 40]",
-              "refEs": "Corán 8:40 (Al-Anfāl)"
+              "refEs": "Corán 8:40 (Al-Anfāl)",
+              "refFr": "Coran 8:40 (Al-Anfāl)",
+              "refEn": "Quran 8:40 (Al-Anfāl)"
             }
           },
           {
@@ -1637,7 +1789,9 @@
               "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
               "esEn": "He is Allah; none has the right to be worshiped except Him, the Sovereign, the Most Holy, the Most Perfect, the Granter of Security, the Watcher over all, the All-Mighty, the Compeller, the Supreme. Glory be to Allah far above what they associate with Him. — Translation by Rowwad Translation Center",
               "refAr": "[الحشر: 23]",
-              "refEs": "Corán 59:23 (Al-Ḥashr)"
+              "refEs": "Corán 59:23 (Al-Ḥashr)",
+              "refFr": "Coran 59:23 (Al-Ḥashr)",
+              "refEn": "Quran 59:23 (Al-Ḥashr)"
             }
           },
           {
@@ -1659,7 +1813,9 @@
               "esFr": "Mais s’ils persistent, alors sachez qu’Allah est votre Maître. Quel bon Maître et quel excellent Protecteur ! — Traduction de Rashid Maash",
               "esEn": "But if they turn away, then know that Allah is your Protector. What an excellent Protector and an excellent Helper! — Translation by Rowwad Translation Center",
               "refAr": "[الأنفال: 40]",
-              "refEs": "Corán 8:40 (Al-Anfāl)"
+              "refEs": "Corán 8:40 (Al-Anfāl)",
+              "refFr": "Coran 8:40 (Al-Anfāl)",
+              "refEn": "Quran 8:40 (Al-Anfāl)"
             }
           },
           {
@@ -1681,7 +1837,9 @@
               "esFr": "Votre Dieu est un dieu unique. Il n’est de divinité digne d’être adorée que Lui, le Tout Miséricordieux, le Très Miséricordieux. — Traduction de Rashid Maash",
               "esEn": "And your god is one God. None has the right to be worshiped except Him – the Most Compassionate, the Most Merciful. — Translation by Rowwad Translation Center",
               "refAr": "[البقرة: 163]",
-              "refEs": "Corán 2:163 (Al-Baqarah)"
+              "refEs": "Corán 2:163 (Al-Baqarah)",
+              "refFr": "Coran 2:163 (Al-Baqarah)",
+              "refEn": "Quran 2:163 (Al-Baqarah)"
             }
           },
           {
@@ -1703,7 +1861,9 @@
               "esFr": "Mentionne également Zacharie qui adressa cette prière à son Seigneur : « Ne me laisse pas, Seigneur, sans héritier, bien que Tu sois le plus parfait des héritiers ! » — Traduction de Rashid Maash",
               "esEn": "And [remember] Zachariah, when he cried out to his Lord, “My Lord, do not leave me childless, for You are the Best of Inheritors.” — Translation by Rowwad Translation Center",
               "refAr": "[الأنبياء: 89]",
-              "refEs": "Corán 21:89 (Al-Anbiyaʾ)"
+              "refEs": "Corán 21:89 (Al-Anbiyaʾ)",
+              "refFr": "Coran 21:89 (Al-Anbiya’)",
+              "refEn": "Quran 21:89 (Al-Anbiya’)"
             }
           },
           {
@@ -1725,7 +1885,9 @@
               "esFr": "Si les deux conjoints finissent par se séparer, Allah par Sa grâce permettra à chacun de se passer de l’autre. Les faveurs et la sagesse d’Allah sont infinies. — Traduction de Rashid Maash",
               "esEn": "But if they choose to separate, Allah will compensate both out of His abundance, for Allah is All-Bountiful, All-Wise. — Translation by Rowwad Translation Center",
               "refAr": "[النساء: 130]",
-              "refEs": "Corán 4:130 (An-Nisāʾ)"
+              "refEs": "Corán 4:130 (An-Nisāʾ)",
+              "refFr": "Coran 4:130 (An-Nisā’)",
+              "refEn": "Quran 4:130 (An-Nisā’)"
             }
           },
           {
@@ -1747,7 +1909,9 @@
               "esFr": "C’est Lui le Très Clément, le Dieu d’amour, — Traduction de Rashid Maash",
               "esEn": "and He is the All-Forgiving, the Most Affectionate, — Translation by Rowwad Translation Center",
               "refAr": "[البروج: 14]",
-              "refEs": "Corán 85:14 (Al-Burūj)"
+              "refEs": "Corán 85:14 (Al-Burūj)",
+              "refFr": "Coran 85:14 (Al-Burūj)",
+              "refEn": "Quran 85:14 (Al-Burūj)"
             }
           },
           {
@@ -1769,7 +1933,9 @@
               "esFr": "Ceux qui, lorsqu’il leur fut dit : « Prenez garde ! Vos ennemis ont rassemblé leurs forces contre vous », n’en furent que plus raffermis dans leur foi, affirmant : « Allah, notre plus sûr appui, nous suffit. » — Traduction de Rashid Maash",
               "esEn": "those to whom people said, “Indeed, the people have gathered against you, so fear them.” But it only increased them in faith, and they said, “Allah is Sufficient for us, and He is the best Protector.” — Translation by Rowwad Translation Center",
               "refAr": "[آل عمران: 173]",
-              "refEs": "Corán 3:173 (Āli ʿImrān)"
+              "refEs": "Corán 3:173 (Āli ʿImrān)",
+              "refFr": "Coran 3:173 (Āli ‘Imrān)",
+              "refEn": "Quran 3:173 (Āli ‘Imrān)"
             }
           },
           {
@@ -1791,7 +1957,9 @@
               "esFr": "Ont-ils adopté des maîtres en dehors de Lui ? C’est pourtant Allah qui est leur seul Maître, Lui qui redonne vie aux morts et qui a pouvoir sur toute chose. — Traduction de Rashid Maash",
               "esEn": "How do they take protectors besides Him? While Allah alone is the Protector, for He gives life to the dead, and He is Most Capable of all things. — Translation by Rowwad Translation Center",
               "refAr": "[الشورى: 9]",
-              "refEs": "Corán 42:9 (Ash-Shūrā)"
+              "refEs": "Corán 42:9 (Ash-Shūrā)",
+              "refFr": "Coran 42:9 (Ash-Shūrā)",
+              "refEn": "Quran 42:9 (Ash-Shūrā)"
             }
           },
           {
@@ -1813,7 +1981,9 @@
               "esFr": "Ils disent : « Seigneur ! Ne détourne pas nos cœurs de la foi après nous avoir guidés, mais accorde-nous, par un effet de Ta miséricorde, de Tes faveurs en nous maintenant fermement attachés à la foi. C’est Toi le Grand Donateur ! — Traduction de Rashid Maash",
               "esEn": "“Our Lord, do not let our hearts deviate after You have guided us, and grant us Your mercy; for You are the Munificent Bestower. — Translation by Rowwad Translation Center",
               "refAr": "[آل عمران: 8]",
-              "refEs": "Corán 3:8 (Āli ʿImrān)"
+              "refEs": "Corán 3:8 (Āli ʿImrān)",
+              "refFr": "Coran 3:8 (Āli ‘Imrān)",
+              "refEn": "Quran 3:8 (Āli ‘Imrān)"
             }
           }
         ]
@@ -1822,6 +1992,8 @@
         "id": "asma_82_99",
         "titleAr": "الْأَسْمَاءُ مِنْ 82 إِلَى 99 (مِنَ السُّنَّةِ)",
         "titleEs": "Nombres 82–99 (de la Sunna)",
+        "titleFr": "Noms 82–99 (de la Sunna)",
+        "titleEn": "Names 82–99 (from the Sunnah)",
         "items": [
           {
             "itemNumber": 82,
@@ -1839,8 +2011,12 @@
               "type": "hadith",
               "ar": "«إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ»",
               "es": "«Allah es Bello y ama la belleza.»",
+              "esFr": "« Allah est Beau et aime la beauté. »",
+              "esEn": "“Allah is Beautiful and loves beauty.”",
               "refAr": "رواه مسلم (91)",
-              "refEs": "Muslim 91"
+              "refEs": "Muslim 91",
+              "refFr": "Muslim 91",
+              "refEn": "Muslim 91"
             }
           },
           {
@@ -1859,10 +2035,16 @@
               "type": "hadith",
               "ar": "«إِنَّ اللَّهَ كَرِيمٌ يُحِبُّ الْكُرَمَاءَ، جَوَادٌ يُحِبُّ الْجَوَدَةَ، يُحِبُّ مَعَالِيَ الْأَخْلَاقِ وَيَكْرَهُ سَفْسَافَهَا»",
               "es": "«Allah es Generoso y ama a los generosos; es Espléndido y ama la esplendidez; ama las cualidades nobles y detesta las bajezas.»",
+              "esFr": "« Allah est Généreux et aime les généreux ; Il est Magnanime et aime la magnanimité ; Il aime les nobles qualités et déteste les bassesses. »",
+              "esEn": "“Allah is Generous and loves the generous; He is Munificent and loves munificence; He loves noble qualities and hates base ones.”",
               "refAr": "ابن أبي الدنيا، مكارم الأخلاق (8)",
               "refEs": "Ibn Abi ad-Dunya, Makārim al-Ajlāq 8",
+              "refFr": "Ibn Abi ad-Dunya, Makārim al-Akhlāq 8",
+              "refEn": "Ibn Abi ad-Dunya, Makārim al-Akhlāq 8",
               "gradeAr": "صححه الألباني (صحيح الجامع 1800)",
-              "gradeEs": "Lo declara sahih al-Albani (Sahih al-Yāmiʿ 1800)"
+              "gradeEs": "Lo declara sahih al-Albani (Sahih al-Yāmiʿ 1800)",
+              "gradeFr": "Jugé authentique (sahih) par al-Albani (Sahih al-Jami’ 1800)",
+              "gradeEn": "Declared authentic (sahih) by al-Albani (Sahih al-Jami‘ 1800)"
             }
           },
           {
@@ -1881,10 +2063,16 @@
               "type": "hadith",
               "ar": "«إِنَّ اللَّهَ هُوَ الْحَكَمُ وَإِلَيْهِ الْحُكْمُ»",
               "es": "«Allah es el Juez y a Él pertenece el juicio.»",
+              "esFr": "« Allah est le Juge et le jugement Lui appartient. »",
+              "esEn": "“Allah is the Judge, and judgement belongs to Him.”",
               "refAr": "رواه أبو داود (4955) والنسائي (5387)",
               "refEs": "Abu Dawud 4955 y An-Nasa'i 5387",
+              "refFr": "Abu Dawud 4955 et An-Nasa’i 5387",
+              "refEn": "Abu Dawud 4955 and An-Nasa’i 5387",
               "gradeAr": "صححه ابن حبان والألباني",
-              "gradeEs": "Lo declaran sahih Ibn Hibban y al-Albani"
+              "gradeEs": "Lo declaran sahih Ibn Hibban y al-Albani",
+              "gradeFr": "Jugé authentique (sahih) par Ibn Hibban et al-Albani",
+              "gradeEn": "Declared authentic (sahih) by Ibn Hibban and al-Albani"
             }
           },
           {
@@ -1903,10 +2091,16 @@
               "type": "hadith",
               "ar": "«إِنَّ رَبَّكُمْ حَيِيٌّ كَرِيمٌ، يَسْتَحْيِي مِنْ عَبْدِهِ إِذَا رَفَعَ يَدَيْهِ إِلَيْهِ أَنْ يَرُدَّهُمَا صِفْرًا»",
               "es": "«Vuestro Señor es Pudoroso y Generoso: le avergüenza que Su siervo alce las manos hacia Él y que Él se las devuelva vacías.»",
+              "esFr": "« Votre Seigneur est Pudique et Généreux : Il a honte que Son serviteur lève les mains vers Lui et qu’Il les lui renvoie vides. »",
+              "esEn": "“Your Lord is Modest and Generous: He is shy to let His servant raise his hands to Him and return them empty.”",
               "refAr": "رواه أبو داود (1488) والترمذي (3556) وابن ماجه (3865)",
               "refEs": "Abu Dawud 1488, At-Tirmidhi 3556 e Ibn Maya 3865",
+              "refFr": "Abu Dawud 1488, At-Tirmidhi 3556 et Ibn Majah 3865",
+              "refEn": "Abu Dawud 1488, At-Tirmidhi 3556 and Ibn Majah 3865",
               "gradeAr": "صححه الألباني",
-              "gradeEs": "Lo declara sahih al-Albani"
+              "gradeEs": "Lo declara sahih al-Albani",
+              "gradeFr": "Jugé authentique (sahih) par al-Albani",
+              "gradeEn": "Declared authentic (sahih) by al-Albani"
             }
           },
           {
@@ -1928,7 +2122,9 @@
               "esFr": "Louange à Allah, Seigneur de l’Univers. — Fondation Montada",
               "esEn": "All praise be to Allah, the Lord of the worlds, — Translation by Rowwad Translation Center",
               "refAr": "[الفاتحة: 2]",
-              "refEs": "Corán 1:2 (Al-Fātiḥah)"
+              "refEs": "Corán 1:2 (Al-Fātiḥah)",
+              "refFr": "Coran 1:2 (Al-Fātiḥah)",
+              "refEn": "Quran 1:2 (Al-Fātiḥah)"
             }
           },
           {
@@ -1947,8 +2143,12 @@
               "type": "hadith",
               "ar": "«إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ، وَيُعْطِي عَلَى الرِّفْقِ مَا لَا يُعْطِي عَلَى الْعُنْفِ وَمَا لَا يُعْطِي عَلَى مَا سِوَاهُ»",
               "es": "«Allah es Delicado y ama la delicadeza; por ella concede lo que no concede por la dureza ni por ninguna otra cosa.»",
+              "esFr": "« Allah est Doux et aime la douceur ; par elle Il accorde ce qu’Il n’accorde ni par la dureté ni par aucune autre chose. »",
+              "esEn": "“Allah is Gentle and loves gentleness; for gentleness He gives what He does not give for harshness or for anything else.”",
               "refAr": "رواه مسلم (2593)",
-              "refEs": "Muslim 2593"
+              "refEs": "Muslim 2593",
+              "refFr": "Muslim 2593",
+              "refEn": "Muslim 2593"
             }
           },
           {
@@ -1967,8 +2167,12 @@
               "type": "hadith",
               "ar": "«سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوحِ»",
               "es": "«Glorificado, Santísimo, Señor de los ángeles y del Espíritu.»",
+              "esFr": "« Glorifié, Très Saint, Seigneur des anges et de l’Esprit. »",
+              "esEn": "“Glorified, Most Holy, Lord of the angels and the Spirit.”",
               "refAr": "رواه مسلم (487)",
-              "refEs": "Muslim 487"
+              "refEs": "Muslim 487",
+              "refFr": "Muslim 487",
+              "refEn": "Muslim 487"
             }
           },
           {
@@ -1987,8 +2191,12 @@
               "type": "hadith",
               "ar": "«السَّيِّدُ اللَّهُ تَبَارَكَ وَتَعَالَى»",
               "es": "«El Señor absoluto es Allah, bendito y exaltado sea.»",
+              "esFr": "« Le Maître absolu est Allah, béni et exalté soit-Il. »",
+              "esEn": "“The Master is Allah, blessed and exalted is He.”",
               "refAr": "رواه أبو داود (4806)",
-              "refEs": "Abu Dawud 4806"
+              "refEs": "Abu Dawud 4806",
+              "refFr": "Abu Dawud 4806",
+              "refEn": "Abu Dawud 4806"
             }
           },
           {
@@ -2007,8 +2215,12 @@
               "type": "hadith",
               "ar": "«أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا»",
               "es": "«Quita el mal, Señor de los hombres; cura, pues Tú eres Quien cura: no hay curación sino la Tuya, una curación que no deje enfermedad.»",
+              "esFr": "« Écarte le mal, Seigneur des hommes ; guéris, car Tu es Celui qui guérit : il n’est de guérison que la Tienne, une guérison qui ne laisse aucune maladie. »",
+              "esEn": "“Remove the harm, Lord of mankind; heal, for You are the Healer: there is no healing except Your healing, a healing that leaves no illness.”",
               "refAr": "رواه البخاري ومسلم",
-              "refEs": "Al-Bujari y Muslim"
+              "refEs": "Al-Bujari y Muslim",
+              "refFr": "Al-Boukhari et Muslim",
+              "refEn": "Al-Bukhari and Muslim"
             }
           },
           {
@@ -2027,8 +2239,12 @@
               "type": "hadith",
               "ar": "«إِنَّ اللَّهَ طَيِّبٌ لَا يَقْبَلُ إِلَّا طَيِّبًا»",
               "es": "«Allah es Bueno y Puro, y solo acepta lo bueno y puro.»",
+              "esFr": "« Allah est Bon et Pur, et n’accepte que ce qui est bon et pur. »",
+              "esEn": "“Allah is Good and Pure, and accepts only what is good and pure.”",
               "refAr": "رواه مسلم (1015)",
-              "refEs": "Muslim 1015"
+              "refEs": "Muslim 1015",
+              "refFr": "Muslim 1015",
+              "refEn": "Muslim 1015"
             }
           },
           {
@@ -2047,10 +2263,16 @@
               "type": "hadith",
               "ar": "«إِنَّ اللَّهَ هُوَ الْمُسَعِّرُ الْقَابِضُ الْبَاسِطُ الرَّازِقُ»",
               "es": "«Allah es Quien fija los precios, Quien restringe, Quien extiende y Quien provee el sustento.»",
+              "esFr": "« Allah est Celui qui fixe les prix, Celui qui restreint, Celui qui étend et Celui qui pourvoit. »",
+              "esEn": "“Allah is the One who sets prices, the One who withholds, the One who extends and the Provider.”",
               "refAr": "رواه أبو داود (3451) والترمذي (1314) وابن ماجه (2200)",
               "refEs": "Abu Dawud 3451, At-Tirmidhi 1314 e Ibn Maya 2200",
+              "refFr": "Abu Dawud 3451, At-Tirmidhi 1314 et Ibn Majah 2200",
+              "refEn": "Abu Dawud 3451, At-Tirmidhi 1314 and Ibn Majah 2200",
               "gradeAr": "صححه الألباني",
-              "gradeEs": "Lo declara sahih al-Albani"
+              "gradeEs": "Lo declara sahih al-Albani",
+              "gradeFr": "Jugé authentique (sahih) par al-Albani",
+              "gradeEn": "Declared authentic (sahih) by al-Albani"
             }
           },
           {
@@ -2069,10 +2291,16 @@
               "type": "hadith",
               "ar": "«إِنَّ اللَّهَ هُوَ الْمُسَعِّرُ الْقَابِضُ الْبَاسِطُ الرَّازِقُ»",
               "es": "«Allah es Quien fija los precios, Quien restringe, Quien extiende y Quien provee el sustento.»",
+              "esFr": "« Allah est Celui qui fixe les prix, Celui qui restreint, Celui qui étend et Celui qui pourvoit. »",
+              "esEn": "“Allah is the One who sets prices, the One who withholds, the One who extends and the Provider.”",
               "refAr": "رواه أبو داود (3451) والترمذي (1314) وابن ماجه (2200)",
               "refEs": "Abu Dawud 3451, At-Tirmidhi 1314 e Ibn Maya 2200",
+              "refFr": "Abu Dawud 3451, At-Tirmidhi 1314 et Ibn Majah 2200",
+              "refEn": "Abu Dawud 3451, At-Tirmidhi 1314 and Ibn Majah 2200",
               "gradeAr": "صححه الألباني",
-              "gradeEs": "Lo declara sahih al-Albani"
+              "gradeEs": "Lo declara sahih al-Albani",
+              "gradeFr": "Jugé authentique (sahih) par al-Albani",
+              "gradeEn": "Declared authentic (sahih) by al-Albani"
             }
           },
           {
@@ -2091,8 +2319,12 @@
               "type": "hadith",
               "ar": "«أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ»",
               "es": "«Tú eres Quien adelanta y Tú eres Quien atrasa; no hay más divinidad que Tú.»",
+              "esFr": "« Tu es Celui qui avance et Tu es Celui qui retarde ; il n’y a de divinité que Toi. »",
+              "esEn": "“You are the One who advances and You are the One who delays; there is no deity except You.”",
               "refAr": "رواه البخاري ومسلم",
-              "refEs": "Al-Bujari y Muslim"
+              "refEs": "Al-Bujari y Muslim",
+              "refFr": "Al-Boukhari et Muslim",
+              "refEn": "Al-Bukhari and Muslim"
             }
           },
           {
@@ -2111,8 +2343,12 @@
               "type": "hadith",
               "ar": "«أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ»",
               "es": "«Tú eres Quien adelanta y Tú eres Quien atrasa; no hay más divinidad que Tú.»",
+              "esFr": "« Tu es Celui qui avance et Tu es Celui qui retarde ; il n’y a de divinité que Toi. »",
+              "esEn": "“You are the One who advances and You are the One who delays; there is no deity except You.”",
               "refAr": "رواه البخاري ومسلم",
-              "refEs": "Al-Bujari y Muslim"
+              "refEs": "Al-Bujari y Muslim",
+              "refFr": "Al-Boukhari et Muslim",
+              "refEn": "Al-Bukhari and Muslim"
             }
           },
           {
@@ -2131,10 +2367,16 @@
               "type": "hadith",
               "ar": "«إِنَّ اللَّهَ مُحْسِنٌ يُحِبُّ الْإِحْسَانَ»",
               "es": "«Allah es Benefactor y ama la benevolencia.»",
+              "esFr": "« Allah est Bienfaisant et aime la bienfaisance. »",
+              "esEn": "“Allah is Beneficent and loves benevolence.”",
               "refAr": "ورد بأسانيد فيها مقال، وأصله في مسلم (1955) دون لفظ «محسن»",
               "refEs": "Llega por cadenas con objeciones; su base está en Muslim 1955, sin la palabra «muhsin»",
+              "refFr": "Rapporté par des chaînes contestées ; son fondement est chez Muslim 1955, sans le mot « muhsin »",
+              "refEn": "Reported through chains with objections; its basis is in Muslim 1955, without the word “muhsin”",
               "gradeAr": "فيه مقال",
-              "gradeEs": "Con objeciones en su cadena"
+              "gradeEs": "Con objeciones en su cadena",
+              "gradeFr": "Chaîne contestée",
+              "gradeEn": "Chain with objections"
             }
           },
           {
@@ -2153,8 +2395,12 @@
               "type": "hadith",
               "ar": "«مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ، وَاللَّهُ الْمُعْطِي وَأَنَا الْقَاسِمُ»",
               "es": "«A quien Allah desea el bien, le concede comprensión de la religión. Allah es Quien otorga y yo soy quien reparte.»",
+              "esFr": "« À qui Allah veut du bien, Il accorde la compréhension de la religion. Allah est Celui qui donne et moi je suis celui qui répartit. »",
+              "esEn": "“When Allah wants good for someone, He grants him understanding of the religion. Allah is the Giver, and I am the distributor.”",
               "refAr": "رواه البخاري",
-              "refEs": "Al-Bujari"
+              "refEs": "Al-Bujari",
+              "refFr": "Al-Boukhari",
+              "refEn": "Al-Bukhari"
             }
           },
           {
@@ -2173,10 +2419,16 @@
               "type": "hadith",
               "ar": "«اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدَ، لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، الْمَنَّانُ، بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ»",
               "es": "«¡Oh Allah! Te pido por cuanto a Ti pertenece la alabanza; no hay más divinidad que Tú, Único, sin asociado; el Gran Favorecedor, Originador de los cielos y la tierra, Dueño de la majestad y la generosidad, ¡oh Viviente, oh Sustentador!»",
+              "esFr": "« Ô Allah ! Je Te demande au nom du fait que la louange T’appartient ; il n’y a de divinité que Toi, Unique, sans associé ; le Grand Dispensateur de bienfaits, Créateur des cieux et de la terre, Détenteur de la majesté et de la générosité, ô Vivant, ô Subsistant par Lui-même ! »",
+              "esEn": "“O Allah! I ask You by virtue of the fact that all praise is Yours; there is no deity except You, Alone, without partner; the Bestower of favours, Originator of the heavens and the earth, Possessor of majesty and generosity, O Ever-Living, O Self-Sustaining!”",
               "refAr": "رواه أبو داود (1495) والنسائي (1300) وابن ماجه (3858)",
               "refEs": "Abu Dawud 1495, An-Nasa'i 1300 e Ibn Maya 3858",
+              "refFr": "Abu Dawud 1495, An-Nasa’i 1300 et Ibn Majah 3858",
+              "refEn": "Abu Dawud 1495, An-Nasa’i 1300 and Ibn Majah 3858",
               "gradeAr": "حسن صحيح (الألباني)",
-              "gradeEs": "Hasan sahih (al-Albani)"
+              "gradeEs": "Hasan sahih (al-Albani)",
+              "gradeFr": "Hasan sahih (al-Albani)",
+              "gradeEn": "Hasan sahih (al-Albani)"
             }
           },
           {
@@ -2195,8 +2447,12 @@
               "type": "hadith",
               "ar": "«لِلَّهِ تِسْعَةٌ وَتِسْعُونَ اسْمًا، مِائَةٌ إِلَّا وَاحِدًا، لَا يَحْفَظُهَا أَحَدٌ إِلَّا دَخَلَ الْجَنَّةَ، وَهُوَ وِتْرٌ يُحِبُّ الْوِتْرَ»",
               "es": "«Allah tiene noventa y nueve nombres, cien menos uno; quien los preserve entrará en el Paraíso. Y Él es Impar y ama lo impar.»",
+              "esFr": "« Allah a quatre-vingt-dix-neuf noms, cent moins un ; quiconque les préserve entrera au Paradis. Et Il est Impair et aime l’impair. »",
+              "esEn": "“Allah has ninety-nine names, one hundred less one; whoever preserves them will enter Paradise. And He is Odd and loves the odd.”",
               "refAr": "رواه البخاري (6410) ومسلم (2677)",
-              "refEs": "Al-Bujari 6410 y Muslim 2677"
+              "refEs": "Al-Bujari 6410 y Muslim 2677",
+              "refFr": "Al-Boukhari 6410 et Muslim 2677",
+              "refEn": "Al-Bukhari 6410 and Muslim 2677"
             }
           }
         ]

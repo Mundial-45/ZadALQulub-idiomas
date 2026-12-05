@@ -4,6 +4,8 @@ const azkarData = [
             "id": "sabah",
             "titleAr": "أذكار الصباح",
             "titleEs": "Azkar de la Mañana",
+            "titleFr": "Azkar du matin",
+            "titleEn": "Morning Azkar",
             "items": [
                   {
                     "itemNumber": 1,
@@ -339,6 +341,8 @@ const azkarData = [
             "id": "masaa",
             "titleAr": "أذكار المساء",
             "titleEs": "Azkar de la Tarde",
+            "titleFr": "Azkar du soir",
+            "titleEn": "Evening Azkar",
             "items": [
                   {
                     "itemNumber": 25,
@@ -670,6 +674,8 @@ const azkarData = [
             "id": "nawm",
             "titleAr": "أذكار النوم",
             "titleEs": "Azkar antes de Dormir",
+            "titleFr": "Azkar avant de dormir",
+            "titleEn": "Azkar Before Sleeping",
             "items": [
                   {
                     "itemNumber": 49,
@@ -891,7 +897,7 @@ const azkarData = [
                     "noteEs": "Sura Al-Mulk",
                     "noteFr": "Sourate Al-Mulk",
                     "noteEn": "Surah Al-Mulk",
-                    "links": [{ "section": "quran", "sura": 67, "ar": "سُورَةُ الْمُلْكِ", "es": "Sura Al-Mulk" }],
+                    "links": [{ "section": "quran", "sura": 67, "ar": "سُورَةُ الْمُلْكِ", "es": "Sura Al-Mulk", "esFr": "Sourate Al-Mulk", "esEn": "Surah Al-Mulk" }],
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q067.opus"
                     ]
@@ -909,7 +915,7 @@ const azkarData = [
                     "noteEs": "Sura As-Sajdah",
                     "noteFr": "Sourate As-Sajda",
                     "noteEn": "Surah As-Sajdah",
-                    "links": [{ "section": "quran", "sura": 32, "ar": "سُورَةُ السَّجْدَةِ", "es": "Sura As-Sajdah" }],
+                    "links": [{ "section": "quran", "sura": 32, "ar": "سُورَةُ السَّجْدَةِ", "es": "Sura As-Sajdah", "esFr": "Sourate As-Sajda", "esEn": "Surah As-Sajdah" }],
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q032.opus"
                     ]
@@ -937,6 +943,8 @@ const azkarData = [
             "id": "istiyqadh",
             "titleAr": "أذكار الاستيقاظ",
             "titleEs": "Azkar al Despertar",
+            "titleFr": "Azkar du réveil",
+            "titleEn": "Azkar Upon Waking",
             "items": [
                   {
                     "itemNumber": 65,
@@ -1000,6 +1008,8 @@ const azkarData = [
             "id": "layl",
             "titleAr": "أَذْكَارُ اللَّيْلِ وَالنَّوْمِ",
             "titleEs": "La noche y el sueño",
+            "titleFr": "La nuit et le sommeil",
+            "titleEn": "Night and Sleep",
             "items": [
                   {
                     "itemNumber": 69,
@@ -1060,6 +1070,8 @@ const azkarData = [
             "id": "khala",
             "titleAr": "أَذْكَارُ الْخَلَاءِ",
             "titleEs": "Azkar del baño",
+            "titleFr": "Azkar des toilettes",
+            "titleEn": "Azkar for the Restroom",
             "items": [
                   {
                     "itemNumber": 72,
@@ -1103,6 +1115,8 @@ const azkarData = [
             "id": "wudu",
             "titleAr": "أَذْكَارُ الْوُضُوءِ",
             "titleEs": "Azkar de las abluciones (Wudu)",
+            "titleFr": "Azkar des ablutions (Woudou)",
+            "titleEn": "Azkar for Ablution (Wudu)",
             "items": [
                   {
                     "itemNumber": 74,
@@ -1182,6 +1196,8 @@ const azkarData = [
             "id": "masjid",
             "titleAr": "أَذْكَارُ الْمَسْجِدِ",
             "titleEs": "Azkar de la mezquita",
+            "titleFr": "Azkar de la mosquée",
+            "titleEn": "Azkar for the Mosque",
             "items": [
                   {
                     "itemNumber": 78,
@@ -1251,6 +1267,8 @@ const azkarData = [
             "id": "azkar_adhan",
             "titleAr": "أَذْكَارُ الأَذَانِ",
             "titleEs": "Súplicas relacionadas con la llamada a la oración (Adhán)",
+            "titleFr": "Invocations liées à l'appel à la prière (Adhan)",
+            "titleEn": "Supplications related to the call to prayer (Adhan)",
             "items": [
                   {
                     "itemNumber": 81,
@@ -1358,6 +1376,8 @@ const azkarData = [
             "id": "salat",
             "titleAr": "أَذْكَارُ الصَّلَاةِ",
             "titleEs": "Azkar de la oración",
+            "titleFr": "Azkar de la prière",
+            "titleEn": "Azkar of the Prayer",
             "items": [
                   {
                     "itemNumber": 86,
@@ -1426,6 +1446,8 @@ const azkarData = [
                     "explanationEn": "O Allah! Lord of Jibril, Mikail and Israfil. Creator of the heavens and the earth, Knower of the unseen and the seen. You judge between Your servants in what they used to differ about. Guide me, by Your permission, to the truth in what is disputed; You guide whom You will to a straight path. (Muslim)",
                     "note": "رواه مسلم",
                     "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
@@ -2009,6 +2031,8 @@ const azkarData = [
             "id": "azkar_bada_salah",
             "titleAr": "الأَذْكَارُ بَعْدَ السَّلَامِ مِنَ الصَّلَاةِ",
             "titleEs": "Súplicas y alabanzas después de la oración",
+            "titleFr": "Invocations et louanges après la prière",
+            "titleEn": "Supplications and praises after the prayer",
             "items": [
                   {
                     "itemNumber": 121,
@@ -2151,6 +2175,8 @@ const azkarData = [
             "id": "sujud_tilawa",
             "titleAr": "دُعَاءُ سُجُودِ التِّلَاوَةِ",
             "titleEs": "Súplica para la prosternación por lectura (Suyūd at-Tilāwa)",
+            "titleFr": "Invocation pour la prosternation de récitation (Soujoud at-Tilawa)",
+            "titleEn": "Supplication for the prostration of recitation (Sujud at-Tilawah)",
             "items": [
                   {
                     "itemNumber": 129,
@@ -2186,6 +2212,8 @@ const azkarData = [
             "id": "witr",
             "titleAr": "أَذْكَارُ الْوِتْرِ",
             "titleEs": "Azkar del Witr",
+            "titleFr": "Azkar du Witr",
+            "titleEn": "Azkar of Witr",
             "items": [
                   {
                     "itemNumber": 131,
@@ -2269,6 +2297,8 @@ const azkarData = [
             "id": "istikhara",
             "titleAr": "دُعَاءُ صَلَاةِ الِاسْتِخَارَةِ",
             "titleEs": "Súplica de la oración de la orientación o consulta (Al-Istijárah)",
+            "titleFr": "Invocation de la prière d'orientation ou de consultation (Al-Istikhara)",
+            "titleEn": "Supplication of the prayer for guidance or consultation (Al-Istikhara)",
             "items": [
                   {
                     "itemNumber": 135,
@@ -2294,6 +2324,8 @@ const azkarData = [
             "id": "karb_khawf",
             "titleAr": "أَدْعِيَةُ الْهَمِّ وَالْكَرْبِ وَالْخَوْفِ",
             "titleEs": "Angustia, aflicción y miedo",
+            "titleFr": "Angoisse, affliction et peur",
+            "titleEn": "Distress, affliction and fear",
             "items": [
                   {
                     "itemNumber": 136,
@@ -2544,6 +2576,8 @@ const azkarData = [
             "id": "waswasa",
             "titleAr": "الْوَسْوَسَةُ وَطَرْدُ الشَّيْطَانِ",
             "titleEs": "Susurros y ahuyentar a Shaitán",
+            "titleFr": "Insinuations et éloignement de Satan",
+            "titleEn": "Whisperings and driving away Shaytan",
             "items": [
                   {
                     "itemNumber": 149,
@@ -2710,6 +2744,8 @@ const azkarData = [
             "id": "shadaid",
             "titleAr": "الشَّدَائِدُ وَالذُّنُوبُ",
             "titleEs": "Dificultades, deudas y pecados",
+            "titleFr": "Difficultés, dettes et péchés",
+            "titleEn": "Difficulties, debts and sins",
             "items": [
                   {
                         "itemNumber": 156,
@@ -2807,6 +2843,8 @@ const azkarData = [
             "id": "amr_yakrahuh",
             "titleAr": "مَا يَقُولُ مَنْ أَتَاهُ أَمْرٌ يَكْرَهُهُ",
             "titleEs": "Lo que se dice ante un acontecimiento desagradable",
+            "titleFr": "Ce que l'on dit face à un événement pénible",
+            "titleEn": "What is said at an unpleasant event",
             "items": [
                   {
                     "itemNumber": 161,
@@ -2832,6 +2870,8 @@ const azkarData = [
             "id": "khashya_isabat_ayn",
             "titleAr": "دُعَاءُ مَنْ خَشِيَ أَنْ يُصِيبَ شَيْئاً بِعَيْنِهِ",
             "titleEs": "Súplica para evitar causar mal de ojo inadvertidamente",
+            "titleFr": "Invocation pour éviter de provoquer le mauvais œil sans le vouloir",
+            "titleEn": "Supplication to avoid unintentionally causing the evil eye",
             "items": [
                   {
                         "itemNumber": 162,
@@ -2853,6 +2893,8 @@ const azkarData = [
             "id": "ind_faza",
             "titleAr": "مَا يُقَالُ عِنْدَ الفَزَعِ",
             "titleEs": "Lo que se exclama al sentir susto o pánico",
+            "titleFr": "Ce que l'on s'exclame en cas de frayeur ou de panique",
+            "titleEn": "What is exclaimed when startled or in panic",
             "items": [
                   {
                         "itemNumber": 163,
@@ -2874,6 +2916,8 @@ const azkarData = [
             "id": "radd_kayd_shayatin",
             "titleAr": "مَا يَقُولُ لِرَدِّ كَيْدِ مَرَدَةِ الشَّيَاطِينِ",
             "titleEs": "Súplica para repeler la trama de los demonios rebeldes",
+            "titleFr": "Invocation pour repousser les ruses des démons rebelles",
+            "titleEn": "Supplication to repel the plots of the rebellious devils",
             "items": [
                   {
                     "itemNumber": 164,
@@ -2896,6 +2940,8 @@ const azkarData = [
             "id": "himayat_din",
             "titleAr": "حِفْظُ الدِّينِ مِنَ الْفِتَنِ",
             "titleEs": "Protección de la fe",
+            "titleFr": "Protection de la foi",
+            "titleEn": "Protection of faith",
             "items": [
                   {
                         "itemNumber": 165,
@@ -2957,6 +3003,8 @@ const azkarData = [
             "id": "libas",
             "titleAr": "أَذْكَارُ اللِّبَاسِ",
             "titleEs": "Azkar de la ropa",
+            "titleFr": "Azkar du vêtement",
+            "titleEn": "Azkar for Clothing",
             "items": [
                   {
                     "itemNumber": 168,
@@ -3054,6 +3102,8 @@ const azkarData = [
             "id": "manzil",
             "titleAr": "أَذْكَارُ الْمَنْزِلِ",
             "titleEs": "Azkar de la casa",
+            "titleFr": "Azkar de la maison",
+            "titleEn": "Azkar for the Home",
             "items": [
                   {
                     "itemNumber": 173,
@@ -3119,6 +3169,8 @@ const azkarData = [
             "id": "taam_siyam",
             "titleAr": "أَذْكَارُ الطَّعَامِ وَالصِّيَامِ",
             "titleEs": "Comida y ayuno",
+            "titleFr": "Nourriture et jeûne",
+            "titleEn": "Food and Fasting",
             "items": [
                   {
                         "itemNumber": 176,
@@ -3318,6 +3370,8 @@ const azkarData = [
             "id": "safar_all",
             "titleAr": "أَذْكَارُ السَّفَرِ",
             "titleEs": "El viaje",
+            "titleFr": "Le voyage",
+            "titleEn": "Travel",
             "items": [
                   {
                     "itemNumber": 186,
@@ -3545,6 +3599,8 @@ const azkarData = [
             "id": "marid",
             "titleAr": "أَذْكَارُ الْمَرِيضِ",
             "titleEs": "El enfermo",
+            "titleFr": "Le malade",
+            "titleEn": "The Sick",
             "items": [
                   {
                         "itemNumber": 198,
@@ -3611,6 +3667,8 @@ const azkarData = [
             "id": "waja_fi_jasad",
             "titleAr": "مَا يَقُولُ مَنْ أَحَسَّ وَجَعاً فِي جَسَدِهِ",
             "titleEs": "Lo que dice quien siente un dolor en el cuerpo",
+            "titleFr": "Ce que dit celui qui ressent une douleur dans le corps",
+            "titleEn": "What one says who feels pain in the body",
             "items": [
                   {
                     "itemNumber": 201,
@@ -3634,6 +3692,8 @@ const azkarData = [
             "id": "zawaj",
             "titleAr": "أَذْكَارُ الزَّوَاجِ",
             "titleEs": "El matrimonio",
+            "titleFr": "Le mariage",
+            "titleEn": "Marriage",
             "items": [
                   {
                         "itemNumber": 202,
@@ -3699,6 +3759,8 @@ const azkarData = [
             "id": "awlad",
             "titleAr": "أَذْكَارُ الْأَوْلَادِ",
             "titleEs": "Los hijos",
+            "titleFr": "Les enfants",
+            "titleEn": "Children",
             "items": [
                   {
                         "itemNumber": 205,
@@ -3742,6 +3804,8 @@ const azkarData = [
             "id": "dhabh_nahr",
             "titleAr": "مَا يَقُولُ عِنْدَ الذَّبْحِ أَوْ النَّحْرِ",
             "titleEs": "Lo que se dice al sacrificar un animal",
+            "titleFr": "Ce que l'on dit en sacrifiant un animal",
+            "titleEn": "What is said when sacrificing an animal",
             "items": [
                   {
                     "itemNumber": 207,
@@ -3763,6 +3827,8 @@ const azkarData = [
             "id": "amr_yasurruh",
             "titleAr": "مَا يَفْعَلُ مَنْ أَتَاهُ أَمْرٌ يَسُرُّهُ",
             "titleEs": "Lo que hace quien recibe un acontecimiento feliz",
+            "titleFr": "Ce que fait celui qui reçoit un heureux événement",
+            "titleEn": "What one does upon receiving happy news",
             "items": [
                   {
                     "itemNumber": 208,
@@ -3782,6 +3848,8 @@ const azkarData = [
             "id": "taajjub_amr_sarr",
             "titleAr": "دُعَاءُ التَّعَجُّبِ وَالأَمْرِ السَّارِّ",
             "titleEs": "Exclamaciones ante el asombro o una noticia grata",
+            "titleFr": "Exclamations devant l'étonnement ou une bonne nouvelle",
+            "titleEn": "Exclamations at amazement or good news",
             "items": [
                   {
                     "itemNumber": 209,
@@ -3819,6 +3887,8 @@ const azkarData = [
             "id": "muamala",
             "titleAr": "أَذْكَارُ الْمُعَامَلَةِ وَالْمَجَالِسِ",
             "titleEs": "Trato con la gente y reuniones",
+            "titleFr": "Relations avec les gens et réunions",
+            "titleEn": "Dealing with people and gatherings",
             "items": [
                   {
                         "itemNumber": 211,
@@ -3992,6 +4062,8 @@ const azkarData = [
             "id": "salam",
             "titleAr": "أَذْكَارُ السَّلَامِ",
             "titleEs": "El saludo de paz",
+            "titleFr": "Le salut de paix",
+            "titleEn": "The Greeting of Peace",
             "items": [
                   {
                     "itemNumber": 220,
@@ -4077,6 +4149,8 @@ const azkarData = [
             "id": "utas",
             "titleAr": "أَذْكَارُ الْعُطَاسِ",
             "titleEs": "El estornudo",
+            "titleFr": "L'éternuement",
+            "titleEn": "Sneezing",
             "items": [
                   {
                         "itemNumber": 224,
@@ -4127,6 +4201,8 @@ const azkarData = [
             "id": "dua_liman_sababtah",
             "titleAr": "الدُّعَاءُ لِمَنْ سَبَبْتَهُ",
             "titleEs": "Súplica por alguien a quien hayas insultado o injuriado",
+            "titleFr": "Invocation pour quelqu'un que tu as insulté ou injurié",
+            "titleEn": "Supplication for someone you have insulted or abused",
             "items": [
                   {
                         "itemNumber": 226,
@@ -4148,6 +4224,8 @@ const azkarData = [
             "id": "madh_muslim",
             "titleAr": "مَا يَقُولُ المُسْلِمُ إِذَا مَدَحَ المُسْلِمَ",
             "titleEs": "Lo que se dice al elogiar a otro creyente",
+            "titleFr": "Ce que l'on dit en faisant l'éloge d'un autre croyant",
+            "titleEn": "What is said when praising another believer",
             "items": [
                   {
                         "itemNumber": 227,
@@ -4171,6 +4249,8 @@ const azkarData = [
             "id": "idha_zukkiya",
             "titleAr": "مَا يَقُولُ المُسْلِمُ إِذَا زُكِّيَ",
             "titleEs": "Lo que dice el musulmán cuando es elogiado",
+            "titleFr": "Ce que dit le musulman lorsqu'on fait son éloge",
+            "titleEn": "What the Muslim says when he is praised",
             "items": [
                   {
                     "itemNumber": 228,
@@ -4192,6 +4272,8 @@ const azkarData = [
             "id": "anwa_khayr_adab",
             "titleAr": "مِنْ أَنْوَاعِ الخَيْرِ وَالآدَابِ الجَامِعَةِ",
             "titleEs": "Diversas obras de bien y normas de conducta",
+            "titleFr": "Diverses bonnes œuvres et règles de conduite",
+            "titleEn": "Various good deeds and rules of conduct",
             "items": [
                   {
                     "itemNumber": 229,
@@ -4215,6 +4297,8 @@ const azkarData = [
             "id": "rih_matar",
             "titleAr": "أَذْكَارُ الرِّيحِ وَالْمَطَرِ وَالْهِلَالِ",
             "titleEs": "Viento, lluvia y luna nueva",
+            "titleFr": "Vent, pluie et nouvelle lune",
+            "titleEn": "Wind, Rain and the New Moon",
             "items": [
                   {
                         "itemNumber": 230,
@@ -4402,6 +4486,8 @@ const azkarData = [
             "id": "hayawan",
             "titleAr": "عِنْدَ سَمَاعِ الْحَيَوَانَاتِ",
             "titleEs": "Al escuchar animales",
+            "titleFr": "En entendant des animaux",
+            "titleEn": "When hearing animals",
             "items": [
                   {
                     "itemNumber": 240,
@@ -4454,15 +4540,15 @@ const azkarData = [
     id: 'azkar',
     // Carpetas de la lista: cada una se muestra como un solo botón que agrupa a varios grupos.
     folders: [
-      { id: 'folder_sabah_masaa', titleAr: 'أذكار الصباح والمساء', titleEs: 'Azkar de la mañana y de la tarde', children: ['sabah', 'masaa'] },
-      { id: 'folder_layl_nawm', titleAr: 'أَذْكَارُ اللَّيْلِ وَالنَّوْمِ', titleEs: 'Azkar de la noche y del sueño', children: ['nawm', 'istiyqadh', 'layl'] },
-      { id: 'folder_tahara_salat', titleAr: 'أَذْكَارُ الطَّهَارَةِ وَالصَّلَاةِ', titleEs: 'Azkar de la purificación y la oración', children: ['khala', 'wudu', 'masjid', 'azkar_adhan', 'salat', 'azkar_bada_salah', 'sujud_tilawa', 'witr', 'istikhara'] },
-      { id: 'folder_hamm_hifz', titleAr: 'الْهُمُومُ وَالْحِفْظُ مِنَ الشَّيْطَانِ', titleEs: 'Angustia y protección', children: ['karb_khawf', 'waswasa', 'shadaid', 'amr_yakrahuh', 'khashya_isabat_ayn', 'ind_faza', 'radd_kayd_shayatin', 'himayat_din'] },
-      { id: 'folder_hayat_yawmiya', titleAr: 'أَذْكَارُ الحَيَاةِ اليَوْمِيَّةِ وَالسَّفَرِ', titleEs: 'Azkar de la vida diaria y el viaje', children: ['libas', 'manzil', 'taam_siyam', 'safar_all'] },
-      { id: 'folder_marad_mawt', titleAr: 'الْمَرَضُ وَالْأَلَمُ', titleEs: 'Enfermedad y dolor', children: ['marid', 'waja_fi_jasad'] },
-      { id: 'folder_usra', titleAr: 'الْأُسْرَةُ وَالْمُنَاسَبَاتُ', titleEs: 'Familia y ocasiones', children: ['zawaj', 'awlad', 'dhabh_nahr', 'amr_yasurruh', 'taajjub_amr_sarr'] },
-      { id: 'folder_muamala_adab', titleAr: 'الْمُعَامَلَةُ وَالْآدَابُ', titleEs: 'Trato y buenos modales', children: ['muamala', 'salam', 'utas', 'dua_liman_sababtah', 'madh_muslim', 'idha_zukkiya', 'anwa_khayr_adab'] },
-      { id: 'folder_kawn', titleAr: 'الطَّبِيعَةُ وَالْمَخْلُوقَاتُ', titleEs: 'Naturaleza y criaturas', children: ['rih_matar', 'hayawan'] },
+      { id: 'folder_sabah_masaa', titleAr: 'أذكار الصباح والمساء', titleEs: 'Azkar de la mañana y de la tarde', titleFr: "Azkar du matin et du soir", titleEn: "Morning and Evening Azkar", children: ['sabah', 'masaa'] },
+      { id: 'folder_layl_nawm', titleAr: 'أَذْكَارُ اللَّيْلِ وَالنَّوْمِ', titleEs: 'Azkar de la noche y del sueño', titleFr: "Azkar de la nuit et du sommeil", titleEn: "Night and Sleep Azkar", children: ['nawm', 'istiyqadh', 'layl'] },
+      { id: 'folder_tahara_salat', titleAr: 'أَذْكَارُ الطَّهَارَةِ وَالصَّلَاةِ', titleEs: 'Azkar de la purificación y la oración', titleFr: "Azkar de la purification et de la prière", titleEn: "Purification and Prayer Azkar", children: ['khala', 'wudu', 'masjid', 'azkar_adhan', 'salat', 'azkar_bada_salah', 'sujud_tilawa', 'witr', 'istikhara'] },
+      { id: 'folder_hamm_hifz', titleAr: 'الْهُمُومُ وَالْحِفْظُ مِنَ الشَّيْطَانِ', titleEs: 'Angustia y protección', titleFr: "Angoisse et protection", titleEn: "Distress and Protection", children: ['karb_khawf', 'waswasa', 'shadaid', 'amr_yakrahuh', 'khashya_isabat_ayn', 'ind_faza', 'radd_kayd_shayatin', 'himayat_din'] },
+      { id: 'folder_hayat_yawmiya', titleAr: 'أَذْكَارُ الحَيَاةِ اليَوْمِيَّةِ وَالسَّفَرِ', titleEs: 'Azkar de la vida diaria y el viaje', titleFr: "Azkar de la vie quotidienne et du voyage", titleEn: "Daily Life and Travel Azkar", children: ['libas', 'manzil', 'taam_siyam', 'safar_all'] },
+      { id: 'folder_marad_mawt', titleAr: 'الْمَرَضُ وَالْأَلَمُ', titleEs: 'Enfermedad y dolor', titleFr: "Maladie et douleur", titleEn: "Illness and Pain", children: ['marid', 'waja_fi_jasad'] },
+      { id: 'folder_usra', titleAr: 'الْأُسْرَةُ وَالْمُنَاسَبَاتُ', titleEs: 'Familia y ocasiones', titleFr: "Famille et occasions", titleEn: "Family and Occasions", children: ['zawaj', 'awlad', 'dhabh_nahr', 'amr_yasurruh', 'taajjub_amr_sarr'] },
+      { id: 'folder_muamala_adab', titleAr: 'الْمُعَامَلَةُ وَالْآدَابُ', titleEs: 'Trato y buenos modales', titleFr: "Relations et bonnes manières", titleEn: "Dealings and Good Manners", children: ['muamala', 'salam', 'utas', 'dua_liman_sababtah', 'madh_muslim', 'idha_zukkiya', 'anwa_khayr_adab'] },
+      { id: 'folder_kawn', titleAr: 'الطَّبِيعَةُ وَالْمَخْلُوقَاتُ', titleEs: 'Naturaleza y criaturas', titleFr: "Nature et créatures", titleEn: "Nature and Creatures", children: ['rih_matar', 'hayawan'] },
     ],
     getGroups: function () { return groups; },
     findGroup: function (groupId) { return groups.find(function (group) { return group.id === groupId; }) || null; },

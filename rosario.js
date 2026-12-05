@@ -4,6 +4,8 @@ const rosarioData = [
             "id": "fadl_salah_ala_nabi",
             "titleAr": "فَضْلُ الصَّلاَةِ عَلَى النَّبِيِّ ﷺ",
             "titleEs": "Virtud de pedir bendiciones por el Profeta",
+            "titleFr": "Mérite d'invoquer des bénédictions sur le Prophète",
+            "titleEn": "Virtue of sending blessings upon the Prophet",
             "items": [
                   {
                         "itemNumber": 1,
@@ -96,6 +98,8 @@ const rosarioData = [
             "id": "istighfar_tawbah",
             "titleAr": "الاسْتِغْفَارُ وَالتَّوْبَةُ",
             "titleEs": "El pedido de perdón (Istighfar) y el arrepentimiento (Tawbah)",
+            "titleFr": "La demande de pardon (Istighfar) et le repentir (Tawba)",
+            "titleEn": "Seeking forgiveness (Istighfar) and repentance (Tawba)",
             "items": [
                   {
                         "itemNumber": 6,
@@ -203,6 +207,8 @@ const rosarioData = [
             "id": "fadl_tasbih_tahlil",
             "titleAr": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ، وَالتَّهْلِيلِ، وَالتَّكْبِيرِ",
             "titleEs": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir",
+            "titleFr": "Les mérites du Tasbih, du Tahmid, du Tahlil et du Takbir",
+            "titleEn": "The virtues of Tasbih, Tahmid, Tahlil and Takbir",
             "items": [
                   {
                     "itemNumber": 12,
@@ -415,6 +421,8 @@ const rosarioData = [
             "id": "kayfa_yusabbih_nabi",
             "titleAr": "كَيْفَ كَانَ النَّبِيُّ يُسَبِّحُ؟",
             "titleEs": "Cómo realizaba el Profeta el conteo de las glorificaciones",
+            "titleFr": "Comment le Prophète comptait les glorifications",
+            "titleEn": "How the Prophet counted the glorifications",
             "items": [
                   {
                         "itemNumber": 24,

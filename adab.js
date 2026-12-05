@@ -19,37 +19,55 @@
   var AZKAR = {
     titleAr: 'آدَابٌ وَنَصَائِحُ قَبْلَ بَدْءِ الْأَذْكَارِ',
     titleEs: 'Normas y consejos antes de empezar los azkar',
+    titleFr: "Règles et conseils avant de commencer les azkar",
+    titleEn: "Rules and advice before starting the azkar",
     introAr: 'مُخْتَصَرٌ مِنْ فَتَاوَى إِسْلَامْ وَيْب وَأَقْوَالِ أَهْلِ الْعِلْمِ، مَعَ الْمَصْدَرِ لِكُلِّ بِطَاقَةٍ.',
     introEs: 'Resumen basado en fatwas de IslamWeb y en palabras de ulemas; cada tarjeta indica su fuente.',
+    introFr: "Résumé fondé sur les fatwas d'IslamWeb et sur les propos des savants ; chaque carte indique sa source.",
+    introEn: "A summary based on IslamWeb fatwas and the words of scholars; each card gives its source.",
     cards: [
-      { tAr: 'الْإِخْلَاصُ لِلَّهِ', tEs: 'La sinceridad hacia Allah',
+      { tAr: 'الْإِخْلَاصُ لِلَّهِ', tEs: 'La sinceridad hacia Allah', tFr: "La sincérité envers Allah", tEn: "Sincerity towards Allah",
         ar: 'أَنْ يَقْصِدَ الذَّاكِرُ بِذِكْرِهِ وَجْهَ اللَّهِ تَعَالَى وَحْدَهُ؛ فَالْإِخْلَاصُ شَرْطُ قَبُولِ الْأَعْمَالِ، وَلَا يَتْرُكُ الذِّكْرَ خَوْفًا مِنَ الرِّيَاءِ.',
         es: 'Recordar a Allah buscando solo Su complacencia: la sinceridad es condición para que una obra sea aceptada. Y no se debe abandonar el dhikr por miedo a la ostentación.',
+        esFr: "Invoquer Allah en ne recherchant que Son agrément : la sincérité est une condition pour qu'une œuvre soit acceptée. Et il ne faut pas abandonner le dhikr par crainte de l'ostentation.",
+        esEn: "Remember Allah seeking only His pleasure: sincerity is a condition for a deed to be accepted. And one should not abandon dhikr for fear of showing off.",
         src: [iw(95545)] },
-      { tAr: 'حُضُورُ الْقَلْبِ وَالتَّدَبُّرُ', tEs: 'Presencia del corazón y reflexión',
+      { tAr: 'حُضُورُ الْقَلْبِ وَالتَّدَبُّرُ', tEs: 'Presencia del corazón y reflexión', tFr: "La présence du cœur et la réflexion", tEn: "Presence of heart and reflection",
         ar: 'الْمَقْصُودُ مِنَ الذِّكْرِ حُضُورُ الْقَلْبِ؛ فَيَتَدَبَّرُ الذَّاكِرُ مَا يَقُولُ وَيَتَعَقَّلُ مَعْنَاهُ، وَمَنْ لَمْ يَتَدَبَّرْ فَلَا يُحْرَمُ الثَّوَابَ.',
         es: 'Lo que se busca con el dhikr es la presencia del corazón: conviene reflexionar sobre lo que se dice y comprender su sentido. Quien no logra reflexionar no queda por ello privado de la recompensa.',
+        esFr: "Ce que l'on recherche par le dhikr, c'est la présence du cœur : il convient de méditer ce que l'on dit et d'en comprendre le sens. Celui qui n'y parvient pas n'est pas pour autant privé de la récompense.",
+        esEn: "What is sought through dhikr is presence of heart: it is good to reflect on what is said and understand its meaning. Whoever fails to reflect is not deprived of the reward because of it.",
         src: [iw(95545)] },
-      { tAr: 'مَا يُعِينُ عَلَى حُضُورِ الْقَلْبِ', tEs: 'Qué ayuda a concentrarse',
+      { tAr: 'مَا يُعِينُ عَلَى حُضُورِ الْقَلْبِ', tEs: 'Qué ayuda a concentrarse', tFr: "Ce qui aide à se concentrer", tEn: "What helps you concentrate",
         ar: 'دَوَامُ التَّفَكُّرِ فِي مَعَانِي الْأَذْكَارِ، وَاسْتِحْضَارُ اطِّلَاعِ اللَّهِ عَلَى عَبْدِهِ وَهُوَ يَذْكُرُهُ، وَدَوَامُ اللَّجَأِ إِلَى اللَّهِ أَنْ يَجْعَلَ الْقَلْبَ حَاضِرًا.',
         es: 'Meditar continuamente el significado de los azkar, recordar que Allah te ve mientras Le recuerdas y pedirle siempre que haga presente tu corazón.',
+        esFr: "Méditer continuellement le sens des azkar, se rappeler qu'Allah te voit pendant que tu L'invoques, et Lui demander toujours de rendre ton cœur présent.",
+        esEn: "Constantly reflect on the meaning of the azkar, remember that Allah sees you while you remember Him, and always ask Him to make your heart present.",
         src: [iw(365107)] },
-      { tAr: 'الِافْتِتَاحُ بِالْحَمْدِ وَالثَّنَاءِ', tEs: 'Empezar con alabanza y glorificación',
+      { tAr: 'الِافْتِتَاحُ بِالْحَمْدِ وَالثَّنَاءِ', tEs: 'Empezar con alabanza y glorificación', tFr: "Commencer par la louange et la glorification", tEn: "Begin with praise and glorification",
         ar: 'يُسْتَحَبُّ أَنْ يَبْدَأَ الْعَبْدُ ذِكْرَهُ وَدُعَاءَهُ بِحَمْدِ اللَّهِ وَالثَّنَاءِ عَلَيْهِ، ثُمَّ يُصَلِّيَ عَلَى النَّبِيِّ ﷺ. وَقَدْ أَجْمَعَ الْعُلَمَاءُ عَلَى اسْتِحْبَابِ ذَلِكَ.',
         es: 'Es recomendable comenzar alabando a Allah y glorificándole, y luego invocar la bendición (ṣalāh) sobre el Profeta ﷺ. Los ulemas coinciden en que es recomendable (an-Nawawi, citado por IslamWeb).',
+        esFr: "Il est recommandé de commencer par louer Allah et Le glorifier, puis d'invoquer la bénédiction (ṣalāh) sur le Prophète ﷺ. Les savants s'accordent à dire que c'est recommandé (an-Nawawi, cité par IslamWeb).",
+        esEn: "It is recommended to begin by praising and glorifying Allah, then to send blessings (ṣalāh) upon the Prophet ﷺ. The scholars agree that this is recommended (an-Nawawi, cited by IslamWeb).",
         src: [iw(328927), iw(40954)],
         link: 'thanaa' },
-      { tAr: 'الطَّهَارَةُ', tEs: 'La pureza ritual',
+      { tAr: 'الطَّهَارَةُ', tEs: 'La pureza ritual', tFr: "La pureté rituelle", tEn: "Ritual purity",
         ar: 'يُسْتَحَبُّ أَنْ يَذْكُرَ اللَّهَ عَلَى طَهَارَةٍ، وَلَيْسَتِ الطَّهَارَةُ شَرْطًا لِلذِّكْرِ؛ فَقَدْ كَانَ النَّبِيُّ ﷺ يَذْكُرُ اللَّهَ عَلَى كُلِّ أَحْيَانِهِ.',
         es: 'Es recomendable recordar a Allah en estado de pureza, pero no es condición del dhikr: el Profeta ﷺ recordaba a Allah en todo momento.',
+        esFr: "Il est recommandé d'invoquer Allah en état de pureté, mais ce n'est pas une condition du dhikr : le Prophète ﷺ invoquait Allah en tout temps.",
+        esEn: "It is recommended to remember Allah in a state of purity, but it is not a condition of dhikr: the Prophet ﷺ remembered Allah at all times.",
         src: [iw(95545), iw(35909)] },
-      { tAr: 'اسْتِقْبَالُ الْقِبْلَةِ وَالسَّكِينَةُ', tEs: 'Orientarse a la alquibla y la serenidad',
+      { tAr: 'اسْتِقْبَالُ الْقِبْلَةِ وَالسَّكِينَةُ', tEs: 'Orientarse a la alquibla y la serenidad', tFr: "S'orienter vers la qibla et la sérénité", tEn: "Facing the qibla and calmness",
         ar: 'يُسْتَحَبُّ لِلذَّاكِرِ اسْتِقْبَالُ الْقِبْلَةِ وَالْجُلُوسُ بِسَكِينَةٍ وَخُشُوعٍ، وَلَوْ ذَكَرَ عَلَى غَيْرِ هَذِهِ الْحَالِ جَازَ ذِكْرُهُ وَلَا كَرَاهَةَ فِيهِ.',
         es: 'Es recomendable orientarse a la alquibla y sentarse con serenidad y humildad; quien recuerda a Allah de otro modo cumple igualmente, sin que sea reprobable.',
+        esFr: "Il est recommandé de s'orienter vers la qibla et de s'asseoir avec sérénité et humilité ; celui qui invoque Allah autrement s'acquitte tout de même de son dhikr, sans que ce soit répréhensible.",
+        esEn: "It is recommended to face the qibla and sit with calmness and humility; whoever remembers Allah in another way still fulfils it, and it is not blameworthy.",
         src: [iw(114273)] },
-      { tAr: 'اللِّسَانُ وَالْقَلْبُ وَالْإِسْرَارُ', tEs: 'Lengua, corazón y voz baja',
+      { tAr: 'اللِّسَانُ وَالْقَلْبُ وَالْإِسْرَارُ', tEs: 'Lengua, corazón y voz baja', tFr: "Langue, cœur et voix basse", tEn: "Tongue, heart and a low voice",
         ar: 'النُّطْقُ بِاللِّسَانِ مَعَ حُضُورِ الْقَلْبِ أَفْضَلُ، وَالذِّكْرُ بِالْقَلْبِ وَحْدَهُ مُمْكِنٌ وَيُثَابُ عَلَيْهِ. وَالْجَهْرُ جَائِزٌ، وَالْإِسْرَارُ أَقْرَبُ إِلَى الْخُشُوعِ وَأَبْعَدُ عَنِ الرِّيَاءِ.',
         es: 'Lo mejor es pronunciar con la lengua y con el corazón presente; recordar solo con el corazón también es posible y recompensado. Decirlo en voz alta es lícito, pero en voz baja está más cerca del recogimiento y lejos de la ostentación.',
+        esFr: "Le mieux est de prononcer avec la langue, le cœur présent ; invoquer seulement avec le cœur est aussi possible et récompensé. Le dire à voix haute est permis, mais à voix basse, c'est plus proche du recueillement et plus éloigné de l'ostentation.",
+        esEn: "It is best to pronounce it with the tongue while the heart is present; remembering with the heart alone is also possible and rewarded. Saying it aloud is permitted, but a low voice is closer to devotion and farther from showing off.",
         src: [iw(35909), iw(114273)] }
     ]
   };
@@ -58,53 +76,79 @@
   var ADYA = {
     titleAr: 'آدَابُ الدُّعَاءِ وَنَصَائِحُ قَبْلَ الدُّعَاءِ',
     titleEs: 'Normas y consejos antes de suplicar',
+    titleFr: "Règles et conseils avant d'invoquer",
+    titleEn: "Rules and advice before making supplication",
     introAr: 'مُخْتَصَرٌ مِنْ فَتَاوَى إِسْلَامْ وَيْب وَالشَّيْخِ ابْنِ بَازٍ، مَعَ الْمَصْدَرِ لِكُلِّ بِطَاقَةٍ.',
     introEs: 'Resumen basado en fatwas de IslamWeb y del Sheij Ibn Baz; cada tarjeta indica su fuente.',
+    introFr: "Résumé fondé sur les fatwas d'IslamWeb et du cheikh Ibn Baz ; chaque carte indique sa source.",
+    introEn: "A summary based on fatwas from IslamWeb and Sheikh Ibn Baz; each card gives its source.",
     cards: [
-      { tAr: 'الْإِخْلَاصُ وَالْيَقِينُ', tEs: 'Sinceridad y certeza',
+      { tAr: 'الْإِخْلَاصُ وَالْيَقِينُ', tEs: 'Sinceridad y certeza', tFr: "Sincérité et certitude", tEn: "Sincerity and certainty",
         ar: 'يَدْعُو الْعَبْدُ اللَّهَ وَحْدَهُ بِصِدْقٍ وَإِخْلَاصٍ، مُوقِنًا بِالْإِجَابَةِ، حَسَنَ الظَّنِّ بِرَبِّهِ؛ فَالدُّعَاءُ عِبَادَةٌ.',
         es: 'Suplicar solo a Allah, con sinceridad, con certeza de que responderá y buena opinión de Él: la súplica es un acto de adoración.',
+        esFr: "Invoquer Allah seul, avec sincérité, avec la certitude qu'Il répondra et une bonne opinion de Lui : l'invocation est un acte d'adoration.",
+        esEn: "Call upon Allah alone, with sincerity, with certainty that He will answer and a good opinion of Him: supplication is an act of worship.",
         src: [iw(71758)] },
-      { tAr: 'حُضُورُ الْقَلْبِ', tEs: 'Presencia del corazón',
+      { tAr: 'حُضُورُ الْقَلْبِ', tEs: 'Presencia del corazón', tFr: "La présence du cœur", tEn: "Presence of heart",
         ar: 'قَالَ النَّبِيُّ ﷺ: «ادْعُوا اللَّهَ وَأَنْتُمْ مُوقِنُونَ بِالْإِجَابَةِ، وَاعْلَمُوا أَنَّ اللَّهَ لَا يَسْتَجِيبُ دُعَاءً مِنْ قَلْبٍ غَافِلٍ لَاهٍ». رَوَاهُ التِّرْمِذِيُّ وَالْحَاكِمُ.',
         es: 'El Profeta ﷺ ordenó suplicar con certeza en la respuesta y advirtió que Allah no responde la súplica de un corazón distraído y despreocupado (Tirmidhi y al-Hakim).',
+        esFr: "Le Prophète ﷺ a ordonné d'invoquer avec la certitude d'être exaucé et a averti qu'Allah n'exauce pas l'invocation d'un cœur distrait et insouciant (Tirmidhi et al-Hakim).",
+        esEn: "The Prophet ﷺ commanded us to supplicate with certainty of an answer and warned that Allah does not answer the supplication of a heedless, distracted heart (Tirmidhi and al-Hakim).",
         src: [iw(119608)] },
-      { tAr: 'الِافْتِتَاحُ بِالْحَمْدِ وَالثَّنَاءِ', tEs: 'Empezar con alabanza y glorificación',
+      { tAr: 'الِافْتِتَاحُ بِالْحَمْدِ وَالثَّنَاءِ', tEs: 'Empezar con alabanza y glorificación', tFr: "Commencer par la louange et la glorification", tEn: "Begin with praise and glorification",
         ar: 'يُسْتَحَبُّ أَنْ يَبْدَأَ الدَّاعِي بِحَمْدِ اللَّهِ وَالثَّنَاءِ عَلَيْهِ، ثُمَّ يُصَلِّيَ عَلَى النَّبِيِّ ﷺ، ثُمَّ يَسْأَلَ حَاجَتَهُ، وَيَخْتِمَ بِذَلِكَ. وَهُوَ مِنْ أَسْبَابِ الْإِجَابَةِ وَلَيْسَ شَرْطًا فِي الْقَبُولِ.',
         es: 'Es recomendable empezar alabando a Allah, luego invocar la bendición (ṣalāh) sobre el Profeta ﷺ y después pedir, cerrando del mismo modo. Es causa de respuesta, aunque no una condición para que la súplica sea aceptada (Ibn Baz).',
+        esFr: "Il est recommandé de commencer par louer Allah, puis d'invoquer la bénédiction (ṣalāh) sur le Prophète ﷺ, puis de demander, et de conclure de la même manière. C'est une cause d'exaucement, sans être une condition pour que l'invocation soit acceptée (Ibn Baz).",
+        esEn: "It is recommended to begin by praising Allah, then send blessings (ṣalāh) upon the Prophet ﷺ, then ask, and close in the same way. It is a cause of being answered, though not a condition for the supplication to be accepted (Ibn Baz).",
         src: [iw(40954), iw(328927), bb(23045)],
         link: 'thanaa' },
-      { tAr: 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', tEs: 'La bendición sobre el Profeta ﷺ',
+      { tAr: 'الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', tEs: 'La bendición sobre el Profeta ﷺ', tFr: "La bénédiction sur le Prophète ﷺ", tEn: "Blessings upon the Prophet ﷺ",
         ar: 'أَفْضَلُ صِيَغِ الصَّلَاةِ عَلَى النَّبِيِّ ﷺ الصَّلَاةُ الْإِبْرَاهِيمِيَّةُ: «اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ…».',
         es: 'La mejor fórmula es la fórmula ibrahimí («Allahumma salli ʿala Muhammad wa ʿala ali Muhammad, kama sallayta ʿala Ibrahim…»), según dijo el Sheij Ibn Baz. Se dice tras la alabanza y antes de pedir.',
+        esFr: "La meilleure formule est la formule d'Ibrahim (« Allahumma salli ʿala Muhammad wa ʿala ali Muhammad, kama sallayta ʿala Ibrahim… »), selon le cheikh Ibn Baz. On la dit après la louange et avant de demander.",
+        esEn: "The best formula is the Ibrahimic one (“Allahumma salli ʿala Muhammad wa ʿala ali Muhammad, kama sallayta ʿala Ibrahim…”), according to Sheikh Ibn Baz. It is said after the praise and before asking.",
         src: [bb(13861), iw(365107)] },
-      { tAr: 'الطَّهَارَةُ وَالْقِبْلَةُ وَرَفْعُ الْيَدَيْنِ', tEs: 'Pureza, alquibla y manos alzadas',
+      { tAr: 'الطَّهَارَةُ وَالْقِبْلَةُ وَرَفْعُ الْيَدَيْنِ', tEs: 'Pureza, alquibla y manos alzadas', tFr: "Pureté, qibla et mains levées", tEn: "Purity, qibla and raised hands",
         ar: 'مِنْ آدَابِ الدُّعَاءِ: الْوُضُوءُ، وَاسْتِقْبَالُ الْقِبْلَةِ، وَرَفْعُ الْيَدَيْنِ، وَالْخُشُوعُ، وَخَفْضُ الصَّوْتِ. وَلَيْسَتِ الطَّهَارَةُ شَرْطًا، وَكُلَّمَا كَانَ الْعَبْدُ عَلَى هَيْئَةٍ أَكْمَلَ كَانَ دُعَاؤُهُ أَرْجَى لِلْقَبُولِ.',
         es: 'Entre las normas de la súplica: estar con ablución, mirar a la alquibla, alzar las manos, humildad y voz baja. La pureza no es condición, pero cuanto más completo es el estado del siervo, más se espera la aceptación.',
+        esFr: "Parmi les règles de l'invocation : être en état d'ablution, se tourner vers la qibla, lever les mains, l'humilité et la voix basse. La pureté n'est pas une condition, mais plus l'état du serviteur est complet, plus on peut espérer l'acceptation.",
+        esEn: "Among the etiquettes of supplication: being in ablution, facing the qibla, raising the hands, humility and a low voice. Purity is not a condition, but the more complete the servant's state, the more acceptance can be hoped for.",
         src: [iw(35909)], srcExtra: [{ n: 'إسلام ويب (مقال)', e: 'IslamWeb (artículo)', u: 'https://www.islamweb.net/ar/article/176461/' }] },
-      { tAr: 'التَّوْبَةُ وَالتَّوَسُّلُ وَالصَّدَقَةُ', tEs: 'Arrepentimiento, tawassul y caridad',
+      { tAr: 'التَّوْبَةُ وَالتَّوَسُّلُ وَالصَّدَقَةُ', tEs: 'Arrepentimiento, tawassul y caridad', tFr: "Repentir, tawassul et charité", tEn: "Repentance, tawassul and charity",
         ar: 'يُقَدِّمُ الدَّاعِي بَيْنَ يَدَيْ حَاجَتِهِ التَّوْبَةَ وَالِاسْتِغْفَارَ، وَيَتَوَسَّلُ إِلَى اللَّهِ بِأَسْمَائِهِ وَصِفَاتِهِ، أَوْ بِعَمَلٍ صَالِحٍ، أَوْ بِدُعَاءِ رَجُلٍ صَالِحٍ حَيٍّ، وَيُقَدِّمُ صَدَقَةً.',
         es: 'Antes de pedir se presenta el arrepentimiento y la petición de perdón; se recurre a Allah por Sus nombres y atributos, por una obra buena o por la súplica de un hombre piadoso vivo, y se puede adelantar una limosna (Ibn al-Qayyim).',
+        esFr: "Avant de demander, on présente son repentir et sa demande de pardon ; on se tourne vers Allah par Ses noms et Ses attributs, par une bonne œuvre ou par l'invocation d'un homme pieux vivant, et l'on peut faire précéder cela d'une aumône (Ibn al-Qayyim).",
+        esEn: "Before asking, one presents repentance and a request for forgiveness; one turns to Allah by His names and attributes, by a good deed, or by the supplication of a living righteous man, and one may give charity beforehand (Ibn al-Qayyim).",
         src: [iw(463441), iw(71758)] },
-      { tAr: 'الْعَزْمُ وَعَدَمُ التَّرَدُّدِ', tEs: 'Firmeza, sin titubeos',
+      { tAr: 'الْعَزْمُ وَعَدَمُ التَّرَدُّدِ', tEs: 'Firmeza, sin titubeos', tFr: "Fermeté, sans hésitation", tEn: "Resolve, without hesitation",
         ar: 'يَعْزِمُ الدَّاعِي عَلَى رَبِّهِ وَيُلِحُّ فِي الدُّعَاءِ، وَلَا يَقُولُ: «اغْفِرْ لِي إِنْ شِئْتَ».',
         es: 'Pedir con determinación e insistir, sin decir «perdóname si quieres».',
+        esFr: "Demander avec détermination et insister, sans dire « pardonne-moi si Tu veux ».",
+        esEn: "Ask with determination and persist, without saying “forgive me if You wish”.",
         src: [iw(71758)] },
-      { tAr: 'أَوْقَاتُ الْإِجَابَةِ', tEs: 'Momentos de respuesta',
+      { tAr: 'أَوْقَاتُ الْإِجَابَةِ', tEs: 'Momentos de respuesta', tFr: "Moments d'exaucement", tEn: "Times when supplication is answered",
         ar: 'تُرْجَى الْإِجَابَةُ فِي: الثُّلُثِ الْأَخِيرِ مِنَ اللَّيْلِ، وَعِنْدَ الْأَذَانِ، وَبَيْنَ الْأَذَانِ وَالْإِقَامَةِ، وَأَدْبَارِ الصَّلَوَاتِ الْمَكْتُوبَاتِ، وَسَاعَةِ الْجُمُعَةِ، وَعِنْدَ نُزُولِ الْمَطَرِ، وَفِي السُّجُودِ، وَعِنْدَ الْإِفْطَارِ لِلصَّائِمِ.',
         es: 'Se espera la respuesta en el último tercio de la noche, durante el adhan, entre el adhan y la iqama, al terminar las oraciones obligatorias, en la hora de los viernes, con la lluvia, en la postración y al romper el ayuno.',
+        esFr: "On espère l'exaucement durant le dernier tiers de la nuit, pendant l'appel à la prière, entre l'adhan et l'iqama, à la fin des prières obligatoires, à l'heure du vendredi, sous la pluie, en prosternation et à la rupture du jeûne.",
+        esEn: "An answer is hoped for in the last third of the night, during the adhan, between the adhan and the iqama, after the obligatory prayers, in the hour of Friday, during rain, in prostration and at the breaking of the fast.",
         src: [iw(35121), iw(21256)] },
-      { tAr: 'دُعَاءُ الْمَرْءِ لِأَخِيهِ بِظَهْرِ الْغَيْبِ', tEs: 'Suplicar por un hermano en su ausencia',
+      { tAr: 'دُعَاءُ الْمَرْءِ لِأَخِيهِ بِظَهْرِ الْغَيْبِ', tEs: 'Suplicar por un hermano en su ausencia', tFr: "Invoquer pour un frère en son absence", tEn: "Supplicating for a brother in his absence",
         ar: 'قَالَ النَّبِيُّ ﷺ: «دَعْوَةُ الْمَرْءِ الْمُسْلِمِ لِأَخِيهِ بِظَهْرِ الْغَيْبِ مُسْتَجَابَةٌ، عِنْدَ رَأْسِهِ مَلَكٌ مُوَكَّلٌ كُلَّمَا دَعَا لِأَخِيهِ بِخَيْرٍ قَالَ الْمَلَكُ: آمِينَ، وَلَكَ بِمِثْلٍ». رَوَاهُ مُسْلِمٌ.',
         es: 'El Profeta ﷺ dijo que la súplica de un musulmán por su hermano a sus espaldas es respondida, y que un ángel dice «amén, y para ti lo mismo» (Muslim).',
+        esFr: "Le Prophète ﷺ a dit que l'invocation d'un musulman pour son frère en son absence est exaucée, et qu'un ange dit « amîn, et pour toi la même chose » (Muslim).",
+        esEn: "The Prophet ﷺ said that a Muslim's supplication for his brother behind his back is answered, and that an angel says “Amen, and the same for you” (Muslim).",
         src: [iw(379913)] },
-      { tAr: 'مَوَانِعُ الْإِجَابَةِ', tEs: 'Lo que impide la respuesta',
+      { tAr: 'مَوَانِعُ الْإِجَابَةِ', tEs: 'Lo que impide la respuesta', tFr: "Ce qui empêche l'exaucement", tEn: "What prevents an answer",
         ar: 'مِنْ مَوَانِعِ الْإِجَابَةِ: أَكْلُ الْحَرَامِ وَشُرْبُهُ وَلُبْسُهُ، وَغَفْلَةُ الْقَلْبِ، وَالدُّعَاءُ بِإِثْمٍ أَوْ قَطِيعَةِ رَحِمٍ، وَالِاسْتِعْجَالُ بِأَنْ يَقُولَ: «دَعَوْتُ فَلَمْ يُسْتَجَبْ لِي» ثُمَّ يَتْرُكَ الدُّعَاءَ. وَمَنْ تَابَ تَوْبَةً نَصُوحًا زَالَ الْمَانِعُ بِإِذْنِ اللَّهِ.',
         es: 'Impiden la respuesta: alimentarse, beber o vestirse con lo ilícito, la distracción del corazón, pedir algo pecaminoso o que rompa lazos familiares, y la impaciencia (decir «he suplicado y no me han respondido» y abandonar). Quien se arrepiente sinceramente elimina el obstáculo, si Allah quiere.',
+        esFr: "Empêchent l'exaucement : se nourrir, boire ou se vêtir de l'illicite, l'inattention du cœur, demander quelque chose de répréhensible ou qui rompt les liens de parenté, et l'impatience (dire « j'ai invoqué et on ne m'a pas exaucé » puis abandonner). Celui qui se repent sincèrement lève l'obstacle, si Allah le veut.",
+        esEn: "What prevents an answer: eating, drinking or dressing with what is unlawful, distraction of the heart, asking for something sinful or that cuts family ties, and impatience (saying “I supplicated and was not answered” and giving up). Whoever repents sincerely removes the obstacle, if Allah wills.",
         src: [iw(71758), iw(232450), iw(455491)] },
-      { tAr: 'صُوَرُ الْإِجَابَةِ', tEs: 'Formas en que llega la respuesta',
+      { tAr: 'صُوَرُ الْإِجَابَةِ', tEs: 'Formas en que llega la respuesta', tFr: "Les formes que prend l'exaucement", tEn: "The forms an answer takes",
         ar: 'لَا تَعْنِي الْإِجَابَةُ أَنْ يُعْطَى الدَّاعِي عَيْنَ مَا سَأَلَ فِي الْوَقْتِ الَّذِي أَرَادَهُ؛ فَالْإِجَابَةُ إِمَّا أَنْ تُعَجَّلَ لَهُ، وَإِمَّا أَنْ تُدَّخَرَ لَهُ فِي الْآخِرَةِ، وَإِمَّا أَنْ يُصْرَفَ عَنْهُ مِنَ السُّوءِ مِثْلُهَا.',
         es: 'Que Allah responda no significa darte exactamente lo pedido en el momento deseado: o se adelanta, o se reserva para la otra vida, o aparta de ti un mal equivalente (hadiz transmitido por Ahmad).',
+        esFr: "Qu'Allah exauce ne signifie pas qu'Il te donne exactement ce que tu as demandé au moment voulu : soit Il l'avance, soit Il le réserve pour l'au-delà, soit Il détourne de toi un mal équivalent (hadith rapporté par Ahmad).",
+        esEn: "Allah answering does not mean giving you exactly what you asked for at the moment you wished: either He hastens it, or stores it for the Hereafter, or turns away from you an equivalent harm (hadith reported by Ahmad).",
         src: [iw(455491), iw(463441)] }
     ]
   };
@@ -113,25 +157,29 @@
   var RUQYAH = {
     titleAr: 'آدَابُ وَطَرِيقَةُ الرُّقْيَةِ',
     titleEs: 'Normas y método de la ruqyah',
+    titleFr: "Règles et méthode de la ruqyah",
+    titleEn: "Rules and method of ruqyah",
     introAr: 'خُلَاصَةُ آدَابِ الرُّقْيَةِ الشَّرْعِيَّةِ وَطَرِيقَتِهَا، وَهِيَ عَامَّةٌ لِجَمِيعِ الرُّقَى الْوَارِدَةِ فِي هَذَا الْقِسْمِ.',
     introEs: 'Resumen de las normas y del método de la ruqyah legítima; vale para todas las ruqyas de esta sección.',
+    introFr: "Résumé des règles et de la méthode de la ruqyah légitime ; valable pour toutes les ruqyas de cette section.",
+    introEn: "A summary of the rules and method of lawful ruqyah; it applies to all the ruqyas in this section.",
     cards: [
-      { tAr: "الِاعْتِقَادُ وَالْإِخْلَاصُ", tEs: "Creencia y sinceridad",
+      { tAr: "الِاعْتِقَادُ وَالْإِخْلَاصُ", tEs: "Creencia y sinceridad", tFr: "Croyance et sincérité", tEn: "Belief and sincerity",
         ar: "الِاعْتِقَادُ الْجَازِمُ بِأَنَّ الشِّفَاءَ بِيَدِ اللَّهِ وَحْدَهُ، وَأَنَّ الرُّقْيَةَ سَبَبٌ مَشْرُوعٌ لَا تَنْفَعُ بِذَاتِهَا، بَلْ بِإِذْنِ اللَّهِ.\nالْإِخْلَاصُ وَالتَّوَكُّلُ عَلَى اللَّهِ تَعَالَى.",
-        es: "Creencia firme de que la curación está únicamente en manos de Allah, y de que la ruqyah es un medio legítimo que no beneficia por sí misma, sino con el permiso de Allah.\nSinceridad y plena confianza en Allah, el Altísimo." },
+        es: "Creencia firme de que la curación está únicamente en manos de Allah, y de que la ruqyah es un medio legítimo que no beneficia por sí misma, sino con el permiso de Allah.\nSinceridad y plena confianza en Allah, el Altísimo.", esFr: "Croire fermement que la guérison est uniquement entre les mains d'Allah, et que la ruqyah est un moyen légitime qui ne profite pas par elle-même, mais avec la permission d'Allah.\nSincérité et pleine confiance en Allah, le Très-Haut.", esEn: "Firmly believe that healing is in Allah's hands alone, and that ruqyah is a lawful means that does not benefit by itself, but only with Allah's permission.\nSincerity and complete trust in Allah, the Most High." },
       AZKAR.cards.filter(function (c) { return c.link === 'thanaa'; })[0],
-      { tAr: "مَا يُرْقَى بِهِ وَمَا يُجْتَنَبُ", tEs: "Con qué se hace la ruqyah y qué se evita",
+      { tAr: "مَا يُرْقَى بِهِ وَمَا يُجْتَنَبُ", tEs: "Con qué se hace la ruqyah y qué se evita", tFr: "Avec quoi se fait la ruqyah et ce qu'il faut éviter", tEn: "What ruqyah is done with and what to avoid",
         ar: "أَنْ تَكُونَ بِكَلَامِ اللَّهِ، أَوْ بِأَسْمَائِهِ وَصِفَاتِهِ، أَوْ بِالْأَدْعِيَةِ الْمَأْثُورَةِ، بِاللِّسَانِ الْعَرَبِيِّ أَوْ بِمَا يُعْرَفُ مَعْنَاهُ.\nاجْتِنَابُ التَّمَائِمِ وَالطَّلَاسِمِ، وَكُلِّ مَا فِيهِ شِرْكٌ أَوْ كَلَامٌ لَا يُعْرَفُ مَعْنَاهُ.",
-        es: "Que se haga con la Palabra de Allah, con Sus Nombres y Atributos o con las súplicas transmitidas, en árabe o con palabras de significado comprensible.\nEvitar los amuletos, los talismanes y todo lo que contenga shirk o palabras de significado desconocido." },
-      { tAr: "طَرِيقَةُ الرُّقْيَةِ: النَّفْثُ وَالْمَسْحُ", tEs: "Método: soplido y pasar las manos",
+        es: "Que se haga con la Palabra de Allah, con Sus Nombres y Atributos o con las súplicas transmitidas, en árabe o con palabras de significado comprensible.\nEvitar los amuletos, los talismanes y todo lo que contenga shirk o palabras de significado desconocido.", esFr: "Qu'elle se fasse avec la Parole d'Allah, avec Ses Noms et Attributs ou avec les invocations rapportées, en arabe ou avec des mots dont le sens est compréhensible.\nÉviter les amulettes, les talismans et tout ce qui contient du shirk ou des mots dont le sens est inconnu.", esEn: "Let it be done with the Word of Allah, with His Names and Attributes, or with the transmitted supplications, in Arabic or with words whose meaning is understood.\nAvoid amulets, talismans and anything containing shirk or words of unknown meaning." },
+      { tAr: "طَرِيقَةُ الرُّقْيَةِ: النَّفْثُ وَالْمَسْحُ", tEs: "Método: soplido y pasar las manos", tFr: "Méthode : souffle léger et passage des mains", tEn: "Method: a light blow and passing the hands",
         ar: "النَّفْثُ (نَفْخٌ خَفِيفٌ مَعَ شَيْءٍ يَسِيرٍ مِنَ الرِّيقِ) عَلَى النَّفْسِ أَوْ عَلَى الْمَرِيضِ أَوْ فِي الْكَفَّيْنِ، ثُمَّ مَسْحُ جَسَدِ الْمَرِيضِ بِهِمَا.",
-        es: "Soplido leve (con un poco de saliva) sobre uno mismo, sobre el enfermo o en las palmas de las manos, para luego pasarlas por el cuerpo del enfermo." },
-      { tAr: "الرُّقْيَةُ بِالْمَاءِ وَالزَّيْتِ", tEs: "La ruqyah con agua y aceite",
+        es: "Soplido leve (con un poco de saliva) sobre uno mismo, sobre el enfermo o en las palmas de las manos, para luego pasarlas por el cuerpo del enfermo.", esFr: "Souffle léger (avec un peu de salive) sur soi-même, sur le malade ou dans les paumes des mains, puis les passer sur le corps du malade.", esEn: "A light blow (with a little saliva) on oneself, on the sick person or into the palms of the hands, then pass them over the sick person's body." },
+      { tAr: "الرُّقْيَةُ بِالْمَاءِ وَالزَّيْتِ", tEs: "La ruqyah con agua y aceite", tFr: "La ruqyah avec de l'eau et de l'huile", tEn: "Ruqyah with water and oil",
         ar: "تَجُوزُ الْقِرَاءَةُ عَلَى الْمَاءِ مُبَاشَرَةً أَوْ عَلَى زَيْتِ الزَّيْتُونِ، ثُمَّ يَشْرَبُ مِنْهُ الْمَرِيضُ أَوْ يَغْتَسِلُ بِهِ، وَيَدَّهِنُ بِالزَّيْتِ.",
-        es: "Se permite recitar directamente sobre el agua o sobre aceite de oliva; luego el enfermo bebe de ella o se lava con ella, y se unge con el aceite." },
-      { tAr: "رُقْيَةُ الْبَيْتِ بِالْمَاءِ", tEs: "Ruqya de la casa con agua",
+        es: "Se permite recitar directamente sobre el agua o sobre aceite de oliva; luego el enfermo bebe de ella o se lava con ella, y se unge con el aceite.", esFr: "Il est permis de réciter directement sur de l'eau ou sur de l'huile d'olive ; ensuite le malade en boit ou s'en lave, et s'oint de l'huile.", esEn: "It is permitted to recite directly over water or olive oil; the sick person then drinks from it or washes with it, and anoints himself with the oil." },
+      { tAr: "رُقْيَةُ الْبَيْتِ بِالْمَاءِ", tEs: "Ruqya de la casa con agua", tFr: "Ruqya de la maison avec de l'eau", tEn: "Ruqyah of the house with water",
         ar: "يُؤْخَذُ مَاءٌ طَاهِرٌ فِي إِنَاءٍ نَظِيفٍ، وَيُقْرَأُ عَلَيْهِ مَا تَيَسَّرَ مِنَ الْآيَاتِ وَالْأَدْعِيَةِ الْآتِيَةِ مَعَ النَّفْثِ فِيهِ.\nثُمَّ يُرَشُّ فِي أَرْجَاءِ الْبَيْتِ وَزَوَايَاهُ، وَيُجْتَنَبُ رَشُّهُ فِي الْخَلَاءِ وَالْأَمَاكِنِ النَّجِسَةِ، وَلَا يُصَبُّ الْبَاقِي فِي مَجَارِي الْمِيَاهِ، بَلْ يُشْرَبُ أَوْ يُغْتَسَلُ بِهِ.\nرَشُّ الْمَاءِ الْمَقْرُوءِ فِيهِ أَجَازَهُ بَعْضُ أَهْلِ الْعِلْمِ مِنْ بَابِ الرُّقْيَةِ بِالْمَاءِ، وَلَمْ يَرِدْ فِيهِ حَدِيثٌ خَاصٌّ.\nوَأَعْظَمُ حِصْنٍ لِلْبَيْتِ قِرَاءَةُ سُورَةِ الْبَقَرَةِ فِيهِ؛ قَالَ النَّبِيُّ ﷺ: «لَا تَجْعَلُوا بُيُوتَكُمْ مَقَابِرَ، إِنَّ الشَّيْطَانَ يَنْفِرُ مِنَ الْبَيْتِ الَّذِي تُقْرَأُ فِيهِ سُورَةُ الْبَقَرَةِ» (رَوَاهُ مُسْلِمٌ)، مَعَ ذِكْرِ اللَّهِ عِنْدَ دُخُولِهِ وَعِنْدَ الطَّعَامِ.",
-        es: "Se toma agua pura en un recipiente limpio y se recita sobre ella lo que se pueda de las aleyas y súplicas siguientes, soplando suavemente sobre ella.\nDespués se rocía por las habitaciones y los rincones de la casa. Se evita rociarla en el baño y en lugares impuros, y el sobrante no se tira por el desagüe: se bebe o se usa para lavarse.\nRociar agua recitada lo permiten algunos sabios porque la ruqya con agua está permitida, pero no hay un hadiz específico sobre ello.\nLa mayor protección de la casa es recitar en ella la sura Al-Baqara. El Profeta ﷺ dijo: «No conviertan sus casas en tumbas; ciertamente, el Shaitán huye de la casa en la que se recita la sura Al-Baqara» (Muslim). Y también mencionar a Allah al entrar en casa y al comer.", links: [{ phrase: 'سُورَةُ الْبَقَرَةِ', sura: 2 }], linksEs: [{ phrase: 'la sura Al-Baqara. El Profeta', show: 'la sura Al-Baqara', sura: 2 }, { phrase: 'se recita la sura Al-Baqara»', show: 'la sura Al-Baqara', sura: 2 }] }
+        es: "Se toma agua pura en un recipiente limpio y se recita sobre ella lo que se pueda de las aleyas y súplicas siguientes, soplando suavemente sobre ella.\nDespués se rocía por las habitaciones y los rincones de la casa. Se evita rociarla en el baño y en lugares impuros, y el sobrante no se tira por el desagüe: se bebe o se usa para lavarse.\nRociar agua recitada lo permiten algunos sabios porque la ruqya con agua está permitida, pero no hay un hadiz específico sobre ello.\nLa mayor protección de la casa es recitar en ella la sura Al-Baqara. El Profeta ﷺ dijo: «No conviertan sus casas en tumbas; ciertamente, el Shaitán huye de la casa en la que se recita la sura Al-Baqara» (Muslim). Y también mencionar a Allah al entrar en casa y al comer.", esFr: "On prend de l'eau pure dans un récipient propre et l'on récite dessus, autant que l'on peut, les versets et invocations suivants, en soufflant doucement dessus.\nEnsuite on l'asperge dans les pièces et les recoins de la maison. On évite de l'asperger dans la salle de bain et dans les lieux impurs, et le reste ne se jette pas dans l'évacuation : on le boit ou on s'en sert pour se laver.\nAsperger de l'eau récitée est permis par certains savants, parce que la ruqya avec de l'eau est permise, mais il n'existe pas de hadith précis à ce sujet.\nLa plus grande protection de la maison est d'y réciter la sourate Al-Baqara. Le Prophète ﷺ a dit : « Ne faites pas de vos maisons des tombes ; certes, le Shaytan fuit la maison où l'on récite la sourate Al-Baqara » (Muslim). Et aussi mentionner Allah en entrant dans la maison et en mangeant.", esEn: "Take pure water in a clean container and recite over it as much as you can of the following verses and supplications, blowing gently over it.\nThen sprinkle it in the rooms and corners of the house. Avoid sprinkling it in the bathroom and in impure places, and the remainder is not poured down the drain: it is drunk or used for washing.\nSprinkling recited water is permitted by some scholars because ruqyah with water is permitted, but there is no specific hadith about it.\nThe greatest protection for the home is to recite Surah Al-Baqarah in it. The Prophet ﷺ said: “Do not turn your houses into graves; indeed, Shaytan flees from the house in which Surah Al-Baqarah is recited” (Muslim). And also to mention Allah when entering the house and when eating.", links: [{ phrase: 'سُورَةُ الْبَقَرَةِ', sura: 2 }], linksEs: [{ phrase: 'la sura Al-Baqara. El Profeta', phraseFr: "la sourate Al-Baqara. Le Prophète", phraseEn: "Surah Al-Baqarah in it. The Prophet", show: 'la sura Al-Baqara', showFr: "la sourate Al-Baqara", showEn: "Surah Al-Baqarah", sura: 2 }, { phrase: 'se recita la sura Al-Baqara»', phraseFr: "on récite la sourate Al-Baqara »", phraseEn: "Surah Al-Baqarah is recited”", show: 'la sura Al-Baqara', showFr: "la sourate Al-Baqara", showEn: "Surah Al-Baqarah", sura: 2 }] }
     ]
   };
 
@@ -139,53 +187,75 @@
   var THANAA = {
     titleAr: 'صِيَغُ الثَّنَاءِ عَلَى اللَّهِ',
     titleEs: 'Fórmulas de alabanza a Allah (thanāʾ)',
+    titleFr: "Formules de louange à Allah (thanāʾ)",
+    titleEn: "Formulas of praise to Allah (thanāʾ)",
     introAr: 'الثَّنَاءُ عَلَى اللَّهِ يَكُونُ بِذِكْرِ أَسْمَائِهِ الْحُسْنَى وَصِفَاتِهِ الْعُلَى وَأَفْعَالِهِ الْعُظْمَى وَنِعَمِهِ عَلَى عِبَادِهِ. وَهَذِهِ صِيَغٌ وَارِدَةٌ تُقَالُ قَبْلَ الدُّعَاءِ.',
     introEs: 'Alabar a Allah es mencionar Sus nombres hermosos, Sus atributos sublimes, Sus obras grandiosas y Sus favores. Estas son fórmulas transmitidas para decir antes de pedir.',
+    introFr: "Louer Allah, c'est mentionner Ses plus beaux noms, Ses attributs sublimes, Ses œuvres grandioses et Ses bienfaits. Voici des formules rapportées à dire avant de demander.",
+    introEn: "To praise Allah is to mention His beautiful names, His sublime attributes, His grand works and His favours. These are transmitted formulas to say before asking.",
     cards: [
-      { tAr: 'مِنْ كَلَامِ اللَّهِ: الْفَاتِحَةُ', tEs: 'Del Corán: Al-Fatiha',
+      { tAr: 'مِنْ كَلَامِ اللَّهِ: الْفَاتِحَةُ', tEs: 'Del Corán: Al-Fatiha', tFr: "Du Coran : Al-Fatiha", tEn: "From the Quran: Al-Fatiha",
         ar: '﴿الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝ الرَّحْمَنِ الرَّحِيمِ ۝ مَالِكِ يَوْمِ الدِّينِ﴾',
         latin: '❝Al-ḥamdu lillāhi rabbi l-ʿālamīn. Ar-raḥmāni r-raḥīm. Māliki yawmi d-dīn❞.',
         es: 'Alabanza a Allah, Señor de los mundos. El Clemente, el Misericordioso. Dueño del Día del Juicio. (Corán 1:2-4). Lo mejor para alabar a Allah es lo que Él mismo dijo de Sí.',
+        esFr: "Louange à Allah, Seigneur des mondes. Le Tout Clément, le Tout Miséricordieux. Maître du Jour de la Rétribution. (Coran 1:2-4). Le meilleur moyen de louer Allah est ce qu'Il a dit de Lui-même.",
+        esEn: "Praise to Allah, Lord of the worlds. The Most Merciful, the Especially Merciful. Master of the Day of Judgement. (Quran 1:2-4). The best way to praise Allah is what He Himself said of Himself.",
         src: [{ n: 'إسلام ويب – الشيخ أحمد حطيبة', e: 'IslamWeb – Sheij Ahmad Hatiba', u: 'https://audio.islamweb.net/audio/index.php?page=FullContent&audioid=144794' }] },
-      { tAr: 'ثَنَاءٌ نَبَوِيٌّ (مُتَّفَقٌ عَلَيْهِ)', tEs: 'Alabanza profética (Bujari y Muslim)',
+      { tAr: 'ثَنَاءٌ نَبَوِيٌّ (مُتَّفَقٌ عَلَيْهِ)', tEs: 'Alabanza profética (Bujari y Muslim)', tFr: "Louange prophétique (Bukhari et Muslim)", tEn: "Prophetic praise (Bukhari and Muslim)",
         ar: 'اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، أَنْتَ الْحَقُّ، وَقَوْلُكَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَلِقَاؤُكَ الْحَقُّ.',
         latin: 'Allāhumma laka l-ḥamd, anta qayyimu s-samāwāti wa l-arḍi wa man fīhinn, wa laka l-ḥamd, anta rabbu s-samāwāti wa l-arḍi wa man fīhinn, wa laka l-ḥamd, anta nūru s-samāwāti wa l-arḍi wa man fīhinn. Anta l-ḥaqq, wa qawluka l-ḥaqq, wa waʿduka l-ḥaqq, wa liqāʾuka l-ḥaqq.',
         es: 'Oh Allah, Tuya es la alabanza: Tú sostienes los cielos y la tierra y a quienes los habitan; Tú eres su Señor y su luz. Tú eres la Verdad, Tu palabra es verdad, Tu promesa es verdad y el encuentro contigo es verdad.',
+        esFr: "Ô Allah, à Toi la louange : Tu soutiens les cieux et la terre et ceux qui s'y trouvent ; Tu es leur Seigneur et leur lumière. Tu es la Vérité, Ta parole est vérité, Ta promesse est vérité et la rencontre avec Toi est vérité.",
+        esEn: "O Allah, to You belongs all praise: You sustain the heavens and the earth and those within them; You are their Lord and their light. You are the Truth, Your word is true, Your promise is true and meeting You is true.",
         src: [iw(25586)] },
-      { tAr: 'ثَنَاءٌ بِالْأَسْمَاءِ وَالصِّفَاتِ (رَوَاهُ مُسْلِمٌ)', tEs: 'Alabanza con nombres y atributos (Muslim)',
+      { tAr: 'ثَنَاءٌ بِالْأَسْمَاءِ وَالصِّفَاتِ (رَوَاهُ مُسْلِمٌ)', tEs: 'Alabanza con nombres y atributos (Muslim)', tFr: "Louange par les noms et attributs (Muslim)", tEn: "Praise by names and attributes (Muslim)",
         ar: 'اللَّهُمَّ رَبَّ السَّمَاوَاتِ وَرَبَّ الْأَرْضِ وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ.',
         latin: 'Allāhumma rabba s-samāwāti wa rabba l-arḍi wa rabba l-ʿarshi l-ʿaẓīm, rabbanā wa rabba kulli shayʾ, fāliqa l-ḥabbi wa n-nawā, wa munzila t-tawrāti wa l-injīli wa l-furqān. Aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta l-awwalu fa-laysa qablaka shayʾ, wa anta l-ākhiru fa-laysa baʿdaka shayʾ, wa anta ẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa anta l-bāṭinu fa-laysa dūnaka shayʾ.',
         es: 'Oh Allah, Señor de los cielos, de la tierra y del Trono inmenso, Señor nuestro y de todas las cosas, que haces brotar el grano y el hueso, que revelaste la Torá, el Evangelio y el Furqán. Busco refugio en Ti del mal de todo aquello que Tú sujetas por el copete. Tú eres el Primero, nada hay antes de Ti; el Último, nada hay después de Ti; el Manifiesto, nada hay sobre Ti; el Oculto, nada hay más cercano que Tú.',
+        esFr: "Ô Allah, Seigneur des cieux, de la terre et du Trône immense, notre Seigneur et Seigneur de toute chose, qui fais germer le grain et le noyau, qui as révélé la Torah, l'Évangile et le Furqan. Je cherche refuge auprès de Toi contre le mal de tout ce dont Tu tiens le toupet (tout est sous Ta domination). Tu es le Premier, rien n'est avant Toi ; le Dernier, rien n'est après Toi ; l'Apparent, rien n'est au-dessus de Toi ; le Caché, rien n'est plus proche que Toi.",
+        esEn: "O Allah, Lord of the heavens, the earth and the mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, who revealed the Torah, the Gospel and the Furqan. I seek refuge in You from the evil of everything whose forelock You hold. You are the First, nothing is before You; the Last, nothing is after You; the Manifest, nothing is above You; the Hidden, nothing is nearer than You.",
         src: [iw(25586)] },
-      { tAr: 'حَمْدٌ عِنْدَ الرَّفْعِ مِنَ الرُّكُوعِ', tEs: 'Alabanza al incorporarse del rukuʿ',
+      { tAr: 'حَمْدٌ عِنْدَ الرَّفْعِ مِنَ الرُّكُوعِ', tEs: 'Alabanza al incorporarse del rukuʿ', tFr: "Louange en se relevant du rukuʿ", tEn: "Praise when rising from rukuʿ",
         ar: 'رَبَّنَا وَلَكَ الْحَمْدُ، مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ، وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ، أَهْلَ الثَّنَاءِ وَالْمَجْدِ، أَحَقُّ مَا قَالَ الْعَبْدُ، وَكُلُّنَا لَكَ عَبْدٌ، لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ.',
         latin: 'Rabbanā wa laka l-ḥamd, milʾa s-samāwāti wa milʾa l-arḍ, wa milʾa mā shiʾta min shayʾin baʿd. Ahla th-thanāʾi wa l-majd, aḥaqqu mā qāla l-ʿabd, wa kullunā laka ʿabd. Lā māniʿa limā aʿṭayta, wa lā muʿṭiya limā manaʿta, wa lā yanfaʿu dhā l-jaddi minka l-jadd.',
         es: 'Señor nuestro, Tuya es la alabanza, que llene los cielos y la tierra y cuanto quieras después. Digno de alabanza y gloria; lo más cierto que dice el siervo, y todos somos Tus siervos: nadie impide lo que Tú das ni da lo que Tú impides, y a nadie le sirve ante Ti su riqueza o rango.',
+        esFr: "Notre Seigneur, à Toi la louange, qui remplit les cieux et la terre et tout ce que Tu voudras ensuite. Digne de louange et de gloire ; la plus véridique parole du serviteur, et nous sommes tous Tes serviteurs : nul n'empêche ce que Tu donnes et nul ne donne ce que Tu empêches, et nul ne tire profit auprès de Toi de sa richesse ni de son rang.",
+        esEn: "Our Lord, to You belongs praise, filling the heavens and the earth and whatever You will thereafter. Worthy of praise and glory; the truest thing a servant has said, and all of us are Your servants: none can withhold what You give nor give what You withhold, and no wealth or rank benefits anyone before You.",
         src: [bb(21072), bb(22630)] },
-      { tAr: 'ثَنَاءٌ بِالتَّوَسُّلِ (قَبْلَ الْمَسْأَلَةِ)', tEs: 'Alabanza con tawassul (antes de pedir)',
+      { tAr: 'ثَنَاءٌ بِالتَّوَسُّلِ (قَبْلَ الْمَسْأَلَةِ)', tEs: 'Alabanza con tawassul (antes de pedir)', tFr: "Louange avec tawassul (avant de demander)", tEn: "Praise with tawassul (before asking)",
         ar: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدَ، لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، الْمَنَّانُ، يَا بَدِيعَ السَّمَاوَاتِ وَالْأَرْضِ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ.',
         latin: 'Allāhumma innī asʾaluka bi-anna laka l-ḥamd, lā ilāha illā anta waḥdaka lā sharīka lak, al-mannān, yā badīʿa s-samāwāti wa l-arḍ, yā dhā l-jalāli wa l-ikrām.',
         es: 'Oh Allah, Te pido porque Tuya es la alabanza; no hay más dios que Tú, único, sin asociado; el Dadivoso, Creador de los cielos y la tierra, Señor de la Majestad y la Generosidad.',
+        esFr: "Ô Allah, je Te demande parce qu'à Toi est la louange ; il n'y a de dieu que Toi, l'Unique, sans associé ; le Bienfaiteur, Créateur des cieux et de la terre, Seigneur de la Majesté et de la Générosité.",
+        esEn: "O Allah, I ask You because all praise is Yours; there is no god but You, alone, without partner; the Bestower, Originator of the heavens and the earth, Lord of Majesty and Generosity.",
         src: [iw(40954)] },
-      { tAr: 'صِيَغٌ قَصِيرَةٌ', tEs: 'Fórmulas breves',
+      { tAr: 'صِيَغٌ قَصِيرَةٌ', tEs: 'Fórmulas breves', tFr: "Formules brèves", tEn: "Short formulas",
         ar: 'اللَّهُمَّ لَكَ الْحَمْدُ أَنَّكَ اللَّهُ الرَّحْمَنُ الرَّحِيمُ.\nلَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَعَظِيمِ سُلْطَانِكَ.\nلَكَ الْحَمْدُ بِالْإِيمَانِ وَالْإِسْلَامِ وَالْقُرْآنِ.',
         latin: 'Allāhumma laka l-ḥamd annaka llāhu r-raḥmānu r-raḥīm.\nLaka l-ḥamdu kamā yanbaghī li-jalāli wajhika wa ʿaẓīmi sulṭānik.\nLaka l-ḥamdu bi-l-īmāni wa l-islāmi wa l-qurʾān.',
         es: 'Oh Allah, Tuya es la alabanza, pues Tú eres Allah, el Clemente, el Misericordioso.\nTuya es la alabanza como corresponde a la majestad de Tu rostro y la grandeza de Tu poder.\nTuya es la alabanza por la fe, el Islam y el Corán.\nSegún IslamWeb, quien dice algo así ya ha alabado a Allah.',
+        esFr: "Ô Allah, à Toi la louange, car Tu es Allah, le Tout Clément, le Tout Miséricordieux.\nÀ Toi la louange, comme il sied à la majesté de Ton visage et à la grandeur de Ta puissance.\nÀ Toi la louange pour la foi, l'Islam et le Coran.\nSelon IslamWeb, celui qui dit quelque chose de semblable a déjà loué Allah.",
+        esEn: "O Allah, to You belongs praise, for You are Allah, the Most Gracious, the Most Merciful.\nTo You belongs praise as befits the majesty of Your face and the greatness of Your power.\nTo You belongs praise for faith, Islam and the Quran.\nAccording to IslamWeb, whoever says something like this has already praised Allah.",
         src: [iw(25586)] },
-      { tAr: 'التَّمْجِيدُ: تَكْثِيرُ الثَّنَاءِ', tEs: 'El tamjīd: multiplicar la alabanza',
+      { tAr: 'التَّمْجِيدُ: تَكْثِيرُ الثَّنَاءِ', tEs: 'El tamjīd: multiplicar la alabanza', tFr: "Le tamjīd : multiplier la louange", tEn: "Tamjīd: multiplying the praise",
         ar: 'يُقْصَدُ بِالتَّمْجِيدِ التَّوَسُّعُ فِي الثَّنَاءِ عَلَى اللَّهِ، كَأَنْ يَقُولَ الْعَبْدُ: أَنْتَ الرَّحْمَنُ الرَّحِيمُ، أَنْتَ الْجَوَادُ الْكَرِيمُ، بِيَدِكَ الْخَيْرُ.',
         latin: 'Anta r-raḥmānu r-raḥīm, anta l-jawādu l-karīm, bi-yadika l-khayr.',
         es: 'Según el Sheij Ibn Baz, tamjīd es ampliar la alabanza: «Tú eres el Clemente, el Misericordioso, el Generoso, el Dadivoso; en Tu mano está el bien», y seguir enumerando Sus bondades.',
+        esFr: "Selon le cheikh Ibn Baz, le tamjīd consiste à développer la louange : « Tu es le Tout Clément, le Tout Miséricordieux, le Généreux, le Bienfaiteur ; le bien est dans Ta main », et à continuer d'énumérer Ses bontés.",
+        esEn: "According to Sheikh Ibn Baz, tamjīd is to expand the praise: “You are the Most Merciful, the Compassionate, the Generous, the Bountiful; all good is in Your hand”, and to go on enumerating His kindnesses.",
         src: [bb(17025)] },
-      { tAr: 'ثَنَاءٌ وَتَوْبَةٌ: دُعَاءُ يُونُسَ عَلَيْهِ السَّلَامُ', tEs: 'Alabanza y arrepentimiento: súplica de Yunus',
+      { tAr: 'ثَنَاءٌ وَتَوْبَةٌ: دُعَاءُ يُونُسَ عَلَيْهِ السَّلَامُ', tEs: 'Alabanza y arrepentimiento: súplica de Yunus', tFr: "Louange et repentir : l'invocation de Yunus", tEn: "Praise and repentance: the supplication of Yunus",
         ar: '﴿لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ﴾',
         latin: 'Lā ilāha illā anta subḥānaka innī kuntu mina ẓ-ẓālimīn.',
         es: 'No hay más dios que Tú, glorificado seas; yo fui de los injustos. (Corán 21:87). Ejemplo coránico de empezar la súplica con alabanza.',
+        esFr: "Il n'y a de dieu que Toi, gloire à Toi ; j'ai été du nombre des injustes. (Coran 21:87). Exemple coranique de commencement de l'invocation par la louange.",
+        esEn: "There is no god but You, glory be to You; I was among the wrongdoers. (Quran 21:87). A Quranic example of beginning supplication with praise.",
         src: [{ n: 'إسلام ويب – إتحاف السادة المتقين', e: 'IslamWeb – Ithaf as-sada al-muttaqin', u: 'https://www.islamweb.net/ar/library/content/411/3599/%D8%A2%D8%AF%D8%A7%D8%A8-%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D8%A1' }] },
-      { tAr: 'ثُمَّ الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', tEs: 'Después, la bendición sobre el Profeta ﷺ',
+      { tAr: 'ثُمَّ الصَّلَاةُ عَلَى النَّبِيِّ ﷺ', tEs: 'Después, la bendición sobre el Profeta ﷺ', tFr: "Puis, la bénédiction sur le Prophète ﷺ", tEn: "Then, blessings upon the Prophet ﷺ",
         ar: 'اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ. اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.',
         latin: 'Allāhumma ṣalli ʿalā Muḥammad wa ʿalā āli Muḥammad, kamā ṣallayta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm, innaka ḥamīdun majīd. Allāhumma bārik ʿalā Muḥammad wa ʿalā āli Muḥammad, kamā bārakta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm, innaka ḥamīdun majīd.',
         es: 'Según Ibn Baz es la fórmula más completa; se dice tras la alabanza y antes de la petición.',
+        esFr: "Selon Ibn Baz, c'est la formule la plus complète ; on la dit après la louange et avant la demande.",
+        esEn: "According to Ibn Baz it is the most complete formula; it is said after the praise and before the request.",
         src: [bb(13861)] }
     ]
   };
@@ -224,10 +294,14 @@
   ].join('\n');
 
   function isEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
-  // fr/en: traduce un texto en español con adab_i18n.js (si falta, queda en español)
-  function X(s) {
-    var l = typeof appLang !== 'undefined' ? appLang : 'es', t = window.ZAD_ADAB_I18N;
-    return (s && t && (l === 'fr' || l === 'en') && t[s] && t[s][l]) || s;
+  // fr/en: la traducción va guardada en el propio dato (tFr/tEn, esFr/esEn, titleFr/titleEn, introFr/introEn…); si falta, queda en español.
+  function Fx(o, es, fr, en) {
+    var l = typeof appLang !== 'undefined' ? appLang : 'es';
+    return (l === 'fr' && o[fr]) || (l === 'en' && o[en]) || o[es];
+  }
+  function U(es, fr, en) {
+    var l = typeof appLang !== 'undefined' ? appLang : 'es';
+    return l === 'fr' ? fr : (l === 'en' ? en : es);
   }
   function sec() { return typeof currentSection !== 'undefined' ? currentSection : null; }
 
@@ -287,31 +361,31 @@
     var es = isEs();
     view.innerHTML = '';
     var head = mk('div', 'adab-head');
-    var back = mk('button', 'adab-back', es ? X('Volver') : 'رجوع');
+    var back = mk('button', 'adab-back', es ? U('Volver', 'Retour', 'Back') : 'رجوع');
     back.type = 'button';
     back.onclick = function () { window.history.back(); };
-    var title = mk('h2', 'adab-title', es ? X(data.titleEs) : data.titleAr);
+    var title = mk('h2', 'adab-title', es ? Fx(data, 'titleEs', 'titleFr', 'titleEn') : data.titleAr);
     head.appendChild(back);
     head.appendChild(title);
     head.appendChild(mk('div')).style.width = '4rem';
     view.appendChild(head);
-    view.appendChild(mk('p', 'adab-intro', es ? X(data.introEs) : data.introAr));
+    view.appendChild(mk('p', 'adab-intro', es ? Fx(data, 'introEs', 'introFr', 'introEn') : data.introAr));
 
     data.cards.forEach(function (c) {
       var card = mk('div', 'adab-card');
-      card.appendChild(mk('h3', '', es ? X(c.tEs) : c.tAr));
+      card.appendChild(mk('h3', '', es ? Fx(c, 'tEs', 'tFr', 'tEn') : c.tAr));
       var arEl = mk('div', 'adab-ar custom-text-size'); linkedText(arEl, c.ar, c.links);
       function dd(label, el) { var d = mk('details', 'ah-dd'); d.appendChild(mk('summary', '', label)); d.appendChild(el); return d; }
       var _al = (typeof appLang !== 'undefined') ? appLang : 'es';
       var lblTr = _al === 'fr' ? 'Traduction' : _al === 'en' ? 'Translation' : 'Traducción', lblAr = _al === 'fr' ? 'Texte arabe' : _al === 'en' ? 'Arabic text' : 'Texto árabe';
       if (es && c.latin) card.appendChild(mk('div', 'adab-latin latin-text-style ah-center', c.latin));
       if (es) {
-        var esEl = mk('div', 'adab-es es-text-style ah-center'); linkedText(esEl, X(c.es), (c.linksEs || []).map(function (l) { return { phrase: X(l.phrase), show: X(l.show), sura: l.sura }; })); 
+        var esEl = mk('div', 'adab-es es-text-style ah-center'); linkedText(esEl, Fx(c, 'es', 'esFr', 'esEn'), (c.linksEs || []).map(function (l) { return { phrase: Fx(l, 'phrase', 'phraseFr', 'phraseEn'), show: Fx(l, 'show', 'showFr', 'showEn'), sura: l.sura }; })); 
         card.appendChild(c.latin ? dd(lblTr, esEl) : esEl);
         card.appendChild(dd(lblAr, arEl));
       } else card.appendChild(arEl);
       if (c.link === 'thanaa') {
-        var go = mk('button', 'adab-go', es ? X('Ver las fórmulas de alabanza (الثناء) ←') : 'عَرْضُ صِيَغِ الثَّنَاءِ ←');
+        var go = mk('button', 'adab-go', es ? U('Ver las fórmulas de alabanza (الثناء) ←', 'Voir les formules de louange (الثناء) ←', 'See the formulas of praise (الثناء) ←') : 'عَرْضُ صِيَغِ الثَّنَاءِ ←');
         go.type = 'button';
         go.onclick = function () { openThanaa(); };
         card.appendChild(go);
@@ -369,8 +443,8 @@
     btn.type = 'button';
     var left = mk('div');
     left.style.textAlign = es ? 'left' : 'right';
-    left.appendChild(mk('span', '', es ? X(data.titleEs) : data.titleAr));
-    left.appendChild(mk('small', '', data.cards.length + (es ? X(' consejos') : ' نَصَائِحَ')));
+    left.appendChild(mk('span', '', es ? Fx(data, 'titleEs', 'titleFr', 'titleEn') : data.titleAr));
+    left.appendChild(mk('small', '', data.cards.length + (es ? U(' consejos', ' conseils', ' tips') : ' نَصَائِحَ')));
     btn.appendChild(left);
     btn.appendChild(mk('span', '', es ? '→' : '←'));
     btn.onclick = function () { openAdab(s); };
@@ -394,8 +468,8 @@
           btn.type = 'button';
           var left = mk('div');
           left.style.textAlign = es ? 'left' : 'right';
-          left.appendChild(mk('span', '', es ? X(data.titleEs) : data.titleAr));
-          left.appendChild(mk('small', '', data.cards.length + (es ? X(' consejos') : ' نَصَائِحَ')));
+          left.appendChild(mk('span', '', es ? Fx(data, 'titleEs', 'titleFr', 'titleEn') : data.titleAr));
+          left.appendChild(mk('small', '', data.cards.length + (es ? U(' consejos', ' conseils', ' tips') : ' نَصَائِحَ')));
           btn.appendChild(left);
           btn.appendChild(mk('span', '', es ? '→' : '←'));
           btn.onclick = function () { openAdab('azkar'); };

@@ -4,12 +4,16 @@ const glosarioData = [
     "id": "glosario_intro",
     "titleAr": "مُقَدِّمَةٌ",
     "titleEs": "Introducción",
+    "titleFr": "Introduction",
+    "titleEn": "Introduction",
     "items": [
       {
         "isInfo": true,
         "text": "مُعْجَمُ الْمُصْطَلَحَاتِ الْإِسْلَامِيَّةِ",
         "explanationAr": "• يَجْمَعُ هَذَا الْمُعْجَمُ الْمُصْطَلَحَاتِ الْإِسْلَامِيَّةَ الَّتِي يَكْثُرُ وُرُودُهَا فِي الْعَقِيدَةِ وَالْعِبَادَاتِ وَالتَّزْكِيَةِ وَالْأَحْكَامِ وَالسِّيرَةِ، مَعَ شَرْحٍ مُخْتَصَرٍ لِكُلِّ مُصْطَلَحٍ.\n• وَاعْتُمِدَ فِي شَرْحِ الْمُصْطَلَحَاتِ عَلَى: إِسْلَام وَيْب (islamweb.net)، وَمَوْقِعِ الشَّيْخِ ابْنِ بَازٍ (binbaz.org.sa)، وَالدُّرَرِ السَّنِيَّةِ (dorar.net)، وَالْإِسْلَام سُؤَال وَجَوَاب (islamqa.info)، وَقَدْ وُثِّقَ كُلُّ مُصْطَلَحٍ مِنْ مَصْدَرٍ مِنْهَا.\n• وَلَا يُكَرَّرُ رَابِطُ الْمَصْدَرِ فِي كُلِّ بِطَاقَةٍ؛ فَالْمَصَادِرُ مَذْكُورَةٌ هُنَا.",
-        "explanationEs": "• Este glosario reúne los términos islámicos más frecuentes en la creencia, la adoración, la purificación del alma, las normas y la biografía del Profeta ﷺ, con una explicación breve de cada uno.\n• Las explicaciones de los términos se basan en: IslamWeb (islamweb.net), la web del Sheij Ibn Baz (binbaz.org.sa), Al-Durar al-Saniyya (dorar.net) e IslamQA (islamqa.info); cada término se verificó en alguna de estas fuentes.\n• El enlace de la fuente no se repite en cada tarjeta: las fuentes se indican aquí."
+        "explanationEs": "• Este glosario reúne los términos islámicos más frecuentes en la creencia, la adoración, la purificación del alma, las normas y la biografía del Profeta ﷺ, con una explicación breve de cada uno.\n• Las explicaciones de los términos se basan en: IslamWeb (islamweb.net), la web del Sheij Ibn Baz (binbaz.org.sa), Al-Durar al-Saniyya (dorar.net) e IslamQA (islamqa.info); cada término se verificó en alguna de estas fuentes.\n• El enlace de la fuente no se repite en cada tarjeta: las fuentes se indican aquí.",
+        "explanationFr": "• Ce glossaire réunit les termes islamiques les plus fréquents en matière de croyance, d'adoration, de purification de l'âme, de règles et de biographie du Prophète ﷺ, avec une brève explication de chacun.\n• Les explications des termes s'appuient sur : IslamWeb (islamweb.net), le site du cheikh Ibn Baz (binbaz.org.sa), Al-Durar al-Saniyya (dorar.net) et IslamQA (islamqa.info) ; chaque terme a été vérifié dans l'une de ces sources.\n• Le lien de la source n'est pas répété sur chaque fiche : les sources sont indiquées ici.",
+        "explanationEn": "• This glossary gathers the most frequent Islamic terms in creed, worship, purification of the soul, rulings and the biography of the Prophet ﷺ, with a brief explanation of each.\n• The explanations of the terms are based on: IslamWeb (islamweb.net), Shaykh Ibn Baz's website (binbaz.org.sa), Al-Durar al-Saniyya (dorar.net) and IslamQA (islamqa.info); each term was verified in one of these sources.\n• The source link is not repeated on every card: the sources are listed here."
       }
     ]
   },
@@ -17,6 +21,8 @@ const glosarioData = [
     "id": "glosario_aqida",
     "titleAr": "الْعَقِيدَةُ وَالْإِيمَانُ",
     "titleEs": "Creencia y fe",
+    "titleFr": "Croyance et foi",
+    "titleEn": "Creed and faith",
     "items": [
       {
         "itemNumber": 1,
@@ -24,8 +30,12 @@ const glosarioData = [
         "latin": "Tawḥīd",
         "explanationAr": "إِفْرَادُ اللَّهِ تَعَالَى بِالرُّبُوبِيَّةِ وَالْأُلُوهِيَّةِ وَالْأَسْمَاءِ وَالصِّفَاتِ، وَهُوَ أَصْلُ الدِّينِ.",
         "explanationEs": "Tawhid (unicidad de Allah)\nCreer y afirmar que Allah es Uno: único Señor y Creador, el único que merece ser adorado, y único en Sus Nombres y Atributos. Es la base del Islam.",
+        "explanationFr": "Tawhid (unicité d'Allah)\nCroire et affirmer qu'Allah est Un : seul Seigneur et Créateur, seul digne d'être adoré, et unique dans Ses Noms et Attributs. C'est le fondement de l'islam.",
+        "explanationEn": "Tawhid (oneness of Allah)\nTo believe and affirm that Allah is One: the only Lord and Creator, the only One worthy of worship, and unique in His Names and Attributes. It is the foundation of Islam.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/2495/"
       },
       {
@@ -34,8 +44,12 @@ const glosarioData = [
         "latin": "Shirk",
         "explanationAr": "تَسْوِيَةُ غَيْرِ اللَّهِ بِاللَّهِ فِيمَا هُوَ مِنْ خَصَائِصِ اللَّهِ، كَالدُّعَاءِ وَالْخَوْفِ وَالرَّجَاءِ وَالتَّوَكُّلِ، وَهُوَ أَعْظَمُ الذُّنُوبِ.",
         "explanationEs": "Shirk (asociar)\nIgualar a otro con Allah en lo que es exclusivo de Allah, como la súplica, el temor, la esperanza o la confianza. Es el pecado más grave.",
+        "explanationFr": "Shirk (association)\nÉgaler quelqu'un à Allah en ce qui Lui est exclusif, comme l'invocation, la crainte, l'espérance ou la confiance. C'est le péché le plus grave.",
+        "explanationEn": "Shirk (association)\nEquating anyone with Allah in what belongs exclusively to Allah, such as supplication, fear, hope or trust. It is the gravest sin.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/21610/"
       },
       {
@@ -44,8 +58,12 @@ const glosarioData = [
         "latin": "Islām",
         "explanationAr": "الِاسْتِسْلَامُ لِلَّهِ بِالتَّوْحِيدِ، وَالِانْقِيَادُ لَهُ بِالطَّاعَةِ، وَالْبَرَاءَةُ مِنَ الشِّرْكِ، وَأَرْكَانُهُ خَمْسَةٌ.",
         "explanationEs": "Islam\nSometerse a Allah con el tawhid, obedecerle y apartarse del shirk. Sus cinco pilares son: el testimonio de fe, la oración, el zakat, el ayuno de Ramadán y la peregrinación.",
+        "explanationFr": "Islam\nSe soumettre à Allah par le tawhid, Lui obéir et se détourner du shirk. Ses cinq piliers sont : l'attestation de foi, la prière, la zakat, le jeûne du Ramadan et le pèlerinage.",
+        "explanationEn": "Islam\nTo submit to Allah through tawhid, obey Him and turn away from shirk. Its five pillars are: the testimony of faith, prayer, zakat, fasting in Ramadan and pilgrimage.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/audios/3930/"
       },
       {
@@ -54,8 +72,12 @@ const glosarioData = [
         "latin": "Īmān",
         "explanationAr": "قَوْلٌ بِاللِّسَانِ وَاعْتِقَادٌ بِالْقَلْبِ وَعَمَلٌ بِالْجَوَارِحِ، يَزِيدُ بِالطَّاعَةِ وَيَنْقُصُ بِالْمَعْصِيَةِ، وَأَرْكَانُهُ سِتَّةٌ.",
         "explanationEs": "Iman (fe)\nCreencia del corazón, palabra de la lengua y obra de los miembros; aumenta con la obediencia y disminuye con la desobediencia. Sus seis pilares: creer en Allah, Sus ángeles, Sus libros, Sus mensajeros, el Último Día y el decreto.",
+        "explanationFr": "Iman (foi)\nCroyance du cœur, parole de la langue et action des membres ; elle augmente par l'obéissance et diminue par la désobéissance. Ses six piliers : croire en Allah, en Ses anges, en Ses livres, en Ses messagers, au Dernier Jour et au décret divin.",
+        "explanationEn": "Iman (faith)\nBelief of the heart, speech of the tongue and action of the limbs; it increases with obedience and decreases with disobedience. Its six pillars: belief in Allah, His angels, His books, His messengers, the Last Day and the divine decree.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/236260/"
       },
       {
@@ -64,8 +86,12 @@ const glosarioData = [
         "latin": "Iḥsān",
         "explanationAr": "أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ.",
         "explanationEs": "Ihsan (excelencia)\nAdorar a Allah como si Le vieras, pues aunque tú no Le veas, Él te ve. Es el grado más alto de la religión.",
+        "explanationFr": "Ihsan (excellence)\nAdorer Allah comme si tu Le voyais, car même si tu ne Le vois pas, Lui te voit. C'est le plus haut degré de la religion.",
+        "explanationEn": "Ihsan (excellence)\nTo worship Allah as if you see Him, for even if you do not see Him, He sees you. It is the highest degree of the religion.",
         "sourceName": "الدرر السنية (حديث جبريل)",
         "sourceNameEs": "Al-Durar al-Saniyya (hadiz de Yibril)",
+        "sourceNameFr": "Al-Durar al-Saniyya (hadith de Jibril)",
+        "sourceNameEn": "Al-Durar al-Saniyya (hadith of Jibril)",
         "sourceUrl": "https://dorar.net/hadith/sharh/34458"
       },
       {
@@ -74,8 +100,12 @@ const glosarioData = [
         "latin": "ʿAqīda",
         "explanationAr": "جَزْمُ الْقَلْبِ وَعَقْدُهُ عَلَى تَوْحِيدِ اللَّهِ تَعَالَى وَمَا وَجَبَ الْإِيمَانُ بِهِ دُونَ شَكٍّ.",
         "explanationEs": "Aqida (credo)\nFirmeza y convicción del corazón en la unicidad de Allah y en todo aquello en lo que es obligatorio creer, sin ninguna duda.",
+        "explanationFr": "'Aqida (credo)\nFermeté et conviction du cœur dans l'unicité d'Allah et dans tout ce qu'il est obligatoire de croire, sans aucun doute.",
+        "explanationEn": "'Aqida (creed)\nFirmness and conviction of the heart in the oneness of Allah and in everything it is obligatory to believe, without any doubt.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/aqeeda/10/"
       },
       {
@@ -84,8 +114,12 @@ const glosarioData = [
         "latin": "Ash-shahādatān",
         "explanationAr": "شَهَادَةُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَهُمَا مِفْتَاحُ الْإِسْلَامِ.",
         "explanationEs": "Las dos shahadas\nTestimoniar que no hay divinidad digna de adoración excepto Allah y que Muhammad es el Mensajero de Allah. Es la puerta de entrada al Islam.",
+        "explanationFr": "Les deux shahadas\nTémoigner qu'il n'y a de divinité digne d'adoration qu'Allah et que Muhammad est le Messager d'Allah. C'est la porte d'entrée dans l'islam.",
+        "explanationEn": "The two shahadas\nTo testify that there is no deity worthy of worship except Allah and that Muhammad is the Messenger of Allah. It is the gateway into Islam.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/audios/3798/"
       },
       {
@@ -94,8 +128,12 @@ const glosarioData = [
         "latin": "Kufr",
         "explanationAr": "مَا يُضَادُّ الْإِيمَانَ مِنَ الْأَقْوَالِ وَالْأَفْعَالِ وَالِاعْتِقَادَاتِ.",
         "explanationEs": "Kufr (incredulidad)\nTodo lo que se opone a la fe: palabras, actos o creencias.",
+        "explanationFr": "Kufr (mécréance)\nTout ce qui s'oppose à la foi : paroles, actes ou croyances.",
+        "explanationEn": "Kufr (disbelief)\nEverything that opposes faith: words, deeds or beliefs.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/12800/"
       },
       {
@@ -104,8 +142,12 @@ const glosarioData = [
         "latin": "Nifāq",
         "explanationAr": "إِظْهَارُ الْإِسْلَامِ وَإِبْطَانُ خِلَافِهِ، وَهُوَ نِفَاقٌ اعْتِقَادِيٌّ وَنِفَاقٌ عَمَلِيٌّ.",
         "explanationEs": "Nifaq (hipocresía)\nMostrar el Islam por fuera y ocultar lo contrario en el corazón. Hay hipocresía en la creencia y en las obras.",
+        "explanationFr": "Nifaq (hypocrisie)\nMontrer l'islam à l'extérieur et cacher le contraire dans le cœur. Il y a une hypocrisie de croyance et une hypocrisie d'action.",
+        "explanationEn": "Nifaq (hypocrisy)\nShowing Islam outwardly and hiding the opposite in the heart. There is hypocrisy in belief and hypocrisy in deeds.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/94258/"
       },
       {
@@ -114,8 +156,12 @@ const glosarioData = [
         "latin": "Taqwā",
         "explanationAr": "أَنْ تَجْعَلَ بَيْنَكَ وَبَيْنَ عَذَابِ اللَّهِ وِقَايَةً بِفِعْلِ أَوَامِرِهِ وَاجْتِنَابِ نَوَاهِيهِ.",
         "explanationEs": "Taqwa (temor consciente de Allah)\nProtegerse del castigo de Allah cumpliendo lo que ordena y apartándose de lo que prohíbe.",
+        "explanationFr": "Taqwa (crainte pieuse d'Allah)\nSe prémunir du châtiment d'Allah en accomplissant ce qu'Il ordonne et en s'écartant de ce qu'Il interdit.",
+        "explanationEn": "Taqwa (God-consciousness)\nGuarding oneself against Allah's punishment by doing what He commands and avoiding what He forbids.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/11844/"
       },
       {
@@ -124,8 +170,12 @@ const glosarioData = [
         "latin": "Tawakkul",
         "explanationAr": "صِدْقُ اعْتِمَادِ الْقَلْبِ عَلَى اللَّهِ فِي جَلْبِ الْمَنَافِعِ وَدَفْعِ الْمَضَارِّ، مَعَ الْأَخْذِ بِالْأَسْبَابِ.",
         "explanationEs": "Tawakkul (confianza en Allah)\nApoyarse de corazón en Allah para obtener el bien y alejar el mal, poniendo a la vez los medios lícitos.",
+        "explanationFr": "Tawakkul (confiance en Allah)\nS'appuyer de cœur sur Allah pour obtenir le bien et écarter le mal, tout en mettant en œuvre les moyens licites.",
+        "explanationEn": "Tawakkul (reliance on Allah)\nRelying on Allah with the heart to obtain good and ward off evil, while also taking the lawful means.",
         "sourceName": "إسلام ويب (ابن رجب)",
         "sourceNameEs": "IslamWeb (Ibn Rayab)",
+        "sourceNameFr": "IslamWeb (Ibn Rajab)",
+        "sourceNameEn": "IslamWeb (Ibn Rajab)",
         "sourceUrl": "https://www.islamweb.net/ar/article/238396/"
       },
       {
@@ -134,8 +184,12 @@ const glosarioData = [
         "latin": "Qadar",
         "explanationAr": "الْإِيمَانُ بِأَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ وَكَتَبَهُ وَشَاءَهُ وَخَلَقَهُ، وَهَذِهِ مَرَاتِبُ الْقَدَرِ الْأَرْبَعُ، وَأَنَّ لِلْعَبْدِ مَشِيئَةً وَاخْتِيَارًا تَابِعَيْنِ لِمَشِيئَةِ اللَّهِ.",
         "explanationEs": "Qadar (el decreto divino)\nCreer que Allah lo sabe todo, lo escribió, lo quiere y lo crea; son los cuatro grados del decreto. El ser humano tiene voluntad y elección, sometidas a la voluntad de Allah.",
+        "explanationFr": "Qadar (le décret divin)\nCroire qu'Allah sait tout, l'a écrit, le veut et le crée ; ce sont les quatre degrés du décret. L'être humain a une volonté et un choix, soumis à la volonté d'Allah.",
+        "explanationEn": "Qadar (the divine decree)\nBelieving that Allah knows all, has written it, wills it and creates it; these are the four levels of the decree. Human beings have will and choice, subject to Allah's will.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/60787/"
       },
       {
@@ -144,8 +198,12 @@ const glosarioData = [
         "latin": "Ghayb",
         "explanationAr": "كُلُّ مَا غَابَ عَنِ الْعَبْدِ فَلَا يُعْلَمُ إِلَّا بِالْوَحْيِ، وَمِنَ الْإِيمَانِ بِالْغَيْبِ: الْإِيمَانُ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ، وَلَا يَعْلَمُ الْغَيْبَ إِلَّا اللَّهُ.",
         "explanationEs": "Ghayb (lo oculto)\nTodo lo que está oculto al ser humano y solo se conoce por la revelación. Creer en lo oculto incluye creer en Allah, Sus ángeles, Sus libros, Sus mensajeros y el Último Día. Solo Allah conoce lo oculto.",
+        "explanationFr": "Ghayb (l'invisible)\nTout ce qui est caché à l'être humain et ne se connaît que par la révélation. Croire à l'invisible inclut croire en Allah, en Ses anges, en Ses livres, en Ses messagers et au Dernier Jour. Seul Allah connaît l'invisible.",
+        "explanationEn": "Ghayb (the unseen)\nEverything hidden from human beings that is known only through revelation. Believing in the unseen includes believing in Allah, His angels, His books, His messengers and the Last Day. Only Allah knows the unseen.",
         "sourceName": "الدرر السنية (موسوعة التفسير)",
         "sourceNameEs": "Al-Durar al-Saniyya (Enciclopedia de tafsir)",
+        "sourceNameFr": "Al-Durar al-Saniyya (Encyclopédie du tafsir)",
+        "sourceNameEn": "Al-Durar al-Saniyya (Encyclopedia of tafsir)",
         "sourceUrl": "https://dorar.net/tafseer/2/1"
       },
       {
@@ -154,8 +212,12 @@ const glosarioData = [
         "latin": "Malāʾika",
         "explanationAr": "عَالَمٌ غَيْبِيٌّ خَلَقَهُمُ اللَّهُ مِنْ نُورٍ، لَا يَعْصُونَ اللَّهَ مَا أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ.",
         "explanationEs": "Los ángeles\nCriaturas de luz creadas por Allah que nunca Le desobedecen y cumplen lo que se les ordena, como Yibril, encargado de la revelación.",
+        "explanationFr": "Les anges\nCréatures de lumière créées par Allah, qui ne Lui désobéissent jamais et accomplissent ce qui leur est ordonné, comme Jibril, chargé de la révélation.",
+        "explanationEn": "The angels\nCreatures of light created by Allah who never disobey Him and carry out what they are commanded, like Jibril, entrusted with the revelation.",
         "sourceName": "الدرر السنية (ابن عثيمين)",
         "sourceNameEs": "Al-Durar al-Saniyya (Ibn Uzaymin)",
+        "sourceNameFr": "Al-Durar al-Saniyya (Ibn 'Uthaymin)",
+        "sourceNameEn": "Al-Durar al-Saniyya (Ibn 'Uthaymin)",
         "sourceUrl": "https://dorar.net/aqeeda/1063"
       },
       {
@@ -164,8 +226,12 @@ const glosarioData = [
         "latin": "Jinn",
         "explanationAr": "مَخْلُوقَاتٌ عَاقِلَةٌ مُكَلَّفَةٌ، مَخْلُوقَةٌ مِنْ نَارٍ، مُسْتَتِرَةٌ عَنِ الْحَوَاسِّ، مِنْهُمُ الْمُؤْمِنُ وَالْكَافِرُ، وَهُمْ فِي الْآخِرَةِ مُحَاسَبُونَ.",
         "explanationEs": "Los yinn\nCriaturas racionales y responsables, creadas de fuego e invisibles a los sentidos; entre ellos hay creyentes e incrédulos, y serán juzgados en la Otra Vida.",
+        "explanationFr": "Les djinns\nCréatures douées de raison et responsables, créées de feu et invisibles aux sens ; il y a parmi eux des croyants et des mécréants, et ils seront jugés dans l'au-delà.",
+        "explanationEn": "The jinn\nRational and accountable creatures, created from fire and invisible to the senses; among them are believers and disbelievers, and they will be judged in the Hereafter.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/aqeeda/1232/"
       },
       {
@@ -174,8 +240,12 @@ const glosarioData = [
         "latin": "Shayṭān",
         "explanationAr": "كُلُّ عَاتٍ مُتَمَرِّدٍ مِنَ الْجِنِّ وَالْإِنْسِ، وَأَصْلُهُمْ إِبْلِيسُ عَدُوُّ الْإِنْسَانِ.",
         "explanationEs": "Shaitán (Satanás)\nTodo rebelde de entre los yinn y los humanos; en especial Iblis, el enemigo declarado del ser humano, que incita al mal.",
+        "explanationFr": "Shaytan (Satan)\nTout rebelle parmi les djinns et les humains ; en particulier Iblis, l'ennemi déclaré de l'être humain, qui incite au mal.",
+        "explanationEn": "Shaytan (Satan)\nEvery rebel among the jinn and humans; in particular Iblis, the declared enemy of mankind, who incites to evil.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/en/aqadia/38"
       },
       {
@@ -184,8 +254,12 @@ const glosarioData = [
         "latin": "Al-Ākhira",
         "explanationAr": "الدَّارُ الْبَاقِيَةُ بَعْدَ الدُّنْيَا، وَيَدْخُلُ فِي الْإِيمَانِ بِهَا كُلُّ مَا يَكُونُ بَعْدَ الْمَوْتِ: مِنَ الْقَبْرِ وَالْبَعْثِ وَالْحِسَابِ وَالْجَزَاءِ وَالْجَنَّةِ وَالنَّارِ.",
         "explanationEs": "La Otra Vida\nLa morada eterna después de esta vida. Creer en ella incluye todo lo que sucede tras la muerte: la tumba, la resurrección, el Juicio, la recompensa, el Paraíso y el Infierno.",
+        "explanationFr": "L'au-delà\nLa demeure éternelle après cette vie. Y croire inclut tout ce qui arrive après la mort : la tombe, la résurrection, le Jugement, la rétribution, le Paradis et l'Enfer.",
+        "explanationEn": "The Hereafter\nThe eternal abode after this life. Believing in it includes everything that happens after death: the grave, the resurrection, the Judgement, the recompense, Paradise and Hell.",
         "sourceName": "الدرر السنية (السعدي)",
         "sourceNameEs": "Al-Durar al-Saniyya (As-Sa'di)",
+        "sourceNameFr": "Al-Durar al-Saniyya (As-Sa'di)",
+        "sourceNameEn": "Al-Durar al-Saniyya (As-Sa'di)",
         "sourceUrl": "https://dorar.net/aqeeda/1664/"
       },
       {
@@ -194,8 +268,12 @@ const glosarioData = [
         "latin": "Yawm al-Qiyāma",
         "explanationAr": "الْيَوْمُ الَّذِي يُبْعَثُ النَّاسُ فِيهِ لِلْحِسَابِ وَالْجَزَاءِ، وَهُوَ الْيَوْمُ الْآخِرُ.",
         "explanationEs": "Día de la Resurrección\nEl día en que las personas serán resucitadas para el Juicio y la recompensa; es el Último Día.",
+        "explanationFr": "Le Jour de la Résurrection\nLe jour où les gens seront ressuscités pour le Jugement et la rétribution ; c'est le Dernier Jour.",
+        "explanationEn": "The Day of Resurrection\nThe day on which people will be raised for judgement and recompense; it is the Last Day.",
         "sourceName": "الدرر السنية (ابن عثيمين)",
         "sourceNameEs": "Al-Durar al-Saniyya (Ibn Uzaymin)",
+        "sourceNameFr": "Al-Durar al-Saniyya (Ibn 'Uthaymin)",
+        "sourceNameEn": "Al-Durar al-Saniyya (Ibn 'Uthaymin)",
         "sourceUrl": "https://dorar.net/aqeeda/1664/"
       },
       {
@@ -204,8 +282,12 @@ const glosarioData = [
         "latin": "Janna",
         "explanationAr": "الدَّارُ الَّتِي أَعَدَّهَا اللَّهُ تَعَالَى لِأَوْلِيَائِهِ الْمُؤْمِنِينَ الْمُتَّقِينَ، فِيهَا مَا تَشْتَهِيهِ الْأَنْفُسُ وَتَلَذُّ الْأَعْيُنُ.",
         "explanationEs": "El Paraíso\nLa morada que Allah ha preparado para Sus aliados, los creyentes temerosos; en ella hay todo lo que desean las almas y deleita a los ojos.",
+        "explanationFr": "Le Paradis\nLa demeure qu'Allah a préparée pour Ses alliés, les croyants pieux ; on y trouve tout ce que désirent les âmes et qui réjouit les yeux.",
+        "explanationEn": "Paradise\nThe abode Allah has prepared for His allies, the God-fearing believers; in it is all that souls desire and eyes delight in.",
         "sourceName": "الدرر السنية (ابن عثيمين)",
         "sourceNameEs": "Al-Durar al-Saniyya (Ibn Uzaymin)",
+        "sourceNameFr": "Al-Durar al-Saniyya (Ibn 'Uthaymin)",
+        "sourceNameEn": "Al-Durar al-Saniyya (Ibn 'Uthaymin)",
         "sourceUrl": "https://dorar.net/aqeeda/2241/"
       },
       {
@@ -214,8 +296,12 @@ const glosarioData = [
         "latin": "Jahannam",
         "explanationAr": "الدَّارُ الَّتِي أَعَدَّهَا اللَّهُ لِلْكَافِرِينَ بِهِ الْمُكَذِّبِينَ لِرُسُلِهِ، وَلِلْمُتَمَرِّدِينَ عَلَى طَاعَتِهِ، فَيُعَذِّبُهُمْ فِيهَا، أَعَاذَنَا اللَّهُ مِنْهَا.",
         "explanationEs": "El Infierno\nLa morada que Allah ha preparado para quienes no creen en Él y desmienten a Sus mensajeros, y para los rebeldes a Su obediencia, donde serán castigados. Nos refugiamos en Allah de ella.",
+        "explanationFr": "L'Enfer\nLa demeure qu'Allah a préparée pour ceux qui ne croient pas en Lui et traitent Ses messagers de menteurs, et pour les rebelles à Son obéissance, où ils seront châtiés. Nous nous réfugions en Allah contre lui.",
+        "explanationEn": "Hell\nThe abode Allah has prepared for those who do not believe in Him and deny His messengers, and for those who rebel against obeying Him, where they will be punished. We seek refuge in Allah from it.",
         "sourceName": "الدرر السنية (ابن باز)",
         "sourceNameEs": "Al-Durar al-Saniyya (Ibn Baz)",
+        "sourceNameFr": "Al-Durar al-Saniyya (Ibn Baz)",
+        "sourceNameEn": "Al-Durar al-Saniyya (Ibn Baz)",
         "sourceUrl": "https://dorar.net/aqeeda/2366/"
       },
       {
@@ -224,8 +310,12 @@ const glosarioData = [
         "latin": "Al-Barzakh",
         "explanationAr": "الْمَرْحَلَةُ الَّتِي بَيْنَ مَوْتِ الْإِنْسَانِ وَبَعْثِهِ يَوْمَ الْقِيَامَةِ.",
         "explanationEs": "El Barzaj\nLa etapa entre la muerte de la persona y su resurrección el Día del Juicio. En ella se vive la vida de la tumba.",
+        "explanationFr": "Le Barzakh\nL'étape entre la mort de la personne et sa résurrection le Jour du Jugement. C'est là que se vit la vie de la tombe.",
+        "explanationEn": "The Barzakh\nThe stage between a person's death and their resurrection on the Day of Judgement. The life of the grave is lived in it.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/4314/"
       },
       {
@@ -234,8 +324,12 @@ const glosarioData = [
         "latin": "ʿAdhāb al-qabr wa naʿīmuh",
         "explanationAr": "مَا يَلْقَاهُ الْمَيِّتُ فِي قَبْرِهِ مِنْ عَذَابٍ أَوْ نَعِيمٍ، وَهُوَ ثَابِتٌ بِالْقُرْآنِ وَالسُّنَّةِ.",
         "explanationEs": "El castigo y el deleite de la tumba\nLo que el difunto encuentra en su tumba, castigo o bienestar. Es una creencia confirmada por el Corán y la Sunna.",
+        "explanationFr": "Le châtiment et le bien-être de la tombe\nCe que le défunt rencontre dans sa tombe, châtiment ou bien-être. C'est une croyance confirmée par le Coran et la Sunna.",
+        "explanationEn": "The punishment and bliss of the grave\nWhat the deceased meets in the grave, punishment or comfort. It is a belief confirmed by the Quran and the Sunnah.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/16778/"
       },
       {
@@ -244,8 +338,12 @@ const glosarioData = [
         "latin": "Aṣ-ṣirāṭ",
         "explanationAr": "جِسْرٌ مَنْصُوبٌ عَلَى جَهَنَّمَ يَمُرُّ عَلَيْهِ النَّاسُ يَوْمَ الْقِيَامَةِ، وَيَنْجُو مَنْ نَجَّاهُ اللَّهُ.",
         "explanationEs": "El Sirat (el puente)\nPuente tendido sobre el Infierno que todos deben cruzar el Día del Juicio. Se salva quien Allah salve.",
+        "explanationFr": "Le Sirat (le pont)\nPont tendu au-dessus de l'Enfer que tous doivent franchir le Jour du Jugement. Sera sauvé celui qu'Allah sauve.",
+        "explanationEn": "The Sirat (the bridge)\nA bridge laid over Hell that everyone must cross on the Day of Judgement. Whoever Allah saves will be safe.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/229612/"
       },
       {
@@ -254,8 +352,12 @@ const glosarioData = [
         "latin": "Al-mīzān",
         "explanationAr": "الْمِيزَانُ الَّذِي تُوزَنُ بِهِ أَعْمَالُ الْعِبَادِ يَوْمَ الْقِيَامَةِ بِالْعَدْلِ.",
         "explanationEs": "La Balanza\nLa balanza con la que se pesan con justicia las obras de los siervos el Día del Juicio.",
+        "explanationFr": "La Balance\nLa balance avec laquelle les œuvres des serviteurs seront pesées avec justice le Jour du Jugement.",
+        "explanationEn": "The Scale\nThe scale with which the deeds of the servants will be weighed with justice on the Day of Judgement.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/229612/"
       },
       {
@@ -264,8 +366,12 @@ const glosarioData = [
         "latin": "Al-ḥawḍ",
         "explanationAr": "حَوْضُ نَبِيِّنَا مُحَمَّدٍ ﷺ يَرِدُ عَلَيْهِ أَهْلُ الْإِيمَانِ يَوْمَ الْقِيَامَةِ.",
         "explanationEs": "El Estanque (Hawd)\nEl estanque del Profeta Muhammad ﷺ al que acuden los creyentes el Día del Juicio.",
+        "explanationFr": "Le Bassin (Hawd)\nLe bassin du Prophète Muhammad ﷺ auprès duquel viennent les croyants le Jour du Jugement.",
+        "explanationEn": "The Pond (Hawd)\nThe pond of the Prophet Muhammad ﷺ to which the believers come on the Day of Judgement.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/229612/"
       },
       {
@@ -274,8 +380,12 @@ const glosarioData = [
         "latin": "Ash-shafāʿa",
         "explanationAr": "طَلَبُ الْخَيْرِ لِلْغَيْرِ مِنَ اللَّهِ، وَلَا تَكُونُ إِلَّا بِإِذْنِهِ سُبْحَانَهُ وَرِضَاهُ عَمَّنْ يُشْفَعُ لَهُ.",
         "explanationEs": "La intercesión\nPedir a Allah un bien para otro. Solo ocurre con el permiso de Allah y su complacencia con aquel por quien se intercede.",
+        "explanationFr": "L'intercession\nDemander à Allah un bien pour autrui. Elle n'a lieu qu'avec la permission d'Allah et Son agrément pour celui en faveur de qui on intercède.",
+        "explanationEn": "Intercession\nAsking Allah for good for another. It happens only with Allah's permission and His pleasure with the one for whom intercession is made.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/22872/"
       },
       {
@@ -284,8 +394,12 @@ const glosarioData = [
         "latin": "Ar-rūḥ",
         "explanationAr": "سِرُّ الْحَيَاةِ فِي الْجَسَدِ، وَحَقِيقَتُهَا مِنْ عِلْمِ اللَّهِ تَعَالَى: ﴿قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّي﴾.",
         "explanationEs": "El alma (rūḥ)\nEl principio de la vida en el cuerpo. Su verdadera naturaleza pertenece al conocimiento de Allah (Corán 17:85).",
+        "explanationFr": "L'âme (rūḥ)\nLe principe de la vie dans le corps. Sa véritable nature relève de la science d'Allah (Coran 17:85).",
+        "explanationEn": "The soul (rūḥ)\nThe principle of life in the body. Its true nature belongs to the knowledge of Allah (Quran 17:85).",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/150005/"
       },
       {
@@ -294,8 +408,12 @@ const glosarioData = [
         "latin": "Al-qaḍāʾ",
         "explanationAr": "حُكْمُ اللَّهِ النَّافِذُ فِي خَلْقِهِ، وَيَتَّصِلُ بِالْقَدَرِ، وَهُوَ تَقْدِيرُهُ لِلْأَشْيَاءِ قَبْلَ وُقُوعِهَا.",
         "explanationEs": "El decreto (qaḍāʾ)\nLa sentencia de Allah que se cumple en su creación. Está unido al qadar, su determinación de las cosas antes de que sucedan.",
+        "explanationFr": "Le décret (qaḍāʾ)\nLa sentence d'Allah qui s'accomplit dans Sa création. Il est lié au qadar, Sa détermination des choses avant qu'elles n'arrivent.",
+        "explanationEn": "The decree (qaḍāʾ)\nAllah's judgement that is carried out in His creation. It is linked to the qadar, His determination of things before they happen.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/20434/"
       },
       {
@@ -304,8 +422,12 @@ const glosarioData = [
         "latin": "Al-lawḥ al-maḥfūẓ",
         "explanationAr": "كِتَابٌ عِنْدَ اللَّهِ كَتَبَ فِيهِ مَقَادِيرَ الْخَلْقِ، مَحْفُوظٌ مِنَ التَّغْيِيرِ وَالتَّبْدِيلِ.",
         "explanationEs": "La Tabla Protegida\nEl libro junto a Allah donde están escritos los destinos de la creación, a salvo de todo cambio.",
+        "explanationFr": "La Table gardée\nLe livre auprès d'Allah où sont inscrits les destins de la création, à l'abri de tout changement.",
+        "explanationEn": "The Preserved Tablet\nThe book with Allah in which the destinies of creation are written, safe from any change.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/60787/"
       },
       {
@@ -314,8 +436,12 @@ const glosarioData = [
         "latin": "Al-fiṭra",
         "explanationAr": "الْخِلْقَةُ الَّتِي خَلَقَ اللَّهُ النَّاسَ عَلَيْهَا، وَفِيهَا الِاسْتِعْدَادُ لِمَعْرِفَةِ اللَّهِ وَتَوْحِيدِهِ.",
         "explanationEs": "La fitra (naturaleza innata)\nLa disposición natural con la que Allah creó a las personas, inclinada a reconocerle y a creer en su unicidad.",
+        "explanationFr": "La fitra (nature innée)\nLa disposition naturelle avec laquelle Allah a créé les gens, portée à Le reconnaître et à croire en Son unicité.",
+        "explanationEn": "The fitra (innate nature)\nThe natural disposition with which Allah created people, inclined to recognise Him and believe in His oneness.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/214030/"
       },
       {
@@ -324,8 +450,12 @@ const glosarioData = [
         "latin": "An-nabiyy wa ar-rasūl",
         "explanationAr": "النَّبِيُّ مَنْ أُوحِيَ إِلَيْهِ، وَالرَّسُولُ نَبِيٌّ أُمِرَ بِتَبْلِيغِ الرِّسَالَةِ؛ فَكُلُّ رَسُولٍ نَبِيٌّ وَلَيْسَ كُلُّ نَبِيٍّ رَسُولًا.",
         "explanationEs": "El Profeta y el Mensajero\nEl nabí recibe revelación; el rasūl es un nabí al que además se ordena transmitir el mensaje. Todo rasūl es nabí, pero no todo nabí es rasūl.",
+        "explanationFr": "Le Prophète et le Messager\nLe nabi reçoit une révélation ; le rasul est un nabi à qui il est de plus ordonné de transmettre le message. Tout rasul est nabi, mais tout nabi n'est pas rasul.",
+        "explanationEn": "The Prophet and the Messenger\nThe nabi receives revelation; the rasul is a nabi who is also commanded to convey a message. Every rasul is a nabi, but not every nabi is a rasul.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/11104/"
       }
     ]
@@ -334,6 +464,8 @@ const glosarioData = [
     "id": "glosario_ibada",
     "titleAr": "الْعِبَادَاتُ",
     "titleEs": "Actos de adoración",
+    "titleFr": "Actes d'adoration",
+    "titleEn": "Acts of worship",
     "items": [
       {
         "itemNumber": 21,
@@ -341,8 +473,12 @@ const glosarioData = [
         "latin": "ʿIbāda",
         "explanationAr": "اسْمٌ جَامِعٌ لِكُلِّ مَا يُحِبُّهُ اللَّهُ وَيَرْضَاهُ مِنَ الْأَقْوَالِ وَالْأَعْمَالِ الظَّاهِرَةِ وَالْبَاطِنَةِ.",
         "explanationEs": "Ibada (adoración)\nTodo lo que Allah ama y Le complace, en palabras y obras, visibles u ocultas: la oración, el dhikr, la buena conducta, etc.",
+        "explanationFr": "'Ibada (adoration)\nTout ce qu'Allah aime et agrée, en paroles et en actes, visibles ou cachés : la prière, le dhikr, la bonne conduite, etc.",
+        "explanationEn": "'Ibada (worship)\nEverything Allah loves and is pleased with, in words and deeds, outward or hidden: prayer, dhikr, good conduct, etc.",
         "sourceName": "إسلام ويب (ابن تيمية)",
         "sourceNameEs": "IslamWeb (Ibn Taymiyya)",
+        "sourceNameFr": "IslamWeb (Ibn Taymiyya)",
+        "sourceNameEn": "IslamWeb (Ibn Taymiyya)",
         "sourceUrl": "https://audio.islamweb.net/audio/index.php?page=FullContent&full=1&audioid=210822"
       },
       {
@@ -351,19 +487,27 @@ const glosarioData = [
         "latin": "Ṭahāra",
         "explanationAr": "رَفْعُ الْحَدَثِ وَمَا فِي مَعْنَاهُ، وَزَوَالُ الْخَبَثِ، وَهِيَ شَرْطٌ لِصِحَّةِ الصَّلَاةِ.",
         "explanationEs": "Tahara (purificación)\nEliminar el estado de impureza ritual (y lo que equivale a ello) y quitar la suciedad. Es condición para que la oración sea válida.",
+        "explanationFr": "Tahara (purification)\nÉliminer l'état d'impureté rituelle (et ce qui y équivaut) et enlever la souillure. C'est une condition de validité de la prière.",
+        "explanationEn": "Tahara (purification)\nRemoving the state of ritual impurity (and what is equivalent to it) and removing filth. It is a condition for the validity of prayer.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/3/"
       },
       {
-        "links": [{"section": "azkar", "group": "wudu", "ar": "أَذْكَارُ الْوُضُوءِ", "es": "Azkar de las abluciones (Wudu)"}],
+        "links": [{"section": "azkar", "group": "wudu", "ar": "أَذْكَارُ الْوُضُوءِ", "es": "Azkar de las abluciones (Wudu)", "esFr": "Azkar des ablutions (Woudou)", "esEn": "Azkar for Ablution (Wudu)"}],
         "itemNumber": 23,
         "text": "الْوُضُوءُ",
         "latin": "Wuḍūʾ",
         "explanationAr": "التَّعَبُّدُ لِلَّهِ عَزَّ وَجَلَّ بِغَسْلِ أَعْضَاءٍ مَخْصُوصَةٍ عَلَى صِفَةٍ مَخْصُوصَةٍ.",
         "explanationEs": "Wudu (ablución menor)\nAdorar a Allah lavando partes concretas del cuerpo de una forma concreta.",
+        "explanationFr": "Wudu (petites ablutions)\nAdorer Allah en lavant certaines parties du corps d'une manière précise.",
+        "explanationEn": "Wudu (minor ablution)\nWorshipping Allah by washing specific parts of the body in a specific way.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/236/"
       },
       {
@@ -372,8 +516,12 @@ const glosarioData = [
         "latin": "Ghusl",
         "explanationAr": "تَعْمِيمُ الْبَدَنِ بِالْمَاءِ بِنِيَّةٍ، وَيَجِبُ مِنَ الْجَنَابَةِ وَالْحَيْضِ وَالنِّفَاسِ.",
         "explanationEs": "Ghusl (ablución mayor)\nLavar todo el cuerpo con agua con intención, obligatorio, por ejemplo, tras la relación conyugal, la menstruación o el postparto.",
+        "explanationFr": "Ghusl (grandes ablutions)\nLaver tout le corps à l'eau avec intention ; obligatoire, par exemple, après les rapports conjugaux, les règles ou les suites de couches.",
+        "explanationEn": "Ghusl (major ablution)\nWashing the whole body with water with intention; obligatory, for example, after marital relations, menstruation or postnatal bleeding.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/461/"
       },
       {
@@ -382,8 +530,12 @@ const glosarioData = [
         "latin": "Tayammum",
         "explanationAr": "التَّعَبُّدُ لِلَّهِ تَعَالَى بِقَصْدِ الصَّعِيدِ الطَّيِّبِ لِمَسْحِ الْوَجْهِ وَالْيَدَيْنِ بِهِ، عِنْدَ فَقْدِ الْمَاءِ أَوِ الْعَجْزِ عَنِ اسْتِعْمَالِهِ.",
         "explanationEs": "Tayammum (ablución seca)\nAdorar a Allah dirigiéndose a tierra pura para pasarla por la cara y las manos, cuando no hay agua o no se puede usar.",
+        "explanationFr": "Tayammum (ablution sèche)\nAdorer Allah en se tournant vers une terre pure pour s'en passer sur le visage et les mains, lorsqu'il n'y a pas d'eau ou qu'on ne peut pas l'utiliser.",
+        "explanationEn": "Tayammum (dry ablution)\nWorshipping Allah by turning to pure earth and wiping the face and hands with it, when there is no water or it cannot be used.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/533"
       },
       {
@@ -392,8 +544,12 @@ const glosarioData = [
         "latin": "Ṣalāt",
         "explanationAr": "التَّعَبُّدُ لِلَّهِ تَعَالَى بِأَقْوَالٍ وَأَفْعَالٍ مَخْصُوصَةٍ، مُفْتَتَحَةٍ بِالتَّكْبِيرِ، مُخْتَتَمَةٍ بِالتَّسْلِيمِ.",
         "explanationEs": "Salat (la oración)\nAdorar a Allah con palabras y actos concretos que empiezan con el takbir y terminan con el taslim. Hay cinco oraciones obligatorias al día.",
+        "explanationFr": "Salat (la prière)\nAdorer Allah par des paroles et des actes précis, qui commencent par le takbir et se terminent par le taslim. Il y a cinq prières obligatoires par jour.",
+        "explanationEn": "Salat (prayer)\nWorshipping Allah with specific words and actions that begin with the takbir and end with the taslim. There are five obligatory prayers a day.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/672/"
       },
       {
@@ -402,19 +558,27 @@ const glosarioData = [
         "latin": "Qibla",
         "explanationAr": "الْكَعْبَةُ الْمُشَرَّفَةُ الَّتِي أَمَرَ اللَّهُ بِالتَّوَجُّهِ إِلَيْهَا فِي الصَّلَاةِ، وَاسْتِقْبَالُهَا شَرْطٌ لِصِحَّةِ الصَّلَاةِ.",
         "explanationEs": "Qibla\nLa Kaaba, hacia la que Allah ordenó orientarse en la oración; orientarse hacia ella es condición para que la oración sea válida.",
+        "explanationFr": "Qibla\nLa Kaaba, vers laquelle Allah a ordonné de s'orienter dans la prière ; s'orienter vers elle est une condition de validité de la prière.",
+        "explanationEn": "Qibla\nThe Kaaba, toward which Allah commanded us to face in prayer; facing it is a condition for the validity of prayer.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/857/"
       },
       {
-        "links": [{"section": "azkar", "group": "azkar_adhan", "ar": "أَذْكَارُ الْأَذَانِ", "es": "Súplicas relacionadas con el Adhán"}],
+        "links": [{"section": "azkar", "group": "azkar_adhan", "ar": "أَذْكَارُ الْأَذَانِ", "es": "Súplicas relacionadas con el Adhán", "esFr": "Invocations liées à l’Adhan", "esEn": "Supplications related to the Adhan"}],
         "itemNumber": 28,
         "text": "الْأَذَانُ",
         "latin": "Adhān",
         "explanationAr": "التَّعَبُّدُ لِلَّهِ بِذِكْرٍ مَخْصُوصٍ بَعْدَ دُخُولِ وَقْتِ الصَّلَاةِ لِلْإِعْلَامِ بِهَا.",
         "explanationEs": "Adhan (llamada a la oración)\nAdorar a Allah con un dhikr concreto, tras la entrada de la hora de la oración, para anunciarla.",
+        "explanationFr": "Adhan (appel à la prière)\nAdorer Allah par un dhikr précis, après l'entrée de l'heure de la prière, pour l'annoncer.",
+        "explanationEn": "Adhan (call to prayer)\nWorshipping Allah with a specific dhikr, after the time of prayer has begun, to announce it.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/689/"
       },
       {
@@ -423,8 +587,12 @@ const glosarioData = [
         "latin": "Iqāma",
         "explanationAr": "التَّعَبُّدُ لِلَّهِ بِذِكْرٍ مَخْصُوصٍ عِنْدَ الْقِيَامِ لِلصَّلَاةِ.",
         "explanationEs": "Iqama\nAdorar a Allah con un dhikr concreto al levantarse para empezar la oración.",
+        "explanationFr": "Iqama\nAdorer Allah par un dhikr précis en se levant pour commencer la prière.",
+        "explanationEn": "Iqama\nWorshipping Allah with a specific dhikr when standing up to begin the prayer.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/770/"
       },
       {
@@ -433,63 +601,87 @@ const glosarioData = [
         "latin": "Rakʿa",
         "explanationAr": "وَحْدَةٌ مِنَ الصَّلَاةِ تَشْمَلُ الْقِيَامَ وَالْقِرَاءَةَ وَالرُّكُوعَ وَالسَّجْدَتَيْنِ.",
         "explanationEs": "Rak‘a (unidad de la oración)\nCada unidad de la oración: estar de pie con la recitación, la inclinación (ruku) y las dos prosternaciones (suyud).",
+        "explanationFr": "Rak'a (unité de la prière)\nChaque unité de la prière : se tenir debout avec la récitation, l'inclinaison (ruku') et les deux prosternations (suyud).",
+        "explanationEn": "Rak'a (unit of prayer)\nEach unit of the prayer: standing with the recitation, the bowing (ruku') and the two prostrations (suyud).",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/40257/"
       },
       {
-        "links": [{"section": "azkar", "group": "salat", "num": 92, "ar": "ذِكْرُ الرُّكُوعِ", "es": "Dhikr del rukūʿ"}],
+        "links": [{"section": "azkar", "group": "salat", "num": 92, "ar": "ذِكْرُ الرُّكُوعِ", "es": "Dhikr del rukūʿ", "esFr": "Dhikr de l’inclinaison (rukūʿ)", "esEn": "Dhikr of bowing (rukūʿ)"}],
         "itemNumber": 31,
         "text": "الرُّكُوعُ",
         "latin": "Rukūʿ",
         "explanationAr": "الِانْحِنَاءُ فِي الصَّلَاةِ بِحَيْثُ تَصِلُ الْيَدَانِ إِلَى الرُّكْبَتَيْنِ، وَهُوَ رُكْنٌ مِنْ أَرْكَانِ الصَّلَاةِ، وَيُسْتَحَبُّ وَضْعُ الْيَدَيْنِ عَلَى الرُّكْبَتَيْنِ.",
         "explanationEs": "Ruku (inclinación)\nInclinarse en la oración de modo que las manos lleguen a las rodillas; es un pilar de la oración y se recomienda apoyar las manos en las rodillas.",
+        "explanationFr": "Ruku' (inclinaison)\nS'incliner dans la prière de sorte que les mains atteignent les genoux ; c'est un pilier de la prière et il est recommandé de poser les mains sur les genoux.",
+        "explanationEn": "Ruku' (bowing)\nBowing in prayer so that the hands reach the knees; it is a pillar of the prayer and it is recommended to place the hands on the knees.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/941/"
       },
       {
-        "links": [{"section": "azkar", "group": "salat", "num": 100, "ar": "ذِكْرُ السُّجُودِ", "es": "Dhikr del sujūd"}],
+        "links": [{"section": "azkar", "group": "salat", "num": 100, "ar": "ذِكْرُ السُّجُودِ", "es": "Dhikr del sujūd", "esFr": "Dhikr de la prosternation (sujūd)", "esEn": "Dhikr of prostration (sujūd)"}],
         "itemNumber": 32,
         "text": "السُّجُودُ",
         "latin": "Sujūd",
         "explanationAr": "وَضْعُ الْجَبْهَةِ وَالْأَنْفِ وَالْيَدَيْنِ وَالرُّكْبَتَيْنِ وَأَطْرَافِ الْقَدَمَيْنِ عَلَى الْأَرْضِ تَعَبُّدًا لِلَّهِ.",
         "explanationEs": "Suyud (prosternación)\nPoner en el suelo la frente con la nariz, las manos, las rodillas y los dedos de los pies; es el momento en que el siervo está más cerca de su Señor.",
+        "explanationFr": "Suyud (prosternation)\nPoser sur le sol le front avec le nez, les mains, les genoux et les orteils ; c'est le moment où le serviteur est le plus proche de son Seigneur.",
+        "explanationEn": "Suyud (prostration)\nPlacing on the ground the forehead with the nose, the hands, the knees and the toes; it is the moment when the servant is closest to his Lord.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/962/"
       },
       {
-        "links": [{"section": "azkar", "group": "witr", "ar": "أَذْكَارُ الْوِتْرِ", "es": "Azkar del Witr"}],
+        "links": [{"section": "azkar", "group": "witr", "ar": "أَذْكَارُ الْوِتْرِ", "es": "Azkar del Witr", "esFr": "Azkar du Witr", "esEn": "Azkar of Witr"}],
         "itemNumber": 33,
         "text": "الْوِتْرُ",
         "latin": "Witr",
         "explanationAr": "صَلَاةٌ وِتْرٌ (رَكْعَةٌ أَوْ ثَلَاثٌ أَوْ أَكْثَرُ) تُخْتَمُ بِهَا صَلَاةُ اللَّيْلِ، وَوَقْتُهَا بَيْنَ الْعِشَاءِ وَطُلُوعِ الْفَجْرِ، وَهِيَ سُنَّةٌ مُؤَكَّدَةٌ.",
         "explanationEs": "Witr\nOración de número impar de rak‘as (una, tres o más) con la que se cierra la oración de la noche; su tiempo va de la ‘Isha al alba. Es una sunna reforzada.",
+        "explanationFr": "Witr\nPrière d'un nombre impair de rak'as (une, trois ou plus) par laquelle on clôt la prière de la nuit ; son temps va de la 'Isha à l'aube. C'est une sunna confirmée.",
+        "explanationEn": "Witr\nA prayer of an odd number of rak'as (one, three or more) with which the night prayer is closed; its time runs from 'Isha to dawn. It is a confirmed sunnah.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/1237/"
       },
       {
-        "links": [{"section": "adya", "group": "adya_qunut", "ar": "دُعَاءُ الْقُنُوتِ", "es": "Dua al-Qunut"}],
+        "links": [{"section": "adya", "group": "adya_qunut", "ar": "دُعَاءُ الْقُنُوتِ", "es": "Dua al-Qunut", "esFr": "Dua al-Qunut", "esEn": "Dua al-Qunut"}],
         "itemNumber": 34,
         "text": "الْقُنُوتُ",
         "latin": "Qunūt",
         "explanationAr": "الدُّعَاءُ فِي مَحَلٍّ مَخْصُوصٍ مِنَ الْقِيَامِ فِي الصَّلَاةِ.",
         "explanationEs": "Qunut\nSúplica que se hace de pie en la oración, en el Witr o en el Fayr según las escuelas.",
+        "explanationFr": "Qunut\nSupplication faite debout dans la prière, dans le Witr ou dans le Fajr selon les écoles.",
+        "explanationEn": "Qunut\nA supplication made standing in prayer, in the Witr or in the Fajr depending on the schools.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/1255/"
       },
       {
-        "links": [{"section": "adya", "group": "adya_lilmawta", "num": 373, "ar": "دُعَاءُ الْجَنَازَةِ لِلْمَيِّتِ", "es": "Súplica por el difunto en la oración fúnebre"}],
+        "links": [{"section": "adya", "group": "adya_lilmawta", "num": 373, "ar": "دُعَاءُ الْجَنَازَةِ لِلْمَيِّتِ", "es": "Súplica por el difunto en la oración fúnebre", "esFr": "Invocation pour le défunt dans la prière funéraire", "esEn": "Supplication for the deceased in the funeral prayer"}],
         "itemNumber": 35,
         "text": "صَلَاةُ الْجَنَازَةِ",
         "latin": "Ṣalāt al-janāza",
         "explanationAr": "صَلَاةٌ عَلَى الْمَيِّتِ الْمُسْلِمِ بِأَرْبَعِ تَكْبِيرَاتٍ بِلَا رُكُوعٍ وَلَا سُجُودٍ.",
         "explanationEs": "Oración fúnebre\nOración por el musulmán fallecido, con cuatro takbires y sin ruku ni suyud.",
+        "explanationFr": "Prière funéraire\nPrière pour le musulman défunt, avec quatre takbirs et sans ruku' ni suyud.",
+        "explanationEn": "Funeral prayer\nPrayer for the deceased Muslim, with four takbirs and without ruku' or suyud.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/1966/"
       },
       {
@@ -498,8 +690,12 @@ const glosarioData = [
         "latin": "Dhikr",
         "explanationAr": "عُبُودِيَّةُ الْقَلْبِ وَاللِّسَانِ لِلَّهِ بِالتَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ وَتِلَاوَةِ الْقُرْآنِ، وَأَفْضَلُهُ مَا تَوَاطَأَ عَلَيْهِ الْقَلْبُ وَاللِّسَانُ.",
         "explanationEs": "Dhikr (recuerdo de Allah)\nAdoración del corazón y de la lengua a Allah: glorificarle, alabarle, proclamar Su unicidad y Su grandeza y recitar el Corán. El mejor es aquel en que coinciden corazón y lengua.",
+        "explanationFr": "Dhikr (rappel d'Allah)\nAdoration du cœur et de la langue envers Allah : Le glorifier, Le louer, proclamer Son unicité et Sa grandeur, et réciter le Coran. Le meilleur est celui où le cœur et la langue s'accordent.",
+        "explanationEn": "Dhikr (remembrance of Allah)\nWorship of Allah by the heart and tongue: glorifying Him, praising Him, proclaiming His oneness and greatness, and reciting the Quran. The best is that in which heart and tongue agree.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/10302/"
       },
       {
@@ -508,63 +704,87 @@ const glosarioData = [
         "latin": "Duʿāʾ",
         "explanationAr": "سُؤَالُ اللَّهِ تَعَالَى وَالتَّضَرُّعُ إِلَيْهِ، وَهُوَ الْعِبَادَةُ.",
         "explanationEs": "Dua (súplica)\nPedir a Allah con humildad. El Profeta ﷺ dijo: «La súplica es la adoración».",
+        "explanationFr": "Dua (invocation)\nDemander à Allah avec humilité. Le Prophète ﷺ a dit : « L'invocation est l'adoration ».",
+        "explanationEn": "Dua (supplication)\nAsking Allah with humility. The Prophet ﷺ said: “Supplication is worship.”",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/230686/"
       },
       {
-        "links": [{"section": "rosario", "group": "istighfar_tawbah", "ar": "الِاسْتِغْفَارُ وَالتَّوْبَةُ", "es": "El pedido de perdón (Istighfar) y el arrepentimiento"}],
+        "links": [{"section": "rosario", "group": "istighfar_tawbah", "ar": "الِاسْتِغْفَارُ وَالتَّوْبَةُ", "es": "El pedido de perdón (Istighfar) y el arrepentimiento", "esFr": "La demande de pardon (Istighfar) et le repentir", "esEn": "Seeking forgiveness (Istighfar) and repentance"}],
         "itemNumber": 38,
         "text": "الِاسْتِغْفَارُ",
         "latin": "Istighfār",
         "explanationAr": "طَلَبُ الْمَغْفِرَةِ مِنَ اللَّهِ تَعَالَى.",
         "explanationEs": "Istighfar\nPedir a Allah perdón por los pecados, por ejemplo diciendo: Astaghfirullah.",
+        "explanationFr": "Istighfar\nDemander pardon à Allah pour les péchés, par exemple en disant : Astaghfirullah.",
+        "explanationEn": "Istighfar\nAsking Allah's forgiveness for sins, for example by saying: Astaghfirullah.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/24902/"
       },
       {
-        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir", "esFr": "Les mérites du Tasbih, du Tahmid, du Tahlil et du Takbir", "esEn": "The virtues of Tasbih, Tahmid, Tahlil and Takbir"}],
         "itemNumber": 39,
         "text": "التَّسْبِيحُ",
         "latin": "Tasbīḥ",
         "explanationAr": "قَوْلُ سُبْحَانَ اللَّهِ، أَيْ تَنْزِيهُهُ عَنْ كُلِّ نَقْصٍ.",
         "explanationEs": "Tasbih\nDecir Subhanallah: declarar a Allah libre de toda imperfección.",
+        "explanationFr": "Tasbih\nDire Subhanallah : déclarer Allah exempt de toute imperfection.",
+        "explanationEn": "Tasbih\nSaying Subhanallah: declaring Allah free of all imperfection.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/256237/"
       },
       {
-        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir", "esFr": "Les mérites du Tasbih, du Tahmid, du Tahlil et du Takbir", "esEn": "The virtues of Tasbih, Tahmid, Tahlil and Takbir"}],
         "itemNumber": 40,
         "text": "التَّحْمِيدُ",
         "latin": "Taḥmīd",
         "explanationAr": "قَوْلُ: الْحَمْدُ لِلَّهِ، وَهُوَ الثَّنَاءُ عَلَى اللَّهِ بِصِفَاتِ الْكَمَالِ وَالْجَلَالِ.",
         "explanationEs": "Tahmid\nDecir Al-hamdu lillah: alabar a Allah por Sus atributos de perfección y majestad.",
+        "explanationFr": "Tahmid\nDire Al-hamdu lillah : louer Allah pour Ses attributs de perfection et de majesté.",
+        "explanationEn": "Tahmid\nSaying Al-hamdu lillah: praising Allah for His attributes of perfection and majesty.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/126100/"
       },
       {
-        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir", "esFr": "Les mérites du Tasbih, du Tahmid, du Tahlil et du Takbir", "esEn": "The virtues of Tasbih, Tahmid, Tahlil and Takbir"}],
         "itemNumber": 41,
         "text": "التَّهْلِيلُ",
         "latin": "Tahlīl",
         "explanationAr": "قَوْلُ: لَا إِلَهَ إِلَّا اللَّهُ، وَهُوَ صَرِيحُ التَّوْحِيدِ: نَفْيُ الْعِبَادَةِ عَنْ كُلِّ مَا سِوَى اللَّهِ وَإِثْبَاتُهَا لَهُ وَحْدَهُ.",
         "explanationEs": "Tahlil\nDecir La ilaha illallah: es la expresión clara del tawhid, negar la adoración a todo lo que no sea Allah y afirmarla solo para Él.",
+        "explanationFr": "Tahlil\nDire La ilaha illallah : c'est l'expression claire du tawhid, nier l'adoration de tout ce qui n'est pas Allah et l'affirmer pour Lui seul.",
+        "explanationEn": "Tahlil\nSaying La ilaha illallah: it is the clear expression of tawhid, denying worship of all that is not Allah and affirming it for Him alone.",
         "sourceName": "إسلام ويب (فتح الباري)",
         "sourceNameEs": "IslamWeb (Fath al-Bari)",
+        "sourceNameFr": "IslamWeb (Fath al-Bari)",
+        "sourceNameEn": "IslamWeb (Fath al-Bari)",
         "sourceUrl": "https://www.islamweb.net/ar/library/content/52/11722/"
       },
       {
-        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir", "esFr": "Les mérites du Tasbih, du Tahmid, du Tahlil et du Takbir", "esEn": "The virtues of Tasbih, Tahmid, Tahlil and Takbir"}],
         "itemNumber": 42,
         "text": "التَّكْبِيرُ",
         "latin": "Takbīr",
         "explanationAr": "قَوْلُ: اللَّهُ أَكْبَرُ، أَيْ: هُوَ أَكْبَرُ وَأَعْظَمُ مِنْ كُلِّ شَيْءٍ.",
         "explanationEs": "Takbir\nDecir Allahu akbar: Allah es más grande y más inmenso que todo.",
+        "explanationFr": "Takbir\nDire Allahu akbar : Allah est plus grand et plus immense que tout.",
+        "explanationEn": "Takbir\nSaying Allahu akbar: Allah is greater and more immense than everything.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://audio.islamweb.net/audio/index.php?page=FullContent&audioid=439417"
       },
       {
@@ -573,8 +793,12 @@ const glosarioData = [
         "latin": "Zakāt",
         "explanationAr": "التَّعَبُّدُ لِلَّهِ تَعَالَى بِإِخْرَاجِ جُزْءٍ وَاجِبٍ شَرْعًا فِي مَالٍ مُعَيَّنٍ لِطَائِفَةٍ أَوْ جِهَةٍ مَخْصُوصَةٍ.",
         "explanationEs": "Zakat (azaque)\nAdorar a Allah entregando una parte obligatoria de ciertos bienes a un grupo o destino determinado.",
+        "explanationFr": "Zakat (aumône légale)\nAdorer Allah en remettant une part obligatoire de certains biens à un groupe ou une destination déterminés.",
+        "explanationEn": "Zakat (obligatory almsgiving)\nWorshipping Allah by giving an obligatory portion of certain wealth to a specific group or destination.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2089/"
       },
       {
@@ -583,8 +807,12 @@ const glosarioData = [
         "latin": "Ṣadaqa",
         "explanationAr": "مَا يُعْطَى تَطَوُّعًا ابْتِغَاءَ وَجْهِ اللَّهِ.",
         "explanationEs": "Sadaqa (caridad)\nLo que se da voluntariamente por la causa de Allah buscando Su recompensa, además del zakat.",
+        "explanationFr": "Sadaqa (charité)\nCe que l'on donne volontairement pour la cause d'Allah en cherchant Sa récompense, en plus de la zakat.",
+        "explanationEn": "Sadaqa (charity)\nWhat is given voluntarily for the sake of Allah seeking His reward, in addition to zakat.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2604/"
       },
       {
@@ -593,8 +821,12 @@ const glosarioData = [
         "latin": "Ṣawm",
         "explanationAr": "التَّعَبُّدُ لِلَّهِ تَعَالَى بِالْإِمْسَاكِ عَنِ الْأَكْلِ وَالشُّرْبِ وَسَائِرِ الْمُفْطِرَاتِ مِنْ طُلُوعِ الْفَجْرِ إِلَى غُرُوبِ الشَّمْسِ.",
         "explanationEs": "Sawm (ayuno)\nAdorar a Allah absteniéndose de comer, beber y de todo lo que rompe el ayuno, desde el alba hasta la puesta del sol.",
+        "explanationFr": "Sawm (jeûne)\nAdorer Allah en s'abstenant de manger, de boire et de tout ce qui rompt le jeûne, de l'aube au coucher du soleil.",
+        "explanationEn": "Sawm (fasting)\nWorshipping Allah by abstaining from eating, drinking and everything that breaks the fast, from dawn until sunset.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2624/"
       },
       {
@@ -603,8 +835,12 @@ const glosarioData = [
         "latin": "Ramaḍān",
         "explanationAr": "الشَّهْرُ التَّاسِعُ مِنَ السَّنَةِ الْهِجْرِيَّةِ، وَفِيهِ صِيَامُ الْفَرِيضَةِ وَأُنْزِلَ فِيهِ الْقُرْآنُ.",
         "explanationEs": "Ramadán\nNoveno mes del calendario lunar, en el que se ayuna obligatoriamente y en el que se reveló el Corán.",
+        "explanationFr": "Ramadan\nNeuvième mois du calendrier lunaire, où l'on jeûne obligatoirement et où le Coran a été révélé.",
+        "explanationEn": "Ramadan\nThe ninth month of the lunar calendar, in which fasting is obligatory and in which the Quran was revealed.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2661/"
       },
       {
@@ -613,19 +849,27 @@ const glosarioData = [
         "latin": "Suḥūr",
         "explanationAr": "طَعَامُ السَّحَرِ وَشَرَابُهُ قُبَيْلَ طُلُوعِ الْفَجْرِ لِمَنْ أَرَادَ الصِّيَامَ، وَهُوَ مُسْتَحَبٌّ وَفِيهِ بَرَكَةٌ.",
         "explanationEs": "Suhur\nComida y bebida que toma, poco antes del alba, quien quiere ayunar; es recomendada y en ella hay bendición.",
+        "explanationFr": "Suhur\nNourriture et boisson que prend, peu avant l'aube, celui qui veut jeûner ; elle est recommandée et il y a de la bénédiction en elle.",
+        "explanationEn": "Suhur\nFood and drink taken shortly before dawn by one who wants to fast; it is recommended and there is blessing in it.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2649/"
       },
       {
-        "links": [{"section": "azkar", "group": "taam_siyam", "ar": "الطَّعَامُ وَالصِّيَامُ", "es": "Comida y ayuno"}],
+        "links": [{"section": "azkar", "group": "taam_siyam", "ar": "الطَّعَامُ وَالصِّيَامُ", "es": "Comida y ayuno", "esFr": "Nourriture et jeûne", "esEn": "Food and Fasting"}],
         "itemNumber": 48,
         "text": "الْإِفْطَارُ",
         "latin": "Ifṭār",
         "explanationAr": "تَنَاوُلُ الصَّائِمِ الطَّعَامَ أَوِ الشَّرَابَ عِنْدَ تَحَقُّقِ غُرُوبِ الشَّمْسِ، وَيُسَنُّ تَعْجِيلُهُ.",
         "explanationEs": "Iftar\nQue el ayunante coma o beba al comprobar que el sol se ha puesto; es Sunna apresurarse a hacerlo.",
+        "explanationFr": "Iftar\nLe fait que le jeûneur mange ou boive après s'être assuré que le soleil s'est couché ; il est sunna de s'y hâter.",
+        "explanationEn": "Iftar\nThe fasting person eating or drinking once the sun has set; it is sunnah to hasten to do so.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2647/"
       },
       {
@@ -634,8 +878,12 @@ const glosarioData = [
         "latin": "Ḥajj",
         "explanationAr": "قَصْدُ الْمَشَاعِرِ الْمُقَدَّسَةِ لِأَدَاءِ الْمَنَاسِكِ فِي مَكَانٍ وَوَقْتٍ مَخْصُوصٍ تَعَبُّدًا لِلَّهِ عَزَّ وَجَلَّ، وَهُوَ فَرْضٌ مَرَّةً فِي الْعُمُرِ عَلَى الْمُسْتَطِيعِ.",
         "explanationEs": "Hajj (peregrinación)\nDirigirse a los lugares sagrados para cumplir los ritos en un lugar y tiempo determinados, como adoración a Allah. Es obligatorio una vez en la vida para quien pueda.",
+        "explanationFr": "Hajj (pèlerinage)\nSe rendre aux lieux sacrés pour accomplir les rites en un lieu et un temps déterminés, comme adoration d'Allah. Il est obligatoire une fois dans la vie pour celui qui en a les moyens.",
+        "explanationEn": "Hajj (pilgrimage)\nGoing to the sacred places to perform the rites at a specific place and time, as worship of Allah. It is obligatory once in a lifetime for whoever is able.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2877/"
       },
       {
@@ -644,8 +892,12 @@ const glosarioData = [
         "latin": "ʿUmra",
         "explanationAr": "التَّعَبُّدُ لِلَّهِ تَعَالَى بِالطَّوَافِ بِالْبَيْتِ، وَالسَّعْيِ بَيْنَ الصَّفَا وَالْمَرْوَةِ، وَالتَّحَلُّلِ مِنْهَا بِالْحَلْقِ أَوِ التَّقْصِيرِ، بَعْدَ الْإِحْرَامِ.",
         "explanationEs": "Umra\nAdorar a Allah, tras entrar en ihram, con el tawaf alrededor de la Kaaba, el sa'y entre Safa y Marwa y saliendo del ihram afeitándose o cortándose el pelo.",
+        "explanationFr": "'Umra\nAdorer Allah, après être entré en ihram, par le tawaf autour de la Kaaba, le sa'y entre Safa et Marwa, et en sortant de l'ihram par le rasage ou la coupe des cheveux.",
+        "explanationEn": "'Umra\nWorshipping Allah, after entering ihram, with the tawaf around the Kaaba, the sa'y between Safa and Marwa, and leaving ihram by shaving or cutting the hair.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2877/"
       },
       {
@@ -654,8 +906,12 @@ const glosarioData = [
         "latin": "Iḥrām",
         "explanationAr": "نِيَّةُ الدُّخُولِ فِي نُسُكِ الْحَجِّ أَوِ الْعُمْرَةِ.",
         "explanationEs": "Ihram\nIntención de entrar en los ritos del Hajj o la Umra, con la que se prohíben ciertas cosas; también se llama así la ropa del peregrino.",
+        "explanationFr": "Ihram\nIntention d'entrer dans les rites du Hajj ou de la 'Umra, qui rend certaines choses interdites ; on appelle aussi ainsi les vêtements du pèlerin.",
+        "explanationEn": "Ihram\nThe intention to enter the rites of Hajj or 'Umra, which makes certain things forbidden; the pilgrim's garments are also called by this name.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2924/"
       },
       {
@@ -664,8 +920,12 @@ const glosarioData = [
         "latin": "Ṭawāf",
         "explanationAr": "التَّعَبُّدُ لِلَّهِ عَزَّ وَجَلَّ بِالدَّوَرَانِ حَوْلَ الْكَعْبَةِ عَلَى صِفَةٍ مَخْصُوصَةٍ، وَهُوَ سَبْعَةُ أَشْوَاطٍ.",
         "explanationEs": "Tawaf\nAdorar a Allah dando vueltas alrededor de la Kaaba de una forma concreta: siete vueltas.",
+        "explanationFr": "Tawaf\nAdorer Allah en faisant des tours autour de la Kaaba d'une manière précise : sept tours.",
+        "explanationEn": "Tawaf\nWorshipping Allah by circling the Kaaba in a specific way: seven circuits.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2983/"
       },
       {
@@ -674,8 +934,12 @@ const glosarioData = [
         "latin": "Saʿy",
         "explanationAr": "الْمَشْيُ بَيْنَ الصَّفَا وَالْمَرْوَةِ سَبْعَةَ أَشْوَاطٍ فِي الْحَجِّ أَوِ الْعُمْرَةِ.",
         "explanationEs": "Sa'y\nRecorrer siete veces el trayecto entre las colinas de As-Safa y Al-Marwa durante el Hajj o la Umra.",
+        "explanationFr": "Sa'y\nParcourir sept fois le trajet entre les collines d'As-Safa et d'Al-Marwa pendant le Hajj ou la 'Umra.",
+        "explanationEn": "Sa'y\nWalking seven times the route between the hills of As-Safa and Al-Marwa during Hajj or 'Umra.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/2998/"
       },
       {
@@ -684,8 +948,12 @@ const glosarioData = [
         "latin": "Iʿtikāf",
         "explanationAr": "لُزُومُ الْمَسْجِدِ لِطَاعَةِ اللَّهِ تَعَالَى.",
         "explanationEs": "I'tikaf (retiro)\nPermanecer en la mezquita con la intención de dedicarse a la adoración, sobre todo en los últimos diez días de Ramadán.",
+        "explanationFr": "I'tikaf (retraite)\nRester à la mosquée avec l'intention de se consacrer à l'adoration, surtout durant les dix derniers jours du Ramadan.",
+        "explanationEn": "I'tikaf (retreat)\nStaying in the mosque with the intention of devoting oneself to worship, especially during the last ten days of Ramadan.",
         "sourceName": "الدرر السنية (ابن تيمية)",
         "sourceNameEs": "Al-Durar al-Saniyya (Ibn Taymiyya)",
+        "sourceNameFr": "Al-Durar al-Saniyya (Ibn Taymiyya)",
+        "sourceNameEn": "Al-Durar al-Saniyya (Ibn Taymiyya)",
         "sourceUrl": "https://dorar.net/feqhia/2816/"
       },
       {
@@ -694,8 +962,12 @@ const glosarioData = [
         "latin": "Ṣalāt aḍ-ḍuḥā",
         "explanationAr": "سُنَّةٌ مُؤَكَّدَةٌ، أَقَلُّهَا رَكْعَتَانِ وَأَفْضَلُهَا ثَمَانٍ، وَوَقْتُهَا مِنِ ارْتِفَاعِ الشَّمْسِ إِلَى قُبَيْلِ الزَّوَالِ.",
         "explanationEs": "La oración del Duha\nSunna confirmada: mínimo dos rakʿas, lo mejor son ocho. Su tiempo va desde que el sol se eleva hasta poco antes del mediodía.",
+        "explanationFr": "La prière du Duha\nSunna confirmée : minimum deux rak'as, le mieux est huit. Son temps va de l'élévation du soleil jusqu'un peu avant midi.",
+        "explanationEn": "The Duha prayer\nA confirmed sunnah: at least two rak'as, eight is best. Its time runs from the rising of the sun until shortly before noon.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/13715/"
       },
       {
@@ -704,19 +976,27 @@ const glosarioData = [
         "latin": "Qiyām al-layl wa at-tahajjud",
         "explanationAr": "صَلَاةُ التَّطَوُّعِ بِاللَّيْلِ مِنْ بَعْدِ الْعِشَاءِ إِلَى الْفَجْرِ، وَأَفْضَلُهَا فِي الثُّلُثِ الْأَخِيرِ، وَالسُّنَّةُ أَنْ يُسَلِّمَ مِنْ كُلِّ رَكْعَتَيْنِ.",
         "explanationEs": "La oración de la noche y el Tahajjud\nOración voluntaria entre la oración de la tarde-noche (ʿIshāʾ) y el alba. Lo mejor es el último tercio de la noche, con saludo cada dos rakʿas.",
+        "explanationFr": "La prière de la nuit et le Tahajjud\nPrière surérogatoire entre la prière du soir ('Isha') et l'aube. Le mieux est le dernier tiers de la nuit, avec salutation toutes les deux rak'as.",
+        "explanationEn": "The night prayer and Tahajjud\nA voluntary prayer between the evening prayer ('Isha') and dawn. The best time is the last third of the night, with the salutation every two rak'as.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/11275/"
       },
       {
-        "links": [{"section": "azkar", "group": "istikhara", "num": 135, "ar": "دُعَاءُ الِاسْتِخَارَةِ", "es": "Súplica de la istijara"}],
+        "links": [{"section": "azkar", "group": "istikhara", "num": 135, "ar": "دُعَاءُ الِاسْتِخَارَةِ", "es": "Súplica de la istijara", "esFr": "Invocation de l’istikhara", "esEn": "Supplication of istikhara"}],
         "itemNumber": 121,
         "text": "الِاسْتِخَارَةُ",
         "latin": "Al-istikhāra",
         "explanationAr": "طَلَبُ الْخِيَرَةِ مِنَ اللَّهِ فِي أَمْرٍ يَحَارُ فِيهِ الْعَبْدُ، بِرَكْعَتَيْنِ ثُمَّ دُعَاءٍ بَعْدَ السَّلَامِ، ثُمَّ يَسْتَشِيرُ أَهْلَ النُّصْحِ.",
         "explanationEs": "La istijara\nPedir a Allah que elija lo mejor ante una decisión dudosa: dos rakʿas y la súplica prescrita tras el saludo. Después conviene consultar a gente sincera y sabia.",
+        "explanationFr": "L'istikhara\nDemander à Allah de choisir le meilleur face à une décision incertaine : deux rak'as et l'invocation prescrite après le salut. Il convient ensuite de consulter des gens sincères et savants.",
+        "explanationEn": "Istikhara\nAsking Allah to choose the best when facing an uncertain decision: two rak'as and the prescribed supplication after the salutation. It is then fitting to consult sincere and knowledgeable people.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/4480/"
       },
       {
@@ -725,8 +1005,12 @@ const glosarioData = [
         "latin": "At-tarāwīḥ",
         "explanationAr": "قِيَامُ رَمَضَانَ بَعْدَ الْعِشَاءِ جَمَاعَةً، وَلَيْسَ لَهَا عَدَدٌ مَحْصُورٌ، وَالْأَفْضَلُ إِحْدَى عَشْرَةَ رَكْعَةً.",
         "explanationEs": "Las tarāwīḥ\nOración nocturna de Ramadán en congregación tras ʿIshāʾ. No tiene un número fijo; lo mejor son once rakʿas, como hacía el Profeta ﷺ.",
+        "explanationFr": "Les tarawih\nPrière nocturne du Ramadan en congrégation après 'Isha'. Elle n'a pas de nombre fixe ; le mieux est onze rak'as, comme le faisait le Prophète ﷺ.",
+        "explanationEn": "The tarawih\nThe night prayer of Ramadan in congregation after 'Isha'. It has no fixed number; the best is eleven rak'as, as the Prophet ﷺ did.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/4335/"
       },
       {
@@ -735,8 +1019,12 @@ const glosarioData = [
         "latin": "Sujūd ash-shukr",
         "explanationAr": "سَجْدَةٌ لِلَّهِ شُكْرًا عَلَى نِعْمَةٍ جَدِيدَةٍ أَوِ انْدِفَاعِ نِقْمَةٍ.",
         "explanationEs": "La prosternación de gratitud\nUna prosternación a Allah por una nueva bendición o por haber evitado un mal. Según Ibn Baz no exige ablución; otros sabios sí la exigen.",
+        "explanationFr": "La prosternation de gratitude\nUne prosternation devant Allah pour une nouvelle grâce ou pour avoir échappé à un mal. Selon Ibn Baz elle n'exige pas d'ablutions ; d'autres savants les exigent.",
+        "explanationEn": "The prostration of gratitude\nA prostration to Allah for a new blessing or for having been spared an evil. According to Ibn Baz it does not require ablution; other scholars require it.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/18300/"
       },
       {
@@ -745,8 +1033,12 @@ const glosarioData = [
         "latin": "Laylat al-qadr",
         "explanationAr": "لَيْلَةٌ فِي الْعَشْرِ الْأَوَاخِرِ مِنْ رَمَضَانَ، الْعَمَلُ فِيهَا خَيْرٌ مِنْ أَلْفِ شَهْرٍ؛ وَمِنْ دُعَائِهَا: «اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي».",
         "explanationEs": "La Noche del Destino\nNoche de los últimos diez días de Ramadán; obrar en ella vale más que mil meses. Se recomienda la súplica: «Oh Allah, Tú eres Perdonador y amas el perdón; perdóname».",
+        "explanationFr": "La Nuit du Destin\nNuit des dix derniers jours du Ramadan ; l'action y vaut mieux que mille mois. On recommande l'invocation : « Ô Allah, Tu es Pardonneur et Tu aimes le pardon ; pardonne-moi ».",
+        "explanationEn": "The Night of Decree\nA night of the last ten days of Ramadan; deeds in it are better than a thousand months. The supplication is recommended: “O Allah, You are Forgiving and love forgiveness; forgive me.”",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/12965/"
       },
       {
@@ -755,8 +1047,12 @@ const glosarioData = [
         "latin": "Yawm ʿArafa",
         "explanationAr": "التَّاسِعُ مِنْ ذِي الْحِجَّةِ، فِيهِ الْوُقُوفُ بِعَرَفَةَ؛ وَصِيَامُهُ لِغَيْرِ الْحَاجِّ يُكَفِّرُ سَنَةً مَاضِيَةً وَسَنَةً بَاقِيَةً.",
         "explanationEs": "El día de ʿArafa\nEl 9 de Dhul Hijja, día de la estancia en ʿArafa. Ayunarlo, quien no esté de peregrinación, expía el año anterior y el siguiente.",
+        "explanationFr": "Le jour de 'Arafa\nLe 9 de Dhul Hijja, jour de la halte à 'Arafa. Le jeûner, pour celui qui n'est pas en pèlerinage, expie l'année précédente et la suivante.",
+        "explanationEn": "The day of 'Arafa\nThe 9th of Dhul Hijja, the day of standing at 'Arafa. Fasting it, for one who is not on pilgrimage, expiates the previous year and the following one.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/58344/"
       },
       {
@@ -765,8 +1061,12 @@ const glosarioData = [
         "latin": "Al-fidya",
         "explanationAr": "مَا يُبْذَلُ جَبْرًا لِتَقْصِيرٍ فِي عِبَادَةٍ، كَمَنِ ارْتَكَبَ مَحْظُورًا فِي الْإِحْرَامِ، أَوْ عَجَزَ عَنِ الصِّيَامِ عَجْزًا دَائِمًا.",
         "explanationEs": "La fidya (compensación)\nLo que se ofrece para suplir una falta en un acto de adoración: por un prohibido del ihram, con ayuno, comida a pobres o sacrificio; o por quien no puede ayunar nunca más.",
+        "explanationFr": "La fidya (compensation)\nCe que l'on offre pour compenser un manquement dans un acte d'adoration : pour un interdit de l'ihram, par le jeûne, la nourriture donnée aux pauvres ou un sacrifice ; ou pour celui qui ne peut plus jamais jeûner.",
+        "explanationEn": "The fidya (compensation)\nWhat is offered to make up for a shortcoming in an act of worship: for a prohibition of ihram, by fasting, feeding the poor or a sacrifice; or for one who can never fast again.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/hajj/article/136211/"
       },
       {
@@ -775,19 +1075,27 @@ const glosarioData = [
         "latin": "Al-wird",
         "explanationAr": "مَا يَلْتَزِمُهُ الْمُسْلِمُ كُلَّ يَوْمٍ مِنْ قِرَاءَةٍ أَوْ ذِكْرٍ أَوْ صَلَاةٍ، وَأَحَبُّ الْعَمَلِ إِلَى اللَّهِ أَدْوَمُهُ وَإِنْ قَلَّ.",
         "explanationEs": "El wird (rutina diaria)\nLo que el musulmán se compromete a hacer cada día: lectura, recuerdo o rezo. Lo más amado por Allah es lo constante, aunque sea poco.",
+        "explanationFr": "Le wird (routine quotidienne)\nCe que le musulman s'engage à faire chaque jour : lecture, rappel ou prière. Ce qu'Allah aime le plus, c'est ce qui est constant, même si c'est peu.",
+        "explanationEn": "The wird (daily routine)\nWhat the Muslim commits to doing each day: reading, remembrance or prayer. What Allah loves most is what is constant, even if small.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/61655/"
       },
       {
-        "links": [{"section": "rosario", "group": "fadl_salah_ala_nabi", "ar": "فَضْلُ الصَّلَاةِ عَلَى النَّبِيِّ", "es": "Virtud de pedir bendiciones por el Profeta"}, {"section": "azkar", "group": "salat", "num": 110, "ar": "الصَّلَاةُ الْإِبْرَاهِيمِيَّةُ", "es": "La bendición ibrahimí (en la oración)"}],
+        "links": [{"section": "rosario", "group": "fadl_salah_ala_nabi", "ar": "فَضْلُ الصَّلَاةِ عَلَى النَّبِيِّ", "es": "Virtud de pedir bendiciones por el Profeta", "esFr": "Mérite d'invoquer des bénédictions sur le Prophète", "esEn": "Virtue of sending blessings upon the Prophet"}, {"section": "azkar", "group": "salat", "num": 110, "ar": "الصَّلَاةُ الْإِبْرَاهِيمِيَّةُ", "es": "La bendición ibrahimí (en la oración)", "esFr": "La bénédiction ibrahimique (dans la prière)", "esEn": "The Ibrahimic blessing (in the prayer)"}],
         "itemNumber": 128,
         "text": "الصَّلَاةُ عَلَى النَّبِيِّ ﷺ",
         "latin": "Aṣ-ṣalāt ʿalā an-nabiyy",
         "explanationAr": "الدُّعَاءُ لِلنَّبِيِّ ﷺ بِالرَّحْمَةِ وَالتَّعْظِيمِ، مِثْلُ: «اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ»، وَقَدْ أَمَرَ اللَّهُ بِهَا فِي كِتَابِهِ.",
         "explanationEs": "Bendecir al Profeta ﷺ\nPedir a Allah que honre y bendiga al Profeta, por ejemplo: «Oh Allah, bendice a Muhammad». Allah lo ordenó en el Corán.",
+        "explanationFr": "Invoquer la bénédiction sur le Prophète ﷺ\nDemander à Allah d'honorer et de bénir le Prophète, par exemple : « Ô Allah, bénis Muhammad ». Allah l'a ordonné dans le Coran.",
+        "explanationEn": "Sending blessings upon the Prophet ﷺ\nAsking Allah to honour and bless the Prophet, for example: “O Allah, bless Muhammad.” Allah commanded it in the Quran.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/75689/"
       },
       {
@@ -796,8 +1104,12 @@ const glosarioData = [
         "latin": "Najāsah",
         "explanationAr": "عَيْنٌ مُسْتَقْذَرَةٌ شَرْعًا، وَهِيَ صِفَةٌ حُكْمِيَّةٌ تَمْنَعُ صِحَّةَ الصَّلَاةِ بِهَا أَوْ فِيهَا.",
         "explanationEs": "Najāsa (impureza ritual)\nCosa considerada impura por la ley islámica, que impide la validez de la oración si se lleva encima o está en el lugar donde se reza.",
+        "explanationFr": "Najasa (impureté rituelle)\nChose considérée comme impure par la loi islamique, qui empêche la validité de la prière si on la porte sur soi ou si elle se trouve à l'endroit où l'on prie.",
+        "explanationEn": "Najasa (ritual impurity)\nSomething considered impure by Islamic law, which invalidates the prayer if one carries it or if it is at the place where one prays.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/146/%D8%A7%D9%84%D9%85%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B3%D8%A9"
       },
       {
@@ -806,8 +1118,12 @@ const glosarioData = [
         "latin": "Ḥadath",
         "explanationAr": "وَصْفٌ حُكْمِيٌّ يَقُومُ بِالْبَدَنِ وَيَمْنَعُ مِنَ الصَّلَاةِ وَنَحْوِهَا مِمَّا تُشْتَرَطُ لَهُ الطَّهَارَةُ؛ فَالْأَصْغَرُ يَكْفِي فِيهِ الْوُضُوءُ، وَالْأَكْبَرُ يُوجِبُ الْغُسْلَ: الْجَنَابَةُ وَالْحَيْضُ وَالنِّفَاسُ.",
         "explanationEs": "Ḥadath (estado de impureza)\nEstado legal del cuerpo que impide rezar y otros actos que exigen pureza. El menor se resuelve con el wuḍūʾ; el mayor exige el ghusl: yanāba, menstruación y sangrado posparto.",
+        "explanationFr": "Hadath (état d'impureté)\nÉtat légal du corps qui empêche de prier et d'accomplir d'autres actes exigeant la pureté. Le mineur se résout par le wudu' ; le majeur exige le ghusl : janaba, règles et saignements post-partum.",
+        "explanationEn": "Hadath (state of impurity)\nA legal state of the body that prevents praying and other acts requiring purity. The minor one is resolved by wudu'; the major one requires ghusl: janaba, menstruation and postnatal bleeding.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/23980/"
       },
       {
@@ -816,8 +1132,12 @@ const glosarioData = [
         "latin": "Istinjāʾ",
         "explanationAr": "إِزَالَةُ مَا خَرَجَ مِنْ أَحَدِ السَّبِيلَيْنِ بِالْمَاءِ أَوْ بِحَجَرٍ وَنَحْوِهِ، وَهُوَ وَاجِبٌ مِنْ كُلِّ خَارِجٍ مِنْهُمَا، وَلَا يُشْرَعُ مِنَ الرِّيحِ.",
         "explanationEs": "Istinjāʾ (limpieza tras las necesidades)\nQuitar lo que ha salido de las partes íntimas con agua o con piedra o algo similar. Es obligatorio tras toda salida por ellas, y no está prescrito tras expulsar gases.",
+        "explanationFr": "Istinja' (nettoyage après les besoins)\nEnlever ce qui est sorti des parties intimes avec de l'eau, des pierres ou quelque chose de semblable. Il est obligatoire après toute sortie par ces parties, et n'est pas prescrit après l'émission de gaz.",
+        "explanationEn": "Istinja' (cleaning after relieving oneself)\nRemoving what has come out of the private parts with water or with stones or something similar. It is obligatory after anything exiting from them, and is not prescribed after passing wind.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/399256/"
       },
       {
@@ -826,8 +1146,12 @@ const glosarioData = [
         "latin": "Masḥ",
         "explanationAr": "إِمْرَارُ الْيَدِ الْمُبْتَلَّةِ عَلَى الشَّيْءِ، وَمِنْهُ الْمَسْحُ عَلَى الْخُفَّيْنِ أَوِ الْجَوْرَبَيْنِ بَدَلَ غَسْلِ الرِّجْلَيْنِ: يَوْمًا وَلَيْلَةً لِلْمُقِيمِ، وَثَلَاثَةَ أَيَّامٍ بِلَيَالِيهَا لِلْمُسَافِرِ.",
         "explanationEs": "Masḥ (pasar la mano húmeda)\nPasar la mano mojada sobre una parte permitida. Incluye pasarla sobre los jufs o calcetines en lugar de lavar los pies en el wuḍūʾ: un día y una noche para el residente y tres días con sus noches para el viajero.",
+        "explanationFr": "Mash (passer la main mouillée)\nPasser la main mouillée sur une partie permise. Cela inclut le passer sur les khuffs ou chaussettes au lieu de laver les pieds dans le wudu' : un jour et une nuit pour le résident et trois jours avec leurs nuits pour le voyageur.",
+        "explanationEn": "Mash (wiping with a wet hand)\nPassing the wet hand over a permitted part. It includes wiping over the khuffs or socks instead of washing the feet in wudu': one day and night for the resident and three days with their nights for the traveller.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/5345/"
       },
       {
@@ -836,8 +1160,12 @@ const glosarioData = [
         "latin": "Shurūṭ aṣ-ṣalāh",
         "explanationAr": "أُمُورٌ خَارِجَةٌ عَنْ مَاهِيَّةِ الصَّلَاةِ لَا يَجُوزُ التَّلَبُّسُ بِهَا إِلَّا بَعْدَ اسْتِكْمَالِهَا، كَالطَّهَارَةِ وَسَتْرِ الْعَوْرَةِ وَاسْتِقْبَالِ الْقِبْلَةِ.",
         "explanationEs": "Shurūṭ aṣ-ṣalāh (condiciones de la oración)\nRequisitos externos a la oración que deben cumplirse antes de empezar y mantenerse, como la pureza, cubrir la ʿawra y orientarse a la qibla.",
+        "explanationFr": "Shurut as-salah (conditions de la prière)\nExigences extérieures à la prière qui doivent être remplies avant de commencer et maintenues, comme la pureté, couvrir la 'awra et s'orienter vers la qibla.",
+        "explanationEn": "Shurut as-salah (conditions of prayer)\nRequirements external to the prayer that must be met before beginning and maintained, such as purity, covering the 'awra and facing the qibla.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/12280/"
       },
       {
@@ -846,8 +1174,12 @@ const glosarioData = [
         "latin": "Arkān aṣ-ṣalāh",
         "explanationAr": "أَجْزَاؤُهَا الْأَسَاسِيَّةُ الدَّاخِلَةُ فِي حَقِيقَتِهَا كَالْقِيَامِ وَالرُّكُوعِ وَالسُّجُودِ، وَمَنْ تَرَكَ رُكْنًا نَاسِيًا ثُمَّ تَذَكَّرَ وَجَبَ عَلَيْهِ أَنْ يَأْتِيَ بِهِ وَيَسْجُدَ لِلسَّهْوِ.",
         "explanationEs": "Arkān aṣ-ṣalāh (pilares de la oración)\nSus partes esenciales, como estar de pie, el rukūʿ y el sujūd. Quien omite un pilar por olvido y lo recuerda debe realizarlo y hacer la postración por olvido.",
+        "explanationFr": "Arkan as-salah (piliers de la prière)\nSes parties essentielles, comme se tenir debout, le ruku' et le sujud. Celui qui omet un pilier par oubli et s'en souvient doit l'accomplir et faire la prosternation de l'oubli.",
+        "explanationEn": "Arkan as-salah (pillars of prayer)\nIts essential parts, such as standing, ruku' and sujud. Whoever omits a pillar by forgetfulness and remembers it must perform it and do the prostration of forgetfulness.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/12455/"
       },
       {
@@ -856,19 +1188,27 @@ const glosarioData = [
         "latin": "Sujūd as-sahw",
         "explanationAr": "سَجْدَتَانِ يَسْجُدُهُمَا الْمُصَلِّي لِجَبْرِ خَلَلٍ سَهَا عَنْهُ فِي صَلَاتِهِ، وَالْأَفْضَلُ أَنْ يَكُونَا قَبْلَ السَّلَامِ إِلَّا فِي حَالَتَيْنِ: إِذَا سَلَّمَ عَنْ نَقْصِ رَكْعَةٍ فَأَكْثَرَ، أَوْ بَنَى عَلَى غَالِبِ ظَنِّهِ.",
         "explanationEs": "Sujūd as-sahw (postración por olvido)\nDos postraciones que se hacen para reparar un error cometido por descuido en la oración. Lo mejor es hacerlas antes del salām, salvo en dos casos: si saludó habiendo omitido una o más rakʿas, o si continuó basándose en su mayor suposición.",
+        "explanationFr": "Sujud as-sahw (prosternation de l'oubli)\nDeux prosternations que l'on fait pour réparer une erreur commise par inattention dans la prière. Le mieux est de les faire avant le salam, sauf dans deux cas : si l'on a salué en ayant omis une ou plusieurs rak'as, ou si l'on a continué en se basant sur sa plus forte probabilité.",
+        "explanationEn": "Sujud as-sahw (prostration of forgetfulness)\nTwo prostrations made to repair a mistake committed through inattention in the prayer. It is best to do them before the salam, except in two cases: if one gave the salam having omitted one or more rak'as, or if one continued based on his stronger assumption.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/11428/"
       },
       {
-        "links": [{"section": "azkar", "group": "salat", "num": 109, "ar": "التَّشَهُّدُ", "es": "At-Tashahhud"}],
+        "links": [{"section": "azkar", "group": "salat", "num": 109, "ar": "التَّشَهُّدُ", "es": "At-Tashahhud", "esFr": "At-Tashahhud", "esEn": "At-Tashahhud"}],
         "itemNumber": 167,
         "text": "التَّشَهُّدُ",
         "latin": "At-tashahhud",
         "explanationAr": "الذِّكْرُ الَّذِي يُقَالُ فِي الْجُلُوسِ مِنَ الصَّلَاةِ، يَبْدَأُ بِـ«التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ» وَيَنْتَهِي بِالشَّهَادَتَيْنِ؛ وَيُضَافُ إِلَيْهِ فِي الْأَخِيرِ الصَّلَاةُ عَلَى النَّبِيِّ ﷺ.",
         "explanationEs": "At-tashahhud (el testimonio en la oración)\nLa fórmula que se recita al sentarse en la oración: comienza con «at-taḥiyyātu lillāhi…» y termina con las dos shahādas. En el tashahhud final se añade la bendición sobre el Profeta ﷺ.",
+        "explanationFr": "At-tashahhud (le témoignage dans la prière)\nLa formule que l'on récite en s'asseyant dans la prière : elle commence par « at-tahiyyatu lillahi… » et se termine par les deux shahadas. Dans le tashahhud final on ajoute la bénédiction sur le Prophète ﷺ.",
+        "explanationEn": "At-tashahhud (the testimony in prayer)\nThe formula recited when sitting in the prayer: it begins with “at-tahiyyatu lillahi…” and ends with the two shahadas. In the final tashahhud the blessing upon the Prophet ﷺ is added.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/14814/"
       },
       {
@@ -877,8 +1217,12 @@ const glosarioData = [
         "latin": "Al-jamʿ wa-l-qaṣr",
         "explanationAr": "الْقَصْرُ أَدَاءُ الصَّلَاةِ الرُّبَاعِيَّةِ رَكْعَتَيْنِ فِي السَّفَرِ وَهُوَ سُنَّةٌ، وَالْجَمْعُ أَدَاءُ الظُّهْرِ مَعَ الْعَصْرِ أَوِ الْمَغْرِبِ مَعَ الْعِشَاءِ فِي وَقْتِ إِحْدَاهُمَا وَهُوَ رُخْصَةٌ؛ وَيُشْتَرَطُ سَفَرٌ مُبَاحٌ تَبْلُغُ مَسَافَتُهُ نَحْوَ ثَلَاثَةٍ وَثَمَانِينَ كِيلُومِتْرًا.",
         "explanationEs": "Al-jamʿ wa-l-qaṣr (agrupar y acortar)\nQaṣr es rezar en dos rakʿas las oraciones de cuatro durante el viaje y es sunna. Jamʿ es juntar Ẓuhr con ʿAṣr, o Maghrib con ʿIshāʾ, en el tiempo de una de ellas, y es una facilidad. Se requiere un viaje lícito de unos 83 km.",
+        "explanationFr": "Al-jam' wa-l-qasr (regrouper et raccourcir)\nLe qasr consiste à prier en deux rak'as les prières de quatre pendant le voyage, et c'est une sunna. Le jam' consiste à joindre Dhuhr avec 'Asr, ou Maghrib avec 'Isha', dans le temps de l'une d'elles, et c'est une facilité. Il faut un voyage licite d'environ 83 km.",
+        "explanationEn": "Al-jam' wa-l-qasr (combining and shortening)\nQasr is praying the four-rak'a prayers in two rak'as while travelling, and it is sunnah. Jam' is joining Dhuhr with 'Asr, or Maghrib with 'Isha', in the time of one of them, and it is a facility. A lawful journey of about 83 km is required.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/108818/"
       },
       {
@@ -887,8 +1231,12 @@ const glosarioData = [
         "latin": "Kaffārah",
         "explanationAr": "مَا يُقَدِّرُهُ الشَّرْعُ جَبْرًا لِنَقْصٍ أَوْ خَطَأٍ أَوْ زَجْرًا عَنْ مَعْصِيَةٍ، يُغَطَّى بِهِ الْإِثْمُ، وَمِنْهَا كَفَّارَةُ الْيَمِينِ وَكَفَّارَةُ انْتِهَاكِ حُرْمَةِ نَهَارِ رَمَضَانَ.",
         "explanationEs": "Kaffārah (expiación)\nLo que la ley islámica fija para reparar una falta o un error, o para disuadir de una desobediencia, y con lo que se cubre el pecado. Por ejemplo, la expiación del juramento y la de violar el día de Ramadán.",
+        "explanationFr": "Kaffara (expiation)\nCe que la loi islamique fixe pour réparer une faute ou une erreur, ou pour dissuader d'une désobéissance, et par quoi le péché est couvert. Par exemple, l'expiation du serment et celle de la violation du jour de Ramadan.",
+        "explanationEn": "Kaffara (expiation)\nWhat Islamic law prescribes to repair a fault or mistake, or to deter from disobedience, and by which the sin is covered. For example, the expiation of an oath and that for violating a day of Ramadan.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/205507/"
       }
     ]
@@ -897,14 +1245,20 @@ const glosarioData = [
     "id": "glosario_salat",
     "titleAr": "الصَّلَوَاتُ وَأَوْقَاتُهَا",
     "titleEs": "Las oraciones y sus tiempos",
+    "titleFr": "Les prières et leurs horaires",
+    "titleEn": "The prayers and their times",
     "items": [
       {
         "text": "الصَّلَوَاتُ الْخَمْسُ الْمَفْرُوضَةُ",
         "latin": "Aṣ-ṣalawāt al-khams al-mafrūḍa",
         "explanationAr": "خَمْسُ صَلَوَاتٍ فِي الْيَوْمِ وَاللَّيْلَةِ، لِكُلِّ صَلَاةٍ وَقْتٌ مَحْدُودٌ لَا تَصِحُّ قَبْلَهُ وَيَحْرُمُ تَأْخِيرُهَا عَنْهُ بِلَا عُذْرٍ، قَالَ تَعَالَى: ﴿إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا﴾ [النساء: 103]. عَدَدُ رَكَعَاتِهَا: الْفَجْرُ 2، الظُّهْرُ 4، الْعَصْرُ 4، الْمَغْرِبُ 3، الْعِشَاءُ 4. وَقَدْ بَيَّنَ النَّبِيُّ ﷺ أَوْقَاتَهَا فِي حَدِيثِ عَبْدِ اللَّهِ بْنِ عَمْرٍو (صحيح مسلم ٦١٢).",
         "explanationEs": "Las cinco oraciones obligatorias\nCinco oraciones al día y la noche, cada una con un tiempo fijado: no valen antes de que empiece y está prohibido retrasarlas sin excusa más allá de su fin (Corán 4:103). Rak‘as: Fayr 2, Dhuhr 4, ‘Asr 4, Magrib 3, ‘Isha 4. El Profeta ﷺ explicó sus horarios en el hadiz de ‘Abdullah ibn ‘Amr (Sahih Muslim 612). Las cinco siguientes tarjetas detallan el tiempo de cada una.",
+        "explanationFr": "Les cinq prières obligatoires\nCinq prières par jour et par nuit, chacune avec un temps fixé : elles ne sont pas valables avant qu'il commence et il est interdit de les retarder sans excuse au-delà de sa fin (Coran 4:103). Rak'as : Fajr 2, Dhuhr 4, 'Asr 4, Maghrib 3, 'Isha' 4. Le Prophète ﷺ a expliqué leurs horaires dans le hadith de 'Abdullah ibn 'Amr (Sahih Muslim 612). Les cinq fiches suivantes détaillent le temps de chacune.",
+        "explanationEn": "The five obligatory prayers\nFive prayers a day and night, each with a fixed time: they are not valid before it begins and it is forbidden to delay them without excuse beyond its end (Quran 4:103). Rak'as: Fajr 2, Dhuhr 4, 'Asr 4, Maghrib 3, 'Isha' 4. The Prophet ﷺ explained their times in the hadith of 'Abdullah ibn 'Amr (Sahih Muslim 612). The next five cards detail the time of each.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://islamweb.net/ar/print.php?id=178675",
         "itemNumber": 187
       },
@@ -913,8 +1267,12 @@ const glosarioData = [
         "latin": "Ṣalāt al-Fajr",
         "explanationAr": "رَكْعَتَانِ. وَقْتُهَا مِنْ طُلُوعِ الْفَجْرِ الصَّادِقِ (الْبَيَاضِ الْمُعْتَرِضِ فِي الْأُفُقِ) إِلَى طُلُوعِ الشَّمْسِ. وَمَنْ أَدْرَكَ رَكْعَةً قَبْلَ طُلُوعِ الشَّمْسِ فَقَدْ أَدْرَكَ الصُّبْحَ (صحيح البخاري ٥٧٩).",
         "explanationEs": "Oración del amanecer (Fayr / Subh)\n2 rak‘as. Su tiempo va desde la aparición del alba verdadero (la franja blanca horizontal en el horizonte) hasta la salida del sol. Quien alcanza una rak‘a antes de la salida del sol ha alcanzado la oración (Sahih al-Bujari 579).",
+        "explanationFr": "Prière de l'aube (Fajr / Subh)\n2 rak'as. Son temps va de l'apparition de l'aube véritable (la bande blanche horizontale à l'horizon) jusqu'au lever du soleil. Celui qui atteint une rak'a avant le lever du soleil a atteint la prière (Sahih al-Bukhari 579).",
+        "explanationEn": "Dawn prayer (Fajr / Subh)\n2 rak'as. Its time runs from the appearance of true dawn (the horizontal white band on the horizon) until sunrise. Whoever catches one rak'a before sunrise has caught the prayer (Sahih al-Bukhari 579).",
         "sourceName": "الإسلام سؤال وجواب",
         "sourceNameEs": "IslamQA",
+        "sourceNameFr": "IslamQA",
+        "sourceNameEn": "IslamQA",
         "sourceUrl": "https://islamqa.info/ar/answers/9940",
         "itemNumber": 188
       },
@@ -923,8 +1281,12 @@ const glosarioData = [
         "latin": "Ṣalāt aẓ-Ẓuhr",
         "explanationAr": "أَرْبَعُ رَكَعَاتٍ. يَبْدَأُ وَقْتُهَا بِزَوَالِ الشَّمْسِ عَنْ وَسَطِ السَّمَاءِ، وَيَنْتَهِي إِذَا صَارَ ظِلُّ كُلِّ شَيْءٍ مِثْلَهُ (دُونَ ظِلِّ الزَّوَالِ) وَهُوَ دُخُولُ وَقْتِ الْعَصْرِ. وَيُسْتَحَبُّ الْإِبْرَادُ بِهَا فِي شِدَّةِ الْحَرِّ.",
         "explanationEs": "Oración del mediodía (Dhuhr)\n4 rak‘as. Empieza cuando el sol pasa el cenit y termina cuando la sombra de cada objeto iguala su altura (sin contar la sombra del cenit), momento en que entra el ‘Asr. Con calor intenso se recomienda retrasarla un poco.",
+        "explanationFr": "Prière de midi (Dhuhr)\n4 rak'as. Elle commence quand le soleil passe le zénith et se termine quand l'ombre de chaque objet égale sa hauteur (sans compter l'ombre du zénith), moment où entre le 'Asr. En cas de forte chaleur, il est recommandé de la retarder un peu.",
+        "explanationEn": "Midday prayer (Dhuhr)\n4 rak'as. It begins when the sun passes its zenith and ends when the shadow of each object equals its height (not counting the zenith shadow), at which point 'Asr begins. In intense heat it is recommended to delay it a little.",
         "sourceName": "الإسلام سؤال وجواب",
         "sourceNameEs": "IslamQA",
+        "sourceNameFr": "IslamQA",
+        "sourceNameEn": "IslamQA",
         "sourceUrl": "https://islamqa.info/ar/answers/9940",
         "itemNumber": 189
       },
@@ -933,8 +1295,12 @@ const glosarioData = [
         "latin": "Ṣalāt al-ʿAṣr",
         "explanationAr": "أَرْبَعُ رَكَعَاتٍ. يَبْدَأُ وَقْتُهَا بِخُرُوجِ وَقْتِ الظُّهْرِ، وَوَقْتُ الِاخْتِيَارِ مَا لَمْ تَصْفَرَّ الشَّمْسُ (صحيح مسلم ٦١٢)، ثُمَّ يَبْقَى وَقْتُ الضَّرُورَةِ إِلَى الْغُرُوبِ؛ وَمَنْ أَدْرَكَ رَكْعَةً قَبْلَ الْغُرُوبِ فَقَدْ أَدْرَكَ الْعَصْرَ (صحيح البخاري ٥٧٩). وَيَحْرُمُ تَعَمُّدُ تَأْخِيرِهَا إِلَى ذَلِكَ.",
         "explanationEs": "Oración de la tarde (‘Asr)\n4 rak‘as. Empieza al terminar el Dhuhr. El tiempo preferido dura mientras el sol no amarillee (Sahih Muslim 612); después queda el tiempo de necesidad hasta la puesta del sol: quien alcanza una rak‘a antes del ocaso ha alcanzado el ‘Asr (Sahih al-Bujari 579), pero retrasarla a propósito hasta ahí no está permitido.",
+        "explanationFr": "Prière de l'après-midi ('Asr)\n4 rak'as. Elle commence à la fin du Dhuhr. Le temps préféré dure tant que le soleil n'a pas jauni (Sahih Muslim 612) ; ensuite reste le temps de nécessité jusqu'au coucher du soleil : celui qui atteint une rak'a avant le coucher a atteint le 'Asr (Sahih al-Bukhari 579), mais la retarder volontairement jusque-là n'est pas permis.",
+        "explanationEn": "Afternoon prayer ('Asr)\n4 rak'as. It begins when Dhuhr ends. The preferred time lasts as long as the sun has not turned yellow (Sahih Muslim 612); after that remains the time of necessity until sunset: whoever catches one rak'a before sunset has caught 'Asr (Sahih al-Bukhari 579), but deliberately delaying it until then is not permitted.",
         "sourceName": "الإسلام سؤال وجواب",
         "sourceNameEs": "IslamQA",
+        "sourceNameFr": "IslamQA",
+        "sourceNameEn": "IslamQA",
         "sourceUrl": "https://islamqa.info/ar/answers/9940",
         "itemNumber": 190
       },
@@ -943,8 +1309,12 @@ const glosarioData = [
         "latin": "Ṣalāt al-Maghrib",
         "explanationAr": "ثَلَاثُ رَكَعَاتٍ. يَبْدَأُ وَقْتُهَا بِغُرُوبِ الشَّمْسِ (سُقُوطِ قُرْصِهَا كُلِّهِ) وَيَمْتَدُّ مَا لَمْ يَغِبِ الشَّفَقُ الْأَحْمَرُ (صحيح مسلم ٦١٢)، وَيُسْتَحَبُّ تَعْجِيلُهَا.",
         "explanationEs": "Oración del ocaso (Magrib)\n3 rak‘as. Empieza con la puesta del sol (cuando desaparece todo el disco) y dura mientras no desaparezca el crepúsculo rojizo (Sahih Muslim 612). Se recomienda hacerla pronto.",
+        "explanationFr": "Prière du coucher du soleil (Maghrib)\n3 rak'as. Elle commence avec le coucher du soleil (lorsque tout le disque a disparu) et dure tant que le crépuscule rougeâtre n'a pas disparu (Sahih Muslim 612). Il est recommandé de la faire tôt.",
+        "explanationEn": "Sunset prayer (Maghrib)\n3 rak'as. It begins with sunset (when the whole disc has disappeared) and lasts as long as the reddish twilight has not disappeared (Sahih Muslim 612). It is recommended to pray it early.",
         "sourceName": "الإسلام سؤال وجواب",
         "sourceNameEs": "IslamQA",
+        "sourceNameFr": "IslamQA",
+        "sourceNameEn": "IslamQA",
         "sourceUrl": "https://islamqa.info/ar/answers/9940",
         "itemNumber": 191
       },
@@ -953,8 +1323,12 @@ const glosarioData = [
         "latin": "Ṣalāt al-ʿIshāʾ",
         "explanationAr": "أَرْبَعُ رَكَعَاتٍ. يَبْدَأُ وَقْتُهَا بِمَغِيبِ الشَّفَقِ الْأَحْمَرِ وَيَمْتَدُّ إِلَى نِصْفِ اللَّيْلِ (صحيح مسلم ٦١٢)، وَيَبْقَى وَقْتُ الضَّرُورَةِ إِلَى طُلُوعِ الْفَجْرِ عِنْدَ بَعْضِ أَهْلِ الْعِلْمِ. وَيُحْسَبُ نِصْفُ اللَّيْلِ بَيْنَ الْغُرُوبِ وَالْفَجْرِ.",
         "explanationEs": "Oración de la noche (‘Isha)\n4 rak‘as. Empieza al desaparecer el crepúsculo rojizo y llega hasta la medianoche (Sahih Muslim 612); según parte de los sabios queda un tiempo de necesidad hasta el alba. La medianoche se calcula entre la puesta del sol y el alba.",
+        "explanationFr": "Prière de la nuit ('Isha')\n4 rak'as. Elle commence à la disparition du crépuscule rougeâtre et va jusqu'à minuit (Sahih Muslim 612) ; selon une partie des savants il reste un temps de nécessité jusqu'à l'aube. Minuit se calcule entre le coucher du soleil et l'aube.",
+        "explanationEn": "Night prayer ('Isha')\n4 rak'as. It begins when the reddish twilight disappears and extends until midnight (Sahih Muslim 612); according to some scholars a time of necessity remains until dawn. Midnight is calculated between sunset and dawn.",
         "sourceName": "الإسلام سؤال وجواب",
         "sourceNameEs": "IslamQA",
+        "sourceNameFr": "IslamQA",
+        "sourceNameEn": "IslamQA",
         "sourceUrl": "https://islamqa.info/ar/answers/9940",
         "itemNumber": 192
       },
@@ -963,8 +1337,12 @@ const glosarioData = [
         "latin": "Ṣalāt al-Jumuʿa",
         "explanationAr": "رَكْعَتَانِ تُصَلَّى فِي جَمَاعَةٍ بَعْدَ خُطْبَتَيْنِ يَوْمَ الْجُمُعَةِ بَدَلَ الظُّهْرِ، وَهِيَ فَرْضُ عَيْنٍ عَلَى الرِّجَالِ الْمُقِيمِينَ الْأَحْرَارِ الْبَالِغِينَ. وَقْتُهَا وَقْتُ الظُّهْرِ، وَجُمْهُورُ الْعُلَمَاءِ عَلَى أَنَّهَا بَعْدَ الزَّوَالِ، وَأَجَازَ بَعْضُهُمْ أَدَاءَهَا قَبْلَهُ؛ وَالْأَحْوَطُ بَعْدَ الزَّوَالِ.",
         "explanationEs": "Oración del viernes (Yumu‘a)\n2 rak‘as en congregación tras dos sermones, en lugar del Dhuhr; obligatoria para el varón adulto, residente y libre. Su tiempo es el del Dhuhr: la mayoría de los sabios opina que es después del cenit; algunos permiten hacerla antes, y lo más prudente es esperar al cenit.",
+        "explanationFr": "Prière du vendredi (Jumu'a)\n2 rak'as en congrégation après deux sermons, à la place du Dhuhr ; obligatoire pour l'homme adulte, résident et libre. Son temps est celui du Dhuhr : la plupart des savants estiment que c'est après le zénith ; certains permettent de la faire avant, et le plus prudent est d'attendre le zénith.",
+        "explanationEn": "Friday prayer (Jumu'a)\n2 rak'as in congregation after two sermons, in place of Dhuhr; obligatory for the adult, resident, free male. Its time is that of Dhuhr: most scholars hold that it is after the zenith; some permit it before, and the most prudent is to wait for the zenith.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/5142/",
         "itemNumber": 193
       },
@@ -973,12 +1351,18 @@ const glosarioData = [
         "latin": "As-sunan ar-rawātib",
         "explanationAr": "سُنَنٌ مُؤَكَّدَةٌ حَافَظَ عَلَيْهَا النَّبِيُّ ﷺ مَعَ الْفَرَائِضِ، وَهِيَ اثْنَتَا عَشْرَةَ رَكْعَةً: أَرْبَعٌ قَبْلَ الظُّهْرِ بِتَسْلِيمَتَيْنِ وَثِنْتَانِ بَعْدَهُ، وَثِنْتَانِ بَعْدَ الْمَغْرِبِ، وَثِنْتَانِ بَعْدَ الْعِشَاءِ، وَثِنْتَانِ قَبْلَ الْفَجْرِ. قَالَ ﷺ: «مَنْ صَلَّى ثِنْتَيْ عَشْرَةَ رَكْعَةً فِي يَوْمٍ وَلَيْلَةٍ بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ» (صحيح مسلم ٧٢٨، وَبِنَحْوِ هَذَا اللَّفْظِ عِنْدَ التِّرْمِذِيِّ ٤١٤). وَقْتُ كُلِّ سُنَّةٍ قَبْلِيَّةٍ بَعْدَ دُخُولِ وَقْتِ الْفَرِيضَةِ إِلَى إِقَامَتِهَا، وَالْبَعْدِيَّةِ بَعْدَ الْفَرِيضَةِ. وَفِي السَّفَرِ الْأَفْضَلُ تَرْكُهَا إِلَّا سُنَّةَ الْفَجْرِ وَالْوِتْرَ. وَيُسْتَحَبُّ أَيْضًا أَرْبَعٌ قَبْلَ الْعَصْرِ وَهِيَ غَيْرُ رَاتِبَةٍ.",
         "explanationEs": "Las sunan rawatib (sunnas regulares)\nSon las prácticas voluntarias reforzadas que el Profeta ﷺ mantenía junto a las obligatorias: 12 rak‘as en total — 4 antes del Dhuhr (de 2 en 2) y 2 después, 2 después del Magrib, 2 después de la ‘Isha y 2 antes del Fayr. Dijo ﷺ: «Quien haga doce rak‘as voluntarias en un día y una noche, se le construirá por ellas una casa en el Paraíso» (Sahih Muslim 728, y con esta redacción en at-Tirmidhi 414). Las de antes se hacen una vez entrado el tiempo de la obligatoria y antes de su iqama; las de después, al terminarla. De viaje lo mejor es omitirlas, salvo la sunna del Fayr y el Witr. También se recomiendan 4 rak‘as antes del ‘Asr, pero no son «rawatib».",
+        "explanationFr": "Les sunan rawatib (sunnas régulières)\nCe sont les pratiques surérogatoires confirmées que le Prophète ﷺ maintenait avec les obligatoires : 12 rak'as en tout — 4 avant le Dhuhr (par 2) et 2 après, 2 après le Maghrib, 2 après la 'Isha' et 2 avant le Fajr. Il a dit ﷺ : « Quiconque accomplit douze rak'as surérogatoires en un jour et une nuit, une maison lui sera bâtie au Paradis » (Sahih Muslim 728, et avec cette formulation chez at-Tirmidhi 414). Celles d'avant se font une fois le temps de l'obligatoire entré et avant son iqama ; celles d'après, à sa fin. En voyage il vaut mieux les omettre, sauf la sunna du Fajr et le Witr. On recommande aussi 4 rak'as avant le 'Asr, mais elles ne sont pas des « rawatib ».",
+        "explanationEn": "The sunan rawatib (regular sunnahs)\nThese are the confirmed voluntary practices the Prophet ﷺ kept alongside the obligatory prayers: 12 rak'as in total — 4 before Dhuhr (in pairs) and 2 after, 2 after Maghrib, 2 after 'Isha' and 2 before Fajr. He ﷺ said: “Whoever prays twelve voluntary rak'as in a day and night, a house will be built for him in Paradise” (Sahih Muslim 728, and with this wording in at-Tirmidhi 414). Those before are done once the time of the obligatory prayer has entered and before its iqama; those after, when it ends. When travelling it is better to omit them, except the sunnah of Fajr and the Witr. Four rak'as before 'Asr are also recommended, but they are not “rawatib”.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/7170/",
         "table": {
           "titleAr": "السُّنَنُ الرَّوَاتِبُ",
           "titleEs": "Las sunan rawatib",
+          "titleFr": "Les sunan rawatib",
+          "titleEn": "The sunan rawatib",
           "headAr": [
             "قَبْلَ",
             "الصَّلَاةُ",
@@ -989,6 +1373,8 @@ const glosarioData = [
             "Oración",
             "Después"
           ],
+          "headFr": ["Avant", "Prière", "Après"],
+          "headEn": ["Before", "Prayer", "After"],
           "rows": [
             [
               "2",
@@ -1024,8 +1410,12 @@ const glosarioData = [
         "latin": "Sunnat al-Fajr",
         "explanationAr": "رَكْعَتَانِ خَفِيفَتَانِ بَعْدَ طُلُوعِ الْفَجْرِ وَقَبْلَ صَلَاةِ الْفَرْضِ، وَهِيَ أَوْكَدُ الرَّوَاتِبِ؛ قَالَ ﷺ: «رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا» (صحيح مسلم ٧٢٥). وَكَانَ النَّبِيُّ ﷺ يُحَافِظُ عَلَيْهَا حَضَرًا وَسَفَرًا.",
         "explanationEs": "La sunna del Fayr\n2 rak‘as breves entre la salida del alba y la oración obligatoria. Es la más reforzada de las rawatib: «Las dos rak‘as del Fayr son mejores que el mundo y cuanto hay en él» (Sahih Muslim 725). El Profeta ﷺ las mantenía tanto en residencia como de viaje.",
+        "explanationFr": "La sunna du Fajr\n2 rak'as brèves entre le lever de l'aube et la prière obligatoire. C'est la plus confirmée des rawatib : « Les deux rak'as du Fajr valent mieux que le monde et tout ce qu'il contient » (Sahih Muslim 725). Le Prophète ﷺ les maintenait en résidence comme en voyage.",
+        "explanationEn": "The sunnah of Fajr\n2 short rak'as between the rising of dawn and the obligatory prayer. It is the most emphasised of the rawatib: “The two rak'as of Fajr are better than the world and all it contains” (Sahih Muslim 725). The Prophet ﷺ kept them both at home and while travelling.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/14870/",
         "itemNumber": 195
       },
@@ -1034,8 +1424,12 @@ const glosarioData = [
         "latin": "Ṣalāt aḍ-Ḍuḥā",
         "explanationAr": "سُنَّةٌ مُؤَكَّدَةٌ أَقَلُّهَا رَكْعَتَانِ، وَلَا حَدَّ لِأَكْثَرِهَا وَيُسَلِّمُ مِنْ كُلِّ ثِنْتَيْنِ؛ أَوْصَى بِهَا النَّبِيُّ ﷺ أَبَا هُرَيْرَةَ وَأَبَا الدَّرْدَاءِ، وَقَالَ عَنِ الصَّدَقَةِ عَلَى كُلِّ سُلَامَى: «وَيُجْزِئُ مِنْ ذَلِكَ رَكْعَتَانِ يَرْكَعُهُمَا مِنَ الضُّحَى» (صحيح مسلم). وَقْتُهَا مِنِ ارْتِفَاعِ الشَّمْسِ قَيْدَ رُمْحٍ (نَحْوَ رُبْعِ سَاعَةٍ بَعْدَ الشُّرُوقِ) إِلَى قُبَيْلِ وُقُوفِ الشَّمْسِ فِي كَبِدِ السَّمَاءِ؛ وَالْأَفْضَلُ عِنْدَ اشْتِدَادِ الضُّحَى (حِينَ تَرْمَضُ الْفِصَالُ).",
         "explanationEs": "La oración de Duha (media mañana)\nSunna reforzada: mínimo 2 rak‘as, sin límite superior, saludando cada 2. El Profeta ﷺ la recomendó a Abu Hurayra y Abu al-Darda’, y dijo que 2 rak‘as de Duha bastan como la sadaqa debida por cada articulación del cuerpo (Sahih Muslim). Su tiempo empieza cuando el sol se eleva «una lanza» (unos 15 minutos después del amanecer solar) y termina poco antes de que el sol llegue al cenit; lo mejor es hacerla cuando ya aprieta el calor.",
+        "explanationFr": "La prière du Duha (milieu de matinée)\nSunna confirmée : minimum 2 rak'as, sans limite supérieure, avec salutation toutes les 2. Le Prophète ﷺ l'a recommandée à Abu Hurayra et Abu ad-Darda', et a dit que 2 rak'as de Duha suffisent comme la sadaqa due pour chaque articulation du corps (Sahih Muslim). Son temps commence quand le soleil s'élève « d'une lance » (environ 15 minutes après le lever solaire) et se termine peu avant que le soleil n'atteigne le zénith ; le mieux est de la faire quand la chaleur devient forte.",
+        "explanationEn": "The Duha prayer (mid-morning)\nA confirmed sunnah: minimum 2 rak'as, no upper limit, with the salutation every 2. The Prophet ﷺ recommended it to Abu Hurayra and Abu ad-Darda', and said that 2 rak'as of Duha suffice for the sadaqa owed for every joint of the body (Sahih Muslim). Its time begins when the sun has risen “a spear's length” (about 15 minutes after sunrise) and ends shortly before the sun reaches its zenith; it is best to pray it when the heat is intense.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/10120/",
         "itemNumber": 196
       },
@@ -1044,8 +1438,12 @@ const glosarioData = [
         "latin": "Ṣalāt al-Witr",
         "explanationAr": "سُنَّةٌ مُؤَكَّدَةٌ تُخْتَمُ بِهَا صَلَاةُ اللَّيْلِ، أَقَلُّهَا رَكْعَةٌ وَأَكْثَرُهَا مَا تَيَسَّرَ، وَالْأَفْضَلُ أَنْ يُسَلِّمَ مِنْ كُلِّ ثِنْتَيْنِ وَيُوتِرَ بِوَاحِدَةٍ؛ وَكَانَ النَّبِيُّ ﷺ يُوتِرُ غَالِبًا بِإِحْدَى عَشْرَةَ رَكْعَةً. قَالَ ﷺ: «صَلَاةُ اللَّيْلِ مَثْنَى مَثْنَى، فَإِذَا خَشِيَ أَحَدُكُمُ الصُّبْحَ صَلَّى رَكْعَةً وَاحِدَةً تُوتِرُ لَهُ مَا قَدْ صَلَّى» (صحيح البخاري ٩٩٠). وَوَقْتُهُ مِنْ بَعْدِ صَلَاةِ الْعِشَاءِ إِلَى طُلُوعِ الْفَجْرِ، وَمَنْ خَافَ أَلَّا يَقُومَ آخِرَ اللَّيْلِ أَوْتَرَ قَبْلَ أَنْ يَنَامَ.",
         "explanationEs": "El Witr (oración impar)\nSunna reforzada con la que se cierra la oración nocturna: mínimo 1 rak‘a, máximo lo que uno pueda; lo mejor es saludar cada 2 rak‘as y terminar con una sola. El Profeta ﷺ solía hacer 11. Dijo ﷺ: «La oración de la noche es de dos en dos; y si uno teme que llegue el alba, que haga una rak‘a que haga impar lo ya rezado» (Sahih al-Bujari 990). Su tiempo va desde después de la ‘Isha hasta el alba; quien teme no despertarse en la última parte de la noche, lo reza antes de dormir.",
+        "explanationFr": "Le Witr (prière impaire)\nSunna confirmée par laquelle on clôt la prière de la nuit : minimum 1 rak'a, maximum ce que l'on peut ; le mieux est de saluer toutes les 2 rak'as et de terminer par une seule. Le Prophète ﷺ en faisait habituellement 11. Il a dit ﷺ : « La prière de la nuit est de deux en deux ; et si l'un de vous craint l'arrivée de l'aube, qu'il fasse une rak'a qui rende impair ce qu'il a prié » (Sahih al-Bukhari 990). Son temps va d'après la 'Isha' jusqu'à l'aube ; celui qui craint de ne pas se réveiller en fin de nuit le prie avant de dormir.",
+        "explanationEn": "The Witr (odd prayer)\nA confirmed sunnah with which the night prayer is closed: minimum 1 rak'a, maximum as much as one can; it is best to give the salutation every 2 rak'as and finish with a single one. The Prophet ﷺ usually prayed 11. He ﷺ said: “The night prayer is two by two; and if one of you fears the coming of dawn, let him pray one rak'a that makes odd what he has prayed” (Sahih al-Bukhari 990). Its time runs from after 'Isha' until dawn; whoever fears not waking in the last part of the night prays it before sleeping.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/13689/",
         "itemNumber": 197
       },
@@ -1054,8 +1452,12 @@ const glosarioData = [
         "latin": "Qiyām al-layl wa-t-tahajjud",
         "explanationAr": "صَلَاةُ التَّطَوُّعِ فِي اللَّيْلِ، وَهِيَ أَفْضَلُ الصَّلَاةِ بَعْدَ الْفَرِيضَةِ؛ لَيْسَ لَهَا عَدَدٌ مَحْصُورٌ. وَقْتُهَا مِنْ بَعْدِ الْعِشَاءِ إِلَى الْفَجْرِ، وَأَفْضَلُهُ آخِرُ اللَّيْلِ، وَأَحَبُّ الصَّلَاةِ إِلَى اللَّهِ صَلَاةُ دَاوُدَ: يَنَامُ نِصْفَ اللَّيْلِ وَيَقُومُ ثُلُثَهُ وَيَنَامُ سُدُسَهُ (صحيح مسلم ١١٥٩). وَيُسَمِّيهَا بَعْضُهُمْ تَهَجُّدًا إِذَا كَانَتْ بَعْدَ نَوْمٍ.",
         "explanationEs": "Oración nocturna (qiyam al-layl / tahayyud)\nOración voluntaria de la noche, la más virtuosa tras las obligatorias; no tiene número fijo. Va de después de la ‘Isha hasta el alba, y lo mejor es el último tercio. La oración más amada por Allah es la de Dawud: dormía la mitad de la noche, rezaba un tercio y dormía un sexto (Sahih Muslim 1159). Algunos llaman «tahayyud» a la que se hace tras haber dormido.",
+        "explanationFr": "Prière de la nuit (qiyam al-layl / tahajjud)\nPrière surérogatoire de la nuit, la plus méritoire après les obligatoires ; elle n'a pas de nombre fixe. Elle va d'après la 'Isha' jusqu'à l'aube, et le mieux est le dernier tiers. La prière la plus aimée d'Allah est celle de Dawud : il dormait la moitié de la nuit, priait un tiers et dormait un sixième (Sahih Muslim 1159). Certains appellent « tahajjud » celle que l'on fait après avoir dormi.",
+        "explanationEn": "Night prayer (qiyam al-layl / tahajjud)\nA voluntary night prayer, the most virtuous after the obligatory ones; it has no fixed number. It runs from after 'Isha' until dawn, and the best is the last third. The prayer most beloved to Allah is that of Dawud: he slept half the night, prayed a third and slept a sixth (Sahih Muslim 1159). Some call “tahajjud” the one performed after having slept.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/18313/",
         "itemNumber": 198
       },
@@ -1064,8 +1466,12 @@ const glosarioData = [
         "latin": "Ṣalāt at-tarāwīḥ",
         "explanationAr": "هِيَ قِيَامُ اللَّيْلِ فِي رَمَضَانَ، سُمِّيَتْ بِذَلِكَ لِأَنَّ السَّلَفَ كَانُوا يَسْتَرِيحُونَ بَعْدَ كُلِّ رَكْعَتَيْنِ أَوْ أَرْبَعٍ. وَهِيَ سُنَّةٌ مُؤَكَّدَةٌ تُصَلَّى جَمَاعَةً بَعْدَ الْعِشَاءِ، قَالَ ﷺ: «مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ». وَالتَّرَاوِيحُ وَالْقِيَامُ وَالتَّهَجُّدُ أَسْمَاءٌ لِصَلَاةِ اللَّيْلِ، وَلَمْ يَزِدْ ﷺ عَلَى إِحْدَى عَشْرَةَ رَكْعَةً فِي رَمَضَانَ وَغَيْرِهِ، وَيَجُوزُ الزِّيَادَةُ (وَالْمَسْأَلَةُ مَحَلُّ سَعَةٍ).",
         "explanationEs": "Tarawih\nEs la oración nocturna de Ramadán; el nombre viene de que los antiguos descansaban (rawha) tras cada 2 o 4 rak‘as. Es sunna reforzada, se reza en congregación tras la ‘Isha. Dijo ﷺ: «Quien reza de noche en Ramadán con fe y esperando la recompensa, se le perdonan sus pecados pasados». Tarawih, qiyam y tahayyud son nombres de la misma oración nocturna. El Profeta ﷺ no pasó de 11 rak‘as, aunque se permite hacer más (hay amplitud en este asunto entre los sabios).",
+        "explanationFr": "Tarawih\nC'est la prière nocturne du Ramadan ; le nom vient de ce que les anciens se reposaient (rawha) après chaque 2 ou 4 rak'as. C'est une sunna confirmée, qui se prie en congrégation après la 'Isha'. Il a dit ﷺ : « Quiconque prie la nuit pendant le Ramadan avec foi et en espérant la récompense, ses péchés passés lui sont pardonnés ». Tarawih, qiyam et tahajjud sont des noms de la même prière nocturne. Le Prophète ﷺ n'a pas dépassé 11 rak'as, bien qu'il soit permis d'en faire davantage (il y a de la latitude sur ce point entre les savants).",
+        "explanationEn": "Tarawih\nIt is the night prayer of Ramadan; the name comes from the fact that the early Muslims would rest (rawha) after every 2 or 4 rak'as. It is a confirmed sunnah, prayed in congregation after 'Isha'. He ﷺ said: “Whoever prays at night in Ramadan with faith and seeking the reward, his past sins are forgiven.” Tarawih, qiyam and tahajjud are names of the same night prayer. The Prophet ﷺ did not exceed 11 rak'as, although it is permitted to do more (there is latitude on this matter among the scholars).",
         "sourceName": "الإسلام سؤال وجواب",
         "sourceNameEs": "IslamQA",
+        "sourceNameFr": "IslamQA",
+        "sourceNameEn": "IslamQA",
         "sourceUrl": "https://islamqa.info/ar/researches/8",
         "itemNumber": 199
       },
@@ -1074,8 +1480,12 @@ const glosarioData = [
         "latin": "Taḥiyyat al-masjid",
         "explanationAr": "رَكْعَتَانِ لِمَنْ دَخَلَ الْمَسْجِدَ قَبْلَ أَنْ يَجْلِسَ؛ قَالَ ﷺ: «إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ» (صحيح البخاري ١١٦٧). وَوَقْتُهَا عِنْدَ الدُّخُولِ، وَتُشْرَعُ فِي كُلِّ وَقْتٍ حَتَّى بَعْدَ الْعَصْرِ، وَتَكْفِي عَنْهَا الْفَرِيضَةُ أَوِ الرَّاتِبَةُ، وَتُصَلَّى يَوْمَ الْجُمُعَةِ وَالْخَطِيبُ يَخْطُبُ خَفِيفَةً.",
         "explanationEs": "Saludo a la mezquita\n2 rak‘as para quien entra en la mezquita antes de sentarse: «Si alguno de vosotros entra en la mezquita, que no se siente hasta rezar dos rak‘as» (Sahih al-Bujari 1167). Su tiempo es al entrar; se pide a cualquier hora, incluso tras el ‘Asr, y la oración obligatoria o una rawatib la cubren. El viernes se hace breve aunque el imam esté dando el sermón.",
+        "explanationFr": "Salutation à la mosquée\n2 rak'as pour celui qui entre dans la mosquée avant de s'asseoir : « Si l'un de vous entre dans la mosquée, qu'il ne s'asseye pas avant d'avoir prié deux rak'as » (Sahih al-Bukhari 1167). Son temps est à l'entrée ; elle est demandée à toute heure, même après le 'Asr, et la prière obligatoire ou une rawatib la couvre. Le vendredi, on la fait brève même si l'imam est en train de prononcer le sermon.",
+        "explanationEn": "Greeting of the mosque\n2 rak'as for one who enters the mosque before sitting: “If one of you enters the mosque, let him not sit until he has prayed two rak'as” (Sahih al-Bukhari 1167). Its time is upon entering; it is requested at any hour, even after 'Asr, and the obligatory prayer or a rawatib covers it. On Friday it is done briefly even if the imam is delivering the sermon.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/22280/",
         "itemNumber": 200
       },
@@ -1084,8 +1494,12 @@ const glosarioData = [
         "latin": "Sunnat al-wuḍūʾ",
         "explanationAr": "رَكْعَتَانِ بَعْدَ الْوُضُوءِ؛ قَالَ ﷺ: «مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا ثُمَّ صَلَّى رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ» (متفق عليه). سُنَّةٌ مُؤَكَّدَةٌ لَا إِثْمَ فِي تَرْكِهَا، وَالْأَفْضَلُ الْمُبَادَرَةُ بِهَا، وَتُصَلَّى فِي أَيِّ وَقْتٍ، وَتَقُومُ مَقَامَهَا تَحِيَّةُ الْمَسْجِدِ أَوِ الرَّاتِبَةُ.",
         "explanationEs": "La sunna del wudu\n2 rak‘as tras la ablución: «Quien haga la ablución como esta mía y luego rece dos rak‘as sin distraerse en ellas, se le perdonan sus pecados pasados» (al-Bujari y Muslim). Es sunna reforzada, no hay pecado en omitirla; lo mejor es hacerla enseguida, a cualquier hora, y el saludo a la mezquita o una rawatib la cubren.",
+        "explanationFr": "La sunna du wudu'\n2 rak'as après les ablutions : « Quiconque fait ses ablutions comme les miennes puis prie deux rak'as sans se distraire en elles, ses péchés passés lui sont pardonnés » (al-Bukhari et Muslim). C'est une sunna confirmée, il n'y a pas de péché à l'omettre ; le mieux est de la faire aussitôt, à toute heure, et la salutation à la mosquée ou une rawatib la couvre.",
+        "explanationEn": "The sunnah of wudu'\n2 rak'as after ablution: “Whoever performs ablution like this one of mine and then prays two rak'as without distraction in them, his past sins are forgiven” (al-Bukhari and Muslim). It is a confirmed sunnah, there is no sin in omitting it; it is best to do it at once, at any hour, and the greeting of the mosque or a rawatib covers it.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/18411/",
         "itemNumber": 201
       },
@@ -1094,10 +1508,14 @@ const glosarioData = [
         "latin": "Ṣalāt al-istikhāra",
         "explanationAr": "رَكْعَتَانِ مِنْ غَيْرِ الْفَرِيضَةِ لِمَنْ هَمَّ بِأَمْرٍ مُبَاحٍ وَتَرَدَّدَ فِيهِ، ثُمَّ يَدْعُو بِدُعَاءِ الِاسْتِخَارَةِ الْمَأْثُورِ؛ رَوَاهُ الْبُخَارِيُّ (١١٦٦) مِنْ حَدِيثِ جَابِرٍ. تُصَلَّى فِي أَيِّ وَقْتٍ مِنْ لَيْلٍ أَوْ نَهَارٍ عِنْدَ الْحَاجَةِ.",
         "explanationEs": "Oración de la istijara (pedir guía)\n2 rak‘as voluntarias para quien duda ante un asunto permitido, seguidas de la súplica transmitida por el Profeta ﷺ (Sahih al-Bujari 1166, hadiz de Yabir). Se hace en cualquier momento del día o de la noche cuando surge la necesidad.",
+        "explanationFr": "Prière de l'istikhara (demander la guidance)\n2 rak'as surérogatoires pour celui qui hésite devant une affaire permise, suivies de l'invocation transmise par le Prophète ﷺ (Sahih al-Bukhari 1166, hadith de Jabir). Elle se fait à tout moment du jour ou de la nuit lorsque le besoin se présente.",
+        "explanationEn": "Istikhara prayer (seeking guidance)\n2 voluntary rak'as for one who is undecided about a permitted matter, followed by the supplication transmitted by the Prophet ﷺ (Sahih al-Bukhari 1166, hadith of Jabir). It is done at any time of day or night when the need arises.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/4480/",
-        "xref": { "phrase": "دُعَاءِ الِاسْتِخَارَةِ الْمَأْثُورِ", "phraseEs": "la súplica transmitida por el Profeta ﷺ", "section": "azkar", "group": "istikhara", "num": 135 },
+        "xref": { "phrase": "دُعَاءِ الِاسْتِخَارَةِ الْمَأْثُورِ", "phraseEs": "la súplica transmitida por el Profeta ﷺ", "phraseFr": "l'invocation transmise par le Prophète ﷺ", "phraseEn": "the supplication transmitted by the Prophet ﷺ", "section": "azkar", "group": "istikhara", "num": 135 },
         "itemNumber": 202
       },
       {
@@ -1105,8 +1523,12 @@ const glosarioData = [
         "latin": "Ṣalāt al-ʿīdayn",
         "explanationAr": "رَكْعَتَانِ فِي عِيدِ الْفِطْرِ وَعِيدِ الْأَضْحَى تُصَلَّيَانِ جَمَاعَةً فِي الْمُصَلَّى، وَوَقْتُهُمَا بَعْدَ ارْتِفَاعِ الشَّمْسِ قَدْرَ رُمْحٍ إِلَى الزَّوَالِ، وَلَهَا خُطْبَةٌ بَعْدَهَا. وَاخْتَلَفَ الْعُلَمَاءُ فِي حُكْمِهَا: فَرْضُ عَيْنٍ عَلَى الرِّجَالِ عِنْدَ الشَّيْخِ ابْنِ بَازٍ، وَفَرْضُ كِفَايَةٍ عِنْدَ كَثِيرٍ مِنْ أَهْلِ الْعِلْمِ؛ وَلِلنِّسَاءِ سُنَّةٌ إِنْ أُمِنَتِ الْفِتْنَةُ.",
         "explanationEs": "Oración de las dos fiestas (‘Id)\n2 rak‘as en ‘Id al-Fitr y ‘Id al-Adha, en congregación en el musalla, desde que el sol se eleva «una lanza» hasta el cenit; después va el sermón. Los sabios difieren en su rango: obligación individual para los varones según el Sheij Ibn Baz, obligación comunitaria (fard kifaya) según muchos otros; para las mujeres es sunna si no hay riesgo de fitna.",
+        "explanationFr": "Prière des deux fêtes ('Id)\n2 rak'as à 'Id al-Fitr et 'Id al-Adha, en congrégation au musalla, depuis que le soleil s'élève « d'une lance » jusqu'au zénith ; le sermon vient ensuite. Les savants divergent sur son statut : obligation individuelle pour les hommes selon le cheikh Ibn Baz, obligation communautaire (fard kifaya) selon beaucoup d'autres ; pour les femmes c'est une sunna s'il n'y a pas de risque de fitna.",
+        "explanationEn": "Prayer of the two festivals ('Id)\n2 rak'as on 'Id al-Fitr and 'Id al-Adha, in congregation at the musalla, from when the sun has risen “a spear's length” until the zenith; the sermon follows. Scholars differ on its status: an individual obligation for men according to Shaykh Ibn Baz, a communal obligation (fard kifaya) according to many others; for women it is sunnah if there is no risk of fitna.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/categories/fiqhi/55?page=4",
         "itemNumber": 203
       },
@@ -1115,10 +1537,14 @@ const glosarioData = [
         "latin": "Ṣalāt al-istisqāʾ",
         "explanationAr": "صَلَاةُ طَلَبِ الْمَطَرِ عِنْدَ الْقَحْطِ، رَكْعَتَانِ كَصَلَاةِ الْعِيدِ مَعَ الدُّعَاءِ وَالِاسْتِغْفَارِ، وَتُصَلَّى جَمَاعَةً فِي الْمُصَلَّى، وَوَقْتُهَا بَعْدَ ارْتِفَاعِ الشَّمْسِ كَالْعِيدِ. وَإِنِ اسْتَسْقَى الْمُنْفَرِدُ فَصَلَّى رَكْعَتَيْنِ وَدَعَا فَحَسَنٌ.",
         "explanationEs": "Oración de la lluvia (istisqa’)\nSe hace en tiempos de sequía: 2 rak‘as como la del ‘Id, con súplica e istigfar, en congregación en el musalla y a la misma hora que el ‘Id. Si una persona la reza sola, 2 rak‘as y súplica, también es válido y bueno.",
+        "explanationFr": "Prière de la pluie (istisqa')\nElle se fait en temps de sécheresse : 2 rak'as comme celle de l''Id, avec invocation et istighfar, en congrégation au musalla et à la même heure que l''Id. Si une personne la prie seule, 2 rak'as et invocation, c'est aussi valable et bon.",
+        "explanationEn": "Prayer for rain (istisqa')\nIt is performed in times of drought: 2 rak'as like that of 'Id, with supplication and istighfar, in congregation at the musalla and at the same time as 'Id. If a person prays it alone, 2 rak'as and supplication, that is also valid and good.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/22378/",
-        "links": [{"section": "azkar", "group": "rih_matar", "ar": "الرِّيحُ وَالْمَطَرُ", "es": "Viento, lluvia y luna nueva"}],
+        "links": [{"section": "azkar", "group": "rih_matar", "ar": "الرِّيحُ وَالْمَطَرُ", "es": "Viento, lluvia y luna nueva", "esFr": "Vent, pluie et nouvelle lune", "esEn": "Wind, Rain and the New Moon"}],
         "itemNumber": 204
       },
       {
@@ -1126,8 +1552,12 @@ const glosarioData = [
         "latin": "Ṣalāt al-kusūf wa-l-khusūf",
         "explanationAr": "تُصَلَّى عِنْدَ كُسُوفِ الشَّمْسِ أَوْ خُسُوفِ الْقَمَرِ؛ قَالَ ﷺ: «إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ… فَإِذَا رَأَيْتُمُوهُمَا فَادْعُوا اللَّهَ وَصَلُّوا». وَقْتُهَا مِنْ بِدَايَةِ الْحَدَثِ إِلَى انْجِلَائِهِ، وَهِيَ رَكْعَتَانِ بِرُكُوعَيْنِ فِي كُلِّ رَكْعَةٍ. الْمَشْهُورُ أَنَّهَا سُنَّةٌ مُؤَكَّدَةٌ، وَقَالَ بَعْضُ الْعُلَمَاءِ بِوُجُوبِهَا.",
         "explanationEs": "Oración del eclipse (kusuf / jusuf)\nSe hace durante un eclipse de sol o de luna. Dijo ﷺ: «El sol y la luna son dos signos de Allah… cuando los veáis, invocad a Allah y rezad». Su tiempo es desde que empieza el eclipse hasta que termina. Son 2 rak‘as con dos inclinaciones en cada una. Lo más conocido es que es sunna reforzada; algunos sabios la consideran obligatoria.",
+        "explanationFr": "Prière de l'éclipse (kusuf / khusuf)\nElle se fait pendant une éclipse de soleil ou de lune. Il a dit ﷺ : « Le soleil et la lune sont deux signes d'Allah… quand vous les voyez, invoquez Allah et priez ». Son temps va du début de l'éclipse jusqu'à sa fin. Ce sont 2 rak'as avec deux inclinaisons dans chacune. L'avis le plus connu est que c'est une sunna confirmée ; certains savants la considèrent obligatoire.",
+        "explanationEn": "Eclipse prayer (kusuf / khusuf)\nIt is performed during a solar or lunar eclipse. He ﷺ said: “The sun and the moon are two signs of Allah… when you see them, call upon Allah and pray.” Its time is from the start of the eclipse until it ends. It is 2 rak'as with two bowings in each. The best-known view is that it is a confirmed sunnah; some scholars consider it obligatory.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/categories/fiqhi/55?page=4",
         "itemNumber": 205
       },
@@ -1136,10 +1566,14 @@ const glosarioData = [
         "latin": "Ṣalāt al-janāza",
         "explanationAr": "صَلَاةٌ عَلَى الْمَيِّتِ الْمُسْلِمِ فَرْضُ كِفَايَةٍ إِذَا قَامَ بِهَا مَنْ يَكْفِي سَقَطَتْ عَنِ الْبَاقِينَ، وَهِيَ مَشْرُوعَةٌ لِلرِّجَالِ وَالنِّسَاءِ. وَصِفَتُهَا: أَرْبَعُ تَكْبِيرَاتٍ بِلَا رُكُوعٍ وَلَا سُجُودٍ: الْفَاتِحَةُ بَعْدَ الْأُولَى، ثُمَّ الصَّلَاةُ عَلَى النَّبِيِّ ﷺ بَعْدَ الثَّانِيَةِ، ثُمَّ الدُّعَاءُ لِلْمَيِّتِ بَعْدَ الثَّالِثَةِ، ثُمَّ يُسَلِّمُ بَعْدَ الرَّابِعَةِ. وَلَيْسَ لَهَا وَقْتٌ مُحَدَّدٌ، تُصَلَّى مَتَى حَضَرَتِ الْجِنَازَةُ، وَيُسْتَحَبُّ تَكْثِيرُ الْمُصَلِّينَ.",
         "explanationEs": "Oración fúnebre (yanaza)\nOración por un musulmán fallecido; es obligación comunitaria (fard kifaya): si la cumple un grupo suficiente, se libra el resto. Es para hombres y mujeres. Se hace con cuatro takbires, de pie y sin inclinación ni postración: Fatiha tras el primero, bendición al Profeta ﷺ tras el segundo, súplica por el difunto tras el tercero y saludo final tras el cuarto. No tiene hora fija: se reza cuando llega el cortejo, y es recomendable que haya mucha gente.",
+        "explanationFr": "Prière funéraire (janaza)\nPrière pour un musulman défunt ; c'est une obligation communautaire (fard kifaya) : si un groupe suffisant l'accomplit, les autres en sont quittes. Elle est pour les hommes et les femmes. Elle se fait avec quatre takbirs, debout et sans inclinaison ni prosternation : Fatiha après le premier, bénédiction sur le Prophète ﷺ après le deuxième, invocation pour le défunt après le troisième et salut final après le quatrième. Elle n'a pas d'heure fixe : on la prie à l'arrivée du cortège, et il est recommandé qu'il y ait beaucoup de monde.",
+        "explanationEn": "Funeral prayer (janaza)\nPrayer for a deceased Muslim; it is a communal obligation (fard kifaya): if a sufficient group performs it, the rest are relieved. It is for men and women. It is performed with four takbirs, standing and without bowing or prostration: Fatiha after the first, blessing on the Prophet ﷺ after the second, supplication for the deceased after the third and the final salutation after the fourth. It has no fixed time: it is prayed when the procession arrives, and it is recommended that many people attend.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/14025/",
-        "links": [{"section": "adya", "group": "adya_lilmawta", "num": 373, "ar": "دُعَاءُ الْجَنَازَةِ لِلْمَيِّتِ", "es": "Súplica por el difunto en la oración fúnebre"}],
+        "links": [{"section": "adya", "group": "adya_lilmawta", "num": 373, "ar": "دُعَاءُ الْجَنَازَةِ لِلْمَيِّتِ", "es": "Súplica por el difunto en la oración fúnebre", "esFr": "Invocation pour le défunt dans la prière funéraire", "esEn": "Supplication for the deceased in the funeral prayer"}],
         "itemNumber": 206
       }
     ]
@@ -1148,6 +1582,8 @@ const glosarioData = [
     "id": "glosario_tazkiya",
     "titleAr": "تَزْكِيَةُ النَّفْسِ وَالْقَلْبِ",
     "titleEs": "Purificación del alma y del corazón",
+    "titleFr": "Purification de l'âme et du cœur",
+    "titleEn": "Purification of the soul and heart",
     "items": [
       {
         "itemNumber": 139,
@@ -1155,8 +1591,12 @@ const glosarioData = [
         "latin": "Al-khushūʿ",
         "explanationAr": "سُكُونُ الْقَلْبِ وَخُضُوعُهُ لِلَّهِ، وَيَظْهَرُ أَثَرُهُ عَلَى الْجَوَارِحِ فِي الصَّلَاةِ.",
         "explanationEs": "El khushūʿ (recogimiento)\nQuietud y sumisión del corazón ante Allah, cuyo efecto se ve en el cuerpo durante la oración.",
+        "explanationFr": "Le khushu' (recueillement)\nCalme et soumission du cœur devant Allah, dont l'effet se voit sur le corps pendant la prière.",
+        "explanationEn": "Khushu' (humility in prayer)\nStillness and submission of the heart before Allah, whose effect is seen on the body during prayer.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/283984/"
       },
       {
@@ -1165,8 +1605,12 @@ const glosarioData = [
         "latin": "Al-muḥāsaba",
         "explanationAr": "أَنْ يَنْظُرَ الْعَبْدُ فِي أَعْمَالِهِ، فَيَشْكُرَ عَلَى الْحَسَنِ وَيَتُوبَ مِنَ السَّيِّئِ.",
         "explanationEs": "El examen de conciencia\nRevisar las propias acciones: agradecer las buenas y arrepentirse de las malas.",
+        "explanationFr": "L'examen de conscience\nPasser en revue ses actions : remercier pour les bonnes et se repentir des mauvaises.",
+        "explanationEn": "Self-examination\nReviewing one's actions: giving thanks for the good ones and repenting of the bad ones.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/74734/"
       },
       {
@@ -1175,8 +1619,12 @@ const glosarioData = [
         "latin": "Al-murāqaba",
         "explanationAr": "دَوَامُ عِلْمِ الْعَبْدِ بِاطِّلَاعِ اللَّهِ عَلَيْهِ فِي السِّرِّ وَالْعَلَنِ.",
         "explanationEs": "La murāqaba (vigilancia)\nSer siempre consciente de que Allah te ve y te conoce, en lo oculto y en lo manifiesto.",
+        "explanationFr": "La muraqaba (vigilance)\nÊtre toujours conscient qu'Allah te voit et te connaît, dans le caché comme dans l'apparent.",
+        "explanationEn": "Muraqaba (vigilance)\nAlways being aware that Allah sees you and knows you, in the hidden and the apparent.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/127228/"
       },
       {
@@ -1185,8 +1633,12 @@ const glosarioData = [
         "latin": "An-nafs",
         "explanationAr": "ذَاتُ الْإِنْسَانِ، وَلَهَا ثَلَاثُ أَحْوَالٍ: الْأَمَّارَةُ بِالسُّوءِ، وَاللَّوَّامَةُ، وَالْمُطْمَئِنَّةُ.",
         "explanationEs": "El nafs (el yo)\nLa propia persona, con tres estados: la que incita al mal, la que se reprocha y la serena.",
+        "explanationFr": "Le nafs (le moi)\nLa personne elle-même, avec trois états : celui qui incite au mal, celui qui se reproche et celui qui est apaisé.",
+        "explanationEn": "The nafs (the self)\nThe person itself, with three states: the one that commands evil, the self-reproaching one and the tranquil one.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/346897/"
       },
       {
@@ -1195,8 +1647,12 @@ const glosarioData = [
         "latin": "At-tazkiya",
         "explanationAr": "تَطْهِيرُ النَّفْسِ مِنَ الذُّنُوبِ وَالْأَخْلَاقِ الذَّمِيمَةِ، وَتَنْمِيَتُهَا بِالطَّاعَةِ وَالْأَخْلَاقِ الْحَسَنَةِ.",
         "explanationEs": "La purificación (tazkiya)\nLimpiar el alma de pecados y malos rasgos, y hacerla crecer con obediencia y buen carácter.",
+        "explanationFr": "La purification (tazkiya)\nNettoyer l'âme des péchés et des mauvais traits, et la faire croître par l'obéissance et le bon caractère.",
+        "explanationEn": "Purification (tazkiya)\nCleansing the soul of sins and bad traits, and making it grow through obedience and good character.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/346897/"
       },
       {
@@ -1205,8 +1661,12 @@ const glosarioData = [
         "latin": "Az-zuhd",
         "explanationAr": "تَرْكُ مَا لَا يَنْفَعُ فِي الْآخِرَةِ، وَلَا يَعْنِي تَرْكَ الْمُبَاحِ كُلِّهِ.",
         "explanationEs": "El zuhd (desapego)\nDejar lo que no beneficia en la otra vida. No significa renunciar a todo lo lícito.",
+        "explanationFr": "Le zuhd (détachement)\nLaisser ce qui ne profite pas dans l'au-delà. Cela ne signifie pas renoncer à tout le licite.",
+        "explanationEn": "Zuhd (detachment)\nLeaving what does not benefit in the Hereafter. It does not mean giving up everything lawful.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/20776/"
       },
       {
@@ -1215,8 +1675,12 @@ const glosarioData = [
         "latin": "Al-waraʿ",
         "explanationAr": "اجْتِنَابُ الشُّبُهَاتِ خَشْيَةَ الْوُقُوعِ فِي الْحَرَامِ.",
         "explanationEs": "El wara (escrúpulo)\nEvitar lo dudoso por temor a caer en lo prohibido.",
+        "explanationFr": "Le wara' (scrupule)\nÉviter le douteux par crainte de tomber dans l'interdit.",
+        "explanationEn": "Wara' (scrupulousness)\nAvoiding the doubtful for fear of falling into the forbidden.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/22170/"
       },
       {
@@ -1225,8 +1689,12 @@ const glosarioData = [
         "latin": "Al-khawf wa ar-rajāʾ",
         "explanationAr": "جَنَاحَا الْمُؤْمِنِ: يَخَافُ عِقَابَ اللَّهِ وَيَرْجُو رَحْمَتَهُ، فَلَا يَيْأَسُ وَلَا يَأْمَنُ.",
         "explanationEs": "El temor y la esperanza\nLas dos alas del creyente: teme el castigo de Allah y espera su misericordia, sin desesperar ni sentirse a salvo.",
+        "explanationFr": "La crainte et l'espérance\nLes deux ailes du croyant : il craint le châtiment d'Allah et espère Sa miséricorde, sans désespérer ni se sentir en sécurité.",
+        "explanationEn": "Fear and hope\nThe two wings of the believer: he fears Allah's punishment and hopes for His mercy, without despairing or feeling secure.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/13043/"
       }
     ]
@@ -1235,49 +1703,67 @@ const glosarioData = [
     "id": "glosario_hima",
     "titleAr": "الرُّقْيَةُ وَالْحِمَايَةُ",
     "titleEs": "Ruqya y protección",
+    "titleFr": "Ruqya et protection",
+    "titleEn": "Ruqya and protection",
     "items": [
       {
-        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_complete_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ الْكَامِلَةُ", "es": "Ruqya Shariyah completa"}],
+        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_complete_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ الْكَامِلَةُ", "es": "Ruqya Shariyah completa", "esFr": "Ruqya chariya complète", "esEn": "Complete Sharʿi Ruqya"}],
         "itemNumber": 131,
         "text": "الْمَسُّ",
         "latin": "Al-mass",
         "explanationAr": "أَذًى يُصِيبُ الْإِنْسَانَ مِنَ الْجِنِّ، وَعِلَاجُهُ بِالرُّقْيَةِ الشَّرْعِيَّةِ وَالْأَذْكَارِ.",
         "explanationEs": "El mass (toque de los genios)\nDaño que un genio puede causar a una persona. Se trata con la ruqya legítima y con los azkar.",
+        "explanationFr": "Le mass (toucher des djinns)\nPréjudice qu'un djinn peut causer à une personne. Il se traite par la ruqya légitime et par les adhkar.",
+        "explanationEn": "The mass (touch of the jinn)\nHarm that a jinn can cause to a person. It is treated with legitimate ruqya and with the adhkar.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/3269/"
       },
       {
-        "links": [{"section": "azkar", "group": "waswasa", "ar": "الْوَسْوَسَةُ وَطَرْدُ الشَّيْطَانِ", "es": "Susurros y ahuyentar a Shaitán"}],
+        "links": [{"section": "azkar", "group": "waswasa", "ar": "الْوَسْوَسَةُ وَطَرْدُ الشَّيْطَانِ", "es": "Susurros y ahuyentar a Shaitán", "esFr": "Insinuations et éloignement de Satan", "esEn": "Whisperings and driving away Shaytan"}],
         "itemNumber": 132,
         "text": "الْوَسْوَسَةُ",
         "latin": "Al-waswasa",
         "explanationAr": "مَا يُلْقِيهِ الشَّيْطَانُ فِي النَّفْسِ مِنْ خَوَاطِرَ سُوءٍ، وَعِلَاجُهَا بِالِاسْتِعَاذَةِ بِاللَّهِ وَالْإِعْرَاضِ عَنْهَا.",
         "explanationEs": "La waswasa (susurro)\nLos malos pensamientos que el demonio echa en el corazón. Se combate pidiendo refugio en Allah e ignorándolos.",
+        "explanationFr": "Le waswas (murmure)\nLes mauvaises pensées que le démon jette dans le cœur. On les combat en cherchant refuge en Allah et en les ignorant.",
+        "explanationEn": "The waswasa (whisper)\nThe evil thoughts that the devil casts into the heart. They are fought by seeking refuge in Allah and ignoring them.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/73980/"
       },
       {
-        "links": [{"section": "azkar", "group": "sabah", "num": 3, "ar": "سُورَةُ الْفَلَقِ", "es": "Sura al-Falaq (adhkar de la mañana)"}, {"section": "azkar", "group": "sabah", "num": 4, "ar": "سُورَةُ النَّاسِ", "es": "Sura an-Nas (adhkar de la mañana)"}],
+        "links": [{"section": "azkar", "group": "sabah", "num": 3, "ar": "سُورَةُ الْفَلَقِ", "es": "Sura al-Falaq (adhkar de la mañana)", "esFr": "Sourate Al-Falaq (adhkar du matin)", "esEn": "Surah Al-Falaq (morning adhkar)"}, {"section": "azkar", "group": "sabah", "num": 4, "ar": "سُورَةُ النَّاسِ", "es": "Sura an-Nas (adhkar de la mañana)", "esFr": "Sourate An-Nas (adhkar du matin)", "esEn": "Surah An-Nas (morning adhkar)"}],
         "itemNumber": 133,
         "text": "الْمُعَوِّذَتَانِ",
         "latin": "Al-muʿawwidhatān",
         "explanationAr": "سُورَتَا الْفَلَقِ وَالنَّاسِ، يُسْتَعَاذُ بِهِمَا مِنْ كُلِّ شَرٍّ، وَيُسَنُّ قِرَاءَتُهُمَا صَبَاحًا وَمَسَاءً وَعِنْدَ النَّوْمِ.",
         "explanationEs": "Las dos súplicas de refugio\nLas suras Al-Falaq y An-Nas. Se recitan para refugiarse de todo mal, por la mañana, por la tarde y al dormir.",
+        "explanationFr": "Les deux invocations de protection\nLes sourates Al-Falaq et An-Nas. On les récite pour se réfugier contre tout mal, le matin, le soir et au coucher.",
+        "explanationEn": "The two protective supplications\nSurahs Al-Falaq and An-Nas. They are recited to seek refuge from all evil, in the morning, the evening and at bedtime.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/75596/"
       },
       {
-        "links": [{"section": "azkar", "group": "nawm", "num": 50, "ar": "آيَةُ الْكُرْسِيِّ", "es": "Ayat al-Kursi"}],
+        "links": [{"section": "azkar", "group": "nawm", "num": 50, "ar": "آيَةُ الْكُرْسِيِّ", "es": "Ayat al-Kursi", "esFr": "Ayat al-Kursi (le Verset du Trône)", "esEn": "Ayat al-Kursi (the Throne Verse)"}],
         "itemNumber": 134,
         "text": "آيَةُ الْكُرْسِيِّ",
         "latin": "Āyat al-kursī",
         "explanationAr": "الْآيَةُ ٢٥٥ مِنْ سُورَةِ الْبَقَرَةِ، أَعْظَمُ آيَةٍ فِي الْقُرْآنِ، وَمَنْ قَرَأَهَا عِنْدَ نَوْمِهِ لَمْ يَزَلْ عَلَيْهِ مِنَ اللَّهِ حَافِظٌ.",
         "explanationEs": "El versículo del Trono\nAleya 255 de Al-Baqara, la más grande del Corán. Quien la recita al dormir tiene un protector de Allah durante la noche.",
+        "explanationFr": "Le verset du Trône\nVerset 255 d'Al-Baqara, le plus grand du Coran. Celui qui le récite en se couchant a un protecteur d'Allah pendant la nuit.",
+        "explanationEn": "Ayat al-Kursi\nVerse 255 of Al-Baqara, the greatest in the Quran. Whoever recites it before sleeping has a protector from Allah throughout the night.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/hadith/sharh/141083"
       },
       {
@@ -1286,8 +1772,12 @@ const glosarioData = [
         "latin": "Al-ḥirz",
         "explanationAr": "الْحِفْظُ وَالْمَنَعَةُ؛ وَمَنْ قَالَ ذِكْرَ التَّهْلِيلِ مِائَةَ مَرَّةٍ كَانَ فِي حِرْزٍ مِنَ الشَّيْطَانِ يَوْمَهُ ذَلِكَ.",
         "explanationEs": "El ḥirz (protección)\nResguardo y defensa. Quien dice cien veces «No hay más dios que Allah…» queda protegido del demonio durante ese día.",
+        "explanationFr": "Le hirz (protection)\nAbri et défense. Celui qui dit cent fois « Il n'y a de dieu qu'Allah… » est protégé du démon pendant ce jour.",
+        "explanationEn": "The hirz (protection)\nShelter and defence. Whoever says a hundred times “There is no god but Allah…” is protected from the devil for that day.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/19888/"
       },
       {
@@ -1296,30 +1786,42 @@ const glosarioData = [
         "latin": "Al-ḥijāma",
         "explanationAr": "عِلَاجٌ نَبَوِيٌّ بِإِخْرَاجِ الدَّمِ مِنَ الْجِلْدِ بِالْكُؤُوسِ، وَهِيَ مُبَاحَةٌ وَمَرْوِيَّةٌ فِي السُّنَّةِ.",
         "explanationEs": "La hiyama (ventosas)\nTratamiento que consiste en extraer sangre de la piel con ventosas. Es lícito y se menciona en la Sunna.",
+        "explanationFr": "La hijama (ventouses)\nTraitement qui consiste à extraire du sang de la peau avec des ventouses. Il est licite et mentionné dans la Sunna.",
+        "explanationEn": "Hijama (cupping)\nA treatment consisting of drawing blood from the skin with cups. It is lawful and mentioned in the Sunnah.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/135818/"
       },
       {
-        "links": [{"section": "azkar", "group": "karb_khawf", "num": 141, "ar": "اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا", "es": "Allāh Allāh Rabbī lā ushriku bihi shayʾan"}],
+        "links": [{"section": "azkar", "group": "karb_khawf", "num": 141, "ar": "اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا", "es": "Allāh Allāh Rabbī lā ushriku bihi shayʾan", "esFr": "Allāh Allāh Rabbī lā ushriku bihi shayʾan", "esEn": "Allāh Allāh Rabbī lā ushriku bihi shayʾan"}],
         "itemNumber": 137,
         "text": "الْكَرْبُ",
         "latin": "Al-karb",
         "explanationAr": "الْغَمُّ الشَّدِيدُ الَّذِي يَأْخُذُ بِالنَّفْسِ؛ وَمِنْ دُعَائِهِ: «اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا».",
         "explanationEs": "El karb (angustia)\nLa pena intensa que oprime el alma. Entre sus súplicas está: «Allah, Allah es mi Señor, no le asocio nada».",
+        "explanationFr": "Le karb (angoisse)\nLa peine intense qui oppresse l'âme. Parmi ses invocations : « Allah, Allah est mon Seigneur, je ne Lui associe rien ».",
+        "explanationEn": "The karb (distress)\nThe intense grief that oppresses the soul. Among its supplications: “Allah, Allah is my Lord, I associate nothing with Him.”",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/293725/"
       },
       {
-        "links": [{"section": "azkar", "group": "karb_khawf", "num": 137, "ar": "الِاسْتِعَاذَةُ مِنَ الْهَمِّ وَالْحَزَنِ", "es": "Refugio contra la preocupación y la tristeza"}],
+        "links": [{"section": "azkar", "group": "karb_khawf", "num": 137, "ar": "الِاسْتِعَاذَةُ مِنَ الْهَمِّ وَالْحَزَنِ", "es": "Refugio contra la preocupación y la tristeza", "esFr": "Refuge contre le souci et la tristesse", "esEn": "Seeking refuge from worry and sadness"}],
         "itemNumber": 138,
         "text": "الْهَمُّ وَالْحَزَنُ",
         "latin": "Al-hamm wa al-ḥazan",
         "explanationAr": "الْهَمُّ أَلَمُ النَّفْسِ مِمَّا يُتَوَقَّعُ، وَالْحَزَنُ أَلَمُهَا مِمَّا وَقَعَ؛ وَيُقَالُ: «اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ».",
         "explanationEs": "La preocupación y la tristeza\nEl hamm es el dolor por lo que se teme que ocurra; el ḥazan, por lo que ya ocurrió. Se pide refugio en Allah de ambos.",
+        "explanationFr": "Le souci et la tristesse\nLe hamm est la douleur pour ce que l'on craint qui arrive ; le hazan, pour ce qui est déjà arrivé. On cherche refuge en Allah contre les deux.",
+        "explanationEn": "Worry and sadness\nHamm is the pain over what one fears will happen; hazan, over what has already happened. Refuge is sought in Allah from both.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/hadith/sharh/1034"
       }
     ]
@@ -1328,6 +1830,8 @@ const glosarioData = [
     "id": "glosario_fuentes",
     "titleAr": "الْقُرْآنُ وَالسُّنَّةُ وَالْعُلُومُ",
     "titleEs": "Corán, Sunna y ciencias",
+    "titleFr": "Coran, Sunna et sciences",
+    "titleEn": "Quran, Sunnah and sciences",
     "items": [
       {
         "itemNumber": 55,
@@ -1335,8 +1839,12 @@ const glosarioData = [
         "latin": "Al-Qurʾān",
         "explanationAr": "كَلَامُ اللَّهِ الْمُنَزَّلُ عَلَى نَبِيِّهِ مُحَمَّدٍ ﷺ، الْمُتَعَبَّدُ بِتِلَاوَتِهِ.",
         "explanationEs": "El Corán\nLa Palabra de Allah, revelada al Profeta Muhammad ﷺ por medio de Yibril, cuya recitación es adoración.",
+        "explanationFr": "Le Coran\nLa Parole d'Allah, révélée au Prophète Muhammad ﷺ par l'intermédiaire de Jibril, dont la récitation est une adoration.",
+        "explanationEn": "The Quran\nThe Word of Allah, revealed to the Prophet Muhammad ﷺ through Jibril, whose recitation is an act of worship.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/38290/"
       },
       {
@@ -1345,8 +1853,12 @@ const glosarioData = [
         "latin": "Sūra",
         "explanationAr": "طَائِفَةٌ مِنَ الْقُرْآنِ لَهَا اسْمٌ وَبِدَايَةٌ وَنِهَايَةٌ، وَعَدَدُهَا مِائَةٌ وَأَرْبَعَ عَشْرَةَ.",
         "explanationEs": "Sura\nCada uno de los 114 capítulos del Corán.",
+        "explanationFr": "Sourate\nChacun des 114 chapitres du Coran.",
+        "explanationEn": "Surah\nEach of the 114 chapters of the Quran.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/243157/"
       },
       {
@@ -1355,8 +1867,12 @@ const glosarioData = [
         "latin": "Āya",
         "explanationAr": "جُمْلَةٌ مِنَ الْقُرْآنِ ذَاتُ مَطْلَعٍ وَمَقْطَعٍ مُنْدَرِجَةٌ فِي سُورَةٍ.",
         "explanationEs": "Aleya\nCada versículo del Corán. La palabra significa también «signo» o «prueba».",
+        "explanationFr": "Verset (aya)\nChaque verset du Coran. Le mot signifie aussi « signe » ou « preuve ».",
+        "explanationEn": "Verse (aya)\nEach verse of the Quran. The word also means “sign” or “proof”.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/243157/"
       },
       {
@@ -1365,8 +1881,12 @@ const glosarioData = [
         "latin": "Juzʾ",
         "explanationAr": "وَاحِدٌ مِنْ ثَلَاثِينَ قِسْمًا يُقَسَّمُ إِلَيْهَا الْقُرْآنُ.",
         "explanationEs": "Yuz\nCada una de las 30 partes iguales en que se divide el Corán para facilitar su lectura.",
+        "explanationFr": "Juz'\nChacune des 30 parties égales en lesquelles le Coran est divisé pour faciliter sa lecture.",
+        "explanationEn": "Juz'\nEach of the 30 equal parts into which the Quran is divided to make reading easier.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/33104/"
       },
       {
@@ -1375,8 +1895,12 @@ const glosarioData = [
         "latin": "Ḥizb",
         "explanationAr": "نِصْفُ الْجُزْءِ، وَالْقُرْآنُ سِتُّونَ حِزْبًا.",
         "explanationEs": "Hizb\nMitad de un yuz: el Corán tiene 60 hizb. Muy usado en Marruecos para la lectura diaria.",
+        "explanationFr": "Hizb\nMoitié d'un juz' : le Coran compte 60 hizb. Très utilisé au Maroc pour la lecture quotidienne.",
+        "explanationEn": "Hizb\nHalf of a juz': the Quran has 60 hizb. Widely used in Morocco for daily reading.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/55102/"
       },
       {
@@ -1385,8 +1909,12 @@ const glosarioData = [
         "latin": "Tafsīr",
         "explanationAr": "بَيَانُ مَعَانِي آيَاتِ الْقُرْآنِ الْكَرِيمِ.",
         "explanationEs": "Tafsir (exégesis)\nExplicación del significado de las aleyas del Corán.",
+        "explanationFr": "Tafsir (exégèse)\nExplication du sens des versets du Coran.",
+        "explanationEn": "Tafsir (exegesis)\nExplanation of the meaning of the verses of the Quran.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/41213/"
       },
       {
@@ -1395,8 +1923,12 @@ const glosarioData = [
         "latin": "Tajwīd",
         "explanationAr": "إِعْطَاءُ كُلِّ حَرْفٍ حَقَّهُ وَمُسْتَحَقَّهُ عِنْدَ تِلَاوَةِ الْقُرْآنِ.",
         "explanationEs": "Tajwid\nReglas para recitar el Corán correctamente, pronunciando cada letra como corresponde.",
+        "explanationFr": "Tajwid\nRègles pour réciter correctement le Coran, en prononçant chaque lettre comme il convient.",
+        "explanationEn": "Tajwid\nRules for reciting the Quran correctly, pronouncing each letter as it should be.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/41793/"
       },
       {
@@ -1405,8 +1937,12 @@ const glosarioData = [
         "latin": "Riwāya",
         "explanationAr": "مَا يُنْسَبُ إِلَى الرَّاوِي عَنِ الْإِمَامِ الْقَارِئِ، كَرِوَايَةِ وَرْشٍ عَنْ نَافِعٍ.",
         "explanationEs": "Riwaya (lectura transmitida)\nCada forma auténtica de recitar el Corán transmitida desde el Profeta ﷺ, como Warsh o Hafs.",
+        "explanationFr": "Riwaya (lecture transmise)\nChaque forme authentique de réciter le Coran transmise depuis le Prophète ﷺ, comme Warsh ou Hafs.",
+        "explanationEn": "Riwaya (transmitted reading)\nEach authentic way of reciting the Quran transmitted from the Prophet ﷺ, such as Warsh or Hafs.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/11163/"
       },
       {
@@ -1415,8 +1951,12 @@ const glosarioData = [
         "latin": "Ḥadīth",
         "explanationAr": "مَا أُضِيفَ إِلَى النَّبِيِّ ﷺ مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ تَقْرِيرٍ أَوْ صِفَةٍ.",
         "explanationEs": "Hadiz\nLo que se transmite del Profeta ﷺ: sus palabras, actos, aprobaciones o descripciones.",
+        "explanationFr": "Hadith\nCe qui est rapporté du Prophète ﷺ : ses paroles, actes, approbations ou descriptions.",
+        "explanationEn": "Hadith\nWhat is transmitted from the Prophet ﷺ: his words, actions, approvals or descriptions.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/25676/"
       },
       {
@@ -1425,8 +1965,12 @@ const glosarioData = [
         "latin": "Sunna",
         "explanationAr": "مَا أُثِرَ عَنِ النَّبِيِّ ﷺ مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ تَقْرِيرٍ أَوْ صِفَةٍ، وَهِيَ طَرِيقَتُهُ الْمُتَّبَعَةُ.",
         "explanationEs": "Sunna\nLo transmitido del Profeta ﷺ en palabras, actos, aprobaciones o descripción; es su camino a seguir. En fiqh también significa un acto recomendado.",
+        "explanationFr": "Sunna\nCe qui est rapporté du Prophète ﷺ en paroles, actes, approbations ou description ; c'est sa voie à suivre. En fiqh, cela désigne aussi un acte recommandé.",
+        "explanationEn": "Sunnah\nWhat is transmitted from the Prophet ﷺ in words, actions, approvals or description; it is his path to follow. In fiqh it also means a recommended act.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://islamweb.net/ar/fatwa/162959/"
       },
       {
@@ -1435,8 +1979,12 @@ const glosarioData = [
         "latin": "Ṣaḥīḥ",
         "explanationAr": "مَا اتَّصَلَ سَنَدُهُ بِنَقْلِ الْعَدْلِ الضَّابِطِ مِنْ غَيْرِ شُذُوذٍ وَلَا عِلَّةٍ.",
         "explanationEs": "Sahih (auténtico)\nHadiz con cadena de transmisión continua de narradores fiables y precisos, sin anomalía ni defecto oculto.",
+        "explanationFr": "Sahih (authentique)\nHadith dont la chaîne de transmission est continue, par des narrateurs fiables et précis, sans anomalie ni défaut caché.",
+        "explanationEn": "Sahih (authentic)\nA hadith with a continuous chain of transmission through reliable and precise narrators, without irregularity or hidden defect.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://audio.islamweb.net/audio/index.php?page=FullContent&audioid=179853"
       },
       {
@@ -1445,8 +1993,12 @@ const glosarioData = [
         "latin": "Sīra",
         "explanationAr": "أَخْبَارُ حَيَاةِ النَّبِيِّ ﷺ مِنْ مَوْلِدِهِ إِلَى وَفَاتِهِ، وَبَيَانُ أَخْلَاقِهِ وَصِفَاتِهِ وَدَلَائِلِ نُبُوَّتِهِ وَمَغَازِيهِ.",
         "explanationEs": "Sira\nLas noticias de la vida del Profeta ﷺ desde su nacimiento hasta su muerte: su carácter, sus cualidades, las pruebas de su profecía y sus expediciones.",
+        "explanationFr": "Sira\nLes récits de la vie du Prophète ﷺ de sa naissance à sa mort : son caractère, ses qualités, les preuves de sa prophétie et ses expéditions.",
+        "explanationEn": "Sira\nThe accounts of the life of the Prophet ﷺ from his birth to his death: his character, his qualities, the proofs of his prophethood and his expeditions.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/196213/"
       },
       {
@@ -1455,8 +2007,12 @@ const glosarioData = [
         "latin": "Ṣaḥābī",
         "explanationAr": "مَنْ لَقِيَ النَّبِيَّ ﷺ مُؤْمِنًا بِهِ وَمَاتَ عَلَى الْإِسْلَامِ.",
         "explanationEs": "Compañero (sahabi)\nQuien se encontró con el Profeta ﷺ creyendo en él y murió como musulmán.",
+        "explanationFr": "Compagnon (sahabi)\nCelui qui a rencontré le Prophète ﷺ en croyant en lui et est mort musulman.",
+        "explanationEn": "Companion (sahabi)\nOne who met the Prophet ﷺ believing in him and died as a Muslim.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/606/"
       },
       {
@@ -1465,8 +2021,12 @@ const glosarioData = [
         "latin": "Sharīʿa",
         "explanationAr": "مَا شَرَعَهُ اللَّهُ لِعِبَادِهِ مِنَ الْعَقَائِدِ وَالْعِبَادَاتِ وَالْمُعَامَلَاتِ.",
         "explanationEs": "Sharía\nEl conjunto de normas que Allah ha establecido para Sus siervos en la creencia, la adoración y el trato con los demás.",
+        "explanationFr": "Charia\nL'ensemble des règles qu'Allah a établies pour Ses serviteurs en matière de croyance, d'adoration et de relations avec autrui.",
+        "explanationEn": "Sharia\nThe set of rules Allah has established for His servants in belief, worship and dealings with others.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/15620/"
       },
       {
@@ -1475,8 +2035,12 @@ const glosarioData = [
         "latin": "Fiqh",
         "explanationAr": "الْعِلْمُ بِالْأَحْكَامِ الشَّرْعِيَّةِ الْعَمَلِيَّةِ الْمُكْتَسَبُ مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ.",
         "explanationEs": "Fiqh (jurisprudencia)\nConocimiento de las normas prácticas de la religión, obtenido de sus pruebas detalladas.",
+        "explanationFr": "Fiqh (jurisprudence)\nConnaissance des règles pratiques de la religion, obtenue à partir de leurs preuves détaillées.",
+        "explanationEn": "Fiqh (jurisprudence)\nKnowledge of the practical rulings of the religion, derived from their detailed evidences.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/14/"
       },
       {
@@ -1485,8 +2049,12 @@ const glosarioData = [
         "latin": "Madhhab",
         "explanationAr": "مَا ذَهَبَ إِلَيْهِ إِمَامٌ مِنَ الْأَئِمَّةِ فِي الْأَحْكَامِ، وَالْمَذَاهِبُ الْمَشْهُورَةُ أَرْبَعَةٌ.",
         "explanationEs": "Madhab (escuela)\nEscuela de jurisprudencia. Las cuatro conocidas son la maliki, la hanafi, la shafii y la hanbali; en el Magreb se sigue la maliki.",
+        "explanationFr": "Madhhab (école)\nÉcole de jurisprudence. Les quatre connues sont la malikite, la hanafite, la chafiite et la hanbalite ; au Maghreb on suit la malikite.",
+        "explanationEn": "Madhhab (school)\nA school of jurisprudence. The four well-known ones are the Maliki, Hanafi, Shafi'i and Hanbali; in the Maghreb the Maliki is followed.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/346867/"
       },
       {
@@ -1495,8 +2063,12 @@ const glosarioData = [
         "latin": "Fatwā",
         "explanationAr": "تَبْيِينُ الْحُكْمِ الشَّرْعِيِّ لِلسَّائِلِ عَنْهُ، وَالْإِخْبَارُ عَنْهُ بِلَا إِلْزَامٍ.",
         "explanationEs": "Fatua\nAclarar la norma religiosa a quien pregunta por ella, informando de ella sin carácter obligatorio (a diferencia de la sentencia de un juez).",
+        "explanationFr": "Fatwa\nExpliquer la règle religieuse à celui qui la demande, en l'en informant sans caractère obligatoire (à la différence du jugement d'un juge).",
+        "explanationEn": "Fatwa\nExplaining the religious ruling to one who asks about it, informing him of it without binding force (unlike a judge's verdict).",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/1616/"
       },
       {
@@ -1505,8 +2077,12 @@ const glosarioData = [
         "latin": "Ijmāʿ",
         "explanationAr": "اتِّفَاقُ مُجْتَهِدِي الْأُمَّةِ بَعْدَ وَفَاةِ النَّبِيِّ ﷺ عَلَى حُكْمٍ شَرْعِيٍّ.",
         "explanationEs": "Ijma (consenso)\nAcuerdo de los sabios de la comunidad de una época sobre una norma religiosa.",
+        "explanationFr": "Ijma' (consensus)\nAccord des savants de la communauté d'une époque sur une règle religieuse.",
+        "explanationEn": "Ijma' (consensus)\nAgreement of the scholars of the community of an era on a religious ruling.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/363/"
       },
       {
@@ -1515,8 +2091,12 @@ const glosarioData = [
         "latin": "Ḥasan",
         "explanationAr": "حَدِيثٌ مَقْبُولٌ اتَّصَلَ سَنَدُهُ بِرُوَاةٍ عُدُولٍ، غَيْرَ أَنَّ ضَبْطَ رَاوِيهِ أَخَفُّ مِنْ ضَبْطِ رُوَاةِ الصَّحِيحِ، وَسَلِمَ مِنَ الشُّذُوذِ وَالْعِلَّةِ.",
         "explanationEs": "Ḥasan (hadiz aceptable)\nHadiz aceptable con la cadena conectada y transmisores íntegros, pero con una memoria algo menos firme que la de los transmisores del hadiz ṣaḥīḥ. No tiene anomalía ni defecto oculto.",
+        "explanationFr": "Hasan (hadith acceptable)\nHadith acceptable dont la chaîne est connectée et les transmetteurs intègres, mais dont la mémoire est un peu moins ferme que celle des transmetteurs du hadith sahih. Il n'a ni anomalie ni défaut caché.",
+        "explanationEn": "Hasan (acceptable hadith)\nAn acceptable hadith with a connected chain and upright narrators, but with a memory somewhat less firm than that of the narrators of the sahih hadith. It has no irregularity or hidden defect.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/58345/"
       },
       {
@@ -1525,8 +2105,12 @@ const glosarioData = [
         "latin": "Ḍaʿīf",
         "explanationAr": "حَدِيثٌ فَقَدَ شَرْطًا أَوْ أَكْثَرَ مِنْ شُرُوطِ الْحَدِيثِ الْمَقْبُولِ، وَلَا يُعْمَلُ بِهِ إِذَا اشْتَدَّ ضَعْفُهُ، كَأَنْ يَكُونَ فِي إِسْنَادِهِ كَذَّابٌ أَوِ انْقِطَاعٌ.",
         "explanationEs": "Ḍaʿīf (hadiz débil)\nHadiz al que le falta alguna o varias de las condiciones del hadiz aceptable. Según el Sheij Ibn Baz, no se actúa con el que es muy débil, por ejemplo si su cadena tiene un mentiroso o está cortada.",
+        "explanationFr": "Da'if (hadith faible)\nHadith auquel il manque une ou plusieurs des conditions du hadith acceptable. Selon le cheikh Ibn Baz, on n'agit pas avec celui qui est très faible, par exemple si sa chaîne contient un menteur ou est coupée.",
+        "explanationEn": "Da'if (weak hadith)\nA hadith lacking one or more of the conditions of the acceptable hadith. According to Shaykh Ibn Baz, one does not act on one that is very weak, for example if its chain contains a liar or is broken.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/1014/"
       },
       {
@@ -1535,8 +2119,12 @@ const glosarioData = [
         "latin": "Mawḍūʿ",
         "explanationAr": "كَلَامٌ مُخْتَلَقٌ نَسَبَهُ بَعْضُ النَّاسِ إِلَى النَّبِيِّ ﷺ كَذِبًا، وَهُوَ شَرُّ الْأَحَادِيثِ الضَّعِيفَةِ، وَلَا تَجُوزُ رِوَايَتُهُ إِلَّا مَعَ بَيَانِ وَضْعِهِ.",
         "explanationEs": "Mawḍūʿ (hadiz inventado)\nPalabras fabricadas que algunos atribuyeron falsamente al Profeta ﷺ. Es el peor hadiz débil y no debe transmitirse sin aclarar que es inventado.",
+        "explanationFr": "Mawdu' (hadith inventé)\nParoles fabriquées que certains ont faussement attribuées au Prophète ﷺ. C'est le pire des hadiths faibles et il ne doit pas être transmis sans préciser qu'il est inventé.",
+        "explanationEn": "Mawdu' (fabricated hadith)\nFabricated words that some falsely attributed to the Prophet ﷺ. It is the worst kind of weak hadith and must not be transmitted without making clear that it is fabricated.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/27850/"
       },
       {
@@ -1545,8 +2133,12 @@ const glosarioData = [
         "latin": "Isnād",
         "explanationAr": "سِلْسِلَةُ الرُّوَاةِ الَّذِينَ نَقَلُوا الْحَدِيثَ إِلَى قَائِلِهِ، وَبِهِ يُمَيَّزُ صَحِيحُهُ مِنْ ضَعِيفِهِ، وَقَدْ قَالَ ابْنُ الْمُبَارَكِ إِنَّهُ مِنَ الدِّينِ.",
         "explanationEs": "Isnād (cadena de transmisión)\nLa cadena de transmisores que lleva un hadiz hasta quien lo dijo. Con ella se distingue el hadiz sólido del débil. Ibn al-Mubārak dijo que el isnād forma parte de la religión.",
+        "explanationFr": "Isnad (chaîne de transmission)\nLa chaîne de transmetteurs qui porte un hadith jusqu'à celui qui l'a dit. Elle permet de distinguer le hadith solide du faible. Ibn al-Mubarak a dit que l'isnad fait partie de la religion.",
+        "explanationEn": "Isnad (chain of transmission)\nThe chain of narrators that carries a hadith back to the one who said it. It allows the sound hadith to be distinguished from the weak. Ibn al-Mubarak said that the isnad is part of the religion.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/27005/"
       },
       {
@@ -1555,8 +2147,12 @@ const glosarioData = [
         "latin": "Ḥadīth qudsī",
         "explanationAr": "مَا يَرْوِيهِ النَّبِيُّ ﷺ عَنْ رَبِّهِ، مَعْنَاهُ مِنَ اللَّهِ وَلَفْظُهُ مِنَ النَّبِيِّ ﷺ عَلَى الرَّاجِحِ، وَلَيْسَ لَهُ حُكْمُ الْقُرْآنِ فِي الْإِعْجَازِ وَلَا يُجْزِئُ فِي الصَّلَاةِ.",
         "explanationEs": "Ḥadīth qudsī (hadiz sagrado)\nLo que el Profeta ﷺ transmite de su Señor. Según la opinión más sólida, su sentido es de Allah y su formulación del Profeta. No tiene las reglas del Corán: no es inimitable y no sustituye al Corán en la oración.",
+        "explanationFr": "Hadith qudsi (hadith sacré)\nCe que le Prophète ﷺ rapporte de son Seigneur. Selon l'avis le plus solide, son sens vient d'Allah et sa formulation du Prophète. Il n'a pas les règles du Coran : il n'est pas inimitable et ne remplace pas le Coran dans la prière.",
+        "explanationEn": "Hadith qudsi (sacred hadith)\nWhat the Prophet ﷺ reports from his Lord. According to the soundest view, its meaning is from Allah and its wording from the Prophet. It does not have the rules of the Quran: it is not inimitable and does not replace the Quran in prayer.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/72798/"
       },
       {
@@ -1565,8 +2161,12 @@ const glosarioData = [
         "latin": "Waḥy",
         "explanationAr": "إِعْلَامُ اللَّهِ مَنِ اصْطَفَاهُ مِنْ عِبَادِهِ بِمَا شَاءَ إِعْلَامًا خَفِيًّا سَرِيعًا، وَوَحْيُ التَّشْرِيعِ خَاصٌّ بِالْأَنْبِيَاءِ وَالرُّسُلِ، أَمَّا الْإِلْهَامُ فَقَدْ يَكُونُ لِغَيْرِهِمْ.",
         "explanationEs": "Waḥy (revelación)\nLa comunicación rápida y oculta de Allah a quien elige de entre Sus siervos. La revelación legislativa es exclusiva de los profetas y mensajeros; la inspiración (ilhām), en sentido amplio, puede darse también a otros.",
+        "explanationFr": "Wahy (révélation)\nLa communication rapide et cachée d'Allah à celui qu'Il choisit parmi Ses serviteurs. La révélation législative est propre aux prophètes et messagers ; l'inspiration (ilham), au sens large, peut aussi être donnée à d'autres.",
+        "explanationEn": "Wahy (revelation)\nThe swift and hidden communication from Allah to whom He chooses among His servants. Legislative revelation is exclusive to the prophets and messengers; inspiration (ilham), in a broad sense, may also be given to others.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/280525/"
       },
       {
@@ -1575,8 +2175,12 @@ const glosarioData = [
         "latin": "Asbāb an-nuzūl",
         "explanationAr": "الْوَاقِعَةُ أَوِ السُّؤَالُ الَّذِي نَزَلَتِ الْآيَةُ أَوِ السُّورَةُ عَقِبَهُ بَيَانًا لَهُ، وَمَعْرِفَتُهَا تُعِينُ عَلَى فَهْمِ الْآيَةِ، وَالْعِبْرَةُ بِعُمُومِ اللَّفْظِ لَا بِخُصُوصِ السَّبَبِ.",
         "explanationEs": "Asbāb an-nuzūl (circunstancias de la revelación)\nEl suceso o la pregunta a raíz de los cuales descendió un versículo o una sura para aclararlos. Conocerlos ayuda a entender el versículo; la regla es que cuenta la generalidad de la expresión, no lo particular del motivo.",
+        "explanationFr": "Asbab an-nuzul (circonstances de la révélation)\nL'événement ou la question à la suite desquels un verset ou une sourate est descendu pour les éclairer. Les connaître aide à comprendre le verset ; la règle est que compte la généralité de l'expression, non la particularité de la cause.",
+        "explanationEn": "Asbab an-nuzul (circumstances of revelation)\nThe event or question on the occasion of which a verse or surah was revealed to clarify it. Knowing them helps to understand the verse; the rule is that what counts is the generality of the wording, not the particularity of the cause.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/68832/"
       },
       {
@@ -1585,8 +2189,12 @@ const glosarioData = [
         "latin": "Muḥkam",
         "explanationAr": "مِنَ الْقُرْآنِ مَا وَضَحَ مَعْنَاهُ، كَآيَاتِ الصَّلَاةِ وَالْمُحَرَّمَاتِ، وَإِلَيْهِ يُرَدُّ مَا اشْتَبَهَ مَعْنَاهُ.",
         "explanationEs": "Muḥkam (versículo claro y preciso)\nLa parte del Corán cuyo sentido es evidente, como los versículos sobre la oración o lo prohibido. A él se remite lo que resulta ambiguo.",
+        "explanationFr": "Muhkam (verset clair et précis)\nLa partie du Coran dont le sens est évident, comme les versets sur la prière ou l'interdit. C'est à lui que l'on ramène ce qui est ambigu.",
+        "explanationEn": "Muhkam (clear and precise verse)\nThe part of the Quran whose meaning is evident, such as the verses on prayer or the forbidden. The ambiguous is referred back to it.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/21213/"
       },
       {
@@ -1595,8 +2203,12 @@ const glosarioData = [
         "latin": "Mutashābih",
         "explanationAr": "آيَاتٌ يَحْتَاجُ مَعْنَاهَا إِلَى بَيَانٍ وَرَدٍّ إِلَى الْمُحْكَمِ، وَقِيلَ: هُوَ مَا اسْتَأْثَرَ اللَّهُ بِعِلْمِهِ، وَقَدِ اخْتَلَفَ الْعُلَمَاءُ فِي حَدِّهِ.",
         "explanationEs": "Mutashābih (versículo que requiere explicación)\nVersículos cuyo sentido necesita aclaración y remitirse a lo muḥkam. Según otra opinión, es lo que solo Allah conoce. Los sabios discrepan en su definición.",
+        "explanationFr": "Mutashabih (verset qui demande explication)\nVersets dont le sens a besoin d'éclaircissement et d'être ramené au muhkam. Selon un autre avis, c'est ce que seul Allah connaît. Les savants divergent sur sa définition.",
+        "explanationEn": "Mutashabih (verse requiring explanation)\nVerses whose meaning needs clarification and being referred back to the muhkam. According to another view, it is what only Allah knows. Scholars differ on its definition.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/57733/"
       },
       {
@@ -1605,8 +2217,12 @@ const glosarioData = [
         "latin": "Nāsikh wa mansūkh",
         "explanationAr": "النَّسْخُ رَفْعُ حُكْمٍ شَرْعِيٍّ مُتَقَدِّمٍ بِخِطَابٍ شَرْعِيٍّ مُتَأَخِّرٍ؛ فَالنَّاسِخُ الْحُكْمُ الْمُتَأَخِّرُ وَالْمَنْسُوخُ الْحُكْمُ الْمُتَقَدِّمُ، وَلَا يَثْبُتُ إِلَّا بِالْكِتَابِ وَالسُّنَّةِ، كَنَسْخِ وُجُوبِ صَوْمِ عَاشُورَاءَ بِصِيَامِ رَمَضَانَ.",
         "explanationEs": "Nāsikh wa mansūkh (abrogante y abrogado)\nEl naskh es la retirada de una norma legal anterior mediante un texto legal posterior. El nāsikh es la norma posterior y el mansūkh la anterior. Solo se establece con el Corán y la Sunna. Ejemplo: el ayuno de ʿĀshūrāʾ dejó de ser obligatorio al prescribirse el de Ramadán.",
+        "explanationFr": "Nasikh wa mansukh (abrogeant et abrogé)\nLe naskh est le retrait d'une règle légale antérieure par un texte légal postérieur. Le nasikh est la règle postérieure et le mansukh l'antérieure. Il ne s'établit que par le Coran et la Sunna. Exemple : le jeûne de 'Ashura' a cessé d'être obligatoire quand celui du Ramadan a été prescrit.",
+        "explanationEn": "Nasikh wa mansukh (abrogating and abrogated)\nNaskh is the withdrawal of an earlier legal ruling by a later legal text. The nasikh is the later ruling and the mansukh the earlier. It is established only by the Quran and the Sunnah. Example: the fast of 'Ashura' ceased to be obligatory when that of Ramadan was prescribed.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/6166/"
       },
       {
@@ -1615,8 +2231,12 @@ const glosarioData = [
         "latin": "Qirāʾāt",
         "explanationAr": "أَوْجُهُ أَدَاءِ الْقُرْآنِ الْمَنْقُولَةُ عَنِ الْقُرَّاءِ، وَالْمُتَوَاتِرُ مِنْهَا عَشْرُ قِرَاءَاتٍ لِكُلِّ قَارِئٍ رَاوِيَانِ، كَقِرَاءَةِ نَافِعٍ بِرِوَايَةِ قَالُونَ.",
         "explanationEs": "Qirāʾāt (lecturas del Corán)\nLas formas de recitar el Corán transmitidas por los grandes recitadores. Las transmitidas por tawātur son diez, y cada recitador tiene dos transmisores principales, por ejemplo la lectura de Nāfiʿ por la transmisión de Qālūn.",
+        "explanationFr": "Qira'at (lectures du Coran)\nLes manières de réciter le Coran transmises par les grands récitateurs. Celles transmises par tawatur sont au nombre de dix, et chaque récitateur a deux transmetteurs principaux, par exemple la lecture de Nafi' par la transmission de Qalun.",
+        "explanationEn": "Qira'at (readings of the Quran)\nThe ways of reciting the Quran transmitted by the great reciters. Those transmitted by tawatur are ten, and each reciter has two main transmitters, for example the reading of Nafi' through the transmission of Qalun.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/11163/"
       },
       {
@@ -1625,8 +2245,12 @@ const glosarioData = [
         "latin": "Muṣḥaf",
         "explanationAr": "الْكِتَابُ الْمَكْتُوبُ الَّذِي جُمِعَ فِيهِ الْقُرْآنُ، وَيَحْرُمُ عَلَى الْمُحْدِثِ مَسُّهُ عِنْدَ جُمْهُورِ الْفُقَهَاءِ، أَمَّا كُتُبُ التَّفْسِيرِ فَلَا حَرَجَ فِي مَسِّهَا.",
         "explanationEs": "Muṣḥaf (ejemplar del Corán)\nEl libro escrito donde se recoge el Corán. Según la mayoría de los juristas, quien está en estado de impureza (ḥadath) no debe tocarlo. Los libros de exégesis no tienen esa misma norma.",
+        "explanationFr": "Mushaf (exemplaire du Coran)\nLe livre écrit où est consigné le Coran. Selon la majorité des juristes, celui qui est en état d'impureté (hadath) ne doit pas le toucher. Les livres d'exégèse n'ont pas cette même règle.",
+        "explanationEn": "Mushaf (copy of the Quran)\nThe written book in which the Quran is recorded. According to most jurists, one in a state of impurity (hadath) must not touch it. Books of exegesis do not have the same rule.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/35557/"
       },
       {
@@ -1635,8 +2259,12 @@ const glosarioData = [
         "latin": "Waqf wa-ibtidāʾ",
         "explanationAr": "الْوَقْفُ قَطْعُ الصَّوْتِ عِنْدَ آخِرِ الْكَلِمَةِ بِنِيَّةِ اسْتِئْنَافِ الْقِرَاءَةِ، وَالِابْتِدَاءُ الشُّرُوعُ فِي الْقِرَاءَةِ بَعْدَ قَطْعٍ أَوْ وَقْفٍ، وَالضَّابِطُ فِيهِمَا سَلَامَةُ الْمَعْنَى: تَامٌّ وَحَسَنٌ وَقَبِيحٌ.",
         "explanationEs": "Waqf wa-ibtidāʾ (detenerse y reanudar)\nWaqf es la pausa al final de una palabra con intención de seguir recitando; ibtidāʾ es comenzar o reanudar. El criterio es que el sentido quede correcto. Las pausas son completas, buenas o desaconsejables.",
+        "explanationFr": "Waqf wa-ibtida' (s'arrêter et reprendre)\nLe waqf est la pause à la fin d'un mot avec l'intention de poursuivre la récitation ; l'ibtida' est commencer ou reprendre. Le critère est que le sens reste correct. Les pauses sont complètes, bonnes ou déconseillées.",
+        "explanationEn": "Waqf wa-ibtida' (stopping and resuming)\nWaqf is the pause at the end of a word with the intention of continuing the recitation; ibtida' is beginning or resuming. The criterion is that the meaning stays correct. Pauses are complete, good or discouraged.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/42052/"
       }
     ]
@@ -1645,6 +2273,8 @@ const glosarioData = [
     "id": "glosario_ahkam",
     "titleAr": "الْأَحْكَامُ وَالْأَخْلَاقُ",
     "titleEs": "Normas y ética",
+    "titleFr": "Règles et éthique",
+    "titleEn": "Rulings and ethics",
     "items": [
       {
         "itemNumber": 73,
@@ -1652,8 +2282,12 @@ const glosarioData = [
         "latin": "Farḍ / Wājib",
         "explanationAr": "مَا طَلَبَ الشَّرْعُ فِعْلَهُ طَلَبًا جَازِمًا، يُثَابُ فَاعِلُهُ وَيَسْتَحِقُّ الْعِقَابَ تَارِكُهُ، وَيُسَمَّى الْوَاجِبَ.",
         "explanationEs": "Fard (obligatorio)\nLo que la Sharía pide hacer de forma tajante: quien lo cumple es recompensado y quien lo deja merece castigo. También se llama wayib.",
+        "explanationFr": "Fard (obligatoire)\nCe que la Charia demande de faire de manière stricte : celui qui l'accomplit est récompensé et celui qui le délaisse mérite un châtiment. On l'appelle aussi wajib.",
+        "explanationEn": "Fard (obligatory)\nWhat the Sharia requires to be done in a binding way: whoever does it is rewarded and whoever leaves it deserves punishment. It is also called wajib.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/80/"
       },
       {
@@ -1662,8 +2296,12 @@ const glosarioData = [
         "latin": "Mandūb / Mustaḥabb",
         "explanationAr": "مَا طَلَبَ الشَّارِعُ فِعْلَهُ طَلَبًا غَيْرَ جَازِمٍ، يُثَابُ فَاعِلُهُ وَلَا يُعَاقَبُ تَارِكُهُ.",
         "explanationEs": "Recomendado\nLo que la Sharía pide hacer sin carácter tajante: quien lo hace es recompensado y quien lo deja no es castigado.",
+        "explanationFr": "Recommandé\nCe que la Charia demande de faire sans caractère strict : celui qui le fait est récompensé et celui qui le délaisse n'est pas puni.",
+        "explanationEn": "Recommended\nWhat the Sharia asks to be done without being binding: whoever does it is rewarded and whoever leaves it is not punished.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/59/"
       },
       {
@@ -1672,8 +2310,12 @@ const glosarioData = [
         "latin": "Mubāḥ",
         "explanationAr": "مَا خَيَّرَ الشَّارِعُ الْمُكَلَّفَ بَيْنَ فِعْلِهِ وَتَرْكِهِ.",
         "explanationEs": "Permitido\nAquello en lo que la Sharía deja elegir entre hacerlo o dejarlo.",
+        "explanationFr": "Permis\nCe en quoi la Charia laisse le choix de le faire ou de le laisser.",
+        "explanationEn": "Permitted\nThat in which the Sharia leaves the choice to do it or to leave it.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/59/"
       },
       {
@@ -1682,8 +2324,12 @@ const glosarioData = [
         "latin": "Makrūh",
         "explanationAr": "مَا طَلَبَ الشَّارِعُ تَرْكَهُ طَلَبًا غَيْرَ جَازِمٍ، يُثَابُ تَارِكُهُ امْتِثَالًا وَلَا يُعَاقَبُ فَاعِلُهُ.",
         "explanationEs": "Makruh (desaconsejado)\nLo que la Sharía pide dejar sin carácter tajante: quien lo deja por obediencia es recompensado y quien lo hace no es castigado.",
+        "explanationFr": "Makruh (déconseillé)\nCe que la Charia demande de laisser sans caractère strict : celui qui le laisse par obéissance est récompensé et celui qui le fait n'est pas puni.",
+        "explanationEn": "Makruh (discouraged)\nWhat the Sharia asks to be left without being binding: whoever leaves it out of obedience is rewarded and whoever does it is not punished.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/59/"
       },
       {
@@ -1692,8 +2338,12 @@ const glosarioData = [
         "latin": "Ḥalāl",
         "explanationAr": "مَا أَبَاحَهُ اللَّهُ تَعَالَى.",
         "explanationEs": "Halal (lícito)\nLo que Allah ha permitido.",
+        "explanationFr": "Halal (licite)\nCe qu'Allah a permis.",
+        "explanationEn": "Halal (lawful)\nWhat Allah has permitted.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/108/"
       },
       {
@@ -1702,8 +2352,12 @@ const glosarioData = [
         "latin": "Ḥarām",
         "explanationAr": "مَا طَلَبَ الشَّارِعُ تَرْكَهُ طَلَبًا جَازِمًا، يُثَابُ تَارِكُهُ امْتِثَالًا وَيَسْتَحِقُّ الْعِقَابَ فَاعِلُهُ.",
         "explanationEs": "Haram (prohibido)\nLo que la Sharía pide dejar de forma tajante: quien lo deja por obediencia es recompensado y quien lo hace merece castigo.",
+        "explanationFr": "Haram (interdit)\nCe que la Charia demande de laisser de manière stricte : celui qui le laisse par obéissance est récompensé et celui qui le fait mérite un châtiment.",
+        "explanationEn": "Haram (forbidden)\nWhat the Sharia requires to be left in a binding way: whoever leaves it out of obedience is rewarded and whoever does it deserves punishment.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/osolfeqh/126/"
       },
       {
@@ -1712,8 +2366,12 @@ const glosarioData = [
         "latin": "Bidʿa",
         "explanationAr": "مَا أُحْدِثَ فِي الدِّينِ مِمَّا لَيْسَ لَهُ أَصْلٌ فِي الشَّرْعِ.",
         "explanationEs": "Bida (innovación)\nLo que se introduce en la religión como forma de adoración sin base en el Corán ni en la Sunna.",
+        "explanationFr": "Bid'a (innovation)\nCe que l'on introduit dans la religion comme forme d'adoration sans fondement dans le Coran ni dans la Sunna.",
+        "explanationEn": "Bid'a (innovation)\nWhat is introduced into the religion as a form of worship with no basis in the Quran or the Sunnah.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/aqeeda/3137/"
       },
       {
@@ -1722,8 +2380,12 @@ const glosarioData = [
         "latin": "Niyya",
         "explanationAr": "عَقْدُ الْقَلْبِ وَقَصْدُهُ إِلَى فِعْلِ الشَّيْءِ، وَمَحَلُّهَا الْقَلْبُ وَلَا يُشْرَعُ التَّلَفُّظُ بِهَا، وَإِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ.",
         "explanationEs": "Niyya (intención)\nFirme propósito del corazón de hacer algo. Su lugar es el corazón y no se prescribe pronunciarla. Las obras valen según las intenciones.",
+        "explanationFr": "Niyya (intention)\nFerme propos du cœur de faire quelque chose. Son siège est le cœur et il n'est pas prescrit de la prononcer. Les actes valent selon les intentions.",
+        "explanationEn": "Niyya (intention)\nThe firm resolve of the heart to do something. Its place is the heart and it is not prescribed to utter it. Deeds are judged by intentions.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/feqhia/247/"
       },
       {
@@ -1732,8 +2394,12 @@ const glosarioData = [
         "latin": "Ikhlāṣ",
         "explanationAr": "تَصْفِيَةُ الْعَمَلِ بِصَالِحِ النِّيَّةِ عَنْ جَمِيعِ شَوَائِبِ الشِّرْكِ، وَإِرَادَةُ وَجْهِ اللَّهِ وَحْدَهُ.",
         "explanationEs": "Ijlas (sinceridad)\nPurificar la obra, con una intención recta, de toda mezcla de shirk, buscando solo el rostro de Allah.",
+        "explanationFr": "Ikhlas (sincérité)\nPurifier l'œuvre, par une intention droite, de tout mélange de shirk, en ne cherchant que la Face d'Allah.",
+        "explanationEn": "Ikhlas (sincerity)\nPurifying the deed, with a right intention, of any mixture of shirk, seeking only the Face of Allah.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/aqeeda/343/"
       },
       {
@@ -1742,19 +2408,27 @@ const glosarioData = [
         "latin": "Riyāʾ",
         "explanationAr": "أَنْ يَعْمَلَ الْعِبَادَةَ لِيَرَاهُ النَّاسُ فَيَحْمَدُوهُ، وَهُوَ شِرْكٌ أَصْغَرُ.",
         "explanationEs": "Riya (ostentación)\nHacer una obra de adoración para ser visto y alabado por la gente. Es shirk menor.",
+        "explanationFr": "Riya' (ostentation)\nFaire un acte d'adoration pour être vu et loué par les gens. C'est un shirk mineur.",
+        "explanationEn": "Riya' (showing off)\nDoing an act of worship to be seen and praised by people. It is minor shirk.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/aqeeda/3026"
       },
       {
-        "links": [{"section": "adya", "group": "adya_tawba_maghfirah", "ar": "أَدْعِيَةُ التَّوْبَةِ وَالْمَغْفِرَةِ", "es": "Súplicas para el arrepentimiento y el perdón"}],
+        "links": [{"section": "adya", "group": "adya_tawba_maghfirah", "ar": "أَدْعِيَةُ التَّوْبَةِ وَالْمَغْفِرَةِ", "es": "Súplicas para el arrepentimiento y el perdón", "esFr": "Invocations pour le repentir et le pardon", "esEn": "Supplications for repentance and forgiveness"}],
         "itemNumber": 83,
         "text": "التَّوْبَةُ",
         "latin": "Tawba",
         "explanationAr": "الرُّجُوعُ إِلَى اللَّهِ بِتَرْكِ الذَّنْبِ وَالنَّدَمِ عَلَيْهِ وَالْعَزْمِ عَلَى عَدَمِ الْعَوْدِ.",
         "explanationEs": "Tawba (arrepentimiento)\nVolver a Allah dejando el pecado, lamentarlo y decidir no repetirlo; si afecta a otros, devolverles su derecho.",
+        "explanationFr": "Tawba (repentir)\nRevenir à Allah en abandonnant le péché, en le regrettant et en décidant de ne pas le répéter ; s'il concerne autrui, lui rendre son droit.",
+        "explanationEn": "Tawba (repentance)\nReturning to Allah by abandoning the sin, regretting it and resolving not to repeat it; if it concerns others, giving them back their right.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://www.dorar.net/hadith/sharh/92556"
       },
       {
@@ -1763,8 +2437,12 @@ const glosarioData = [
         "latin": "Ṣabr",
         "explanationAr": "حَبْسُ النَّفْسِ عَلَى طَاعَةِ اللَّهِ وَعَنْ مَعْصِيَتِهِ وَعَلَى أَقْدَارِهِ الْمُؤْلِمَةِ.",
         "explanationEs": "Sabr (paciencia)\nMantenerse firme en la obediencia, apartarse de la desobediencia y aceptar el decreto doloroso sin quejarse contra Allah.",
+        "explanationFr": "Sabr (patience)\nRester ferme dans l'obéissance, s'écarter de la désobéissance et accepter le décret douloureux sans se plaindre contre Allah.",
+        "explanationEn": "Sabr (patience)\nStaying firm in obedience, avoiding disobedience and accepting the painful decree without complaining against Allah.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/alakhlaq/1765/"
       },
       {
@@ -1773,19 +2451,27 @@ const glosarioData = [
         "latin": "Shukr",
         "explanationAr": "الِاعْتِرَافُ بِنِعَمِ اللَّهِ بِالْقَلْبِ، وَالثَّنَاءُ عَلَيْهِ بِاللِّسَانِ، وَاسْتِعْمَالُهَا فِي طَاعَتِهِ.",
         "explanationEs": "Shukr (gratitud)\nReconocer los favores de Allah con el corazón, alabarle con la lengua y usar Sus dones en Su obediencia.",
+        "explanationFr": "Shukr (gratitude)\nReconnaître les bienfaits d'Allah par le cœur, Le louer par la langue et employer Ses dons dans Son obéissance.",
+        "explanationEn": "Shukr (gratitude)\nAcknowledging Allah's favours with the heart, praising Him with the tongue and using His gifts in obedience to Him.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/tafseer/2/25"
       },
       {
-        "links": [{"section": "adya", "group": "adya_walidayn_ahya", "ar": "أَدْعِيَةٌ لِلْوَالِدَيْنِ الْأَحْيَاءِ", "es": "Súplicas para los padres vivos"}, {"section": "adya", "group": "adya_walidayn_mutawaffiyn", "ar": "أَدْعِيَةٌ لِلْوَالِدَيْنِ الْمُتَوَفَّيْنِ", "es": "Súplicas para los padres fallecidos"}],
+        "links": [{"section": "adya", "group": "adya_walidayn_ahya", "ar": "أَدْعِيَةٌ لِلْوَالِدَيْنِ الْأَحْيَاءِ", "es": "Súplicas para los padres vivos", "esFr": "Invocations pour les parents vivants", "esEn": "Supplications for living parents"}, {"section": "adya", "group": "adya_walidayn_mutawaffiyn", "ar": "أَدْعِيَةٌ لِلْوَالِدَيْنِ الْمُتَوَفَّيْنِ", "es": "Súplicas para los padres fallecidos", "esFr": "Invocations pour les parents décédés", "esEn": "Supplications for deceased parents"}],
         "itemNumber": 86,
         "text": "بِرُّ الْوَالِدَيْنِ",
         "latin": "Birr al-wālidayn",
         "explanationAr": "الْإِحْسَانُ إِلَى الْوَالِدَيْنِ وَطَاعَتُهُمَا فِي الْمَعْرُوفِ وَالدُّعَاءُ لَهُمَا.",
         "explanationEs": "Bondad con los padres\nTratar bien a los padres, obedecerles en el bien, ayudarles y suplicar por ellos, en vida y después de su muerte.",
+        "explanationFr": "La bonté envers les parents\nBien traiter ses parents, leur obéir dans le bien, les aider et invoquer pour eux, de leur vivant et après leur mort.",
+        "explanationEn": "Kindness to parents\nTreating one's parents well, obeying them in what is good, helping them and supplicating for them, during their life and after their death.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/alakhlaq/424/"
       },
       {
@@ -1794,8 +2480,12 @@ const glosarioData = [
         "latin": "Ṣilat ar-raḥim",
         "explanationAr": "الْإِحْسَانُ إِلَى الْأَقَارِبِ وَزِيَارَتُهُمْ وَتَفَقُّدُ أَحْوَالِهِمْ.",
         "explanationEs": "Mantener los lazos familiares\nHacer el bien a los parientes, visitarlos y preocuparse por ellos.",
+        "explanationFr": "Maintenir les liens familiaux\nFaire du bien aux proches, leur rendre visite et s'occuper d'eux.",
+        "explanationEn": "Maintaining family ties\nDoing good to relatives, visiting them and caring for them.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/alakhlaq/1855/"
       },
       {
@@ -1804,52 +2494,72 @@ const glosarioData = [
         "latin": "Ghība",
         "explanationAr": "ذِكْرُكَ أَخَاكَ بِمَا يَكْرَهُ فِي غِيَابِهِ.",
         "explanationEs": "Ghiba (murmuración)\nHablar de tu hermano en su ausencia de algo que le disgustaría.",
+        "explanationFr": "Ghiba (médisance)\nParler de ton frère en son absence de quelque chose qui lui déplairait.",
+        "explanationEn": "Ghiba (backbiting)\nSpeaking about your brother in his absence of something he would dislike.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/alakhlaq/4641/"
       },
       {
-        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ لِلشِّفَاءِ", "es": "Ruqya Shariyah para la curación"}],
+        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ لِلشِّفَاءِ", "es": "Ruqya Shariyah para la curación", "esFr": "Ruqya chariya pour la guérison", "esEn": "Sharʿi Ruqya for healing"}],
         "itemNumber": 89,
         "text": "الرُّقْيَةُ",
         "latin": "Ruqya",
         "explanationAr": "قِرَاءَةُ الْقُرْآنِ وَالْأَدْعِيَةِ الْمَأْثُورَةِ طَلَبًا لِلشِّفَاءِ مِنَ اللَّهِ.",
         "explanationEs": "Ruqya\nRecitar el Corán y las súplicas transmitidas para pedir a Allah la curación, sin fórmulas de shirk.",
+        "explanationFr": "Ruqya\nRécite du Coran et des invocations rapportées pour demander à Allah la guérison, sans formules de shirk.",
+        "explanationEn": "Ruqya\nRecitation of the Quran and the transmitted supplications to ask Allah for healing, without formulas of shirk.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/5197/"
       },
       {
-        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_complete_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ الْكَامِلَةُ", "es": "Ruqya Shariyah completa"}],
+        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_complete_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ الْكَامِلَةُ", "es": "Ruqya Shariyah completa", "esFr": "Ruqya chariya complète", "esEn": "Complete Sharʿi Ruqya"}],
         "itemNumber": 90,
         "text": "الْعَيْنُ",
         "latin": "ʿAyn",
         "explanationAr": "أَذًى يُصِيبُ الْإِنْسَانَ مِنْ نَظَرِ الْعَائِنِ بِإِذْنِ اللَّهِ.",
         "explanationEs": "El mal de ojo\nDaño que, con el permiso de Allah, puede causar la mirada de admiración o envidia. Se previene diciendo Masha'Allah y pidiendo la bendición.",
+        "explanationFr": "Le mauvais œil\nPréjudice que peut causer, avec la permission d'Allah, le regard d'admiration ou d'envie. On le prévient en disant Masha'Allah et en demandant la bénédiction.",
+        "explanationEn": "The evil eye\nHarm that the look of admiration or envy can cause, with Allah's permission. It is prevented by saying Masha'Allah and asking for blessing.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/3221/"
       },
       {
-        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_complete_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ الْكَامِلَةُ", "es": "Ruqya Shariyah completa"}],
+        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_complete_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ الْكَامِلَةُ", "es": "Ruqya Shariyah completa", "esFr": "Ruqya chariya complète", "esEn": "Complete Sharʿi Ruqya"}],
         "itemNumber": 91,
         "text": "الْحَسَدُ",
         "latin": "Ḥasad",
         "explanationAr": "تَمَنِّي زَوَالِ النِّعْمَةِ عَنِ الْغَيْرِ.",
         "explanationEs": "Hasad (envidia)\nDesear que otro pierda un bien que Allah le ha dado.",
+        "explanationFr": "Hasad (envie)\nSouhaiter qu'autrui perde un bien qu'Allah lui a donné.",
+        "explanationEn": "Hasad (envy)\nWishing that another lose a blessing that Allah has given him.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/alakhlaq/3820/"
       },
       {
-        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_complete_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ الْكَامِلَةُ", "es": "Ruqya Shariyah completa"}],
+        "links": [{"section": "ruqyah", "group": "ruqyah_shariyah_complete_healing", "ar": "الرُّقْيَةُ الشَّرْعِيَّةُ الْكَامِلَةُ", "es": "Ruqya Shariyah completa", "esFr": "Ruqya chariya complète", "esEn": "Complete Sharʿi Ruqya"}],
         "itemNumber": 92,
         "text": "السِّحْرُ",
         "latin": "Siḥr",
         "explanationAr": "عُقَدٌ وَرُقًى يُتَوَصَّلُ بِهَا إِلَى الْإِضْرَارِ بِاسْتِعَانَةٍ بِالشَّيَاطِينِ، وَهُوَ مِنَ الْمُوبِقَاتِ.",
         "explanationEs": "Sihr (brujería)\nPrácticas ocultas que buscan dañar con ayuda de los demonios. Está prohibida y es de los pecados más graves.",
+        "explanationFr": "Sihr (sorcellerie)\nPratiques occultes visant à nuire avec l'aide des démons. Elle est interdite et fait partie des péchés les plus graves.",
+        "explanationEn": "Sihr (sorcery)\nOccult practices that seek to harm with the help of devils. It is forbidden and among the gravest sins.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/aqeeda/2948/"
       },
       {
@@ -1858,8 +2568,12 @@ const glosarioData = [
         "latin": "Amānah",
         "explanationAr": "كُلُّ مَا ائْتُمِنَ عَلَيْهِ الْعَبْدُ: فَرَائِضُ اللَّهِ وَحُقُوقُهُ، وَحُقُوقُ النَّاسِ مِنَ الْوَدَائِعِ وَالْعَوَارِي وَالرُّهُونِ؛ وَضِدُّهَا الْخِيَانَةُ.",
         "explanationEs": "Amāna (honestidad, confianza, responsabilidad)\nTodo aquello que se le confía al siervo: los deberes hacia Allah y los derechos de la gente, como depósitos, préstamos y prendas. Su contrario es la traición.",
+        "explanationFr": "Amana (honnêteté, confiance, responsabilité)\nTout ce qui est confié au serviteur : les devoirs envers Allah et les droits des gens, comme les dépôts, les prêts et les gages. Son contraire est la trahison.",
+        "explanationEn": "Amana (honesty, trust, responsibility)\nEverything entrusted to the servant: duties toward Allah and the rights of people, such as deposits, loans and pledges. Its opposite is betrayal.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/7492/"
       },
       {
@@ -1868,8 +2582,12 @@ const glosarioData = [
         "latin": "Ṣidq",
         "explanationAr": "الْإِخْبَارُ بِمَا يُوَافِقُ الْوَاقِعَ، وَيَكُونُ فِي الْقَوْلِ وَالْفِعْلِ، وَهُوَ يَهْدِي إِلَى الْبِرِّ وَالْبِرُّ يَهْدِي إِلَى الْجَنَّةِ.",
         "explanationEs": "Ṣidq (veracidad y sinceridad)\nDecir lo que corresponde a la realidad, tanto en las palabras como en los actos. Según el hadiz, la veracidad guía a la bondad y la bondad guía al Paraíso.",
+        "explanationFr": "Sidq (véracité et sincérité)\nDire ce qui correspond à la réalité, tant dans les paroles que dans les actes. Selon le hadith, la véracité mène à la bonté et la bonté mène au Paradis.",
+        "explanationEn": "Sidq (truthfulness and sincerity)\nSaying what corresponds to reality, both in words and in deeds. According to the hadith, truthfulness leads to righteousness and righteousness leads to Paradise.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/109451/"
       },
       {
@@ -1878,8 +2596,12 @@ const glosarioData = [
         "latin": "Tawāḍuʿ",
         "explanationAr": "الِانْقِيَادُ لِلْحَقِّ وَقَبُولُهُ مِمَّنْ جَاءَ بِهِ، وَخَفْضُ الْجَنَاحِ لِلنَّاسِ وَتَرْكُ التَّرَفُّعِ عَلَيْهِمْ؛ قَالَ النَّبِيُّ ﷺ: «مَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلَّا رَفَعَهُ اللَّهُ».",
         "explanationEs": "Tawāḍuʿ (humildad)\nSometerse a la verdad y aceptarla de quien la diga, y tratar a la gente con trato humilde sin mirarla por encima del hombro. Dijo el Profeta ﷺ: «Nadie se humilla ante Allah sin que Allah lo eleve».",
+        "explanationFr": "Tawadu' (humilité)\nSe soumettre à la vérité et l'accepter de qui la dit, et traiter les gens avec humilité sans les regarder de haut. Le Prophète ﷺ a dit : « Nul ne s'humilie devant Allah sans qu'Allah l'élève ».",
+        "explanationEn": "Tawadu' (humility)\nSubmitting to the truth and accepting it from whoever says it, and treating people humbly without looking down on them. The Prophet ﷺ said: “No one humbles himself before Allah except that Allah raises him.”",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://islamweb.net/ar/article/231175/"
       },
       {
@@ -1888,8 +2610,12 @@ const glosarioData = [
         "latin": "Ḥayāʾ",
         "explanationAr": "خُلُقٌ كَرِيمٌ فِي الْقَلْبِ يَمْنَعُ صَاحِبَهُ مِنَ الْخِصَالِ الذَّمِيمَةِ وَيَحْمِلُهُ عَلَى مَكَارِمِ الْأَخْلَاقِ، وَهُوَ شُعْبَةٌ مِنَ الْإِيمَانِ.",
         "explanationEs": "Ḥayāʾ (pudor y modestia)\nUn noble rasgo del corazón que aparta a la persona de lo reprobable y la lleva a las buenas costumbres. Es una de las ramas de la fe.",
+        "explanationFr": "Haya' (pudeur et modestie)\nUne noble qualité du cœur qui écarte la personne de ce qui est blâmable et la mène aux bonnes mœurs. C'est une des branches de la foi.",
+        "explanationEn": "Haya' (shyness and modesty)\nA noble trait of the heart that keeps a person away from what is blameworthy and leads to good manners. It is one of the branches of faith.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/11879/"
       },
       {
@@ -1898,8 +2624,12 @@ const glosarioData = [
         "latin": "ʿAfw",
         "explanationAr": "التَّجَاوُزُ عَنِ الْمُسِيءِ وَتَرْكُ الِانْتِقَامِ مِنْهُ رَجَاءَ ثَوَابِ اللَّهِ؛ قَالَ النَّبِيُّ ﷺ: «وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلَّا عِزًّا».",
         "explanationEs": "ʿAfw (perdón y disculpa)\nPasar por alto la ofensa de quien nos hizo daño y renunciar a vengarse, esperando la recompensa de Allah. Dijo el Profeta ﷺ: «Allah no aumenta a un siervo por perdonar sino en honor».",
+        "explanationFr": "'Afw (pardon et indulgence)\nPasser sur l'offense de celui qui nous a fait du tort et renoncer à se venger, en espérant la récompense d'Allah. Le Prophète ﷺ a dit : « Allah n'accroît le serviteur par le pardon que d'honneur ».",
+        "explanationEn": "'Afw (pardon and forgiveness)\nOverlooking the offence of the one who wronged us and giving up revenge, hoping for Allah's reward. The Prophet ﷺ said: “Allah does not increase a servant for forgiving except in honour.”",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/401320/"
       },
       {
@@ -1908,8 +2638,12 @@ const glosarioData = [
         "latin": "ʿAdl",
         "explanationAr": "وَضْعُ كُلِّ شَيْءٍ فِي مَوْضِعِهِ وَإِعْطَاءُ كُلِّ ذِي حَقٍّ حَقَّهُ بِلَا مَيْلٍ، وَهُوَ مَطْلُوبٌ فِي الْحُكْمِ وَالشَّهَادَةِ وَالْقَوْلِ وَالْمُعَامَلَةِ.",
         "explanationEs": "ʿAdl (justicia y equidad)\nPoner cada cosa en su lugar y dar a cada uno su derecho sin parcialidad. Se exige al juzgar, al testimoniar, al hablar y en el trato con los demás.",
+        "explanationFr": "'Adl (justice et équité)\nMettre chaque chose à sa place et donner à chacun son droit sans parti pris. Elle est exigée dans le jugement, le témoignage, la parole et les relations avec autrui.",
+        "explanationEn": "'Adl (justice and fairness)\nPutting each thing in its place and giving each person his right without bias. It is required in judging, in testimony, in speech and in dealings with others.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/35122/"
       },
       {
@@ -1918,8 +2652,12 @@ const glosarioData = [
         "latin": "Rifq",
         "explanationAr": "لِينُ الْجَانِبِ بِالْقَوْلِ وَالْفِعْلِ وَالْأَخْذُ بِالْأَسْهَلِ، وَهُوَ ضِدُّ الْعُنْفِ؛ قَالَ النَّبِيُّ ﷺ: «إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ فِي الْأَمْرِ كُلِّهِ».",
         "explanationEs": "Rifq (amabilidad, gentileza)\nSuavidad en el trato, de palabra y de obra, y preferir el camino más fácil. Es lo opuesto a la dureza. Dijo el Profeta ﷺ: «Allah es amable y ama la amabilidad en todos los asuntos».",
+        "explanationFr": "Rifq (amabilité, douceur)\nDouceur dans le traitement, en paroles et en actes, et préférer la voie la plus facile. C'est l'opposé de la dureté. Le Prophète ﷺ a dit : « Allah est doux et aime la douceur en toute chose ».",
+        "explanationEn": "Rifq (kindness, gentleness)\nSoftness in dealings, in word and deed, and preferring the easier way. It is the opposite of harshness. The Prophet ﷺ said: “Allah is gentle and loves gentleness in all matters.”",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/184701/"
       },
       {
@@ -1928,8 +2666,12 @@ const glosarioData = [
         "latin": "Īthār",
         "explanationAr": "أَنْ يُقَدِّمَ الْمَرْءُ غَيْرَهُ عَلَى نَفْسِهِ بِالشَّيْءِ مَعَ حَاجَتِهِ إِلَيْهِ، وَضِدُّهُ الْأَثَرَةُ وَالشُّحُّ، وَقَدْ أَثْنَى اللَّهُ عَلَى الْأَنْصَارِ بِهِ.",
         "explanationEs": "Īthār (preferir a los demás)\nDar a otro lo que uno mismo necesita, anteponiendo su bienestar al propio. Su contrario es el egoísmo y la avaricia. Allah elogió por ello a los Anṣār.",
+        "explanationFr": "Ithar (préférer les autres)\nDonner à autrui ce dont on a soi-même besoin, en plaçant son bien-être avant le sien. Son contraire est l'égoïsme et l'avarice. Allah a loué pour cela les Ansar.",
+        "explanationEn": "Ithar (preferring others)\nGiving to another what one needs oneself, putting their well-being before one's own. Its opposite is selfishness and miserliness. Allah praised the Ansar for this.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/38973/"
       },
       {
@@ -1938,8 +2680,12 @@ const glosarioData = [
         "latin": "Ḥilm",
         "explanationAr": "الْأَنَاةُ وَالتَّثَبُّتُ فِي الْأَمْرِ وَضَبْطُ النَّفْسِ عِنْدَ الْغَضَبِ وَكَظْمُ الْغَيْظِ، وَمِنْ أَسْمَاءِ اللَّهِ الْحَلِيمُ.",
         "explanationEs": "Ḥilm (paciencia, serenidad, dominio de la ira)\nCalma y reflexión ante los asuntos, control de uno mismo cuando se enfada y contener la ira. Al-Ḥalīm es uno de los nombres de Allah.",
+        "explanationFr": "Hilm (patience, sérénité, maîtrise de la colère)\nCalme et réflexion face aux affaires, maîtrise de soi lorsqu'on s'emporte et retenue de la colère. Al-Halim est l'un des noms d'Allah.",
+        "explanationEn": "Hilm (forbearance, composure, mastery of anger)\nCalm and reflection in affairs, self-control when angered and restraining anger. Al-Halim is one of the names of Allah.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/20208/"
       },
       {
@@ -1948,8 +2694,12 @@ const glosarioData = [
         "latin": "ʿIffah",
         "explanationAr": "حِفْظُ النَّفْسِ عَمَّا يَقْبُحُ وَيَشِينُهَا، وَالْكَفُّ عَنِ الْمَحَارِمِ وَالْفَوَاحِشِ وَعَنْ سُؤَالِ النَّاسِ.",
         "explanationEs": "ʿIffa (castidad y protección de la dignidad)\nPreservar el alma de lo indecoroso, abstenerse de lo prohibido y de las faltas graves, y no humillarse pidiendo a la gente.",
+        "explanationFr": "'Iffa (chasteté et protection de la dignité)\nPréserver l'âme de l'indécent, s'abstenir de l'interdit et des fautes graves, et ne pas s'abaisser à demander aux gens.",
+        "explanationEn": "'Iffa (chastity and protection of dignity)\nPreserving the soul from the indecent, abstaining from the forbidden and from grave faults, and not lowering oneself by begging from people.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/37828/"
       }
     ]
@@ -1958,6 +2708,8 @@ const glosarioData = [
     "id": "glosario_sira",
     "titleAr": "السِّيرَةُ وَالْأَجْيَالُ الْأُولَى",
     "titleEs": "Historia y primeras generaciones",
+    "titleFr": "Histoire et premières générations",
+    "titleEn": "History and early generations",
     "items": [
       {
         "itemNumber": 180,
@@ -1965,8 +2717,12 @@ const glosarioData = [
         "latin": "Hijrah",
         "explanationAr": "انْتِقَالُ النَّبِيِّ ﷺ وَأَصْحَابِهِ مِنْ مَكَّةَ إِلَى الْمَدِينَةِ ابْتِغَاءَ مَرْضَاةِ اللَّهِ، فَكَانَتْ بِدَايَةَ قِيَامِ دَوْلَةِ الْإِسْلَامِ؛ وَتُطْلَقُ أَيْضًا عَلَى هَجْرِ مَا نَهَى اللَّهُ عَنْهُ.",
         "explanationEs": "Hijra (emigración)\nLa emigración del Profeta ﷺ y sus compañeros de La Meca a Medina buscando la complacencia de Allah, con la que comenzó el Estado islámico. También significa abandonar lo que Allah ha prohibido.",
+        "explanationFr": "Hijra (émigration)\nL'émigration du Prophète ﷺ et de ses compagnons de La Mecque à Médine en quête de l'agrément d'Allah, avec laquelle commença l'État islamique. Elle signifie aussi abandonner ce qu'Allah a interdit.",
+        "explanationEn": "Hijra (emigration)\nThe emigration of the Prophet ﷺ and his companions from Mecca to Medina seeking Allah's pleasure, with which the Islamic state began. It also means abandoning what Allah has forbidden.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/13410/"
       },
       {
@@ -1975,8 +2731,12 @@ const glosarioData = [
         "latin": "Al-Muhājirūn",
         "explanationAr": "الصَّحَابَةُ الَّذِينَ خَرَجُوا مِنْ دِيَارِهِمْ وَأَمْوَالِهِمْ وَجَاءُوا إِلَى الْمَدِينَةِ لِنُصْرَةِ اللَّهِ وَرَسُولِهِ وَإِقَامَةِ دِينِهِ.",
         "explanationEs": "Al-Muhājirūn (los emigrantes)\nLos compañeros que dejaron sus hogares y bienes en La Meca y llegaron a Medina para apoyar la causa de Allah y de Su Mensajero y establecer la religión.",
+        "explanationFr": "Al-Muhajirun (les émigrants)\nLes compagnons qui ont quitté leurs foyers et leurs biens à La Mecque et sont arrivés à Médine pour soutenir la cause d'Allah et de Son Messager et établir la religion.",
+        "explanationEn": "Al-Muhajirun (the emigrants)\nThe companions who left their homes and property in Mecca and came to Medina to support the cause of Allah and His Messenger and establish the religion.",
         "sourceName": "إسلام ويب (تفسير ابن كثير)",
         "sourceNameEs": "IslamWeb (Tafsīr Ibn Kathīr)",
+        "sourceNameFr": "IslamWeb (Tafsir Ibn Kathir)",
+        "sourceNameEn": "IslamWeb (Tafsir Ibn Kathir)",
         "sourceUrl": "https://www.islamweb.net/ar/library/index.php?page=bookcontents&ID=625&idfrom=0&idto=0&flag=1&bk_no=49&ayano=0&surano=0&bookhad=0"
       },
       {
@@ -1985,8 +2745,12 @@ const glosarioData = [
         "latin": "Al-Anṣār",
         "explanationAr": "الْمُسْلِمُونَ مِنْ أَهْلِ الْمَدِينَةِ الَّذِينَ آوَوُا الْمُهَاجِرِينَ وَنَصَرُوا رَسُولَ اللَّهِ ﷺ وَآثَرُوهُمْ عَلَى أَنْفُسِهِمْ.",
         "explanationEs": "Al-Anṣār (los auxiliares)\nLos musulmanes de Medina que acogieron a los emigrantes, apoyaron al Mensajero de Allah ﷺ y los prefirieron a sí mismos.",
+        "explanationFr": "Al-Ansar (les auxiliaires)\nLes musulmans de Médine qui ont accueilli les émigrants, soutenu le Messager d'Allah ﷺ et les ont préférés à eux-mêmes.",
+        "explanationEn": "Al-Ansar (the helpers)\nThe Muslims of Medina who welcomed the emigrants, supported the Messenger of Allah ﷺ and preferred them over themselves.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/article/135916/"
       },
       {
@@ -1995,8 +2759,12 @@ const glosarioData = [
         "latin": "Ahl al-Bayt",
         "explanationAr": "أَهْلُ بَيْتِ النَّبِيِّ ﷺ عَلَى الرَّاجِحِ هُمْ بَنُو هَاشِمٍ وَبَنُو الْمُطَّلِبِ، وَيَدْخُلُ فِيهِمْ أَزْوَاجُهُ، وَلَهُمْ حَقُّ الْمَحَبَّةِ وَالْإِكْرَامِ.",
         "explanationEs": "Ahl al-Bayt (la familia del Profeta ﷺ)\nSegún la opinión más sólida son los Banū Hāshim y los Banū al-Muṭṭalib, e incluyen a sus esposas. Les corresponde el derecho al amor y al respeto.",
+        "explanationFr": "Ahl al-Bayt (la famille du Prophète ﷺ)\nSelon l'avis le plus solide, ce sont les Banu Hashim et les Banu al-Muttalib, et ils incluent ses épouses. Il leur revient un droit à l'amour et au respect.",
+        "explanationEn": "Ahl al-Bayt (the family of the Prophet ﷺ)\nAccording to the soundest view they are the Banu Hashim and the Banu al-Muttalib, and they include his wives. They are owed the right to love and respect.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/58248/"
       },
       {
@@ -2005,8 +2773,12 @@ const glosarioData = [
         "latin": "At-Tābiʿūn",
         "explanationAr": "الْمُسْلِمُونَ الَّذِينَ لَقُوا بَعْضَ الصَّحَابَةِ وَلَمْ يَلْقَوُا النَّبِيَّ ﷺ بَعْدَ إِسْلَامِهِمْ، وَهُمْ الْجِيلُ الَّذِي جَاءَ بَعْدَ الصَّحَابَةِ.",
         "explanationEs": "At-Tābiʿūn (los seguidores)\nLos musulmanes que conocieron a algún compañero del Profeta pero no llegaron a ver al Profeta ﷺ siendo musulmanes. Son la generación posterior a los compañeros.",
+        "explanationFr": "At-Tabi'un (les successeurs)\nLes musulmans qui ont connu un compagnon du Prophète mais n'ont pas vu le Prophète ﷺ en étant musulmans. Ils forment la génération qui suit celle des compagnons.",
+        "explanationEn": "At-Tabi'un (the followers)\nThe Muslims who met a companion of the Prophet but did not see the Prophet ﷺ as Muslims. They are the generation after the companions.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/62541/"
       },
       {
@@ -2015,8 +2787,12 @@ const glosarioData = [
         "latin": "Ghazwah",
         "explanationAr": "خُرُوجٌ لِلْقِتَالِ يَقُودُ فِيهِ النَّبِيُّ ﷺ الْجَيْشَ بِنَفْسِهِ، وَعَدَدُهَا نَحْوُ سَبْعٍ وَعِشْرِينَ، قَاتَلَ فِي تِسْعٍ مِنْهَا.",
         "explanationEs": "Ghazwa (expedición con el Profeta)\nUna campaña en la que el propio Profeta ﷺ dirige el ejército. Fueron unas veintisiete, y combatió personalmente en nueve de ellas.",
+        "explanationFr": "Ghazwa (expédition avec le Prophète)\nUne campagne où le Prophète ﷺ lui-même commande l'armée. Il y en eut une vingtaine-sept, et il a combattu en personne dans neuf d'entre elles.",
+        "explanationEn": "Ghazwa (expedition with the Prophet)\nA campaign in which the Prophet ﷺ himself leads the army. There were about twenty-seven, and he fought in person in nine of them.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb (audio)",
+        "sourceNameFr": "IslamWeb (audio)",
+        "sourceNameEn": "IslamWeb (audio)",
         "sourceUrl": "https://audio.islamweb.net/audio/index.php?page=FullContent&full=1&audioid=445998"
       },
       {
@@ -2025,8 +2801,12 @@ const glosarioData = [
         "latin": "Sariyyah",
         "explanationAr": "بَعْثٌ يُرْسِلُهُ النَّبِيُّ ﷺ بِقِيَادَةِ أَحَدِ أَصْحَابِهِ دُونَ أَنْ يَخْرُجَ مَعَهُمْ، كَسَرِيَّةِ مُؤْتَةَ بِقِيَادَةِ زَيْدِ بْنِ حَارِثَةَ، وَسُمِّيَتْ بِذَلِكَ لِأَنَّ الْعَادَةَ أَنْ تُبْعَثَ لَيْلًا.",
         "explanationEs": "Sariyya (expedición sin el Profeta)\nUna fuerza que el Profeta ﷺ enviaba al mando de un compañero, sin acudir él, como la de Muʾta bajo Zayd ibn Ḥāritha. Se llama así porque solía partir de noche.",
+        "explanationFr": "Sariyya (expédition sans le Prophète)\nUne troupe que le Prophète ﷺ envoyait sous le commandement d'un compagnon, sans y aller lui-même, comme celle de Mu'ta sous Zayd ibn Haritha. On l'appelle ainsi parce qu'elle partait habituellement de nuit.",
+        "explanationEn": "Sariyya (expedition without the Prophet)\nA force the Prophet ﷺ sent under the command of a companion, without going himself, like that of Mu'ta under Zayd ibn Haritha. It is so called because it usually set out at night.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb (audio)",
+        "sourceNameFr": "IslamWeb (audio)",
+        "sourceNameEn": "IslamWeb (audio)",
         "sourceUrl": "https://audio.islamweb.net/audio/index.php?page=FullContent&full=1&audioid=195168"
       }
     ]
@@ -2035,6 +2815,8 @@ const glosarioData = [
     "id": "glosario_ibarat",
     "titleAr": "عِبَارَاتٌ إِسْلَامِيَّةٌ",
     "titleEs": "Expresiones islámicas",
+    "titleFr": "Expressions islamiques",
+    "titleEn": "Islamic expressions",
     "items": [
       {
         "itemNumber": 93,
@@ -2042,41 +2824,57 @@ const glosarioData = [
         "latin": "Bismillāh",
         "explanationAr": "تُقَالُ عِنْدَ ابْتِدَاءِ الْأَعْمَالِ، وَمَعْنَاهَا: أَبْتَدِئُ مُسْتَعِينًا بِاللَّهِ مُتَبَرِّكًا بِاسْمِهِ.",
         "explanationEs": "Bismillah\n«En el nombre de Allah». Se dice al empezar los actos, y significa: empiezo pidiendo la ayuda de Allah y buscando la bendición de Su nombre.",
+        "explanationFr": "Bismillah\n« Au nom d'Allah ». On le dit en commençant les actes, et cela signifie : je commence en demandant l'aide d'Allah et en recherchant la bénédiction de Son nom.",
+        "explanationEn": "Bismillah\n“In the name of Allah.” Said when beginning deeds, and it means: I begin by seeking Allah's help and the blessing of His name.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/audios/1860/"
       },
       {
-        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir", "esFr": "Les mérites du Tasbih, du Tahmid, du Tahlil et du Takbir", "esEn": "The virtues of Tasbih, Tahmid, Tahlil and Takbir"}],
         "itemNumber": 94,
         "text": "الْحَمْدُ لِلَّهِ",
         "latin": "Al-ḥamdu lillāh",
         "explanationAr": "ثَنَاءٌ عَلَى اللَّهِ بِصِفَاتِ الْكَمَالِ، وَتُقَالُ عِنْدَ النِّعَمِ.",
         "explanationEs": "Alhamdulillah\n«Alabado sea Allah». Se dice al recibir un bien, al terminar de comer, al estornudar…",
+        "explanationFr": "Alhamdulillah\n« Louange à Allah ». On le dit en recevant un bien, en finissant de manger, en éternuant…",
+        "explanationEn": "Alhamdulillah\n“Praise be to Allah.” Said on receiving something good, after finishing eating, when sneezing…",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/126100/"
       },
       {
-        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir", "esFr": "Les mérites du Tasbih, du Tahmid, du Tahlil et du Takbir", "esEn": "The virtues of Tasbih, Tahmid, Tahlil and Takbir"}],
         "itemNumber": 95,
         "text": "سُبْحَانَ اللَّهِ",
         "latin": "Subḥānallāh",
         "explanationAr": "تَنْزِيهُ اللَّهِ عَنْ كُلِّ نَقْصٍ، وَتُقَالُ عِنْدَ التَّعَجُّبِ.",
         "explanationEs": "Subhanallah\n«Glorificado sea Allah» (libre de toda imperfección). Se dice también ante algo que asombra.",
+        "explanationFr": "Subhanallah\n« Gloire à Allah » (exempt de toute imperfection). On le dit aussi devant ce qui étonne.",
+        "explanationEn": "Subhanallah\n“Glory be to Allah” (free of all imperfection). Also said at something astonishing.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/256237/"
       },
       {
-        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir", "esFr": "Les mérites du Tasbih, du Tahmid, du Tahlil et du Takbir", "esEn": "The virtues of Tasbih, Tahmid, Tahlil and Takbir"}],
         "itemNumber": 96,
         "text": "اللَّهُ أَكْبَرُ",
         "latin": "Allāhu akbar",
         "explanationAr": "أَيِ اللَّهُ أَكْبَرُ مِنْ كُلِّ شَيْءٍ، وَبِهَا تُفْتَتَحُ الصَّلَاةُ.",
         "explanationEs": "Allahu akbar\n«Allah es el más Grande». Con ella se empieza la oración.",
+        "explanationFr": "Allahu akbar\n« Allah est le plus Grand ». On commence la prière par cette expression.",
+        "explanationEn": "Allahu akbar\n“Allah is the Greatest.” The prayer is begun with it.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://audio.islamweb.net/audio/index.php?page=FullContent&audioid=439417"
       },
       {
@@ -2085,8 +2883,12 @@ const glosarioData = [
         "latin": "In shāʾ Allāh",
         "explanationAr": "تَعْلِيقُ مَا يُرِيدُ الْمُسْلِمُ فِعْلَهُ فِي الْمُسْتَقْبَلِ عَلَى مَشِيئَةِ اللَّهِ، امْتِثَالًا لِقَوْلِهِ تَعَالَى: ﴿وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَلِكَ غَدًا إِلَّا أَنْ يَشَاءَ اللَّهُ﴾.",
         "explanationEs": "Insha'Allah\n«Si Allah quiere». Significa dejar en manos de la voluntad de Allah lo que uno piensa hacer en el futuro, cumpliendo Su palabra: «Y no digas de nada: lo haré mañana, sin añadir: si Allah quiere».",
+        "explanationFr": "In sha' Allah\n« Si Allah le veut ». Cela signifie laisser à la volonté d'Allah ce que l'on pense faire dans le futur, en accomplissant Sa parole : « Et ne dis jamais d'une chose : je ferai cela demain, sans ajouter : si Allah le veut ».",
+        "explanationEn": "In sha' Allah\n“If Allah wills.” It means leaving to Allah's will what one intends to do in the future, fulfilling His word: “And never say of anything: I will do that tomorrow, without adding: if Allah wills.”",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/98386/"
       },
       {
@@ -2095,52 +2897,72 @@ const glosarioData = [
         "latin": "Mā shāʾ Allāh",
         "explanationAr": "تُقَالُ عِنْدَ رُؤْيَةِ مَا يُعْجِبُ، اعْتِرَافًا بِأَنَّهُ بِمَشِيئَةِ اللَّهِ.",
         "explanationEs": "Masha'Allah\n«Lo que Allah ha querido». Se dice al ver algo que agrada, para atribuir el bien a Allah y proteger del mal de ojo.",
+        "explanationFr": "Masha' Allah\n« Ce qu'Allah a voulu ». On le dit en voyant quelque chose d'agréable, pour attribuer le bien à Allah et protéger du mauvais œil.",
+        "explanationEn": "Masha' Allah\n“What Allah has willed.” Said on seeing something pleasing, to attribute the good to Allah and protect from the evil eye.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/16839/"
       },
       {
-        "links": [{"section": "rosario", "group": "istighfar_tawbah", "ar": "الِاسْتِغْفَارُ وَالتَّوْبَةُ", "es": "El pedido de perdón (Istighfar) y el arrepentimiento"}],
+        "links": [{"section": "rosario", "group": "istighfar_tawbah", "ar": "الِاسْتِغْفَارُ وَالتَّوْبَةُ", "es": "El pedido de perdón (Istighfar) y el arrepentimiento", "esFr": "La demande de pardon (Istighfar) et le repentir", "esEn": "Seeking forgiveness (Istighfar) and repentance"}],
         "itemNumber": 99,
         "text": "أَسْتَغْفِرُ اللَّهَ",
         "latin": "Astaghfirullāh",
         "explanationAr": "طَلَبُ الْمَغْفِرَةِ مِنَ اللَّهِ.",
         "explanationEs": "Astaghfirullah\n«Pido perdón a Allah». Se dice tras un error y en todo momento como dhikr.",
+        "explanationFr": "Astaghfirullah\n« Je demande pardon à Allah ». On le dit après une erreur et à tout moment comme dhikr.",
+        "explanationEn": "Astaghfirullah\n“I ask Allah for forgiveness.” Said after a mistake and at any time as dhikr.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/24902/"
       },
       {
-        "links": [{"section": "azkar", "group": "manzil", "num": 173, "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ (عِنْدَ الْخُرُوجِ)", "es": "Lā ḥawla wa lā quwwata illā billāh (al salir de casa)"}],
+        "links": [{"section": "azkar", "group": "manzil", "num": 173, "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ (عِنْدَ الْخُرُوجِ)", "es": "Lā ḥawla wa lā quwwata illā billāh (al salir de casa)", "esFr": "Lā ḥawla wa lā quwwata illā billāh (en sortant de chez soi)", "esEn": "Lā ḥawla wa lā quwwata illā billāh (when leaving the house)"}],
         "itemNumber": 100,
         "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
         "latin": "Lā ḥawla wa lā quwwata illā billāh",
         "explanationAr": "كَنْزٌ مِنْ كُنُوزِ الْجَنَّةِ، وَمَعْنَاهَا: لَا حَوْلَ عَنْ مَعْصِيَةِ اللَّهِ إِلَّا بِعِصْمَتِهِ، وَلَا قُوَّةَ عَلَى طَاعَتِهِ إِلَّا بِمَعُونَتِهِ؛ فَهِيَ كَلِمَةُ اسْتِسْلَامٍ وَتَفْوِيضٍ إِلَى اللَّهِ.",
         "explanationEs": "La hawla wa la quwwata illa billah\n«No hay fuerza ni poder sino en Allah». Es un tesoro del Paraíso y significa: no hay manera de apartarse de la desobediencia a Allah sino con Su protección, ni fuerza para obedecerle sino con Su ayuda. Es una palabra de entrega y confianza en Allah.",
+        "explanationFr": "La hawla wa la quwwata illa billah\n« Il n'y a de force ni de puissance qu'en Allah ». C'est un trésor du Paradis et cela signifie : il n'y a de moyen de s'écarter de la désobéissance à Allah que par Sa protection, ni de force pour Lui obéir que par Son aide. C'est une parole d'abandon et de confiance en Allah.",
+        "explanationEn": "La hawla wa la quwwata illa billah\n“There is no might nor power except with Allah.” It is a treasure of Paradise and means: there is no way to turn away from disobeying Allah except by His protection, nor strength to obey Him except by His help. It is a word of surrender and reliance on Allah.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/hadith/sharh/908"
       },
       {
-        "links": [{"section": "adya", "group": "adya_musiba", "num": 380, "ar": "دُعَاءُ الْمُصِيبَةِ", "es": "Súplica ante la desgracia"}],
+        "links": [{"section": "adya", "group": "adya_musiba", "num": 380, "ar": "دُعَاءُ الْمُصِيبَةِ", "es": "Súplica ante la desgracia", "esFr": "Invocation face au malheur", "esEn": "Supplication upon calamity"}],
         "itemNumber": 101,
         "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
         "latin": "Innā lillāhi wa innā ilayhi rājiʿūn",
         "explanationAr": "تُقَالُ عِنْدَ الْمُصِيبَةِ، وَمَعْنَاهَا: إِقْرَارٌ بِأَنَّا مِلْكٌ لِلَّهِ وَعَبِيدٌ لَهُ، وَأَنَّ رُجُوعَنَا إِلَيْهِ بَعْدَ الْمَوْتِ، وَهِيَ مِنْ كَلِمَاتِ الصَّابِرِينَ.",
         "explanationEs": "Inna lillahi wa inna ilayhi rayiun\n«A Allah pertenecemos y a Él hemos de volver». Se dice ante una desgracia: es reconocer que somos propiedad y siervos de Allah y que volveremos a Él tras la muerte. Es de las palabras de los perseverantes (los que tienen paciencia, sabirin).",
+        "explanationFr": "Inna lillahi wa inna ilayhi raji'un\n« À Allah nous appartenons et c'est à Lui que nous retournerons ». On le dit face à un malheur : c'est reconnaître que nous sommes la propriété et les serviteurs d'Allah et que nous retournerons à Lui après la mort. C'est parmi les paroles des patients (sabirin).",
+        "explanationEn": "Inna lillahi wa inna ilayhi raji'un\n“To Allah we belong and to Him we shall return.” Said at a calamity: it is acknowledging that we are Allah's property and servants and that we will return to Him after death. It is among the words of the patient (sabirin).",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/109553/"
       },
       {
-        "links": [{"section": "azkar", "group": "salam", "ar": "السَّلَامُ", "es": "El saludo de paz"}],
+        "links": [{"section": "azkar", "group": "salam", "ar": "السَّلَامُ", "es": "El saludo de paz", "esFr": "Le salut de paix", "esEn": "The Greeting of Peace"}],
         "itemNumber": 102,
         "text": "السَّلَامُ عَلَيْكُمْ",
         "latin": "As-salāmu ʿalaykum",
         "explanationAr": "تَحِيَّةُ الْإِسْلَامِ وَتَحِيَّةُ أَهْلِ الْجَنَّةِ، وَرَدُّهَا وَاجِبٌ بِـ: وَعَلَيْكُمُ السَّلَامُ.",
         "explanationEs": "As-salamu alaykum\nSaludo del Islam y saludo de la gente del Paraíso: «La paz sea con vosotros». Responder es obligatorio: Wa alaykum as-salam.",
+        "explanationFr": "As-salamu 'alaykum\nSalut de l'islam et salut des gens du Paradis : « Que la paix soit sur vous ». Y répondre est obligatoire : Wa 'alaykum as-salam.",
+        "explanationEn": "As-salamu 'alaykum\nThe greeting of Islam and of the people of Paradise: “Peace be upon you.” Replying is obligatory: Wa 'alaykum as-salam.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/23940/"
       },
       {
@@ -2149,8 +2971,12 @@ const glosarioData = [
         "latin": "Jazāka Allāhu khayran",
         "explanationAr": "دُعَاءٌ لِمَنْ صَنَعَ إِلَيْكَ مَعْرُوفًا، وَمَنْ قَالَهُ لِفَاعِلِ الْمَعْرُوفِ فَقَدْ أَبْلَغَ فِي الثَّنَاءِ.",
         "explanationEs": "Yazak Allahu jairan\n«Que Allah te recompense con el bien». Súplica por quien te ha hecho un favor; quien se la dice a su benefactor le ha alabado de la mejor forma.",
+        "explanationFr": "Jazak Allahu khayran\n« Qu'Allah te récompense par le bien ». Invocation pour celui qui t'a rendu service ; celui qui la dit à son bienfaiteur l'a loué de la meilleure façon.",
+        "explanationEn": "Jazak Allahu khayran\n“May Allah reward you with good.” A supplication for one who has done you a favour; whoever says it to his benefactor has praised him in the best way.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/audios/2769/"
       },
       {
@@ -2159,8 +2985,12 @@ const glosarioData = [
         "latin": "Bāraka Allāhu fīk",
         "explanationAr": "دُعَاءٌ بِالْبَرَكَةِ لِلْغَيْرِ.",
         "explanationEs": "Barak Allahu fik\n«Que Allah te bendiga». Súplica por alguien, también para agradecer.",
+        "explanationFr": "Barak Allahu fik\n« Qu'Allah te bénisse ». Invocation pour quelqu'un, aussi pour remercier.",
+        "explanationEn": "Barak Allahu fik\n“May Allah bless you.” A supplication for someone, also used to thank.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/22052/"
       },
       {
@@ -2169,8 +2999,12 @@ const glosarioData = [
         "latin": "Ṣalla Allāhu ʿalayhi wa sallam",
         "explanationAr": "تُقَالُ عِنْدَ ذِكْرِ النَّبِيِّ ﷺ، وَهِيَ وَاجِبَةٌ عِنْدَ ذِكْرِهِ عَلَى الصَّحِيحِ، وَمَنْ صَلَّى عَلَيْهِ وَاحِدَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْرًا.",
         "explanationEs": "ﷺ (Salla Allahu alayhi wa sallam)\n«Que Allah le bendiga y le dé paz». Se dice al mencionar al Profeta ﷺ; según la opinión correcta es obligatorio al oír su nombre, y quien pide una bendición por él recibe diez de Allah.",
+        "explanationFr": "ﷺ (Salla Allahu 'alayhi wa sallam)\n« Qu'Allah le bénisse et lui accorde la paix ». On le dit en mentionnant le Prophète ﷺ ; selon l'avis correct, c'est obligatoire en entendant son nom, et celui qui invoque une bénédiction sur lui en reçoit dix d'Allah.",
+        "explanationEn": "ﷺ (Salla Allahu 'alayhi wa sallam)\n“May Allah bless him and grant him peace.” Said when mentioning the Prophet ﷺ; according to the correct view it is obligatory on hearing his name, and whoever asks for one blessing upon him receives ten from Allah.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/7645/"
       },
       {
@@ -2179,8 +3013,12 @@ const glosarioData = [
         "latin": "Raḍiya Allāhu ʿanhu",
         "explanationAr": "تُقَالُ عِنْدَ ذِكْرِ الصَّحَابِيِّ.",
         "explanationEs": "Radiyallahu anhu\n«Que Allah esté complacido con él». Se dice al mencionar a un Compañero del Profeta ﷺ.",
+        "explanationFr": "Radiyallahu 'anhu\n« Qu'Allah soit satisfait de lui ». On le dit en mentionnant un Compagnon du Prophète ﷺ.",
+        "explanationEn": "Radiyallahu 'anhu\n“May Allah be pleased with him.” Said when mentioning a Companion of the Prophet ﷺ.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://www.islamweb.net/ar/fatwa/38427/"
       },
       {
@@ -2189,30 +3027,42 @@ const glosarioData = [
         "latin": "Āmīn",
         "explanationAr": "اسْمُ فِعْلٍ بِمَعْنَى: اللَّهُمَّ اسْتَجِبْ.",
         "explanationEs": "Amín\n«Oh Allah, responde». Se dice al final de la súplica y tras la Fatiha.",
+        "explanationFr": "Amin\n« Ô Allah, exauce ». On le dit à la fin de l'invocation et après la Fatiha.",
+        "explanationEn": "Amin\n“O Allah, answer.” Said at the end of a supplication and after the Fatiha.",
         "sourceName": "إسلام ويب",
         "sourceNameEs": "IslamWeb",
+        "sourceNameFr": "IslamWeb",
+        "sourceNameEn": "IslamWeb",
         "sourceUrl": "https://audio.islamweb.net/audio/index.php?audioid=184345&page=FullContent"
       },
       {
-        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir"}],
+        "links": [{"section": "rosario", "group": "fadl_tasbih_tahlil", "ar": "فَضْلُ التَّسْبِيحِ وَالتَّحْمِيدِ وَالتَّهْلِيلِ وَالتَّكْبِيرِ", "es": "Las virtudes del Tasbih, Tahmid, Tahlil y Takbir", "esFr": "Les mérites du Tasbih, du Tahmid, du Tahlil et du Takbir", "esEn": "The virtues of Tasbih, Tahmid, Tahlil and Takbir"}],
         "itemNumber": 129,
         "text": "لَا إِلَهَ إِلَّا اللَّهُ",
         "latin": "Lā ilāha illā Allāh",
         "explanationAr": "كَلِمَةُ التَّوْحِيدِ، مَعْنَاهَا: لَا مَعْبُودَ بِحَقٍّ إِلَّا اللَّهُ، فَفِيهَا نَفْيٌ وَإِثْبَاتٌ.",
         "explanationEs": "No hay más dios que Allah\nLa palabra de la unicidad: no hay nada digno de adoración salvo Allah. Niega toda falsa divinidad y afirma la adoración solo para Allah.",
+        "explanationFr": "Il n'y a de dieu qu'Allah\nLa parole de l'unicité : rien n'est digne d'adoration sauf Allah. Elle nie toute fausse divinité et affirme l'adoration pour Allah seul.",
+        "explanationEn": "There is no god but Allah\nThe word of oneness: nothing is worthy of worship except Allah. It negates every false deity and affirms worship for Allah alone.",
         "sourceName": "موقع ابن باز",
         "sourceNameEs": "Web del Sheij Ibn Baz",
+        "sourceNameFr": "Site du cheikh Ibn Baz",
+        "sourceNameEn": "Shaykh Ibn Baz's website",
         "sourceUrl": "https://binbaz.org.sa/fatwas/15667/"
       },
       {
-        "links": [{"section": "azkar", "group": "karb_khawf", "num": 144, "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ", "es": "Hasbunā Allāh wa niʿma-l-wakīl"}],
+        "links": [{"section": "azkar", "group": "karb_khawf", "num": 144, "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ", "es": "Hasbunā Allāh wa niʿma-l-wakīl", "esFr": "Hasbunā Allāh wa niʿma-l-wakīl", "esEn": "Hasbunā Allāh wa niʿma-l-wakīl"}],
         "itemNumber": 130,
         "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
         "latin": "Ḥasbunā Allāhu wa niʿma al-wakīl",
         "explanationAr": "كَلِمَةُ تَوَكُّلٍ، مَعْنَاهَا: اللَّهُ كَافِينَا وَنِعْمَ الْمُفَوَّضُ إِلَيْهِ؛ قَالَهَا إِبْرَاهِيمُ حِينَ أُلْقِيَ فِي النَّارِ، وَقَالَهَا مُحَمَّدٌ ﷺ.",
         "explanationEs": "Allah nos basta y es el mejor protector\nFrase de confianza en Allah. La dijo Ibrahim al ser arrojado al fuego y también el Profeta Muhammad ﷺ.",
+        "explanationFr": "Allah nous suffit et Il est le meilleur garant\nPhrase de confiance en Allah. Ibrahim l'a dite lorsqu'il fut jeté au feu, ainsi que le Prophète Muhammad ﷺ.",
+        "explanationEn": "Allah is sufficient for us and He is the best disposer of affairs\nA phrase of reliance on Allah. Ibrahim said it when he was thrown into the fire, and so did the Prophet Muhammad ﷺ.",
         "sourceName": "الدرر السنية",
         "sourceNameEs": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameFr": "Al-Durar al-Saniyya (dorar.net)",
+        "sourceNameEn": "Al-Durar al-Saniyya (dorar.net)",
         "sourceUrl": "https://dorar.net/hadith/sharh/151307"
       }
     ]
