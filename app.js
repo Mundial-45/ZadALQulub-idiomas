@@ -209,8 +209,7 @@ function applyLanguageUI() {
   document.getElementById('btnAdyaSub').innerText = t.btnAdyaSub;
   document.getElementById('btnTasbeehTitle').innerText = t.btnTasbeehTitle;
   document.getElementById('btnTasbeehSub').innerText = t.btnTasbeehSub;
-  document.getElementById('btnFavTitle').innerText = t.btnFavTitle;
-  document.getElementById('btnFavSub').innerText = t.btnFavSub;
+  var _fb = document.getElementById('headerFavBtn'); if (_fb) { _fb.title = t.btnFavTitle; _fb.setAttribute('aria-label', t.btnFavTitle); }
 
   const quranTitleEl = document.getElementById('btnQuranTitle');
   if (quranTitleEl && t.btnQuranTitle) quranTitleEl.innerText = t.btnQuranTitle;
