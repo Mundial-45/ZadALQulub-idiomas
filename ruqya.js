@@ -10,6 +10,8 @@ const ruqyahData = [
             "text": "أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ، مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ",
             "latin": "Aʿūdhu billāhis-Samīʿil-ʿAlīmi minash-Shayṭānir-rajīm, min hamzihi wa nafkhihī wa nafthih.",
             "explanationEs": "Me refugio en Allah, el Omnioyente, el Omnisciente, contra el demonio maldito, de sus incitaciones, de su arrogancia y de sus susurros o hechizos.",
+            "explanationFr": "Je cherche refuge auprès d'Allah, l'Audient, l'Omniscient, contre le démon maudit, ses incitations, son orgueil et ses murmures ou ensorcellements.",
+            "explanationEn": "I seek refuge in Allah, the All-Hearing, the All-Knowing, from the accursed devil, from his incitements, his arrogance and his whisperings or spells.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -27,6 +29,8 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "سورة الفاتحة",
             "noteEs": "Sura Al-Fatiha",
+            "noteFr": "Sourate Al-Fatiha",
+            "noteEn": "Surah Al-Fatihah",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.opus"
             ]
@@ -42,6 +46,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآية 255",
             "noteEs": "Corán 2:255",
+            "noteFr": "Coran 2:255",
+            "noteEn": "Quran 2:255",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
             ]
@@ -57,6 +63,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
             "noteEs": "Corán 2:285-286",
+            "noteFr": "Coran 2:285-286",
+            "noteEn": "Quran 2:285-286",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
             ]
@@ -72,6 +80,8 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الإخلاص",
             "noteEs": "Sura Al-Ikhlas",
+            "noteFr": "Sourate Al-Ikhlas",
+            "noteEn": "Surah Al-Ikhlas",
             "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
                     ]
@@ -87,6 +97,8 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الفلق",
             "noteEs": "Sura Al-Falaq",
+            "noteFr": "Sourate Al-Falaq",
+            "noteEn": "Surah Al-Falaq",
             "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
                     ]
@@ -102,6 +114,8 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الناس",
             "noteEs": "Sura An-Nas",
+            "noteFr": "Sourate An-Nas",
+            "noteEn": "Surah An-Nas",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
             ]
@@ -111,6 +125,8 @@ const ruqyahData = [
             "text": "اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
             "latin": "Allāhumma Rabban-nās, adhhibil-baʾs, ishfi wa Antash-Shāfī, lā shifāʾa illā shifāʾuk, shifāʾan lā yughādiru saqamā.",
             "explanationEs": "¡Oh Allah, Señor de los hombres! Haz desaparecer la enfermedad, sana pues Tú eres el Sanador; no hay sanación sino Tu sanación, una sanación que no deja dolencia alguna.",
+            "explanationFr": "Ô Allah, Seigneur des hommes ! Fais disparaître le mal, guéris, car Tu es le Guérisseur ; il n'y a de guérison que Ta guérison, une guérison qui ne laisse aucun mal.",
+            "explanationEn": "O Allah, Lord of mankind! Remove the affliction, heal, for You are the Healer; there is no healing except Your healing, a healing that leaves no illness.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -122,6 +138,8 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِسْمِ اللَّهِ أَرْقِيكَ",
             "latin": "Bismillāhi arqīk, min kulli shayʾin yuʾdhīk, min sharri kulli nafsin aw ʿayni ḥāsid, Allāhu yashfīk, bismillāhi arqīk.",
             "explanationEs": "En el nombre de Allah te hago la ruqyah, contra todo lo que te perjudique, del mal de toda alma o del ojo de un envidioso, Allah te curará; en el nombre de Allah te hago la ruqyah.",
+            "explanationFr": "Au nom d'Allah je fais sur toi la ruqyah, contre tout ce qui te nuit, contre le mal de toute âme ou de l'œil d'un envieux ; Allah te guérira ; au nom d'Allah je fais sur toi la ruqyah.",
+            "explanationEn": "In the name of Allah I perform ruqyah for you, against everything that harms you, from the evil of every soul or the eye of an envier; Allah will heal you; in the name of Allah I perform ruqyah for you.",
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
@@ -133,6 +151,8 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
             "latin": "Bismillāhil-ladhī lā yaḍurru maʿa ismihi shayʾun fīl-arḍi wa lā fīs-samāʾi wa Huwas-Samīʿul-ʿAlīm.",
             "explanationEs": "En el nombre de Allah, con cuyo nombre nada en la tierra ni en el cielo puede causar daño, y Él es el Omnioyente, el Omnisciente.",
+            "explanationFr": "Au nom d'Allah, avec le nom duquel rien sur la terre ni dans le ciel ne peut nuire, et Il est l'Audient, l'Omniscient.",
+            "explanationEn": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
@@ -144,6 +164,8 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ يُبْرِيكَ، وَمِنْ كُلِّ دَاءٍ يَشْفِيكَ، وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ، وَشَرِّ كُلِّ ذِي عَيْنٍ",
             "latin": "Bismillāhi yubrīk, wa min kulli dāʾin yashfīk, wa min sharri ḥāsidin idhā ḥasad, wa sharri kulli dhi ʿayn.",
             "explanationEs": "En el nombre de Allah, Él te sana y te cura de toda enfermedad, del mal del envidioso cuando envidia y del mal de todo poseedor de mal de ojo.",
+            "explanationFr": "Au nom d'Allah, Il te guérit et te soigne de toute maladie, du mal de l'envieux lorsqu'il envie et du mal de tout porteur de mauvais œil.",
+            "explanationEn": "In the name of Allah, He heals you and cures you of every illness, from the evil of the envier when he envies and from the evil of every possessor of the evil eye.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -155,10 +177,16 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ\nأَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ، وَأُحَاذِرُ",
             "latin": "Bismillāh.\nAʿūdhu bil-lāhi wa qudratihi min sharri mā ajidu, wa uḥādhir.",
             "explanationEs": "En el nombre de Allah.\nMe refugio en Allah y en Su poder del mal de lo que siento y de lo que temo.",
+            "explanationFr": "Au nom d'Allah.\nJe cherche refuge auprès d'Allah et de Sa puissance contre le mal de ce que je ressens et de ce que je crains.",
+            "explanationEn": "In the name of Allah.\nI seek refuge in Allah and in His power from the evil of what I feel and of what I fear.",
             "noteBefore": "يَضَعُ يَدَهُ عَلَى مَوْضِعِ الْأَلَمِ مِنْ جَسَدِهِ وَيَقُولُ «بِسْمِ اللَّهِ» ثَلَاثًا، ثُمَّ يَقُولُ سَبْعَ مَرَّاتٍ: «أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ، وَأُحَاذِرُ»",
             "noteBeforeEs": "Pon la mano sobre el lugar del dolor, di «Bismillāh» tres veces y luego repite siete veces la segunda frase.",
+            "noteBeforeFr": "Pose la main sur l'endroit douloureux, dis « Bismillāh » trois fois, puis répète sept fois la seconde phrase.",
+            "noteBeforeEn": "Place your hand on the place of pain, say “Bismillāh” three times, then repeat the second sentence seven times.",
             "note": "رَوَاهُ مُسْلِمٌ",
             "noteEs": "Muslim",
+            "noteFr": "Muslim",
+            "noteEn": "Muslim",
             "stages": [
               3,
               7
@@ -175,6 +203,8 @@ const ruqyahData = [
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
             "latin": "Aʿūdhu bi-kalimātillāhit-tāmmati, min kulli shayṭānin wa hāmmah, wa min kulli ʿaynin lāmmah.",
             "explanationEs": "Me refugio en las palabras perfectas de Allah contra todo demonio y criatura venenosa, y contra todo ojo dañino.",
+            "explanationFr": "Je cherche refuge auprès des paroles parfaites d'Allah contre tout démon et toute créature venimeuse, et contre tout œil nuisible.",
+            "explanationEn": "I seek refuge in the perfect words of Allah from every devil and venomous creature, and from every harmful eye.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -186,8 +216,12 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ، تُرْبَةُ أَرْضِنَا، بِرِيقَةِ بَعْضِنَا، يُشْفَى سَقِيمُنَا، بِإِذْنِ رَبِّنَا",
             "latin": "Bismillāh, turbatu arḍinā, bi-rīqati baʿḍinā, yushfā saqīmunā, bi-idhni rabbinā.",
             "explanationEs": "En el nombre de Allah. El polvo de nuestra tierra, con la saliva de algunos de nosotros, sanará a nuestro enfermo con el permiso de nuestro Señor. (Bujari y Muslim)",
+            "explanationFr": "Au nom d'Allah. La poussière de notre terre, avec la salive de certains d'entre nous, guérira notre malade avec la permission de notre Seigneur. (Bukhari et Muslim)",
+            "explanationEn": "In the name of Allah. The dust of our land, with the saliva of some of us, will heal our sick with the permission of our Lord. (Bukhari and Muslim)",
             "note": "رَوَاهُ الْبُخَارِيُّ وَمُسْلِمٌ",
             "noteEs": "Bujari y Muslim",
+            "noteFr": "Bukhari et Muslim",
+            "noteEn": "Bukhari and Muslim",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -199,6 +233,8 @@ const ruqyahData = [
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ، وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ.",
             "latin": "Aʿūdhu bi-kalimāti Allāhi at-tāmmāti min ghaḍabihi wa ʿiqābih, wa sharri ʿibādih, wa min hamazāti ash-shayāṭīni wa an yaḥḍurūn.",
             "explanationEs": "Me refugio en las palabras perfectas de Allah, de Su ira, de Su castigo, del mal de Sus siervos y de las incitaciones de los demonios y de que se presenten ante mí.",
+            "explanationFr": "Je cherche refuge dans les paroles parfaites d'Allah contre Sa colère, Son châtiment, le mal de Ses serviteurs, les incitations des démons et leur présence auprès de moi.",
+            "explanationEn": "I seek refuge in the perfect words of Allah from His anger, His punishment, the evil of His servants, and the promptings of the devils and their presence near me.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -210,10 +246,14 @@ const ruqyahData = [
             "text": "أَسْأَلُ اللَّهَ الْعَظِيمَ، رَبَّ الْعَرْشِ الْعَظِيمِ، أَنْ يَشْفِيَكَ",
             "latin": "Asʾalullāhal-ʿAẓīm, Rabbal-ʿarshil-ʿaẓīm, an yashfiyak.",
             "explanationEs": "Pido a Allah, el Grandioso, Señor del Trono grandioso, que te cure. (Siete veces al visitar al enfermo. Abu Dawud y At-Tirmidhi)",
+            "explanationFr": "Je demande à Allah l'Immense, Seigneur du Trône immense, de te guérir. (Sept fois lors de la visite d'un malade. Abu Dawud et At-Tirmidhi)",
+            "explanationEn": "I ask Allah the Mighty, Lord of the Mighty Throne, to cure you. (Seven times when visiting the sick. Abu Dawud and At-Tirmidhi)",
             "count": 7,
             "maxCount": 7,
             "note": "تُقَالُ سَبْعَ مَرَّاتٍ عِنْدَ عِيَادَةِ الْمَرِيضِ (رَوَاهُ أَبُو دَاوُدَ وَالتِّرْمِذِيُّ)",
             "noteEs": "Se dice siete veces al visitar a un enfermo (Abu Dawud y Tirmidhi)",
+            "noteFr": "À dire sept fois en rendant visite à un malade (Abou Dawoud et At-Tirmidhi)",
+            "noteEn": "Said seven times when visiting a sick person (Abu Dawud and Tirmidhi)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.opus"
             ]
@@ -230,6 +270,8 @@ const ruqyahData = [
             "text": "أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ، مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ",
             "latin": "Aʿūdhu billāhis-Samīʿil-ʿAlīmi minash-Shayṭānir-rajīm, min hamzihi wa nafkhihī wa nafthih.",
             "explanationEs": "Me refugio en Allah, el Omnioyente, el Omnisciente, contra el demonio maldito, de sus incitaciones, de su arrogancia y de sus susurros o hechizos.",
+            "explanationFr": "Je cherche refuge auprès d'Allah, l'Audient, l'Omniscient, contre le démon maudit, ses incitations, son orgueil et ses murmures ou ensorcellements.",
+            "explanationEn": "I seek refuge in Allah, the All-Hearing, the All-Knowing, from the accursed devil, from his incitements, his arrogance and his whisperings or spells.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -247,6 +289,8 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "سورة الفاتحة",
             "noteEs": "Sura Al-Fatiha",
+            "noteFr": "Sourate Al-Fatiha",
+            "noteEn": "Surah Al-Fatihah",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.opus"
             ]
@@ -262,6 +306,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآية 102",
             "noteEs": "Corán 2:102",
+            "noteFr": "Coran 2:102",
+            "noteEn": "Quran 2:102",
             "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus"
@@ -279,6 +325,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "آية الكرسي",
             "noteEs": "Ayat al-Kursi",
+            "noteFr": "Ayat al-Kursi (le Verset du Trône)",
+            "noteEn": "Ayat al-Kursi (the Throne Verse)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
             ]
@@ -294,6 +342,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
             "noteEs": "Corán 2:285-286",
+            "noteFr": "Coran 2:285-286",
+            "noteEn": "Quran 2:285-286",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
             ]
@@ -309,6 +359,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الأعراف الآيات 117-122",
             "noteEs": "Corán 7:117-122",
+            "noteFr": "Coran 7:117-122",
+            "noteEn": "Quran 7:117-122",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.opus"
             ]
@@ -324,6 +376,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة يونس الآيات 79-82",
             "noteEs": "Corán 10:79-82",
+            "noteFr": "Coran 10:79-82",
+            "noteEn": "Quran 10:79-82",
             "audioUrl": "",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.opus"
@@ -340,6 +394,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة طه من الآية 69",
             "noteEs": "Corán 20:69 (fragmento)",
+            "noteFr": "Coran 20:69 (extrait)",
+            "noteEn": "Quran 20:69 (excerpt)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.opus"
             ]
@@ -355,6 +411,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الكافرون",
             "noteEs": "Sura Al-Kafirun",
+            "noteFr": "Sourate Al-Kafiroun",
+            "noteEn": "Surah Al-Kafirun",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.opus"
             ]
@@ -370,6 +428,8 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الإخلاص",
             "noteEs": "Sura Al-Ikhlas",
+            "noteFr": "Sourate Al-Ikhlas",
+            "noteEn": "Surah Al-Ikhlas",
             "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
                     ]
@@ -385,6 +445,8 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الفلق",
             "noteEs": "Sura Al-Falaq",
+            "noteFr": "Sourate Al-Falaq",
+            "noteEn": "Surah Al-Falaq",
             "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
                     ]
@@ -400,6 +462,8 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الناس",
             "noteEs": "Sura An-Nas",
+            "noteFr": "Sourate An-Nas",
+            "noteEn": "Surah An-Nas",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
             ]
@@ -409,6 +473,8 @@ const ruqyahData = [
             "text": "اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
             "latin": "Allāhumma Rabban-nās, adhhibil-baʾs, ishfi wa Antash-Shāfī, lā shifāʾa illā shifāʾuk, shifāʾan lā yughādiru saqamā.",
             "explanationEs": "¡Oh Allah, Señor de los hombres! Haz desaparecer la enfermedad, sana pues Tú eres el Sanador; no hay sanación sino Tu sanación, una sanación que no deja dolencia alguna.",
+            "explanationFr": "Ô Allah, Seigneur des hommes ! Fais disparaître le mal, guéris, car Tu es le Guérisseur ; il n'y a de guérison que Ta guérison, une guérison qui ne laisse aucun mal.",
+            "explanationEn": "O Allah, Lord of mankind! Remove the affliction, heal, for You are the Healer; there is no healing except Your healing, a healing that leaves no illness.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -420,6 +486,8 @@ const ruqyahData = [
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
             "latin": "Aʿūdhu bi-kalimātillāhit-tāmmati, min kulli shayṭānin wa hāmmah, wa min kulli ʿaynin lāmmah.",
             "explanationEs": "Me refugio en las palabras perfectas de Allah contra todo demonio, criatura venenosa y contra todo mal de ojo pernicioso.",
+            "explanationFr": "Je cherche refuge auprès des paroles parfaites d'Allah contre tout démon, toute créature venimeuse et contre tout mauvais œil nuisible.",
+            "explanationEn": "I seek refuge in the perfect words of Allah from every devil, every venomous creature and every harmful evil eye.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -431,6 +499,8 @@ const ruqyahData = [
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
             "latin": "Aʿūdhu bi-kalimātillāhit-tāmmāti min sharri mā khalaq.",
             "explanationEs": "Me refugio en las palabras perfectas de Allah del mal de todo lo que ha creado.",
+            "explanationFr": "Je cherche refuge auprès des paroles parfaites d'Allah contre le mal de tout ce qu'Il a créé.",
+            "explanationEn": "I seek refuge in the perfect words of Allah from the evil of everything He has created.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -442,6 +512,8 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
             "latin": "Bismillāhil-ladhī lā yaḍurru maʿa ismihi shayʾun fīl-arḍi wa lā fīs-samāʾi wa Huwas-Samīʿul-ʿAlīm.",
             "explanationEs": "En el nombre de Allah, con cuyo nombre nada en la tierra ni en el cielo puede causar daño, y Él es el Omnioyente, el Omnisciente.",
+            "explanationFr": "Au nom d'Allah, avec le nom duquel rien sur la terre ni dans le ciel ne peut nuire, et Il est l'Audient, l'Omniscient.",
+            "explanationEn": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
@@ -453,6 +525,8 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِسْمِ اللَّهِ أَرْقِيكَ",
             "latin": "Bismillāhi arqīk, min kulli shayʾin yuʾdhīk, min sharri kulli nafsin aw ʿayni ḥāsid, Allāhu yashfīk, bismillāhi arqīk.",
             "explanationEs": "En el nombre de Allah te hago la ruqyah, contra todo lo que te perjudique, del mal de toda alma o del ojo de un envidioso, Allah te curará; en el nombre de Allah te hago la ruqyah.",
+            "explanationFr": "Au nom d'Allah je fais sur toi la ruqyah, contre tout ce qui te nuit, contre le mal de toute âme ou de l'œil d'un envieux ; Allah te guérira ; au nom d'Allah je fais sur toi la ruqyah.",
+            "explanationEn": "In the name of Allah I perform ruqyah for you, against everything that harms you, from the evil of every soul or the eye of an envier; Allah will heal you; in the name of Allah I perform ruqyah for you.",
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
@@ -464,6 +538,8 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ يُبْرِيكَ، وَمِنْ كُلِّ دَاءٍ يَشْفِيكَ، وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ، وَشَرِّ كُلِّ ذِي عَيْنٍ",
             "latin": "Bismillāhi yubrīk, wa min kulli dāʾin yashfīk, wa min sharri ḥāsidin idhā ḥasad, wa sharri kulli dhi ʿayn.",
             "explanationEs": "En el nombre de Allah, Él te sana y te cura de toda enfermedad, del mal del envidioso cuando envidia y del mal de todo poseedor de mal de ojo.",
+            "explanationFr": "Au nom d'Allah, Il te guérit et te soigne de toute maladie, du mal de l'envieux lorsqu'il envie et du mal de tout porteur de mauvais œil.",
+            "explanationEn": "In the name of Allah, He heals you and cures you of every illness, from the evil of the envier when he envies and from the evil of every possessor of the evil eye.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -475,10 +551,16 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ\nأَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ، وَأُحَاذِرُ",
             "latin": "Bismillāh.\nAʿūdhu bil-lāhi wa qudratihi min sharri mā ajidu, wa uḥādhir.",
             "explanationEs": "En el nombre de Allah.\nMe refugio en Allah y en Su poder del mal de lo que siento y de lo que temo.",
+            "explanationFr": "Au nom d'Allah.\nJe cherche refuge auprès d'Allah et de Sa puissance contre le mal de ce que je ressens et de ce que je crains.",
+            "explanationEn": "In the name of Allah.\nI seek refuge in Allah and in His power from the evil of what I feel and of what I fear.",
             "noteBefore": "يَضَعُ يَدَهُ عَلَى مَوْضِعِ الْأَلَمِ مِنْ جَسَدِهِ وَيَقُولُ «بِسْمِ اللَّهِ» ثَلَاثًا، ثُمَّ يَقُولُ سَبْعَ مَرَّاتٍ: «أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ، وَأُحَاذِرُ»",
             "noteBeforeEs": "Pon la mano sobre el lugar del dolor, di «Bismillāh» tres veces y luego repite siete veces la segunda frase.",
+            "noteBeforeFr": "Pose la main sur l'endroit douloureux, dis « Bismillāh » trois fois, puis répète sept fois la seconde phrase.",
+            "noteBeforeEn": "Place your hand on the place of pain, say “Bismillāh” three times, then repeat the second sentence seven times.",
             "note": "رَوَاهُ مُسْلِمٌ",
             "noteEs": "Muslim",
+            "noteFr": "Muslim",
+            "noteEn": "Muslim",
             "stages": [
               3,
               7
@@ -495,10 +577,14 @@ const ruqyahData = [
             "text": "أَسْأَلُ اللَّهَ الْعَظِيمَ، رَبَّ الْعَرْشِ الْعَظِيمِ، أَنْ يَشْفِيَكَ",
             "latin": "Asʾalullāhal-ʿAẓīm, Rabbal-ʿarshil-ʿaẓīm, an yashfiyak.",
             "explanationEs": "Pido a Allah, el Grandioso, Señor del Trono grandioso, que te cure. (Siete veces al visitar al enfermo. Abu Dawud y At-Tirmidhi)",
+            "explanationFr": "Je demande à Allah l'Immense, Seigneur du Trône immense, de te guérir. (Sept fois lors de la visite d'un malade. Abu Dawud et At-Tirmidhi)",
+            "explanationEn": "I ask Allah the Mighty, Lord of the Mighty Throne, to cure you. (Seven times when visiting the sick. Abu Dawud and At-Tirmidhi)",
             "count": 7,
             "maxCount": 7,
             "note": "تُقَالُ سَبْعَ مَرَّاتٍ عِنْدَ عِيَادَةِ الْمَرِيضِ (رَوَاهُ أَبُو دَاوُدَ وَالتِّرْمِذِيُّ)",
             "noteEs": "Se dice siete veces al visitar a un enfermo (Abu Dawud y Tirmidhi)",
+            "noteFr": "À dire sept fois en rendant visite à un malade (Abou Dawoud et At-Tirmidhi)",
+            "noteEn": "Said seven times when visiting a sick person (Abu Dawud and Tirmidhi)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.opus"
             ]
@@ -515,6 +601,8 @@ const ruqyahData = [
             "text": "أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ، مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ",
             "latin": "Aʿūdhu billāhis-Samīʿil-ʿAlīmi minash-Shayṭānir-rajīm, min hamzihi wa nafkhihī wa nafthih.",
             "explanationEs": "Me refugio en Allah, el Omnioyente, el Omnisciente, contra el demonio maldito, de sus incitaciones, de su arrogancia y de sus susurros o hechizos.",
+            "explanationFr": "Je cherche refuge auprès d'Allah, l'Audient, l'Omniscient, contre le démon maudit, ses incitations, son orgueil et ses murmures ou ensorcellements.",
+            "explanationEn": "I seek refuge in Allah, the All-Hearing, the All-Knowing, from the accursed devil, from his incitements, his arrogance and his whisperings or spells.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -532,6 +620,8 @@ const ruqyahData = [
             "maxCount": 7,
             "note": "سورة الفاتحة",
             "noteEs": "Sura Al-Fatiha",
+            "noteFr": "Sourate Al-Fatiha",
+            "noteEn": "Surah Al-Fatihah",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.opus"
             ]
@@ -547,6 +637,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآية 102",
             "noteEs": "Corán 2:102",
+            "noteFr": "Coran 2:102",
+            "noteEn": "Quran 2:102",
             "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus"
@@ -564,6 +656,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "آية الكرسي",
             "noteEs": "Ayat al-Kursi",
+            "noteFr": "Ayat al-Kursi (le Verset du Trône)",
+            "noteEn": "Ayat al-Kursi (the Throne Verse)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
             ]
@@ -579,6 +673,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
             "noteEs": "Corán 2:285-286",
+            "noteFr": "Coran 2:285-286",
+            "noteEn": "Quran 2:285-286",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
             ]
@@ -594,6 +690,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الأعراف الآيات 117-122",
             "noteEs": "Corán 7:117-122",
+            "noteFr": "Coran 7:117-122",
+            "noteEn": "Quran 7:117-122",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.opus"
             ]
@@ -609,6 +707,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة يونس الآيات 79-82",
             "noteEs": "Corán 10:79-82",
+            "noteFr": "Coran 10:79-82",
+            "noteEn": "Quran 10:79-82",
             "audioUrl": "",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.opus"
@@ -625,6 +725,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة طه من الآية 69",
             "noteEs": "Corán 20:69 (fragmento)",
+            "noteFr": "Coran 20:69 (extrait)",
+            "noteEn": "Quran 20:69 (excerpt)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.opus"
             ]
@@ -640,6 +742,8 @@ const ruqyahData = [
             "maxCount": 1,
             "note": "سورة الكافرون",
             "noteEs": "Sura Al-Kafirun",
+            "noteFr": "Sourate Al-Kafiroun",
+            "noteEn": "Surah Al-Kafirun",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.opus"
             ]
@@ -655,6 +759,8 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الإخلاص",
             "noteEs": "Sura Al-Ikhlas",
+            "noteFr": "Sourate Al-Ikhlas",
+            "noteEn": "Surah Al-Ikhlas",
             "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
                     ]
@@ -670,6 +776,8 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الفلق",
             "noteEs": "Sura Al-Falaq",
+            "noteFr": "Sourate Al-Falaq",
+            "noteEn": "Surah Al-Falaq",
             "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
                     ]
@@ -685,6 +793,8 @@ const ruqyahData = [
             "maxCount": 3,
             "note": "سورة الناس",
             "noteEs": "Sura An-Nas",
+            "noteFr": "Sourate An-Nas",
+            "noteEn": "Surah An-Nas",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
             ]
@@ -694,10 +804,14 @@ const ruqyahData = [
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
             "latin": "Aʿūdhu bi-kalimātillāhit-tāmmāti min sharri mā khalaq.",
             "explanationEs": "Me refugio en las palabras perfectas de Allah del mal de todo lo que ha creado.",
+            "explanationFr": "Je cherche refuge auprès des paroles parfaites d'Allah contre le mal de tout ce qu'Il a créé.",
+            "explanationEn": "I seek refuge in the perfect words of Allah from the evil of everything He has created.",
             "count": 3,
             "maxCount": 3,
             "note": "مَنْ نَزَلَ مَنْزِلًا فَقَالَهَا لَمْ يَضُرَّهُ شَيْءٌ حَتَّى يَرْتَحِلَ مِنْهُ (رَوَاهُ مُسْلِمٌ)",
             "noteEs": "Quien se detiene en un lugar y la dice, nada le dañará hasta que parta de él (Muslim)",
+            "noteFr": "Quiconque s’arrête en un lieu et la dit, rien ne lui nuira jusqu’à son départ (Muslim)",
+            "noteEn": "Whoever stops at a place and says it, nothing will harm him until he leaves it (Muslim)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya31.opus"
             ]
@@ -707,6 +821,8 @@ const ruqyahData = [
             "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
             "latin": "Bismillāhil-ladhī lā yaḍurru maʿa ismihi shayʾun fīl-arḍi wa lā fīs-samāʾi wa Huwas-Samīʿul-ʿAlīm.",
             "explanationEs": "En el nombre de Allah, con cuyo nombre nada en la tierra ni en el cielo puede causar daño, y Él es el Omnioyente, el Omnisciente.",
+            "explanationFr": "Au nom d'Allah, avec le nom duquel rien sur la terre ni dans le ciel ne peut nuire, et Il est l'Audient, l'Omniscient.",
+            "explanationEn": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
             "count": 3,
             "maxCount": 3,
             "audioUrls": [
@@ -718,6 +834,8 @@ const ruqyahData = [
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
             "latin": "Aʿūdhu bi-kalimātillāhit-tāmmati, min kulli shayṭānin wa hāmmah, wa min kulli ʿaynin lāmmah.",
             "explanationEs": "Me refugio en las palabras perfectas de Allah contra todo demonio, criatura venenosa y contra todo mal de ojo pernicioso.",
+            "explanationFr": "Je cherche refuge auprès des paroles parfaites d'Allah contre tout démon, toute créature venimeuse et contre tout mauvais œil nuisible.",
+            "explanationEn": "I seek refuge in the perfect words of Allah from every devil, every venomous creature and every harmful evil eye.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -729,10 +847,14 @@ const ruqyahData = [
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ الَّتِي لَا يُجَاوِزُهُنَّ بَرٌّ وَلَا فَاجِرٌ، مِنْ شَرِّ مَا خَلَقَ وَبَرَأَ وَذَرَأَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ، وَمِنْ شَرِّ مَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأَ فِي الْأَرْضِ، وَمِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ كُلِّ طَارِقٍ إِلَّا طَارِقًا يَطْرُقُ بِخَيْرٍ يَا رَحْمَنُ",
             "latin": "Aʿūdhu bi-kalimātillāhit-tāmmātil-latī lā yujāwizuhunna barrun wa lā fājir, min sharri mā khalaqa wa baraʾa wa dharaʾ, wa min sharri mā yanzilu minas-samāʾ, wa min sharri mā yaʿruju fīhā, wa min sharri mā dharaʾa fil-arḍ, wa min sharri mā yakhruju minhā, wa min sharri fitanil-layli wan-nahār, wa min sharri kulli ṭāriqin illā ṭāriqan yaṭruqu bi-khayr, yā Raḥmān.",
             "explanationEs": "Me refugio en las palabras perfectas de Allah, que ni el piadoso ni el malvado pueden traspasar, del mal de lo que Él ha creado, originado y multiplicado; del mal de lo que desciende del cielo y del mal de lo que asciende a él; del mal de lo que ha esparcido en la tierra y del mal de lo que sale de ella; del mal de las pruebas de la noche y del día, y del mal de todo visitante nocturno, salvo el que viene con el bien. ¡Oh, Compasivo!",
+            "explanationFr": "Je cherche refuge auprès des paroles parfaites d'Allah, que ni le pieux ni le pervers ne peuvent transgresser, contre le mal de ce qu'Il a créé, façonné et multiplié ; contre le mal de ce qui descend du ciel et le mal de ce qui y monte ; contre le mal de ce qu'Il a répandu sur la terre et le mal de ce qui en sort ; contre le mal des épreuves de la nuit et du jour, et le mal de tout visiteur nocturne, sauf celui qui vient avec le bien. Ô Miséricordieux !",
+            "explanationEn": "I seek refuge in the perfect words of Allah, which neither the pious nor the wicked can transgress, from the evil of what He has created, originated and multiplied; from the evil of what descends from the sky and the evil of what ascends to it; from the evil of what He has spread on the earth and the evil of what comes out of it; from the evil of the trials of the night and the day, and the evil of every night visitor, except one who comes with good. O Merciful One!",
             "count": 1,
             "maxCount": 1,
             "note": "دُعَاءٌ عَلَّمَهُ جِبْرِيلُ النَّبِيَّ ﷺ لَمَّا كَادَتْهُ الشَّيَاطِينُ (رَوَاهُ أَحْمَدُ)",
             "noteEs": "Súplica que Yibril enseñó al Profeta ﷺ cuando los demonios le tendieron trampas (Ahmad)",
+            "noteFr": "Invocation que Jibril enseigna au Prophète ﷺ lorsque les démons complotèrent contre lui (Ahmad)",
+            "noteEn": "A supplication Jibril taught the Prophet ﷺ when the devils plotted against him (Ahmad)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya52.opus"
             ]
