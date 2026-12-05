@@ -304,9 +304,9 @@
       function dd(label, el) { var d = mk('details', 'ah-dd'); d.appendChild(mk('summary', '', label)); d.appendChild(el); return d; }
       var _al = (typeof appLang !== 'undefined') ? appLang : 'es';
       var lblTr = _al === 'fr' ? 'Traduction' : _al === 'en' ? 'Translation' : 'Traducción', lblAr = _al === 'fr' ? 'Texte arabe' : _al === 'en' ? 'Arabic text' : 'Texto árabe';
-      if (es && c.latin) card.appendChild(mk('div', 'adab-latin latin-text-style', c.latin));
+      if (es && c.latin) card.appendChild(mk('div', 'adab-latin latin-text-style ah-center', c.latin));
       if (es) {
-        var esEl = mk('div', 'adab-es es-text-style'); linkedText(esEl, X(c.es), (c.linksEs || []).map(function (l) { return { phrase: X(l.phrase), show: X(l.show), sura: l.sura }; })); 
+        var esEl = mk('div', 'adab-es es-text-style ah-center'); linkedText(esEl, X(c.es), (c.linksEs || []).map(function (l) { return { phrase: X(l.phrase), show: X(l.show), sura: l.sura }; })); 
         card.appendChild(c.latin ? dd(lblTr, esEl) : esEl);
         card.appendChild(dd(lblAr, arEl));
       } else card.appendChild(arEl);
