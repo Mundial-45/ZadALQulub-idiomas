@@ -10,6 +10,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ ٢٠١﴾",
       "latin": "❝Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāban-nār.❞",
       "explanationEs": "¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego. (2:201) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Give us in this world that which is good and in the Hereafter that which is good, and save us from the torment of the Fire! (2:201) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Puisses-Tu nous accorder un bienfait en ce bas monde et un bienfait dans l’autre monde, et nous préserver du supplice du Feu ! (2:201) — Traduction de Fondation Montada",
       "note": "سورة البقرة من الآية 201",
       "noteEs": "Corán 2:201 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-201.opus"]
@@ -19,6 +21,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٥٠﴾",
       "latin": "❝Rabbanā afrigh ʿalaynā ṣabran wa thabbit aqdāmanā wanṣurnā ʿalal-qawmil-kāfirīn.❞",
       "explanationEs": "¡Señor nuestro! Danos paciencia, mantennos firmes y concédenos la victoria sobre los que niegan la verdad. (2:250) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Pour forth on us patience, and set firm our feet and make us victorious over the disbelieving people. (2:250) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Déverse sur nous la patience, raffermis nos pas et fais-nous triompher du peuple mécréant ! (2:250) — Traduction de Fondation Montada",
       "note": "سورة البقرة من الآية 250",
       "noteEs": "Corán 2:250 (fragmento)",
       "audioUrls": [
@@ -30,6 +34,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
       "latin": "❝Rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā. Rabbanā wa lā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalal-ladhīna min qablinā. Rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih, waʿfu ʿannā waghfir lanā warḥamnā. Anta Mawlānā fanṣurnā ʿalal-qawmil-kāfirīn.❞",
       "explanationEs": "¡Señor nuestro! No nos castigues si olvidamos o cometemos un error. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo superior a lo que podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, concédenos el triunfo sobre los que niegan la verdad. (2:286) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Punish us not if we forget or fall into error, our Lord! Lay not on us a burden like that which You did lay on those before us (Jews and Christians); our Lord! Put not on us a burden greater than we have strength to bear. Pardon us and grant us Forgiveness. Have mercy on us. You are our Maulâ (Patron, Supporter and Protector, etc.) and give us victory over the disbelieving people. (2:286) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Ne nous en veux pas si nous avons oublié ou failli ! Seigneur ! Ne nous fais pas porter le fardeau dont Tu as chargé ceux qui nous ont précédés. Seigneur ! Ne nous fais pas supporter au-delà de nos capacités. Veuille nous accorder Ta clémence, pardonne-nous et accueille-nous dans Ton (infinie) miséricorde. Tu es Notre Maître, fais-nous donc triompher du peuple mécréant ! (2:286) — Traduction de Fondation Montada",
       "note": "سورة البقرة من الآية 286",
       "noteEs": "Corán 2:286 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-286.opus"]
@@ -48,6 +54,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوۡمٖ لَّا رَيۡبَ فِيهِۚ إِنَّ ٱللَّهَ لَا يُخۡلِفُ ٱلۡمِيعَادَ ٩﴾",
       "latin": "❝Rabbanā innaka jāmiʿu n-nāsi li-yawmin lā rayba fīh, innallāha lā yukhliful-mīʿād.❞",
       "explanationEs": "¡Señor nuestro! [Atestiguamos que] Tú reunirás a los seres humanos para un Día ineludible. Dios no falta jamás a Su promesa”. (3:9) — Traducción de Isa García",
+      "explanationEn": "\"Our Lord! Verily, it is You Who will gather mankind together on the Day about which there is no doubt. Verily, Allâh never breaks His Promise\". (3:9) — Translation by Hilali-Khan",
+      "explanationFr": "Seigneur ! Tu rassembleras les hommes en un jour dont l’avènement ne fait absolument aucun doute. Allah ne manque jamais à Ses promesses. » (3:9) — Traduction de Rashid Maash",
       "note": "سورة آل عمران الآية 9",
       "noteEs": "Corán 3:9",
       "audioUrls": [
@@ -59,6 +67,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ ١٦﴾",
       "latin": "❝Rabbanā innanā āmannā faghfir lanā dhunūbanā wa qinā ʿadhāban-nār.❞",
       "explanationEs": "¡Señor nuestro! Creemos en Ti. Perdónanos nuestros pecados y líbranos del castigo del Fuego. (3:16) — Traducción de Isa García",
+      "explanationEn": "Our Lord! We have indeed believed, so forgive us our sins and save us from the punishment of the Fire. (3:16) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Ô Seigneur ! Nous avons cru ! Alors pardonne-nous nos péchés et préserve-nous du supplice du Feu ! (3:16) — Traduction de Fondation Montada",
       "note": "سورة آل عمران من الآية 16",
       "noteEs": "Corán 3:16 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-016.opus"]
@@ -68,6 +78,8 @@ const adyaData = [
       "text": "﴿قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ٣٨﴾",
       "latin": "❝Qāla Rabbi hab lī min ladunka dhurriyyatan ṭayyibah, innaka Samīʿud-duʿāʾ.❞",
       "explanationEs": "Dijo: ¡Señor mío! Concédeme una descendencia piadosa, Tú escuchas los ruegos. (3:38) — Traducción de Isa García",
+      "explanationEn": "O my Lord! Grant me from You, a good offspring. You are indeed the All-Hearer of invocation. (3:38) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Donne-moi une bonne descendance, car c’est Toi Qui Entends Toute prière ! (3:38) — Traduction de Fondation Montada",
       "note": "سورة آل عمران من الآية 38",
       "noteEs": "Corán 3:38 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-038.opus"]
@@ -86,6 +98,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا ذُنُوبَنَا وَإِسۡرَافَنَا فِيٓ أَمۡرِنَا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ١٤٧﴾",
       "latin": "❝Rabbanā ghfir lanā dhunūbanā wa isrāfanā fī amrinā wa thabbit aqdāmanā wanṣurnā ʿalal-qawmil-kāfirīn.❞",
       "explanationEs": "¡Señor nuestro! Perdona nuestros pecados y nuestros excesos. Afirma nuestros pasos y concédenos el triunfo sobre los que rechazan la verdad. (3:147) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Forgive us our sins and our transgressions (in keeping our duties to You), establish our feet firmly, and give us victory over the disbelieving folk. (3:147) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Ô Seigneur ! Pardonne-nous nos péchés et nos excès dans notre comportement, affermis nos pas et fais-nous triompher des peuples mécréants. (3:147) — Traduction de Fondation Montada",
       "note": "سورة آل عمران من الآية 147",
       "noteEs": "Corán 3:147 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-147.opus"]
@@ -95,6 +109,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ١٩١ رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ ١٩٢ رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ١٩٣ رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ ١٩٤﴾",
       "latin": "❝Rabbanā mā khalaqta hādhā bāṭilan, subḥānaka fa-qinā ʿadhāban-nār. Rabbanā innaka man tudkhilin-nāra faqad akhzaytahū wa mā liẓ-ẓālimīna min anṣār. Rabbanā innanā samiʿnā munādiyan yunādī lil-īmāni an āminū bi-rabbikum fa-āmannā. Rabbanā faghfir lanā dhunūbanā wa kaffir ʿannā sayyiʾātinā wa tawaffanā maʿal-abrār. Rabbanā wa ātinā mā waʿadtanā ʿalā rusulika wa lā tukhzinā yawmal-qiyāmah, innaka lā tukhliful-mīʿād.❞",
       "explanationEs": "¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego. ¡Señor nuestro! A quien condenes al Fuego lo habrás deshonrado, y los opresores no tendrán quién los auxilie. ¡Señor nuestro! Hemos oído a quien convocaba a la fe, diciendo: ‘Crean en su Señor’, y creímos. ¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos. ¡Señor nuestro! Concédenos lo que has prometido a través de Tus Mensajeros y no nos humilles el Día de la Resurrección. Tú no faltas a Tu promesa. (3:191-194) — Traducción de Isa García",
+      "explanationEn": "Our Lord! You have not created (all) this without purpose, glory to You! (Exalted are You above all that they associate with You as partners). Give us salvation from the torment of the Fire. Our Lord! Verily, whom You admit to the Fire, indeed, You have disgraced him; and never will the Zâlimûn (polytheists and wrong-doers) find any helpers. Our Lord! Verily, we have heard the call of one (Muhammad ﷺ) calling to Faith: ‘Believe in your Lord,’ and we have believed. Our Lord! Forgive us our sins and expiate from us our evil deeds, and make us die (in the state of righteousness) along with Al-Abrâr (the pious believers of Islamic Monotheism). Our Lord! Grant us what You promised unto us through Your Messengers and disgrace us not on the Day of Resurrection, for You never break (Your) Promise. (3:191-194) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Tu n’as point créé tout cela en pure perte. Gloire Te soit rendue ! Préserve-nous donc du supplice du Feu ! Seigneur ! Celui que Tu fais entrer dans le Feu, Tu l’as marqué d’infamie. Et aux injustes, personne ne porte secours. Seigneur ! Nous avons entendu quelqu’un appeler à la foi : “Croyez en votre Seigneur.” Et nous avons cru. Seigneur ! Pardonne alors nos péchés, rachète nos méfaits et, quand nous serons morts, reçois-nous avec les vertueux. Seigneur ! Accorde-nous ce que Tu nous as promis par le biais de Tes Messagers. Ne nous couvre pas d’opprobre au Jour de la Résurrection, car Tu ne manques jamais à Ta promesse ! (3:191-194) — Traduction de Fondation Montada",
       "note": "سورة آل عمران من الآيات 191-194",
       "noteEs": "Corán 3:191-194 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-191-194.opus"]
@@ -104,6 +120,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ ءَامَنَّا فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ ٨٣﴾",
       "latin": "❝Rabbanā āmannā fa-ktubnā maʿash-shāhidīn.❞",
       "explanationEs": "¡Señor nuestro! Creemos, cuéntanos entre quienes dan testimonio [de la verdad del Islam]. (5:83) — Traducción de Isa García",
+      "explanationEn": "Our Lord! We believe; so write us down among the witnesses. (5:83) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Nous avons cru, inscris-nous alors parmi les témoins. (5:83) — Traduction de Fondation Montada",
       "note": "سورة المائدة من الآية 83",
       "noteEs": "Corán 5:83 (fragmento)",
       "audioUrls": [
@@ -115,6 +133,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ ٢٣﴾",
       "latin": "❝Rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.❞",
       "explanationEs": "¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos. (7:23) — Traducción de Isa García",
+      "explanationEn": "Our Lord! We have wronged ourselves. If You forgive us not, and bestow not upon us Your Mercy, we shall certainly be of the losers. (7:23) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Ô Seigneur ! répondirent-ils, nous nous sommes lésés nous-mêmes, et si Tu ne nous pardonnes pas et refuses de nous accorder Ta miséricorde, nous serons certainement du nombre des perdants. (7:23) — Traduction de Fondation Montada",
       "note": "سورة الأعراف من الآية 23",
       "noteEs": "Corán 7:23 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.opus"]
@@ -124,6 +144,8 @@ const adyaData = [
       "text": "﴿قَالُواْ رَبَّنَا لَا تَجۡعَلۡنَا مَعَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ ٤٧﴾",
       "latin": "❝Qālū Rabbanā lā tajʿalnā maʿal-qawmiẓ-ẓālimīn.❞",
       "explanationEs": "Dijeron: ¡Señor nuestro! No nos juntes con la gente que cometió injusticias. (7:47) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Place us not with the people who are Zâlimûn (polytheists and wrong-doers). (7:47) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Ô Seigneur ! Ne nous mets pas avec les gens injustes. (7:47) — Traduction de Fondation Montada",
       "note": "سورة الأعراف من الآية 47",
       "noteEs": "Corán 7:47 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-047.opus"]
@@ -133,6 +155,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَتَوَفَّنَا مُسۡلِمِينَ ١٢٦﴾",
       "latin": "❝Rabbanā afrigh ʿalaynā ṣabran wa tawaffanā muslimīn.❞",
       "explanationEs": "¡Señor nuestro! Danos paciencia y haznos morir musulmanes, sometidos a Ti. (7:126) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Pour out on us patience, and cause us to die as Muslims. (7:126) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Emplis-nous de patience et fais-nous mourir en parfaits Soumis. (7:126) — Traduction de Fondation Montada",
       "note": "سورة الأعراف من الآية 126",
       "noteEs": "Corán 7:126 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-126.opus"]
@@ -153,6 +177,8 @@ const adyaData = [
       "text": "﴿عَلَى ٱللَّهِ تَوَكَّلۡنَا رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلۡقَوۡمِ ٱلظَّٰلِمِينَ ٨٥ وَنَجِّنَا بِرَحۡمَتِكَ مِنَ ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٨٦﴾",
       "latin": "❝ʿalallāhi tawakkalnā. Rabbanā lā tajʿalnā fitnatan lil-qawmiẓ-ẓālimīn, wa najjinā bi-raḥmatika minal-qawmil-kāfirīn.❞",
       "explanationEs": "En Allah nos encomendamos. ¡Señor nuestro! No permitas que los opresores nos sometan a una prueba y sálvanos, por Tu misericordia, de la gente que se niega a creer. (10:85-86) — Traducción de Isa García",
+      "explanationEn": "In Allâh we put our trust. Our Lord! Make us not a trial for the folk who are Zâlimûn (polytheists and wrong-doers) (i.e. do not make them overpower us). And save us by Your Mercy from the disbelieving folk. (10:85-86) — Translation by Al-Hilali & Khan",
+      "explanationFr": "C’est à Allah que nous nous en remettons. Seigneur ! Ne nous livre pas en proie aux gens injustes ! Et sauve-nous par Ta miséricorde du peuple mécréant ! (10:85-86) — Traduction de Fondation Montada",
       "note": "سورة يونس من الآيات 85-86",
       "noteEs": "Corán 10:85-86 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-085-086.opus"]
@@ -162,6 +188,8 @@ const adyaData = [
       "text": "﴿رَبِّ إِنِّيٓ أَعُوذُ بِكَ أَنۡ أَسۡـَٔلَكَ مَا لَيۡسَ لِي بِهِۦ عِلۡمٞۖ وَإِلَّا تَغۡفِرۡ لِي وَتَرۡحَمۡنِيٓ أَكُن مِّنَ ٱلۡخَٰسِرِينَ ٤٧﴾",
       "latin": "❝Rabbi innī aʿūdhu bika an asʾalaka mā laysa lī bihī ʿilm, wa illā taghfir lī wa tarḥamnī akun minal-khāsirīn.❞",
       "explanationEs": "¡Señor mío! Me refugio en Ti de pedirte algo de lo que no tengo conocimiento. Si no me perdonas y tienes misericordia de mí, seré de los perdedores. (11:47) — Traducción de Isa García",
+      "explanationEn": "O my Lord! I seek refuge with You from asking You that of which I have no knowledge. And unless You forgive me and have Mercy on me, I will indeed be one of the losers. (11:47) — Translation by Al-Hilali & Khan",
+      "explanationFr": "J’en appelle à Toi, Seigneur, pour me préserver des questions à propos de choses dont je n’ai pas connaissance. Si Tu ne m’accordes pas Ton pardon et Ta grâce, je serai du nombre des perdants. (11:47) — Traduction de Fondation Montada",
       "note": "سورة هود من الآية 47",
       "noteEs": "Corán 11:47 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q011-047.opus"]
@@ -171,6 +199,8 @@ const adyaData = [
       "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠﴾",
       "latin": "❝Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ.❞",
       "explanationEs": "¡Señor mío! Haz que tanto mis descendientes como yo seamos fervientes practicantes de la oración. ¡Señor nuestro! Concédeme esta súplica. (14:40) — Traducción de Isa García",
+      "explanationEn": "\"O my Lord! Make me one who performs As-Salât (Iqâmat-as-Salât ), and (also) from my offspring, our Lord! And accept my invocation. (14:40) — Translation by Hilali-Khan",
+      "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation. (14:40) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم الآية 40",
       "noteEs": "Corán 14:40",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.opus"]
@@ -180,6 +210,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       "latin": "❝Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.❞",
       "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”. (14:41) — Traducción de Isa García",
+      "explanationEn": "\"Our Lord! Forgive me and my parents, and (all) the believers on the Day when the reckoning will be established.\" (14:41) — Translation by Hilali-Khan",
+      "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. » (14:41) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم الآية 41",
       "noteEs": "Corán 14:41",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"]
@@ -189,6 +221,8 @@ const adyaData = [
       "text": "﴿رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا ٨٠﴾",
       "latin": "❝Rabbi adkhilnī mudkhala ṣidqin wa akhrijnī mukhraja ṣidqin wajʿal lī min ladunka sulṭānan-naṣīrā.❞",
       "explanationEs": "¡Señor mío! Haz que mi entrada y mi salida sean sinceras, y concédeme una autoridad que me auxilie. (17:80) — Traducción de Isa García",
+      "explanationEn": "My Lord! Let my entry (to the city of Al-Madinah) be good, and (likewise) my exit (from the city of Makkah) be good. And grant me from You an authority to help me (or a firm sign or a proof). (17:80) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Veuille me faire entrer d’une entrée heureuse et me faire sortir d’une sortie (tout aussi) heureuse. Fais que me soient accordés, de Ta part, pouvoir et soutien. (17:80) — Traduction de Fondation Montada",
       "note": "سورة الإسراء من الآية 80",
       "noteEs": "Corán 17:80 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-080.opus"]
@@ -198,6 +232,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةٗ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدٗا ١٠﴾",
       "latin": "❝Rabbanā ātinā min ladunka raḥmatan wa hayyiʾ lanā min amrinā rashadā.❞",
       "explanationEs": "¡Señor nuestro! Concédenos una misericordia de Tu parte y facilita nuestro asunto con rectitud. (18:10) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Bestow on us mercy from Yourself, and facilitate for us our affair in the right way! (18:10) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Donne-nous de Ta part une miséricorde et assure pour nous la voie de la droiture. (18:10) — Traduction de Fondation Montada",
       "note": "سورة الكهف من الآية 10",
       "noteEs": "Corán 18:10 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q018-010.opus"]
@@ -207,6 +243,8 @@ const adyaData = [
       "text": "﴿رَبِّ ٱشۡرَحۡ لِي صَدۡرِي ٢٥ وَيَسِّرۡ لِيٓ أَمۡرِي ٢٦ وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي ٢٧ يَفۡقَهُواْ قَوۡلِي ٢٨﴾",
       "latin": "❝Rabbish-raḥ lī ṣadrī, wa yassir lī amrī, waḥ-lul ʿuqdatam-min-lisānī, yafqahū qawlī.❞",
       "explanationEs": "¡Señor mío! Abre mi corazón, facilítame mi misión, desata el nudo de mi lengua para que comprendan mis palabras. (20:25-28) — Traducción de Isa García",
+      "explanationEn": "O my Lord! Open for me my chest (grant me self-confidence, contentment, and boldness). And ease my task for me; And loose the knot (the defect) from my tongue, (i.e. remove the incorrectness from my speech) That they understand my speech. (20:25-28) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Fais que ma poitrine s’ouvre (à Ta révélation) ! Rends ma mission facile. Défais le nœud (qui lie) ma langue, afin qu’ils comprennent ce que je (leur) dis. (20:25-28) — Traduction de Fondation Montada",
       "note": "سورة طه من الآيات 25-28",
       "noteEs": "Corán 20:25-28 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-025-028.opus"]
@@ -216,6 +254,8 @@ const adyaData = [
       "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا ١١٤﴾",
       "latin": "❝Fa-taʿālā Allāhu al-Maliku al-Ḥaqq, wa lā taʿjal bil-Qurʾāni min qabli an yuqḍā ilayka waḥyuh, wa qul Rabbi zidnī ʿilmā.❞",
       "explanationEs": "¡Exaltado sea Dios! El único Soberano real. No te adelantes [¡Oh, Mujámmad!] a repetir lo que te es revelado del Corán hasta que [el ángel Gabriel] concluya [de recitarlo], y di: “¡Señor mío! Acrecienta mi conocimiento”. (20:114) — Traducción de Isa García",
+      "explanationEn": "Then High above all be Allâh, the True King. And be not in haste (O Muhammad صلى الله عليه وسلم) with the Qur’ân before its revelation is completed to you, and say: \"My Lord! Increase me in knowledge.\" (20:114) — Translation by Hilali-Khan",
+      "explanationFr": "Exalté soit Allah, le seul et véritable Souverain. Ne répète pas avec empressement le Coran qui t’est révélé avant que sa récitation ne soit achevée. Et dis : « Veuille, Seigneur, accroître mon savoir ! » (20:114) — Traduction de Rashid Maash",
       "note": "سورة طه الآية 114",
       "noteEs": "Corán 20:114",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-114.opus"]
@@ -225,6 +265,8 @@ const adyaData = [
       "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       "latin": "❝lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.❞",
       "explanationEs": "No hay otra divinidad excepto Tú. ¡Glorificado seas! En verdad, he sido de los injustos. (21:87) — Traducción de Isa García",
+      "explanationEn": "Lâ ilâha illâ Anta [none has the right to be worshipped but You (O, Allâh)], Glorified (and Exalted) be You [above all that (evil) they associate with You]! Truly, I have been of the wrong-doers. (21:87) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Il n’est point d’autre divinité que Toi, gloire Te soit rendue, j’étais certes du nombre des injustes ! (21:87) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء من الآية 87",
       "noteEs": "Corán 21:87 (fragmento)",
       "audioUrls": [
@@ -236,6 +278,8 @@ const adyaData = [
       "text": "﴿رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ ٨٩﴾",
       "latin": "❝Rabbi lā tadharnī fardan wa Anta khayrul-wārithīn.❞",
       "explanationEs": "¡Señor mío! No me dejes solo [sin descendencia], aunque Tú eres el mejor de los herederos. (21:89) — Traducción de Isa García",
+      "explanationEn": "O My Lord! Leave me not single (childless), though You are the Best of the inheritors. (21:89) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, ne me laisse pas seul (sans descendance), Toi le meilleur des héritiers ! (21:89) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء من الآية 89",
       "noteEs": "Corán 21:89 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-089.opus"]
@@ -245,6 +289,8 @@ const adyaData = [
       "text": "﴿رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ ٩٧ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ ٩٨﴾",
       "latin": "❝Rabbi aʿūdhu bika min hamazātish-shayāṭīn, wa aʿūdhu bika rabbi an yaḥḍurūn.❞",
       "explanationEs": "¡Señor mío! Me refugio en Ti de las sugestiones de los demonios y me refugio en Ti, Señor mío, de que se presenten ante mí. (23:97-98) — Traducción de Isa García",
+      "explanationEn": "My Lord! I seek refuge with You from the whisperings (suggestions) of the Shayâtîn (devils). And I seek refuge with You, My Lord! lest they should come near me. (23:97-98) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, je cherche refuge auprès de Toi contre les suggestions des démons. Et je cherche refuge auprès de Toi, Seigneur, contre leur présence ! (23:97-98) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون من الآيات 97-98",
       "noteEs": "Corán 23:97-98 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-097-098.opus"]
@@ -254,6 +300,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١٠٩﴾",
       "latin": "❝Rabbanā āmannā faghfir lanā warḥamnā wa Anta khayrur-rāḥimīn.❞",
       "explanationEs": "¡Señor nuestro! Creemos; perdónanos y ten misericordia de nosotros, pues Tú eres el mejor de los misericordiosos. (23:109) — Traducción de Isa García",
+      "explanationEn": "Our Lord! We believe, so forgive us, and have mercy on us, for You are the Best of all who show mercy! (23:109) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, nous avons cru, pardonne-nous donc (nos péchés) et fais-nous miséricorde, car Tu es le Meilleur des miséricordieux. (23:109) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون من الآية 109",
       "noteEs": "Corán 23:109 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-109.opus"]
@@ -263,6 +311,8 @@ const adyaData = [
       "text": "﴿رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١١٨﴾",
       "latin": "❝Rabbi ghfir warḥam wa Anta khayrur-rāḥimīn.❞",
       "explanationEs": "¡Señor mío! Perdona y ten misericordia, pues Tú eres el mejor de los misericordiosos. (23:118) — Traducción de Isa García",
+      "explanationEn": "My Lord! Forgive and have mercy, for You are the Best of those who show mercy! (23:118) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, pardonne et fais miséricorde : Tu es le Meilleur des miséricordieux. (23:118) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون من الآية 118",
       "noteEs": "Corán 23:118 (fragmento)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-118.opus"]
@@ -272,6 +322,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا ٦٥ إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا ٦٦﴾",
       "latin": "❝Rabbanā-ṣrif ʿannā ʿadhāba jahannam, inna ʿadhābahā kāna gharāmā, innahā sāʾat mustaqarran wa muqāmā.❞",
       "explanationEs": "¡Señor nuestro! Sálvanos del castigo del Infierno, porque su castigo será permanente, será una morada terrible y un mal destino. (25:65-66) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Avert from us the torment of Hell. Verily its torment is ever an inseparable, permanent punishment.\" Evil indeed it (Hell) is as an abode and as a place to rest in. (25:65-66) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, évite-nous le supplice de la Géhenne , car son supplice est infini. Quel horrible lieu de retraite et quel affreux séjour ! (25:65-66) — Traduction de Fondation Montada",
       "note": "سورة الفرقان من الآيات 65-66",
       "noteEs": "Corán 25:65-66 (fragmento)",
       "audioUrls": [
@@ -283,6 +335,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا وَسِعۡتَ كُلَّ شَيۡءٖ رَّحۡمَةٗ وَعِلۡمٗا فَٱغۡفِرۡ لِلَّذِينَ تَابُواْ وَٱتَّبَعُواْ سَبِيلَكَ وَقِهِمۡ عَذَابَ ٱلۡجَحِيمِ ٧ رَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ ٨ وَقِهِمُ ٱلسَّيِّـَٔاتِۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوۡمَئِذٖ فَقَدۡ رَحِمۡتَهُۥۚ وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ ٩﴾",
       "latin": "❝Rabbanā wasiʿta kulla shayʾin raḥmatan wa ʿilman fa-ghfir lilladhīna tābū wattabaʿū sabīlaka wa qihim ʿadhābal-jaḥīm. Rabbanā wa adkhilhum jannāti ʿadninil-latī waʿattahum wa man ṣalaḥa min ābāʾihim wa azwājihim wa dhurriyyātihim, innaka antal-ʿAzīzul-Ḥakīm. Wa qihimus-sayyiʾāt, wa man taqis-sayyiʾāti yawmaʾidhin faqad raḥimtah, wa dhālika huwal-fawzul-ʿaẓīm.❞",
       "explanationEs": "¡Señor nuestro! Tú lo abarcas todo con Tu misericordia y sabiduría. Perdona a quienes se arrepienten y siguen Tu camino, y presérvalos del castigo del Fuego. ¡Señor nuestro! E introdúcelos en los Jardines del Edén que les prometiste, junto a sus padres, esposas y descendientes que fueron piadosos y creyentes. Tú eres el Poderoso, el Sabio. Y presérvalos de las malas obras; a quien Tú preserves de las malas obras ese día, ya le habrás concedido Tu misericordia. Ese es el gran triunfo. (40:7-9) — Traducción de Isa García",
+      "explanationEn": "Our Lord! You comprehend all things in mercy and knowledge, so forgive those who repent and follow Your Way, and save them from the torment of the blazing Fire! Our Lord! And make them enter the ‘Adn (Eden) Paradise (everlasting Gardens) which you have promised them - and to the righteous among their fathers, their wives, and their offspring! Verily, You are the All-Mighty, the All-Wise. And save them from (the punishment, for what they did of) the sins, and whomsoever You save from (the punishment for what he did of) the sins (i.e. pardon him) that Day, him verily, You have taken into mercy. And that is the supreme success. (40:7-9) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, Tu embrasses Toute chose par Ta miséricorde et par Ta science. Pardonne donc à ceux qui se sont repentis et ont suivi Ton chemin ! Et veuille les préserver du supplice de la Fournaise. Fais-les entrer, Seigneur, dans les Jardins d’Éden que Tu leur as promis, accompagnés des vertueux parmi leurs pères, leurs conjoints et leurs descendants. Tu es certes le Tout-Puissant, le Sage. Veuille les préserver (des conséquences) de leurs méfaits, car celui que Tu préserveras ce jour-là des (conséquences) de ses méfaits, Tu l’auras accueilli dans Ta miséricorde. Tel est le succès suprême ! (40:7-9) — Traduction de Fondation Montada",
       "note": "سورة غافر 7-9",
       "noteEs": "Corán 40:7-9",
       "audioUrls": [
@@ -294,6 +348,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ ١٠﴾",
       "latin": "❝Rabbanā-ghfir lanā wa li-ikhwāninal-ladhīna sabaqūnā bil-īmān, wa lā tajʿal fī qulūbinā ghillan lilladhīna āmanū, rabbanā innaka Raʾūfun Raḥīm.❞",
       "explanationEs": "¡Señor nuestro! Perdónanos, a nosotros y a nuestros hermanos que nos han precedido en la fe. No infundas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro!, Tú eres Compasivo, Misericordioso. (59:10) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Forgive us and our brethren who have preceded us in Faith, and put not in our hearts any hatred against those who have believed. Our Lord! You are indeed full of kindness, Most Merciful. (59:10) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, veuille nous pardonner, ainsi qu’à nos frères qui nous ont précédés dans la foi ! Ne mets point de rancune dans nos cœurs envers ceux qui ont cru ! Seigneur, Tu es si Compatissant et Tout Miséricordieux ! (59:10) — Traduction de Fondation Montada",
       "note": "سورة الحشر من الآية 10",
       "noteEs": "Corán 59:10 (fragmento)",
       "audioUrls": [
@@ -748,6 +804,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ ٢٣﴾",
       "latin": "❝Rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.❞",
       "explanationEs": "¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos. (7:23) — Traducción de Isa García",
+      "explanationEn": "Our Lord! We have wronged ourselves. If You forgive us not, and bestow not upon us Your Mercy, we shall certainly be of the losers. (7:23) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Ô Seigneur ! répondirent-ils, nous nous sommes lésés nous-mêmes, et si Tu ne nous pardonnes pas et refuses de nous accorder Ta miséricorde, nous serons certainement du nombre des perdants. (7:23) — Traduction de Fondation Montada",
       "note": "سورة الأعراف 23",
       "noteEs": "Corán 7:23",
       "audioUrls": [
@@ -759,6 +817,8 @@ const adyaData = [
       "text": "﴿رَبِّ إِنِّيٓ أَعُوذُ بِكَ أَنۡ أَسۡـَٔلَكَ مَا لَيۡسَ لِي بِهِۦ عِلۡمٞۖ وَإِلَّا تَغۡفِرۡ لِي وَتَرۡحَمۡنِيٓ أَكُن مِّنَ ٱلۡخَٰسِرِينَ ٤٧﴾",
       "latin": "❝Rabbi innī aʿūdhu bika an asʾalaka mā laysa lī bihī ʿilm, wa illā taghfir lī wa tarḥamnī akun minal-khāsirīn.❞",
       "explanationEs": "¡Señor mío! Me refugio en Ti de pedirte algo de lo que no tengo conocimiento. Si no me perdonas y tienes misericordia de mí, seré de los perdedores. (11:47) — Traducción de Isa García",
+      "explanationEn": "O my Lord! I seek refuge with You from asking You that of which I have no knowledge. And unless You forgive me and have Mercy on me, I will indeed be one of the losers. (11:47) — Translation by Al-Hilali & Khan",
+      "explanationFr": "J’en appelle à Toi, Seigneur, pour me préserver des questions à propos de choses dont je n’ai pas connaissance. Si Tu ne m’accordes pas Ton pardon et Ta grâce, je serai du nombre des perdants. (11:47) — Traduction de Fondation Montada",
       "note": "سورة هود 47",
       "noteEs": "Corán 11:47",
       "audioUrls": [
@@ -770,6 +830,8 @@ const adyaData = [
       "text": "﴿رَّبِّ أَنزِلۡنِي مُنزَلٗا مُّبَارَكٗا وَأَنتَ خَيۡرُ ٱلۡمُنزِلِينَ ٢٩﴾",
       "latin": "❝Rabbi anzilnī munzalan mubārakan wa anta khayrul-munzilīn.❞",
       "explanationEs": "¡Señor mío! Hazme llegar a un destino bendito, pues Tú eres Quien mejor hace llegar a destino. (23:29) — Traducción de Isa García",
+      "explanationEn": "My Lord! Cause me to land at a blessed landing-place, for You are the Best of those who bring to land. (23:29) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, veuille me faire aborder sur des rivages bénis, car Tu es Celui Qui guide vers les meilleurs rivages ! (23:29) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون 29",
       "noteEs": "Corán 23:29",
       "audioUrls": [
@@ -781,6 +843,8 @@ const adyaData = [
       "text": "﴿رَبِّ إِنَّ قَوۡمِي كَذَّبُونِ ١١٧ فَٱفۡتَحۡ بَيۡنِي وَبَيۡنَهُمۡ فَتۡحٗا وَنَجِّنِي وَمَن مَّعِيَ مِنَ ٱلۡمُؤۡمِنِينَ ١١٨﴾",
       "latin": "❝Rabbi inna qawmī kadhdhabūn, fa-ftaḥ baynī wa baynahum fatḥan wa najjinī wa man maʿiya minal-muʾminīn.❞",
       "explanationEs": "¡Señor mío! Mi pueblo me ha desmentido. Juzga definitivamente entre ellos y yo. Salva a los creyentes que están conmigo, y a mí con ellos. (26:117-118) — Traducción de Isa García",
+      "explanationEn": "My Lord! Verily, my people have belied me. Therefore judge You between me and them, and save me and those of the believers who are with me. (26:117-118) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, mon peuple m’a traité de menteur. Décide donc entre eux et moi, sauve-moi ainsi que les croyants qui sont avec moi. (26:117-118) — Traduction de Fondation Montada",
       "note": "سورة الشعراء 117-118",
       "noteEs": "Corán 26:117-118",
       "audioUrls": [
@@ -792,6 +856,8 @@ const adyaData = [
       "text": "﴿أَنِّي مَغۡلُوبٞ فَٱنتَصِرۡ ١٠﴾",
       "latin": "❝Annī maghlūbun fa-ntaṣir.❞",
       "explanationEs": "¡Me han vencido, Te pido ayuda! (54:10) — Traducción de Isa García",
+      "explanationEn": "I have been overcome, so help (me)! (54:10) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Je suis vaincu, à Toi donc de faire triompher (Ta cause) ! (54:10) — Traduction de Fondation Montada",
       "note": "سورة القمر 10",
       "noteEs": "Corán 54:10",
       "audioUrls": [
@@ -803,6 +869,8 @@ const adyaData = [
       "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا ٢٨﴾",
       "latin": "❝Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.❞",
       "explanationEs": "¡Señor mío! Perdóname y perdona a mis padres, a todo aquel que ingrese a mi casa como creyente, y a todos los hombres y mujeres que crean en Ti. Pero a los injustos opresores, acreciéntales su perdición”. (71:28) — Traducción de Isa García",
+      "explanationEn": "\"My Lord! Forgive me, and my parents, and him who enters my home as a believer, and all the believing men and women. And to the Zâlimûn (polytheists, wrong-doers, and disbelievers) grant You no increase but destruction!\" (71:28) — Translation by Hilali-Khan",
+      "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère, à quiconque franchira le seuil de ma demeure le cœur rempli de foi, et à l’ensemble des croyants et des croyantes. Et veuille enfoncer plus encore les mécréants dans la ruine. » (71:28) — Traduction de Rashid Maash",
       "note": "سورة نوح 28",
       "noteEs": "Corán 71:28",
       "audioUrls": [
@@ -814,6 +882,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ ١٢٧﴾",
       "latin": "❝Rabbanā taqabbal minnā, innaka antas-Samīʿul-ʿAlīm.❞",
       "explanationEs": "¡Señor nuestro! Acepta nuestra obra. Tú eres el que todo lo oye, todo lo sabe. (2:127) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Accept (this service) from us. Verily! You are the All-Hearer, the All-Knower. (2:127) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Ô Seigneur ! Veuille accepter de nous (ceci) car c’est Toi Qui Entends Tout et c’est Toi l’Omniscient. (2:127) — Traduction de Fondation Montada",
       "note": "سورة البقرة 127",
       "noteEs": "Corán 2:127",
       "audioUrls": [
@@ -825,6 +895,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ ١٢٨﴾",
       "latin": "❝Rabbanā wa-jʿalnā muslimayni laka wa min dhurriyyatinā ummatan muslimatan lak, wa arinā manāsikanā wa tub ʿalaynā, innaka antat-Tawwābur-Raḥīm.❞",
       "explanationEs": "“¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga [como una nación de musulmanes]. Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso”. (2:128) — Traducción de Isa García",
+      "explanationEn": "Our Lord! And make us submissive unto You and of our offspring a nation submissive unto You, and show us our Manâsik (all the ceremonies of pilgrimage - Hajjand ‘Umrah), and accept our repentance. Truly, You are the One Who accepts repentance, the Most Merciful. (2:128) — Translation by Hilali-Khan",
+      "explanationFr": "Seigneur ! Fais de nous des êtres entièrement soumis à Toi et de nos descendants une nation soumise à Ta volonté. Indique-nous les rites de notre culte et accorde-nous Ton pardon. Tu es, en vérité, le Très Miséricordieux, Celui qui acceptes toujours le repentir de Ses serviteurs. (2:128) — Traduction de Rashid Maash",
       "note": "سورة البقرة 128",
       "noteEs": "Corán 2:128",
       "audioUrls": [
@@ -836,6 +908,8 @@ const adyaData = [
       "text": "﴿رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنٗا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ ٣٥﴾",
       "latin": "❝Rabbi-jʿal hādhal-balada āminan wa-jnubnī wa baniyya an naʿbudal-aṣnām.❞",
       "explanationEs": "¡Señor mío! Haz que esta ciudad sea un lugar seguro, y protégeme junto a mi descendencia de caer en la adoración de ídolos. (14:35) — Traducción de Isa García",
+      "explanationEn": "O my Lord! Make this city (Makkah) one of peace and security, and keep me and my sons away from worshipping idols. (14:35) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Fais de ce pays un havre de paix, et évite-nous, à moi et à mes descendants, le culte des idoles. (14:35) — Traduction de Fondation Montada",
       "note": "سورة إبراهيم 35",
       "noteEs": "Corán 14:35",
       "audioUrls": [
@@ -847,6 +921,8 @@ const adyaData = [
       "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠﴾",
       "latin": "❝Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ.❞",
       "explanationEs": "¡Señor mío! Haz que tanto mis descendientes como yo seamos fervientes practicantes de la oración. ¡Señor nuestro! Concédeme esta súplica. (14:40) — Traducción de Isa García",
+      "explanationEn": "\"O my Lord! Make me one who performs As-Salât (Iqâmat-as-Salât ), and (also) from my offspring, our Lord! And accept my invocation. (14:40) — Translation by Hilali-Khan",
+      "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation. (14:40) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم 40",
       "noteEs": "Corán 14:40",
       "audioUrls": [
@@ -858,6 +934,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       "latin": "❝Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.❞",
       "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”. (14:41) — Traducción de Isa García",
+      "explanationEn": "\"Our Lord! Forgive me and my parents, and (all) the believers on the Day when the reckoning will be established.\" (14:41) — Translation by Hilali-Khan",
+      "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. » (14:41) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم 41",
       "noteEs": "Corán 14:41",
       "audioUrls": [
@@ -869,6 +947,8 @@ const adyaData = [
       "text": "﴿رَبِّ هَبۡ لِي حُكۡمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ٨٣ وَٱجۡعَل لِّي لِسَانَ صِدۡقٖ فِي ٱلۡأٓخِرِينَ ٨٤ وَٱجۡعَلۡنِي مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ ٨٥﴾ ﴿وَلَا تُخۡزِنِي يَوۡمَ يُبۡعَثُونَ ٨٧﴾",
       "latin": "❝Rabbi hab lī ḥukman wa alḥiqnī biṣ-ṣāliḥīn, wa-jʿal lī lisāna ṣidqin fil-ākhirīn, wa-jʿalnī min warathati jannatin-naʿīm❞. … ❝Wa lā tukhzinī yawma yubʿathūn❞.",
       "explanationEs": "«¡Señor mío! Concédeme sabiduría y estar entre los justos. Concédeme tener una buena reputación entre las generaciones futuras. Hazme estar entre los que heredarán el Jardín de las Delicias».\n«Y no me humilles el Día de la Resurrección».",
+      "explanationEn": "“My Lord! Bestow Hukm (religious knowledge, right judgement of the affairs and Prophethood) on me, and join me with the righteous. And grant me an honourable mention in later generations. And make me one of the inheritors of the Paradise of Delight. And disgrace me not on the Day when (all the creatures) will be resurrected.” — Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Veuille me faire don de la sagesse et daigne me faire rejoindre les gens vertueux. Puisses-tu faire que je sois cité en bien par les langues des générations futures. Fais-moi l’un des héritiers du Jardin des délices. Ne me couvre pas d’infamie le jour où ils seront ressuscités, — Fondation Montada",
       "note": "سورة الشعراء 83، 84، 85، 87",
       "noteEs": "Corán 26:83, 84, 85, 87",
       "audioUrls": [
@@ -881,6 +961,8 @@ const adyaData = [
       "text": "﴿رَبِّ هَبۡ لِي مِنَ ٱلصَّٰلِحِينَ ١٠٠﴾",
       "latin": "❝Rabbi hab lī minaṣ-ṣāliḥīn.❞",
       "explanationEs": "¡Señor mío! Concédeme un hijo justo”. (37:100) — Traducción de Isa García",
+      "explanationEn": "\"My Lord! Grant me (offspring) from the righteous.\" (37:100) — Translation by Hilali-Khan",
+      "explanationFr": "Seigneur ! Fais-moi don d’un enfant vertueux. » (37:100) — Traduction de Rashid Maash",
       "note": "سورة الصافات 100",
       "noteEs": "Corán 37:100",
       "audioUrls": [
@@ -892,6 +974,8 @@ const adyaData = [
       "text": "﴿رَّبَّنَا عَلَيۡكَ تَوَكَّلۡنَا وَإِلَيۡكَ أَنَبۡنَا وَإِلَيۡكَ ٱلۡمَصِيرُ ٤ رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلَّذِينَ كَفَرُواْ وَٱغۡفِرۡ لَنَا رَبَّنَآۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ ٥﴾",
       "latin": "❝Rabbanā ʿalayka tawakkalnā wa ilayka anabnā wa ilaykal-maṣīr. Rabbanā lā tajʿalnā fitnatan lilladhīna kafarū wa-ghfir lanā rabbanā, innaka antal-ʿAzīzul-Ḥakīm.❞",
       "explanationEs": "¡Señor nuestro! A Ti nos encomendamos, a Ti pedimos perdón y a Ti volveremos. ¡Señor nuestro! No permitas que los que se han negado a creer nos persigan, ni hagas de nosotros una causa por la cual se alejen [del Islam]. Perdónanos, ¡Señor nuestro! Tú eres el Poderoso, el Sabio. (60:4-5) — Traducción de Isa García",
+      "explanationEn": "Our Lord! In You (Alone) we put our trust, and to You (Alone) we turn in repentance, and to You (Alone) is (our) final Return. Our Lord! Make us not a trial for the disbelievers, and forgive us, Our Lord! Verily, You, only You, are the All-Mighty, the All-Wise. (60:4-5) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! C’est à Toi que nous nous en remettons, c’est auprès de Toi que nous nous repentons, et c’est vers Toi que sera le devenir ! Seigneur ! Ne fais pas de nous une tentation pour les mécréants ! Pardonne-nous, car Tu es le Tout-Puissant, le Sage ! (60:4-5) — Traduction de Fondation Montada",
       "note": "سورة الممتحنة 4-5",
       "noteEs": "Corán 60:4-5",
       "audioUrls": [
@@ -903,6 +987,8 @@ const adyaData = [
       "text": "﴿رَبِّ نَجِّنِي وَأَهۡلِي مِمَّا يَعۡمَلُونَ ١٦٩﴾",
       "latin": "❝Rabbi najjinī wa ahlī mimmā yaʿmalūn.❞",
       "explanationEs": "¡Señor mío! Protégenos, a mi familia y a mí, de lo que ellos hacen”. (26:169) — Traducción de Isa García",
+      "explanationEn": "\"My Lord! Save me and my family from what they do.\" (26:169) — Translation by Hilali-Khan",
+      "explanationFr": "avant d’implorer : « Veuille, Seigneur, me préserver, ainsi que les miens, du châtiment qui les attend pour prix de leurs agissements ! » (26:169) — Traduction de Rashid Maash",
       "note": "سورة الشعراء 169",
       "noteEs": "Corán 26:169",
       "audioUrls": [
@@ -914,6 +1000,8 @@ const adyaData = [
       "text": "﴿رَبِّ ٱنصُرۡنِي عَلَى ٱلۡقَوۡمِ ٱلۡمُفۡسِدِينَ ٣٠﴾",
       "latin": "❝Rabbi-nṣurnī ʿalal-qawmil-mufsidīn.❞",
       "explanationEs": "¡Señor mío! Concédeme la victoria sobre el pueblo corrupto. (29:30) — Traducción de Isa García",
+      "explanationEn": "My Lord! Give me victory over the people who are Mufsidûn (those who commit great crimes and sins, oppressors, tyrants, mischief-makers, corrupters). (29:30) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, dit-il alors, fais-moi triompher du peuple corrompu. (29:30) — Traduction de Fondation Montada",
       "note": "سورة العنكبوت 30",
       "noteEs": "Corán 29:30",
       "audioUrls": [
@@ -925,6 +1013,8 @@ const adyaData = [
       "text": "﴿رَبِّ قَدۡ ءَاتَيۡتَنِي مِنَ ٱلۡمُلۡكِ وَعَلَّمۡتَنِي مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ١٠١﴾",
       "latin": "❝Rabbi qad ātaytanī minal-mulki wa ʿallamtanī min taʾwīlil-aḥādīth, fāṭiras-samāwāti wal-arḍ, anta waliyyī fid-dunyā wal-ākhira, tawaffanī musliman wa alḥiqnī biṣ-ṣāliḥīn.❞",
       "explanationEs": "¡Señor mío! Me has concedido autoridad y me has enseñado la interpretación de los sueños. ¡Creador de los cielos y la Tierra! Tú eres mi Protector en esta vida y en la otra, hazme morir sometido a Ti, y reúneme con los virtuosos”. (12:101) — Traducción de Isa García",
+      "explanationEn": "\"My Lord! You have indeed bestowed on me of the sovereignty, and taught me something of the interpretation of dreams - the (Only) Creator of the heavens and the earth! You are my Walî (Protector, Helper, Supporter, Guardian, God, Lord.) in this world and in the Hereafter. Cause me to die as a Muslim (the one submitting to Your Will), and join me with the righteous.\" (12:101) — Translation by Hilali-Khan",
+      "explanationFr": "Seigneur ! Tu m’as investi d’une part d’autorité et m’as appris à interpréter les rêves. Toi, Créateur des cieux et de la terre, Tu es mon Maître ici-bas et dans l’au-delà. Fais-moi rejoindre, à ma mort, les croyants vertueux en homme entièrement soumis à Ta volonté ! » (12:101) — Traduction de Rashid Maash",
       "note": "سورة يوسف 101",
       "noteEs": "Corán 12:101",
       "audioUrls": [
@@ -936,6 +1026,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ٱفۡتَحۡ بَيۡنَنَا وَبَيۡنَ قَوۡمِنَا بِٱلۡحَقِّ وَأَنتَ خَيۡرُ ٱلۡفَٰتِحِينَ ٨٩﴾",
       "latin": "❝Rabbanā-ftaḥ baynanā wa bayna qawminā bil-ḥaqqi wa anta khayrul-fātiḥīn.❞",
       "explanationEs": "¡Señor nuestro! Juzga entre nosotros y nuestro pueblo, Tú eres el mejor de los jueces. (7:89) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Judge between us and our people in truth, for You are the Best of those who give judgment. (7:89) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Fais le départ entre nous et notre peuple par la vérité. Car Tu es le Meilleur des arbitres. (7:89) — Traduction de Fondation Montada",
       "note": "سورة الأعراف 89",
       "noteEs": "Corán 7:89",
       "audioUrls": [
@@ -947,6 +1039,8 @@ const adyaData = [
       "text": "﴿أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ٨٣﴾",
       "latin": "❝Annī massaniyaḍ-ḍurru wa anta arḥamur-rāḥimīn.❞",
       "explanationEs": "[¡Oh, Allah! Tú bien sabes que] he sido probado con enfermedades, pero Tú eres el más Misericordioso. (21:83) — Traducción de Isa García",
+      "explanationEn": "Verily, distress has seized me, and You are the Most Merciful of all those who show mercy. (21:83) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Le mal m’a atteint et Tu es le plus Miséricordieux des miséricordieux ! (21:83) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء 83",
       "noteEs": "Corán 21:83",
       "audioUrls": [
@@ -958,6 +1052,8 @@ const adyaData = [
       "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       "latin": "❝lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.❞",
       "explanationEs": "No hay otra divinidad excepto Tú. ¡Glorificado seas! En verdad, he sido de los injustos. (21:87) — Traducción de Isa García",
+      "explanationEn": "Lâ ilâha illâ Anta [none has the right to be worshipped but You (O, Allâh)], Glorified (and Exalted) be You [above all that (evil) they associate with You]! Truly, I have been of the wrong-doers. (21:87) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Il n’est point d’autre divinité que Toi, gloire Te soit rendue, j’étais certes du nombre des injustes ! (21:87) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء 87",
       "noteEs": "Corán 21:87",
       "audioUrls": [
@@ -969,6 +1065,8 @@ const adyaData = [
       "text": "﴿رَبِّ ٱشۡرَحۡ لِي صَدۡرِي ٢٥ وَيَسِّرۡ لِيٓ أَمۡرِي ٢٦ وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي ٢٧ يَفۡقَهُواْ قَوۡلِي ٢٨﴾",
       "latin": "❝Rabbish-raḥ lī ṣadrī, wa yassir lī amrī, waḥ-lul ʿuqdatam-min-lisānī, yafqahū qawlī.❞",
       "explanationEs": "¡Señor mío! Abre mi corazón, facilítame mi misión, desata el nudo de mi lengua para que comprendan mis palabras. (20:25-28) — Traducción de Isa García",
+      "explanationEn": "O my Lord! Open for me my chest (grant me self-confidence, contentment, and boldness). And ease my task for me; And loose the knot (the defect) from my tongue, (i.e. remove the incorrectness from my speech) That they understand my speech. (20:25-28) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Fais que ma poitrine s’ouvre (à Ta révélation) ! Rends ma mission facile. Défais le nœud (qui lie) ma langue, afin qu’ils comprennent ce que je (leur) dis. (20:25-28) — Traduction de Fondation Montada",
       "note": "سورة طه 25-28",
       "noteEs": "Corán 20:25-28",
       "audioUrls": [
@@ -980,6 +1078,8 @@ const adyaData = [
       "text": "﴿رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي﴾",
       "latin": "❝Rabbi innī ẓalamtu nafsī fa-ghfir lī.❞",
       "explanationEs": "¡Señor mío! He sido injusto conmigo mismo; perdóname. (28:16) — Traducción de Isa García",
+      "explanationEn": "My Lord! Verily, I have wronged myself, so forgive me. (28:16) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, je me suis lésé moi-même, veuille me pardonner. (28:16) — Traduction de Fondation Montada",
       "note": "سورة القصص 16",
       "noteEs": "Corán 28:16",
       "audioUrls": [
@@ -991,6 +1091,8 @@ const adyaData = [
       "text": "﴿رَبِّ نَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ ٢١﴾",
       "latin": "❝Rabbi najjinī minal-qawmiẓ-ẓālimīn.❞",
       "explanationEs": "¡Señor mío! Protégeme de los opresores. (28:21) — Traducción de Isa García",
+      "explanationEn": "My Lord! Save me from the people who are Zâlimûn (polytheists and wrong-doers)! (28:21) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, dit-il, sauve-moi des gens injustes. (28:21) — Traduction de Fondation Montada",
       "note": "سورة القصص 21",
       "noteEs": "Corán 28:21",
       "audioUrls": [
@@ -1002,6 +1104,8 @@ const adyaData = [
       "text": "﴿رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ ٢٤﴾",
       "latin": "❝Rabbi innī limā anzalta ilayya min khayrin faqīr.❞",
       "explanationEs": "¡Señor mío! Realmente necesito cualquier gracia que me concedas. (28:24) — Traducción de Isa García",
+      "explanationEn": "My Lord! truly, I am in need of whatever good that You bestow on me! (28:24) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, j’ai grandement besoin de ce que Tu daigneras m’envoyer comme bien. (28:24) — Traduction de Fondation Montada",
       "note": "سورة القصص 24",
       "noteEs": "Corán 28:24",
       "audioUrls": [
@@ -1013,6 +1117,8 @@ const adyaData = [
       "text": "﴿رَبِّ ٱغۡفِرۡ لِي وَلِأَخِي وَأَدۡخِلۡنَا فِي رَحۡمَتِكَۖ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ١٥١﴾",
       "latin": "❝Rabbi-ghfir lī wa li-akhī wa adkhilnā fī raḥmatik, wa anta arḥamur-rāḥimīn.❞",
       "explanationEs": "¡Señor mío! Perdona a mi hermano y a mí, y ten misericordia de nosotros. Tú eres el más Misericordioso. (7:151) — Traducción de Isa García",
+      "explanationEn": "O my Lord! Forgive me and my brother, and admit us into Your Mercy, for you are the Most Merciful of those who show mercy. (7:151) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Pardonne-moi et à mon frère ! Accueille-nous en Ta miséricorde, car Tu es le plus Miséricordieux des miséricordieux ! (7:151) — Traduction de Fondation Montada",
       "note": "سورة الأعراف 151",
       "noteEs": "Corán 7:151",
       "audioUrls": [
@@ -1024,6 +1130,8 @@ const adyaData = [
       "text": "﴿أَنتَ وَلِيُّنَا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَاۖ وَأَنتَ خَيۡرُ ٱلۡغَٰفِرِينَ ١٥٥ وَٱكۡتُبۡ لَنَا فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ إِنَّا هُدۡنَآ إِلَيۡكَۚ﴾",
       "latin": "❝Anta waliyyunā fa-ghfir lanā wa-rḥamnā wa anta khayrul-ghāfirīn. Wa-ktub lanā fī hādhihid-dunyā ḥasanatan wa fil-ākhirati innā hudnā ilayk.❞",
       "explanationEs": "Tú eres nuestro protector, perdónanos y ten misericordia de nosotros. Tú eres el más Indulgente. Concédenos bienestar en esta vida y en la otra; nos hemos vuelto a Ti arrepentidos. (7:155-156) — Traducción de Isa García",
+      "explanationEn": "You are our Walî (Protector), so forgive us and have Mercy on us: for You are the Best of those who forgive. And ordain for us good in this world, and in the Hereafter. Certainly we have turned unto You. (7:155-156) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Tu es notre Protecteur ; pardonne-nous et reçois-nous en Ta miséricorde, car Tu es le Meilleur de ceux qui pardonnent. Écris-nous, Seigneur, une heureuse part en ce bas monde comme dans l’autre ; nous revenons à Toi, bien guidés et pleins de repentir. (7:155-156) — Traduction de Fondation Montada",
       "note": "سورة الأعراف 155-156",
       "noteEs": "Corán 7:155-156",
       "audioUrls": [
@@ -1035,6 +1143,8 @@ const adyaData = [
       "text": "﴿رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَدۡخِلۡنِي بِرَحۡمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ ١٩﴾",
       "latin": "❝Rabbi awziʿnī an ashkura niʿmatakal-latī anʿamta ʿalayya wa ʿalā wālidayya wa an aʿmala ṣāliḥan tarḍāhu wa adkhilnī bi-raḥmatika fī ʿibādikaṣ-ṣāliḥīn.❞",
       "explanationEs": "¡Señor mío! Haz que Te agradezca los favores que nos has concedido, tanto a mí como a mis padres, que haga obras de bien que Te complazcan, y cuéntame, por Tu misericordia, entre Tus siervos justos. (27:19) — Traducción de Isa García",
+      "explanationEn": "My Lord! Grant me the power and ability that I may be grateful for Your Favours which You have bestowed on me and on my parents, and that I may do righteous good deeds that will please You, and admit me by Your Mercy among Your righteous slaves. (27:19) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, fais que je Te rende grâces des faveurs dont Tu m’as comblé, moi et mes parents, et que j’accomplisse les bonnes œuvres que Tu agrées. Veuille me recevoir en Ta miséricorde avec les plus vertueux de Tes serviteurs ! (27:19) — Traduction de Fondation Montada",
       "note": "سورة النمل 19",
       "noteEs": "Corán 27:19",
       "audioUrls": [
@@ -1046,6 +1156,8 @@ const adyaData = [
       "text": "﴿رَبِّ ٱغۡفِرۡ لِي وَهَبۡ لِي مُلۡكٗا لَّا يَنۢبَغِي لِأَحَدٖ مِّنۢ بَعۡدِيٓۖ إِنَّكَ أَنتَ ٱلۡوَهَّابُ ٣٥﴾",
       "latin": "❝Rabbi-ghfir lī wa hab lī mulkan lā yanbaghī li-aḥadin min baʿdī, innaka antal-Wahhāb.❞",
       "explanationEs": "¡Señor mío! Perdóname y concédeme un reino que no corresponda a nadie después de mí; Tú eres el Dadivoso. (38:35) — Traducción de Isa García",
+      "explanationEn": "My Lord! Forgive me, and bestow upon me a kingdom such as shall not belong to any other after me: Verily, You are the Bestower. (38:35) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, dit-il, pardonne-moi ! Et donne-moi un royaume qui sera, après moi, à nul autre pareil ! C’est Toi le Suprême Donateur ! (38:35) — Traduction de Fondation Montada",
       "note": "سورة ص 35",
       "noteEs": "Corán 38:35",
       "audioUrls": [
@@ -1057,6 +1169,8 @@ const adyaData = [
       "text": "﴿قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ٣٨﴾",
       "latin": "❝Qāla Rabbi hab lī min ladunka dhurriyyatan ṭayyibah, innaka Samīʿud-duʿāʾ.❞",
       "explanationEs": "Dijo: ¡Señor mío! Concédeme una descendencia piadosa, Tú escuchas los ruegos. (3:38) — Traducción de Isa García",
+      "explanationEn": "O my Lord! Grant me from You, a good offspring. You are indeed the All-Hearer of invocation. (3:38) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Donne-moi une bonne descendance, car c’est Toi Qui Entends Toute prière ! (3:38) — Traduction de Fondation Montada",
       "note": "سورة آل عمران 38",
       "noteEs": "Corán 3:38",
       "audioUrls": [
@@ -1068,6 +1182,8 @@ const adyaData = [
       "text": "﴿رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ ٨٩﴾",
       "latin": "❝Rabbi lā tadharnī fardan wa Anta khayrul-wārithīn.❞",
       "explanationEs": "¡Señor mío! No me dejes solo [sin descendencia], aunque Tú eres el mejor de los herederos. (21:89) — Traducción de Isa García",
+      "explanationEn": "O My Lord! Leave me not single (childless), though You are the Best of the inheritors. (21:89) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, ne me laisse pas seul (sans descendance), Toi le meilleur des héritiers ! (21:89) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء 89",
       "noteEs": "Corán 21:89",
       "audioUrls": [
@@ -1079,6 +1195,8 @@ const adyaData = [
       "text": "﴿رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا ٨٠﴾",
       "latin": "❝Rabbi adkhilnī mudkhala ṣidqin wa akhrijnī mukhraja ṣidqin wajʿal lī min ladunka sulṭānan-naṣīrā.❞",
       "explanationEs": "¡Señor mío! Haz que mi entrada y mi salida sean sinceras, y concédeme una autoridad que me auxilie. (17:80) — Traducción de Isa García",
+      "explanationEn": "My Lord! Let my entry (to the city of Al-Madinah) be good, and (likewise) my exit (from the city of Makkah) be good. And grant me from You an authority to help me (or a firm sign or a proof). (17:80) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Veuille me faire entrer d’une entrée heureuse et me faire sortir d’une sortie (tout aussi) heureuse. Fais que me soient accordés, de Ta part, pouvoir et soutien. (17:80) — Traduction de Fondation Montada",
       "note": "سورة الإسراء 80",
       "noteEs": "Corán 17:80",
       "audioUrls": [
@@ -1090,6 +1208,8 @@ const adyaData = [
       "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا ١١٤﴾",
       "latin": "❝Fa-taʿālā Allāhu al-Maliku al-Ḥaqq, wa lā taʿjal bil-Qurʾāni min qabli an yuqḍā ilayka waḥyuh, wa qul Rabbi zidnī ʿilmā.❞",
       "explanationEs": "¡Exaltado sea Dios! El único Soberano real. No te adelantes [¡Oh, Mujámmad!] a repetir lo que te es revelado del Corán hasta que [el ángel Gabriel] concluya [de recitarlo], y di: “¡Señor mío! Acrecienta mi conocimiento”. (20:114) — Traducción de Isa García",
+      "explanationEn": "Then High above all be Allâh, the True King. And be not in haste (O Muhammad صلى الله عليه وسلم) with the Qur’ân before its revelation is completed to you, and say: \"My Lord! Increase me in knowledge.\" (20:114) — Translation by Hilali-Khan",
+      "explanationFr": "Exalté soit Allah, le seul et véritable Souverain. Ne répète pas avec empressement le Coran qui t’est révélé avant que sa récitation ne soit achevée. Et dis : « Veuille, Seigneur, accroître mon savoir ! » (20:114) — Traduction de Rashid Maash",
       "note": "سورة طه 114",
       "noteEs": "Corán 20:114",
       "audioUrls": [
@@ -1101,6 +1221,8 @@ const adyaData = [
       "text": "﴿رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ ٩٧ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ ٩٨﴾",
       "latin": "❝Rabbi aʿūdhu bika min hamazātish-shayāṭīn, wa aʿūdhu bika rabbi an yaḥḍurūn.❞",
       "explanationEs": "¡Señor mío! Me refugio en Ti de las sugestiones de los demonios y me refugio en Ti, Señor mío, de que se presenten ante mí. (23:97-98) — Traducción de Isa García",
+      "explanationEn": "My Lord! I seek refuge with You from the whisperings (suggestions) of the Shayâtîn (devils). And I seek refuge with You, My Lord! lest they should come near me. (23:97-98) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, je cherche refuge auprès de Toi contre les suggestions des démons. Et je cherche refuge auprès de Toi, Seigneur, contre leur présence ! (23:97-98) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون 97-98",
       "noteEs": "Corán 23:97-98",
       "audioUrls": [
@@ -1112,6 +1234,8 @@ const adyaData = [
       "text": "﴿رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١١٨﴾",
       "latin": "❝Rabbi ghfir warḥam wa Anta khayrur-rāḥimīn.❞",
       "explanationEs": "¡Señor mío! Perdona y ten misericordia, pues Tú eres el mejor de los misericordiosos. (23:118) — Traducción de Isa García",
+      "explanationEn": "My Lord! Forgive and have mercy, for You are the Best of those who show mercy! (23:118) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, pardonne et fais miséricorde : Tu es le Meilleur des miséricordieux. (23:118) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون 118",
       "noteEs": "Corán 23:118",
       "audioUrls": [
@@ -1130,6 +1254,8 @@ const adyaData = [
       "text": "﴿ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِي لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِ وَلَهُ ٱلۡحَمۡدُ فِي ٱلۡأٓخِرَةِۚ وَهُوَ ٱلۡحَكِيمُ ٱلۡخَبِيرُ ١ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۚ وَهُوَ ٱلرَّحِيمُ ٱلۡغَفُورُ﴾",
       "latin": "❝Al-ḥamdu lillāhi alladhī lahū mā fis-samāwāti wa mā fil-arḍi wa lahul-ḥamdu fil-ākhirati wa huwal-ḥakīmul-khabīr. yaʿlamu mā yaliju fil-arḍi wa mā yakhruju minhā wa mā yanzilu mina s-samāʾi wa mā yaʿruju fīhā wa huwar-raḥīmul-ghafūr.❞",
       "explanationEs": "¡Alabado sea Dios, a Quien pertenece cuanto hay en los cielos y la Tierra! Suyas serán las alabanzas en la otra vida. Él es el Sabio, el que está bien informado. Sabe lo que ingresa en la tierra y lo que surge de ella. Lo que desciende del cielo y lo que sube hacia él. Él es el Misericordioso, el Perdonador. (34:1-2) — Traducción de Isa García",
+      "explanationEn": "All the praises and thanks be to Allâh, to Whom belongs all that is in the heavens and all that is in the earth. His is all the praises and thanks in the Hereafter, and He is the All-Wise, the All-Aware. He knows that which goes into the earth and that which comes forth from it, and that which descends from the heaven and that which ascends to it. And He is the Most Merciful, the Oft-Forgiving. (34:1-2) — Translation by Hilali-Khan",
+      "explanationFr": "Louange à Allah à qui appartient tout ce qui se trouve dans les cieux et sur la terre et qui, dans l’au-delà, sera seul digne d’être loué par Ses serviteurs. Il est l’infiniment Sage, Celui qui connaît les réalités les mieux cachées. Il sait ce qui pénètre dans la terre et ce qui en sort, ce qui descend du ciel et ce qui y monte. Il est le Très Miséricordieux, le Très Clément. (34:1-2) — Traduction de Rashid Maash",
       "note": "سورة سبأ 1–2",
       "noteEs": "Corán 34:1-2"
     },
@@ -1138,6 +1264,8 @@ const adyaData = [
       "text": "﴿ٱلۡحَمۡدُ لِلَّهِ فَاطِرِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ جَاعِلِ ٱلۡمَلَٰٓئِكَةِ رُسُلًا أُوْلِيٓ أَجۡنِحَةٖ مَّثۡنَىٰ وَثُلَٰثَ وَرُبَٰعَۚ يَزِيدُ فِي ٱلۡخَلۡقِ مَا يَشَآءُۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾",
       "latin": "❝Al-ḥamdu lillāhi fāṭiris-samāwāti wal-arḍi jāʿilil-malāʾikati rusulan ulī ajniḥatin mathnā wa thulātha wa rubāʿ, yazīdu fil-khalqi mā yashāʾ, innallāha ʿalā kulli shayʾin qadīr.❞",
       "explanationEs": "¡Alabado sea Dios, el Originador de los cielos y de la Tierra! Dispuso que los ángeles fueran Sus enviados [para transmitir el Mensaje a Sus Profetas], dotados de dos, tres o cuatro alas. [Dios] añade a la creación lo que quiere. Dios tiene poder sobre todas las cosas. (35:1) — Traducción de Isa García",
+      "explanationEn": "All the praises and thanks be to Allâh, the (only) Originator [or the (Only) Creator] of the heavens and the earth, Who made the angels messengers with wings, two or three or four. He increases in creation what He wills. Verily, Allâh is Able to do all things. (35:1) — Translation by Hilali-Khan",
+      "explanationFr": "Louange à Allah, Créateur - sans modèle préalable - des cieux et de la terre, qui a fait des anges des messagers dotés de deux, trois ou quatre ailes. Il ajoute ce qu’Il veut à Sa création. Allah, en vérité, a pouvoir sur toute chose. (35:1) — Traduction de Rashid Maash",
       "note": "سورة فاطر 1",
       "noteEs": "Corán 35:1"
     },
@@ -1389,6 +1517,8 @@ const adyaData = [
       "text": "﴿فَقُلۡتُ ٱسۡتَغۡفِرُواْ رَبَّكُمۡ إِنَّهُۥ كَانَ غَفَّارٗا ١٠ يُرۡسِلِ ٱلسَّمَآءَ عَلَيۡكُم مِّدۡرَارٗا ١١ وَيُمۡدِدۡكُم بِأَمۡوَٰلٖ وَبَنِينَ وَيَجۡعَل لَّكُمۡ جَنَّٰتٖ وَيَجۡعَل لَّكُمۡ أَنۡهَٰرٗا ١٢﴾",
       "latin": "❝Fa-qultus-taghfirū Rabbakum innahū kāna ghaffārā. Yursilis-samāʾa ʿalaykum midrārā. Wa yumdidkum bi-amwālin wa banīna wa yajʿal lakum jannātin wa yajʿal lakum anhārā.❞",
       "explanationEs": "Y les dije: ‘Pidan perdón a su Señor, porque Él es Indulgente, así les enviará del cielo bendiciones en abundancia, y les concederá numerosas propiedades y muchos hijos, como también les concederá jardines y ríos. (71:10-12) — Traducción de Isa García",
+      "explanationEn": "\"I said (to them): ‘Ask forgiveness from your Lord, verily, He is Oft-Forgiving; ‘He will send rain to you in abundance, ‘And give you increase in wealth and children, and bestow on you gardens and bestow on you rivers.’\" (71:10-12) — Translation by Hilali-Khan",
+      "explanationFr": "Je leur ai dit : “Implorez le pardon de votre Seigneur qui est si Clément ! Il arrosera vos terres de pluies abondantes, multipliera vos richesses et vos enfants, et vous accordera des jardins et des rivières. (71:10-12) — Traduction de Rashid Maash",
       "note": "سورة نوح الآيات 10-12",
       "noteEs": "Corán 71:10-12",
       "audioUrls": [
@@ -1528,6 +1658,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعۡيُنٖ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا ٧٤﴾",
       "latin": "❝Rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata aʿyunin waj-ʿalnā lil-muttaqīna imāmā.❞",
       "explanationEs": "¡Señor nuestro! Agrácianos con cónyuges y descendientes que sean un motivo de alegría y tranquilidad para nosotros, y haz que seamos un ejemplo para los que tienen temor (de Allah). (25:74) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Bestow on us from our wives and our offspring the comfort of our eyes, and make us leaders of the Muttaqûn(the pious. See [2:2]). (25:74) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Daigne faire de nos épouses et de notre progéniture une joie pour nos cœurs et pour nos yeux, et veuille faire de nous des exemples à suivre par les gens pieux. (25:74) — Traduction de Fondation Montada",
       "note": "سورة الفرقان من الآية 74",
       "noteEs": "Corán 25:74 (fragmento)",
       "audioUrls": [
@@ -1627,6 +1759,8 @@ const adyaData = [
       "text": "﴿رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَصۡلِحۡ لِي فِي ذُرِّيَّتِيٓۖ إِنِّي تُبۡتُ إِلَيۡكَ وَإِنِّي مِنَ ٱلۡمُسۡلِمِينَ﴾",
       "latin": "❝Rabbi awziʿnī an ashkura niʿmataka allatī anʿamta ʿalayya wa ʿalā wālidayya wa an aʿmala ṣāliḥan tarḍāhu wa aṣliḥ lī fī dhurriyyatī. Innī tubtu ilayka wa innī mina al-muslimīn.❞",
       "explanationEs": "¡Oh, Señor mío! Haz que sepa agradecerte los favores que nos has concedido, tanto a mí como a mis padres, y que pueda realizar obras buenas que Te complazcan. Concédeme una descendencia piadosa. Me arrepiento a Ti [de mis pecados] y soy de los musulmanes. (46:15) — Traducción de Isa García",
+      "explanationEn": "My Lord! Grant me the power and ability that I may be grateful for Your Favour which You have bestowed upon me and upon my parents, and that I may do righteous good deeds, such as please You, and make my offspring good. Truly, I have turned to You in repentance, and truly, I am one of the Muslims (submitting to Your Will). (46:15) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Accorde-moi d’être reconnaissant pour les faveurs dont Tu m’as gratifié ainsi que mes deux parents, et de faire œuvre de bien comme Tu l’agrées. Fais que ma descendance soit bonne et vertueuse, je reviens à Toi, repentant, et je suis du nombre des Soumis. (46:15) — Traduction de Fondation Montada",
       "note": "سورة الأحقاف من الآية 15",
       "noteEs": "Corán 46:15 (fragmento)",
       "audioUrls": [
@@ -1656,6 +1790,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ ٢٣﴾",
       "latin": "❝Rabbanā ẓalamnā anfusanā wa in lam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.❞",
       "explanationEs": "¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos. (7:23) — Traducción de Isa García",
+      "explanationEn": "Our Lord! We have wronged ourselves. If You forgive us not, and bestow not upon us Your Mercy, we shall certainly be of the losers. (7:23) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Ô Seigneur ! répondirent-ils, nous nous sommes lésés nous-mêmes, et si Tu ne nous pardonnes pas et refuses de nous accorder Ta miséricorde, nous serons certainement du nombre des perdants. (7:23) — Traduction de Fondation Montada",
       "note": "سورة الأعراف الآية 23",
       "noteEs": "Corán 7:23",
       "audioUrls": [
@@ -1676,6 +1812,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ ١٢٨﴾",
       "latin": "❝Rabbanā waj-ʿalnā muslimayni laka wa min dhurriyyatinā ummatan muslimatan laka wa arinā manāsikanā wa tub ʿalaynā innaka Antat-Tawwābur-Raḥīm.❞",
       "explanationEs": "“¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga [como una nación de musulmanes]. Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso”. (2:128) — Traducción de Isa García",
+      "explanationEn": "Our Lord! And make us submissive unto You and of our offspring a nation submissive unto You, and show us our Manâsik (all the ceremonies of pilgrimage - Hajjand ‘Umrah), and accept our repentance. Truly, You are the One Who accepts repentance, the Most Merciful. (2:128) — Translation by Hilali-Khan",
+      "explanationFr": "Seigneur ! Fais de nous des êtres entièrement soumis à Toi et de nos descendants une nation soumise à Ta volonté. Indique-nous les rites de notre culte et accorde-nous Ton pardon. Tu es, en vérité, le Très Miséricordieux, Celui qui acceptes toujours le repentir de Ses serviteurs. (2:128) — Traduction de Rashid Maash",
       "note": "سورة البقرة الآية 128",
       "noteEs": "Corán 2:128",
       "audioUrls": [
@@ -1687,6 +1825,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       "latin": "❝Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.❞",
       "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”. (14:41) — Traducción de Isa García",
+      "explanationEn": "\"Our Lord! Forgive me and my parents, and (all) the believers on the Day when the reckoning will be established.\" (14:41) — Translation by Hilali-Khan",
+      "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. » (14:41) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم الآية 41",
       "noteEs": "Corán 14:41",
       "audioUrls": [
@@ -1698,6 +1838,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ ١٦﴾",
       "latin": "❝Rabbanā innanā āmannā fagh-fir lanā dhunūbanā wa qinā ʿadhāban-nār.❞",
       "explanationEs": "¡Señor nuestro! Creemos en Ti. Perdónanos nuestros pecados y líbranos del castigo del Fuego. (3:16) — Traducción de Isa García",
+      "explanationEn": "Our Lord! We have indeed believed, so forgive us our sins and save us from the punishment of the Fire. (3:16) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Ô Seigneur ! Nous avons cru ! Alors pardonne-nous nos péchés et préserve-nous du supplice du Feu ! (3:16) — Traduction de Fondation Montada",
       "note": "سورة آل عمران الآية 16",
       "noteEs": "Corán 3:16",
       "audioUrls": [
@@ -1709,6 +1851,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ١٩٣﴾",
       "latin": "❝Rabbanā fagh-fir lanā dhunūbanā wa kaffir ʿannā sayyiʾātinā wa tawaffanā maʿal-abrār.❞",
       "explanationEs": "¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos. (3:193) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Forgive us our sins and expiate from us our evil deeds, and make us die (in the state of righteousness) along with Al-Abrâr (the pious believers of Islamic Monotheism). (3:193) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Pardonne alors nos péchés, rachète nos méfaits et, quand nous serons morts, reçois-nous avec les vertueux. (3:193) — Traduction de Fondation Montada",
       "note": "سورة آل عمران من الآية 193",
       "noteEs": "Corán 3:193 (fragmento)",
       "audioUrls": [
@@ -1720,6 +1864,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١٠٩﴾",
       "latin": "❝Rabbanā āmannā fagh-fir lanā war-ḥamnā wa Anta khayrur-rāḥimīn.❞",
       "explanationEs": "¡Señor nuestro! Creemos en Ti; perdónanos y ten misericordia de nosotros. Tú eres el mejor de los misericordiosos. (23:109) — Traducción de Isa García",
+      "explanationEn": "Our Lord! We believe, so forgive us, and have mercy on us, for You are the Best of all who show mercy! (23:109) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, nous avons cru, pardonne-nous donc (nos péchés) et fais-nous miséricorde, car Tu es le Meilleur des miséricordieux. (23:109) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون الآية 109",
       "noteEs": "Corán 23:109",
       "audioUrls": [
@@ -1731,6 +1877,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ ٨﴾",
       "latin": "❝Rabbanā atmim lanā nūranā wagh-fir lanā innaka ʿalā kulli shayʾin qadīr.❞",
       "explanationEs": "¡Señor nuestro! Perfecciona nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso. (66:8) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Keep perfect our Light for us [and do not put it off till we cross over the Sirât (a slippery bridge over the Hell) safely] and grant us forgiveness. Verily, You are Able to do all things. (66:8) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, veuille parfaire notre lumière ! Pardonne-nous ! Tu es de Toute chose Infiniment Capable ! (66:8) — Traduction de Fondation Montada",
       "note": "سورة التحريم من الآية 8",
       "noteEs": "Corán 66:8 (fragmento)",
       "audioUrls": [
@@ -1742,6 +1890,8 @@ const adyaData = [
       "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا ٢٨﴾",
       "latin": "❝Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.❞",
       "explanationEs": "¡Señor mío! Perdóname y perdona a mis padres, a todo aquel que ingrese a mi casa como creyente, y a todos los hombres y mujeres que crean en Ti. Pero a los injustos opresores, acreciéntales su perdición”. (71:28) — Traducción de Isa García",
+      "explanationEn": "\"My Lord! Forgive me, and my parents, and him who enters my home as a believer, and all the believing men and women. And to the Zâlimûn (polytheists, wrong-doers, and disbelievers) grant You no increase but destruction!\" (71:28) — Translation by Hilali-Khan",
+      "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère, à quiconque franchira le seuil de ma demeure le cœur rempli de foi, et à l’ensemble des croyants et des croyantes. Et veuille enfoncer plus encore les mécréants dans la ruine. » (71:28) — Traduction de Rashid Maash",
       "note": "سورة نوح من الآية 28",
       "noteEs": "Corán 71:28 (fragmento)",
       "audioUrls": [
@@ -1762,6 +1912,8 @@ const adyaData = [
       "text": "﴿رَبِّ ٱغۡفِرۡ لِي وَلِأَخِي وَأَدۡخِلۡنَا فِي رَحۡمَتِكَۖ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ١٥١﴾",
       "latin": "❝Rabbigh-fir lī wa li-akhī wa adkhilnā fī raḥmatika wa Anta arḥamar-rāḥimīn.❞",
       "explanationEs": "¡Señor mío! Perdona a mi hermano y a mí, y ten misericordia de nosotros. Tú eres el más Misericordioso. (7:151) — Traducción de Isa García",
+      "explanationEn": "O my Lord! Forgive me and my brother, and admit us into Your Mercy, for you are the Most Merciful of those who show mercy. (7:151) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Pardonne-moi et à mon frère ! Accueille-nous en Ta miséricorde, car Tu es le plus Miséricordieux des miséricordieux ! (7:151) — Traduction de Fondation Montada",
       "note": "سورة الأعراف الآية 151",
       "noteEs": "Corán 7:151",
       "audioUrls": [
@@ -2108,6 +2260,8 @@ const adyaData = [
       "text": "﴿رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا ٢٤﴾",
       "latin": "❝Rabbir-ḥamhumā kamā rabbayānī ṣaghīrā.❞",
       "explanationEs": "¡Señor mío! Ten misericordia de ellos como ellos la tuvieron conmigo cuando me criaron siendo niño. (17:24) — Traducción de Isa García",
+      "explanationEn": "My Lord! Bestow on them Your Mercy as they did bring me up when I was young. (17:24) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, veuille leur accorder miséricorde, comme ils m’ont élevé tout petit ! (17:24) — Traduction de Fondation Montada",
       "note": "سورة الإسراء من الآية 24",
       "noteEs": "Corán 17:24 (fragmento)",
       "audioUrls": [
@@ -2119,6 +2273,8 @@ const adyaData = [
       "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا ٢٨﴾",
       "latin": "❝Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.❞",
       "explanationEs": "¡Señor mío! Perdóname y perdona a mis padres, a todo aquel que ingrese a mi casa como creyente, y a todos los hombres y mujeres que crean en Ti. Pero a los injustos opresores, acreciéntales su perdición”. (71:28) — Traducción de Isa García",
+      "explanationEn": "\"My Lord! Forgive me, and my parents, and him who enters my home as a believer, and all the believing men and women. And to the Zâlimûn (polytheists, wrong-doers, and disbelievers) grant You no increase but destruction!\" (71:28) — Translation by Hilali-Khan",
+      "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère, à quiconque franchira le seuil de ma demeure le cœur rempli de foi, et à l’ensemble des croyants et des croyantes. Et veuille enfoncer plus encore les mécréants dans la ruine. » (71:28) — Traduction de Rashid Maash",
       "note": "سورة نوح من الآية 28",
       "noteEs": "Corán 71:28 (fragmento)",
       "audioUrls": [
@@ -2478,6 +2634,8 @@ const adyaData = [
       "text": "﴿رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا ٢٤﴾",
       "latin": "❝Rabbir-ḥamhumā kamā rabbayānī ṣaghīrā.❞",
       "explanationEs": "¡Señor mío! Ten misericordia de ellos como ellos la tuvieron conmigo cuando me criaron siendo niño. (17:24) — Traducción de Isa García",
+      "explanationEn": "My Lord! Bestow on them Your Mercy as they did bring me up when I was young. (17:24) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, veuille leur accorder miséricorde, comme ils m’ont élevé tout petit ! (17:24) — Traduction de Fondation Montada",
       "note": "سورة الإسراء من الآية 24",
       "noteEs": "Corán 17:24 (fragmento)",
       "audioUrls": [
@@ -2498,6 +2656,8 @@ const adyaData = [
       "text": "﴿رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَدۡخِلۡنِي بِرَحۡمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ ١٩﴾",
       "latin": "❝Rabbi awziʿnī an ashkura niʿmatakal-latī anʿamta ʿalayya wa ʿalā wālidayya wa an aʿmala ṣāliḥan tarḍāhu wa adkhilnī bi-raḥmatika fī ʿibādikaṣ-ṣāliḥīn.❞",
       "explanationEs": "¡Señor mío! Inspírame para que Te agradezca las bendiciones que me has concedido a mí y a mis padres, para que realice buenas obras que sean de Tu agrado, e introdúceme, por Tu misericordia, entre Tus siervos virtuosos. (27:19) — Traducción de Isa García",
+      "explanationEn": "My Lord! Grant me the power and ability that I may be grateful for Your Favours which You have bestowed on me and on my parents, and that I may do righteous good deeds that will please You, and admit me by Your Mercy among Your righteous slaves. (27:19) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur, fais que je Te rende grâces des faveurs dont Tu m’as comblé, moi et mes parents, et que j’accomplisse les bonnes œuvres que Tu agrées. Veuille me recevoir en Ta miséricorde avec les plus vertueux de Tes serviteurs ! (27:19) — Traduction de Fondation Montada",
       "note": "سورة النمل من الآية 19",
       "noteEs": "Corán 27:19 (fragmento)",
       "audioUrls": [
@@ -2509,6 +2669,8 @@ const adyaData = [
       "text": "﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ ٢٠١﴾",
       "latin": "❝Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāban-nār.❞",
       "explanationEs": "¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego. (2:201) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Give us in this world that which is good and in the Hereafter that which is good, and save us from the torment of the Fire! (2:201) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Puisses-Tu nous accorder un bienfait en ce bas monde et un bienfait dans l’autre monde, et nous préserver du supplice du Feu ! (2:201) — Traduction de Fondation Montada",
       "note": "سورة البقرة الآية 201",
       "noteEs": "Corán 2:201",
       "audioUrls": [
@@ -2520,6 +2682,8 @@ const adyaData = [
       "text": "﴿رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
       "latin": "❝Rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā, Rabbanā wa lā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalal-ladhīna min qablinā, Rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih, waʿfu ʿannā wagh-fir lanā war-ḥamnā Anta Mawlānā fan-ṣurnā ʿalal-qawmil-kāfirīn.❞",
       "explanationEs": "¡Señor nuestro! No nos castigues si olvidamos algo o cometemos un error. ¡Señor nuestro! No nos impongas una carga pesada como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas aquello que no podemos soportar. Absuelve nuestros pecados, perdónanos y ten misericordia de nosotros. Tú eres nuestro Protector, así que concédenos la victoria frente a la gente incrédula. (2:286) — Traducción de Isa García",
+      "explanationEn": "Our Lord! Punish us not if we forget or fall into error, our Lord! Lay not on us a burden like that which You did lay on those before us (Jews and Christians); our Lord! Put not on us a burden greater than we have strength to bear. Pardon us and grant us Forgiveness. Have mercy on us. You are our Maulâ (Patron, Supporter and Protector, etc.) and give us victory over the disbelieving people. (2:286) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Seigneur ! Ne nous en veux pas si nous avons oublié ou failli ! Seigneur ! Ne nous fais pas porter le fardeau dont Tu as chargé ceux qui nous ont précédés. Seigneur ! Ne nous fais pas supporter au-delà de nos capacités. Veuille nous accorder Ta clémence, pardonne-nous et accueille-nous dans Ton (infinie) miséricorde. Tu es Notre Maître, fais-nous donc triompher du peuple mécréant ! (2:286) — Traduction de Fondation Montada",
       "note": "سورة البقرة من الآية 286",
       "noteEs": "Corán 2:286 (fragmento)",
       "audioUrls": [
@@ -2945,6 +3109,8 @@ const adyaData = [
       "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       "latin": "❝Lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.❞",
       "explanationEs": "No hay más divinidad que Tú, ¡Glorificado seas! Ciertamente he sido de los injustos. (21:87) — Traducción de Isa García",
+      "explanationEn": "Lâ ilâha illâ Anta [none has the right to be worshipped but You (O, Allâh)], Glorified (and Exalted) be You [above all that (evil) they associate with You]! Truly, I have been of the wrong-doers. (21:87) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Il n’est point d’autre divinité que Toi, gloire Te soit rendue, j’étais certes du nombre des injustes ! (21:87) — Traduction de Fondation Montada",
       "note": "دعوة ذي النون (يونس عليه السلام)",
       "noteEs": "Súplica de Dhun-Nun (Yunus, la paz sea con él)",
       "audioUrls": [
@@ -3216,6 +3382,8 @@ const adyaData = [
       "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       "latin": "❝Lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.❞",
       "explanationEs": "No hay más divinidad que Tú, ¡Glorificado seas! Ciertamente he sido de los injustos. (21:87) — Traducción de Isa García",
+      "explanationEn": "Lâ ilâha illâ Anta [none has the right to be worshipped but You (O, Allâh)], Glorified (and Exalted) be You [above all that (evil) they associate with You]! Truly, I have been of the wrong-doers. (21:87) — Translation by Al-Hilali & Khan",
+      "explanationFr": "Il n’est point d’autre divinité que Toi, gloire Te soit rendue, j’étais certes du nombre des injustes ! (21:87) — Traduction de Fondation Montada",
       "note": "الترمذي",
       "noteEs": "Tirmidhi",
       "audioUrls": [
@@ -3324,6 +3492,8 @@ const adyaData = [
           "text": "﴿أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ١٠١﴾",
           "latin": "❝Anta waliyyī fid-dunyā wal-ākhirah, tawaffanī musliman wa-alḥiqnī biṣ-ṣāliḥīn.❞",
           "explanationEs": "Tú eres mi protector en esta vida y en la otra. Hazme morir como musulmán y reúneme con los justos. Súplica del profeta Yusuf (que la paz sea con él). (12:101) — Traducción de Isa García",
+          "explanationEn": "You are my Walî (Protector, Helper, Supporter, Guardian, God, Lord.) in this world and in the Hereafter. Cause me to die as a Muslim (the one submitting to Your Will), and join me with the righteous. (12:101) — Translation by Al-Hilali & Khan",
+          "explanationFr": "Tu es mon protecteur en ce bas monde et dans l’autre, rappelle-moi à Toi en être Soumis et fais que je rejoigne la communauté des vertueux ! (12:101) — Traduction de Fondation Montada",
           "note": "سورة يوسف من الآية 101",
           "noteEs": "Corán 12:101 (fragmento)"
         },
@@ -3334,6 +3504,8 @@ const adyaData = [
           "text": "﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَتَوَفَّنَا مُسۡلِمِينَ ١٢٦﴾",
           "latin": "❝Rabbanā afrigh ʿalaynā ṣabran wa-tawaffanā muslimīn.❞",
           "explanationEs": "¡Señor nuestro! Derrama sobre nosotros paciencia y haznos morir como musulmanes. Súplica de los magos de Faraón cuando los amenazó de muerte y se mantuvieron firmes en la fe. (7:126) — Traducción de Isa García",
+          "explanationEn": "Our Lord! Pour out on us patience, and cause us to die as Muslims. (7:126) — Translation by Al-Hilali & Khan",
+          "explanationFr": "Seigneur ! Emplis-nous de patience et fais-nous mourir en parfaits Soumis. (7:126) — Traduction de Fondation Montada",
           "note": "سورة الأعراف من الآية 126",
           "noteEs": "Corán 7:126 (fragmento)"
         },
@@ -3446,6 +3618,8 @@ const adyaData = [
           "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ ١٠﴾",
           "latin": "❝Rabbanā-ghfir lanā wa-li-ikhwāninā-lladhīna sabaqūnā bil-īmān, wa lā tajʿal fī qulūbinā ghillan lilladhīna āmanū, Rabbanā innaka Raʾūfun Raḥīm.❞",
           "explanationEs": "¡Señor nuestro! Perdónanos a nosotros y a nuestros hermanos que nos precedieron en la fe, y no pongas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro! Tú eres Compasivo, Misericordioso. (59:10) — Traducción de Isa García",
+          "explanationEn": "Our Lord! Forgive us and our brethren who have preceded us in Faith, and put not in our hearts any hatred against those who have believed. Our Lord! You are indeed full of kindness, Most Merciful. (59:10) — Translation by Al-Hilali & Khan",
+          "explanationFr": "Seigneur, veuille nous pardonner, ainsi qu’à nos frères qui nous ont précédés dans la foi ! Ne mets point de rancune dans nos cœurs envers ceux qui ont cru ! Seigneur, Tu es si Compatissant et Tout Miséricordieux ! (59:10) — Traduction de Fondation Montada",
           "note": "سورة الحشر الآية 10",
           "noteEs": "Corán 59:10",
           "audioUrls": [
@@ -3459,6 +3633,8 @@ const adyaData = [
           "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
           "latin": "❝Rabbanā-ghfir lī wa-liwālidayya wa-lil-muʾminīna yawma yaqūmul-ḥisāb.❞",
           "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”. (14:41) — Traducción de Isa García",
+          "explanationEn": "\"Our Lord! Forgive me and my parents, and (all) the believers on the Day when the reckoning will be established.\" (14:41) — Translation by Hilali-Khan",
+          "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. » (14:41) — Traduction de Rashid Maash",
           "note": "سورة إبراهيم الآية 41",
           "noteEs": "Corán 14:41",
           "audioUrls": [
@@ -3472,6 +3648,8 @@ const adyaData = [
           "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ﴾",
           "latin": "❝Rabbi-ghfir lī wa-liwālidayya wa-liman dakhala baytiya muʾminan wa-lil-muʾminīna wal-muʾmināt.❞",
           "explanationEs": "¡Señor mío! Perdóname a mí, a mis padres, a quien entre en mi casa siendo creyente, y a los creyentes y las creyentes. Súplica del profeta Nuh (que la paz sea con él). (71:28) — Traducción de Isa García",
+          "explanationEn": "My Lord! Forgive me, and my parents, and him who enters my home as a believer, and all the believing men and women. And to the Zâlimûn (polytheists, wrong-doers, and disbelievers) grant You no increase but destruction! (71:28) — Translation by Al-Hilali & Khan",
+          "explanationFr": "Seigneur ! Pardonne-moi, à mes deux parents, à tous ceux qui entrent dans ma maison en ayant la foi, ainsi qu’à tous les croyants et à toutes les croyantes. Et ajoute (Seigneur) à la ruine des injustes ! (71:28) — Traduction de Fondation Montada",
           "note": "سورة نوح من الآية 28",
           "noteEs": "Corán 71:28 (fragmento)",
           "audioUrls": [

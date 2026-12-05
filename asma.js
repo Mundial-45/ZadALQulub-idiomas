@@ -29,7 +29,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ﴾",
-              "es": "Yo soy Al-lah, y no hay más divinidad que Yo. Adórame solo a Mí y haz la oración para recordarme.",
+              "es": "Yo soy Al-lah, y no hay más divinidad que Yo. Adórame solo a Mí y haz la oración para recordarme. — Traducción de Isa García",
+              "esFr": "Je suis Allah. Il n’est de divinité en droit d’être adorée que Moi. Veille à me vouer un culte exclusif et sincère et à accomplir la prière afin d’y mentionner Mon nom et de te souvenir de Moi. — Traduction de Rashid Maash",
+              "esEn": "\"Verily! I am Allâh! Lâ ilâha illa Ana (none has the right to be worshipped but I), so worship Me, and perform As-Salât (Iqâmat-as-Salât) for My Remembrance. — Translation by Hilali-Khan",
               "refAr": "[طه: 14]",
               "refEs": "Corán 20:14 (Ṭāhā)"
             }
@@ -45,7 +47,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ﴾",
-              "es": "Di: «Él es Al-lah, Uno.»",
+              "es": "Di: “Él es Al-lah, Uno. — Traducción de Isa García",
+              "esFr": "Dis : « Allah est la seule et unique divinité. — Traduction de Rashid Maash",
+              "esEn": "Say (O Muhammad صلى الله عليه وسلم): \"He is Allâh, (the) One. — Translation by Hilali-Khan",
               "refAr": "[الإخلاص: 1]",
               "refEs": "Corán 112:1 (Al-Ikhlāṣ)"
             }
@@ -61,7 +65,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿سَبِّحِ ٱسۡمَ رَبِّكَ ٱلۡأَعۡلَى﴾",
-              "es": "Glorifica el nombre de tu Señor, el Altísimo.",
+              "es": "Glorifica el nombre de tu Señor, el Altísimo, — Traducción de Isa García",
+              "esFr": "Glorifie le nom de ton Seigneur, le Très Haut, — Traduction de Rashid Maash",
+              "esEn": "Glorify the Name of your Lord, the Most High, — Translation by Hilali-Khan",
               "refAr": "[الأعلى: 1]",
               "refEs": "Corán 87:1 (Al-Aʿlā)"
             }
@@ -77,7 +83,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ﴾",
-              "es": "¡Lee! Que tu Señor es el más Generoso.",
+              "es": "¡Lee! Que tu Señor es el más Generoso. — Traducción de Isa García",
+              "esFr": "Lis ! Ton Seigneur est toute bonté, — Traduction de Rashid Maash",
+              "esEn": "Read! And your Lord is the Most Generous. — Translation by Hilali-Khan",
               "refAr": "[العلق: 3]",
               "refEs": "Corán 96:3 (Al-ʿAlaq)"
             }
@@ -93,7 +101,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِلَٰهُكُمۡ إِلَٰهٞ وَٰحِدٞۖ لَّآ إِلَٰهَ إِلَّا هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ﴾",
-              "es": "Su Dios es un Dios Único, no hay divinidad [con derecho a ser adorada] salvo Él, el Compasivo, el Misericordioso.",
+              "es": "Su Dios es un Dios Único, no hay divinidad [con derecho a ser adorada] salvo Él, el Compasivo, el Misericordioso. — Traducción de Isa García",
+              "esFr": "Votre Dieu est un dieu unique. Il n’est de divinité digne d’être adorée que Lui, le Tout Miséricordieux, le Très Miséricordieux. — Traduction de Rashid Maash",
+              "esEn": "And your Ilâh (God) is One Ilâh (God - Allâh), Lâ ilâha illa Huwa (there is none who has the right to be worshipped but He), the Most Gracious, the Most Merciful. — Translation by Hilali-Khan",
               "refAr": "[البقرة: 163]",
               "refEs": "Corán 2:163 (Al-Baqarah)"
             }
@@ -109,7 +119,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
-              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas.",
+              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Traducción de Isa García",
+              "esFr": "Il est le Premier et le Dernier, l’Apparent et l’Occulte, et Il a une parfaite connaissance de toute chose. — Traduction de Rashid Maash",
+              "esEn": "He is the First (nothing is before Him) and the Last (nothing is after Him), the Most High (nothing is above Him) and the Most Near (nothing is nearer than Him). And He is the All-Knower of every thing. — Translation by Hilali-Khan",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
             }
@@ -125,7 +137,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
-              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas.",
+              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Traducción de Isa García",
+              "esFr": "Il est le Premier et le Dernier, l’Apparent et l’Occulte, et Il a une parfaite connaissance de toute chose. — Traduction de Rashid Maash",
+              "esEn": "He is the First (nothing is before Him) and the Last (nothing is after Him), the Most High (nothing is above Him) and the Most Near (nothing is nearer than Him). And He is the All-Knower of every thing. — Translation by Hilali-Khan",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
             }
@@ -141,7 +155,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
-              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas.",
+              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Traducción de Isa García",
+              "esFr": "Il est le Premier et le Dernier, l’Apparent et l’Occulte, et Il a une parfaite connaissance de toute chose. — Traduction de Rashid Maash",
+              "esEn": "He is the First (nothing is before Him) and the Last (nothing is after Him), the Most High (nothing is above Him) and the Most Near (nothing is nearer than Him). And He is the All-Knower of every thing. — Translation by Hilali-Khan",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
             }
@@ -157,7 +173,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
-              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas.",
+              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Traducción de Isa García",
+              "esFr": "Il est le Premier et le Dernier, l’Apparent et l’Occulte, et Il a une parfaite connaissance de toute chose. — Traduction de Rashid Maash",
+              "esEn": "He is the First (nothing is before Him) and the Last (nothing is after Him), the Most High (nothing is above Him) and the Most Near (nothing is nearer than Him). And He is the All-Knower of every thing. — Translation by Hilali-Khan",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
             }
@@ -173,7 +191,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾",
-              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio.",
+              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu, le Créateur qui tire toute chose du néant en lui donnant la forme qu’Il veut. Il possède les noms les plus sublimes. Tout ce qui se trouve dans les cieux et sur la terre célèbre Sa gloire. Il est le Tout-Puissant, l’infiniment Sage. — Traduction de Rashid Maash",
+              "esEn": "He is Allâh, the Creator, the Inventor of all things, the Bestower of forms. To Him belong the Best Names. All that is in the heavens and the earth glorify Him. And He is the All-Mighty, the All-Wise. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 24]",
               "refEs": "Corán 59:24 (Al-Ḥashr)"
             }
@@ -189,7 +209,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّا كُنَّا مِن قَبۡلُ نَدۡعُوهُۖ إِنَّهُۥ هُوَ ٱلۡبَرُّ ٱلرَّحِيمُ﴾",
-              "es": "A Él le suplicábamos, pues Él es el Bondadoso, el Misericordioso.",
+              "es": "A Él le suplicábamos, pues Él es el Bondadoso, el Misericordioso”. — Traducción de Isa García",
+              "esFr": "Nous L’implorions humblement sur terre. Il est le Bienfaiteur, le Très Miséricordieux. » — Traduction de Rashid Maash",
+              "esEn": "\"Verily, We used to invoke Him (Alone and none else) before. Verily, He is Al-Barr (the Most Subtle, Kind, Courteous, and Generous), the Most Merciful.\" — Translation by Hilali-Khan",
               "refAr": "[الطور: 28]",
               "refEs": "Corán 52:28 (Aṭ-Ṭūr)"
             }
@@ -205,7 +227,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَّا خَلۡقُكُمۡ وَلَا بَعۡثُكُمۡ إِلَّا كَنَفۡسٖ وَٰحِدَةٍۚ إِنَّ ٱللَّهَ سَمِيعُۢ بَصِيرٌ﴾",
-              "es": "La creación de todos ustedes y su resurrección es [tan fácil para Dios] como si fuera la de un solo ser. Dios todo lo oye, todo lo ve.",
+              "es": "La creación de todos ustedes y su resurrección es [tan fácil para Dios] como si fuera la de un solo ser. Dios todo lo oye, todo lo ve. — Traducción de Isa García",
+              "esFr": "Votre création et votre résurrection à tous ne Lui sont pas plus difficiles que celles d’un seul être. Allah entend tout et voit tout. — Traduction de Rashid Maash",
+              "esEn": "The creation of you all and the resurrection of you all are only as (the creation and resurrection of) a single person. Verily, Allâh is All-Hearer, All-Seer. — Translation by Hilali-Khan",
               "refAr": "[لقمان: 28]",
               "refEs": "Corán 31:28 (Luqmān)"
             }
@@ -221,7 +245,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا﴾",
-              "es": "glorifica alabando a tu Señor y pide Su perdón; Él es Indulgente.",
+              "es": "glorifica alabando a tu Señor y pide Su perdón; Él es Indulgente. — Traducción de Isa García",
+              "esFr": "célèbre, par les louanges, la gloire de ton Seigneur et implore Son pardon. Il accepte toujours le repentir de Ses serviteurs dévoués. — Traduction de Rashid Maash",
+              "esEn": "So glorify the Praises of your Lord, and ask His Forgiveness. Verily, He is the One Who accepts the repentance and Who forgives. — Translation by Hilali-Khan",
               "refAr": "[النصر: 3]",
               "refEs": "Corán 110:3 (An-Naṣr)"
             }
@@ -237,7 +263,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian.",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
+              "esEn": "He is Allâh beside Whom Lâ ilâha illa Huwa (none has the right to be worshipped but He), the King, the Holy, the One Free from all defects, the Giver of security, the Watcher over His creatures, the All-Mighty, the Compeller, the Supreme. Glory be to Allâh! (High is He) above all that they associate as partners with Him. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -253,7 +281,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِن كُلُّ نَفۡسٖ لَّمَّا عَلَيۡهَا حَافِظٞ﴾",
-              "es": "Todo ser humano tiene designado un ángel protector que registra sus obras.",
+              "es": "Todo ser humano tiene designado un ángel protector que registra sus obras. — Traducción de Isa García",
+              "esFr": "Il n’est pas d’homme qui ne soit surveillé. — Traduction de Rashid Maash",
+              "esEn": "There is no human being but has a protector over him (or her) (i.e. angels in charge of each human being guarding him, writing his good and bad deeds) — Translation by Hilali-Khan",
               "refAr": "[الطارق: 4]",
               "refEs": "Corán 86:4 (Aṭ-Ṭāriq)"
             }
@@ -269,7 +299,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِذَا حُيِّيتُم بِتَحِيَّةٖ فَحَيُّواْ بِأَحۡسَنَ مِنۡهَآ أَوۡ رُدُّوهَآۗ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَيۡءٍ حَسِيبًا﴾",
-              "es": "Si los saludan respondan con un saludo igual o mejor. Dios tiene en cuenta todas las cosas.",
+              "es": "Si los saludan respondan con un saludo igual o mejor. Dios tiene en cuenta todas las cosas. — Traducción de Isa García",
+              "esFr": "Lorsqu’un salut vous est adressé, adressez en retour une salutation plus chaleureuse ou contentez-vous simplement de rendre le salut. Allah tient le compte de toute chose. — Traduction de Rashid Maash",
+              "esEn": "When you are greeted with a greeting, greet in return with what is better than it, or (at least) return it equally. Certainly, Allâh is Ever a Careful Account Taker of all things. — Translation by Hilali-Khan",
               "refAr": "[النساء: 86]",
               "refEs": "Corán 4:86 (An-Nisāʾ)"
             }
@@ -285,7 +317,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَمَا كَانَ لَهُۥ عَلَيۡهِم مِّن سُلۡطَٰنٍ إِلَّا لِنَعۡلَمَ مَن يُؤۡمِنُ بِٱلۡأٓخِرَةِ مِمَّنۡ هُوَ مِنۡهَا فِي شَكّٖۗ وَرَبُّكَ عَلَىٰ كُلِّ شَيۡءٍ حَفِيظٞ﴾",
-              "es": "[El demonio] no tenía poder sobre ellos, sino [que les susurró] para que se hiciera evidente quién creía en la otra vida y quién de ellos tenía dudas. Tu Señor está atento a todas las cosas.",
+              "es": "[El demonio] no tenía poder sobre ellos, sino [que les susurró] para que se hiciera evidente quién creía en la otra vida y quién de ellos tenía dudas. Tu Señor está atento a todas las cosas. — Traducción de Isa García",
+              "esFr": "Il n’avait pourtant aucun pouvoir sur eux, mais Nous voulions distinguer ceux qui avaient foi en l’au-delà de ceux que la vie après la mort laissait sceptiques. Ton Seigneur veille à toute chose. — Traduction de Rashid Maash",
+              "esEn": "And he (Iblîs - Satan) had no authority over them, - except that We might test him who believes in the Hereafter from him who is in doubt about it. And your Lord is a Hafiz (Watchful) over everything. (All-Knower of everything i.e. He keeps record of every person as regards deeds, and then He will reward them accordingly). — Translation by Hilali-Khan",
               "refAr": "[سبأ: 21]",
               "refEs": "Corán 34:21 (Sabaʾ)"
             }
@@ -301,7 +335,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قَالَ سَلَٰمٌ عَلَيۡكَۖ سَأَسۡتَغۡفِرُ لَكَ رَبِّيٓۖ إِنَّهُۥ كَانَ بِي حَفِيّٗا﴾",
-              "es": "Dijo [Abraham]: «¡Que la paz sea sobre ti! Pediré perdón por ti a mi Señor. Él ha sido generoso conmigo.»",
+              "es": "Dijo [Abraham]: “¡Que la paz sea sobre ti! Pediré perdón por ti a mi Señor. Él ha sido generoso conmigo. — Traducción de Isa García",
+              "esFr": "Abraham dit : « Que la paix soit avec toi ! J’implorerai pour toi le pardon de mon Seigneur qui s’est toujours montré d’une grande bonté envers moi. — Traduction de Rashid Maash",
+              "esEn": "Ibrâhîm (Abraham) said: \"Peace be on you! I will ask Forgiveness of my Lord for you. Verily He is unto me Ever Most Gracious. — Translation by Hilali-Khan",
               "refAr": "[مريم: 47]",
               "refEs": "Corán 19:47 (Maryam)"
             }
@@ -317,7 +353,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ وَأَنَّهُۥ يُحۡيِ ٱلۡمَوۡتَىٰ وَأَنَّهُۥ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾",
-              "es": "Porque Dios es la Verdad. Él resucitará a los muertos, y es sobre toda cosa Poderoso.",
+              "es": "Porque Dios es la Verdad. Él resucitará a los muertos, y es sobre toda cosa Poderoso. — Traducción de Isa García",
+              "esFr": "Il en est ainsi parce qu’Allah est la véritable divinité et qu’Il est Celui qui redonnera vie aux morts et qui a pouvoir sur toute chose, — Traduction de Rashid Maash",
+              "esEn": "That is because Allâh: He is the Truth, and it is He Who gives life to the dead, and it is He Who is Able to do all things. — Translation by Hilali-Khan",
               "refAr": "[الحج: 6]",
               "refEs": "Corán 22:6 (Al-Ḥajj)"
             }
@@ -333,7 +371,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يَوۡمَئِذٖ يُوَفِّيهِمُ ٱللَّهُ دِينَهُمُ ٱلۡحَقَّ وَيَعۡلَمُونَ أَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ ٱلۡمُبِينُ﴾",
-              "es": "Ese día, Dios les pagará lo que merecen por lo que hicieron, y finalmente sabrán que Dios es la Verdad evidente.",
+              "es": "Ese día, Dios les pagará lo que merecen por lo que hicieron, y finalmente sabrán que Dios es la Verdad evidente. — Traducción de Isa García",
+              "esFr": "Ce Jour-là, Allah leur donnera leur pleine et juste rétribution. Ils sauront alors qu’Allah est la véritable divinité et qu’Il est toute justice. — Traduction de Rashid Maash",
+              "esEn": "On that Day Allâh will pay them the recompense of their deeds in full, and they will know that Allâh, He is the Manifest Truth. — Translation by Hilali-Khan",
               "refAr": "[النور: 25]",
               "refEs": "Corán 24:25 (An-Nūr)"
             }
@@ -349,7 +389,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قَالُواْ سُبۡحَٰنَكَ لَا عِلۡمَ لَنَآ إِلَّا مَا عَلَّمۡتَنَآۖ إِنَّكَ أَنتَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ﴾",
-              "es": "Dijeron: «¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio».",
+              "es": "Dijeron: “¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio”. — Traducción de Isa García",
+              "esFr": "Ils répondirent : « Gloire à Toi ! Nous ne savons que ce que Tu nous as enseigné. C’est Toi, en vérité, l’Omniscient, l’infiniment Sage. » — Traduction de Rashid Maash",
+              "esEn": "They (angels) said: \"Glory be to You, we have no knowledge except what you have taught us. Verily, it is You, the All-Knower, the All-Wise.\" — Translation by Hilali-Khan",
               "refAr": "[البقرة: 32]",
               "refEs": "Corán 2:32 (Al-Baqarah)"
             }
@@ -365,7 +407,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ﴾",
-              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante.",
+              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante, — Traducción de Isa García",
+              "esFr": "Si, par vos aumônes, vous faites à Allah un prêt sincère, Il vous accordera une récompense décuplée et Son pardon. Allah est Très Reconnaissant et Longanime. — Traduction de Rashid Maash",
+              "esEn": "If you lend Allâh a goodly loan (i.e. spend in Allâh’s Cause), He will double it for you, and will forgive you. And Allâh is Most Ready to appreciate and to reward, Most Forbearing, — Translation by Hilali-Khan",
               "refAr": "[التغابن: 17]",
               "refEs": "Corán 64:17 (At-Taghābun)"
             }
@@ -381,7 +425,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يَٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلۡفُقَرَآءُ إِلَى ٱللَّهِۖ وَٱللَّهُ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ﴾",
-              "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene dominio absoluto y es digno de toda alabanza.",
+              "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene dominio absoluto y es digno de toda alabanza. — Traducción de Isa García",
+              "esFr": "Ô hommes ! C’est vous qui avez besoin d’Allah qui, pour Sa part, peut parfaitement se passer de vous et qui est digne de toute louange. — Traduction de Rashid Maash",
+              "esEn": "O mankind! it is you who stand in need of Allâh. But Allâh is Rich (Free of all needs), Worthy of all praise. — Translation by Hilali-Khan",
               "refAr": "[فاطر: 15]",
               "refEs": "Corán 35:15 (Fāṭir)"
             }
@@ -398,6 +444,8 @@
               "type": "quran",
               "ar": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ﴾",
               "es": "Dios, no hay otra divinidad que Él, el Viviente, se basta a Sí mismo y se ocupa de toda la creación.",
+              "esFr": "Allah ! point d’autre divinité que Lui, le Vivant, l’Éternel Veilleur sur Toute chose (Al-Qayyûm). — Fondation Montada",
+              "esEn": "Allâh! Lâ ilâha illa Huwa (none has the right to be worshipped but He), Al-Hayyul-Qayyum (the Ever Living, the One Who sustains and protects all that exists). — Al-Hilali & Khan",
               "refAr": "[آل عمران: 2]",
               "refEs": "Corán 3:2 (Āli ʿImrān)"
             }
@@ -414,6 +462,8 @@
               "type": "quran",
               "ar": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ﴾",
               "es": "Dios, no hay otra divinidad que Él, el Viviente, se basta a Sí mismo y se ocupa de toda la creación.",
+              "esFr": "Allah ! point d’autre divinité que Lui, le Vivant, l’Éternel Veilleur sur Toute chose (Al-Qayyûm). — Fondation Montada",
+              "esEn": "Allâh! Lâ ilâha illa Huwa (none has the right to be worshipped but He), Al-Hayyul-Qayyum (the Ever Living, the One Who sustains and protects all that exists). — Al-Hilali & Khan",
               "refAr": "[آل عمران: 2]",
               "refEs": "Corán 3:2 (Āli ʿImrān)"
             }
@@ -436,7 +486,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَهُوَ ٱلۡقَاهِرُ فَوۡقَ عِبَادِهِۦۚ وَهُوَ ٱلۡحَكِيمُ ٱلۡخَبِيرُ﴾",
-              "es": "Él tiene total dominio sobre Sus siervos, y Él es el Sabio, el Conocedor.",
+              "es": "Él tiene total dominio sobre Sus siervos, y Él es el Sabio, el Conocedor. — Traducción de Isa García",
+              "esFr": "Il règne en Maître absolu sur Ses créatures. Il est le Dieu infiniment Sage qui connaît les réalités les mieux cachées. — Traduction de Rashid Maash",
+              "esEn": "And He is the Irresistible, (Supreme) above His slaves, and He is the All-Wise, Well-Acquainted with all things. — Translation by Hilali-Khan",
               "refAr": "[الأنعام: 18]",
               "refEs": "Corán 6:18 (Al-Anʿām)"
             }
@@ -452,7 +504,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾",
-              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio.",
+              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu, le Créateur qui tire toute chose du néant en lui donnant la forme qu’Il veut. Il possède les noms les plus sublimes. Tout ce qui se trouve dans les cieux et sur la terre célèbre Sa gloire. Il est le Tout-Puissant, l’infiniment Sage. — Traduction de Rashid Maash",
+              "esEn": "He is Allâh, the Creator, the Inventor of all things, the Bestower of forms. To Him belong the Best Names. All that is in the heavens and the earth glorify Him. And He is the All-Mighty, the All-Wise. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 24]",
               "refEs": "Corán 59:24 (Al-Ḥashr)"
             }
@@ -468,7 +522,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّ رَبَّكَ هُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ﴾",
-              "es": "Tu Señor es el Creador, el que todo lo sabe.",
+              "es": "Tu Señor es el Creador, el que todo lo sabe. — Traducción de Isa García",
+              "esFr": "Ton Seigneur, en vérité, est le Créateur de toute chose, l’Omniscient. — Traduction de Rashid Maash",
+              "esEn": "Verily, your Lord is the All-Knowing Creator. — Translation by Hilali-Khan",
               "refAr": "[الحجر: 86]",
               "refEs": "Corán 15:86 (Al-Ḥijr)"
             }
@@ -484,7 +540,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَمِنَ ٱلنَّاسِ مَن يَشۡرِي نَفۡسَهُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِۚ وَٱللَّهُ رَءُوفُۢ بِٱلۡعِبَادِ﴾",
-              "es": "Aunque entre la gente hay quienes dan su vida anhelando complacer a Dios, y Dios es compasivo con Sus siervos.",
+              "es": "Aunque entre la gente hay quienes dan su vida anhelando complacer a Dios, y Dios es compasivo con Sus siervos. — Traducción de Isa García",
+              "esFr": "Il est aussi des hommes qui se sacrifient pour plaire à Allah. Or, Allah est infiniment Bon envers Ses dévoués serviteurs. — Traduction de Rashid Maash",
+              "esEn": "And of mankind is he who would sell himself, seeking the Pleasure of Allâh. And Allâh is full of Kindness to (His) slaves. — Translation by Hilali-Khan",
               "refAr": "[البقرة: 207]",
               "refEs": "Corán 2:207 (Al-Baqarah)"
             }
@@ -501,6 +559,8 @@
               "type": "quran",
               "ar": "﴿ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ﴾",
               "es": "el Compasivo, el Misericordioso.",
+              "esFr": "Le Tout Clément, le Tout Miséricordieux. — Fondation Montada",
+              "esEn": "The Most Gracious, the Most Merciful. — Al-Hilali & Khan",
               "refAr": "[الفاتحة: 3]",
               "refEs": "Corán 1:3 (Al-Fātiḥah)"
             }
@@ -517,6 +577,8 @@
               "type": "quran",
               "ar": "﴿ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ﴾",
               "es": "el Compasivo, el Misericordioso.",
+              "esFr": "Le Tout Clément, le Tout Miséricordieux. — Fondation Montada",
+              "esEn": "The Most Gracious, the Most Merciful. — Al-Hilali & Khan",
               "refAr": "[الفاتحة: 3]",
               "refEs": "Corán 1:3 (Al-Fātiḥah)"
             }
@@ -532,7 +594,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلۡقُوَّةِ ٱلۡمَتِينُ﴾",
-              "es": "ya que Dios es el Sustentador, el Fuerte, el Firme.",
+              "es": "ya que Dios es el Sustentador, el Fuerte, el Firme. — Traducción de Isa García",
+              "esFr": "C’est Allah, en vérité, qui est le Dispensateur de toute grâce et le Détenteur de la force et de la toute-puissance. — Traduction de Rashid Maash",
+              "esEn": "Verily, Allâh is the All-Provider, Owner of Power, the Most Strong. — Translation by Hilali-Khan",
               "refAr": "[الذاريات: 58]",
               "refEs": "Corán 51:58 (Adh-Dhāriyāt)"
             }
@@ -548,7 +612,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿لَّا يَحِلُّ لَكَ ٱلنِّسَآءُ مِنۢ بَعۡدُ وَلَآ أَن تَبَدَّلَ بِهِنَّ مِنۡ أَزۡوَٰجٖ وَلَوۡ أَعۡجَبَكَ حُسۡنُهُنَّ إِلَّا مَا مَلَكَتۡ يَمِينُكَۗ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ رَّقِيبٗا﴾",
-              "es": "No te será lícito que vuelvas a casarte luego de esta revelación, ni sustituir a una por otra aunque fueran muy hermosas, excepto lo que posea tu diestra. Dios todo lo observa.",
+              "es": "No te será lícito que vuelvas a casarte luego de esta revelación, ni sustituir a una por otra aunque fueran muy hermosas, excepto lo que posea tu diestra. Dios todo lo observa. — Traducción de Isa García",
+              "esFr": "Il ne t’est plus permis de prendre d’autres femmes, quand bien même celles-ci te plairaient - sauf parmi tes esclaves -, ni de remplacer celle que tu serais amené à répudier. Allah est le témoin vigilant de toute chose. — Traduction de Rashid Maash",
+              "esEn": "It is not lawful for you (to marry other) women after this, nor to change them for other wives even though their beauty attracts you, except those (slaves) whom your right hand possesses. And Allâh is Ever a Watcher over all things. — Translation by Hilali-Khan",
               "refAr": "[الأحزاب: 52]",
               "refEs": "Corán 33:52 (Al-Aḥzāb)"
             }
@@ -564,7 +630,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian.",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
+              "esEn": "He is Allâh beside Whom Lâ ilâha illa Huwa (none has the right to be worshipped but He), the King, the Holy, the One Free from all defects, the Giver of security, the Watcher over His creatures, the All-Mighty, the Compeller, the Supreme. Glory be to Allâh! (High is He) above all that they associate as partners with Him. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -580,7 +648,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَّا خَلۡقُكُمۡ وَلَا بَعۡثُكُمۡ إِلَّا كَنَفۡسٖ وَٰحِدَةٍۚ إِنَّ ٱللَّهَ سَمِيعُۢ بَصِيرٌ﴾",
-              "es": "La creación de todos ustedes y su resurrección es [tan fácil para Dios] como si fuera la de un solo ser. Dios todo lo oye, todo lo ve.",
+              "es": "La creación de todos ustedes y su resurrección es [tan fácil para Dios] como si fuera la de un solo ser. Dios todo lo oye, todo lo ve. — Traducción de Isa García",
+              "esFr": "Votre création et votre résurrection à tous ne Lui sont pas plus difficiles que celles d’un seul être. Allah entend tout et voit tout. — Traduction de Rashid Maash",
+              "esEn": "The creation of you all and the resurrection of you all are only as (the creation and resurrection of) a single person. Verily, Allâh is All-Hearer, All-Seer. — Translation by Hilali-Khan",
               "refAr": "[لقمان: 28]",
               "refEs": "Corán 31:28 (Luqmān)"
             }
@@ -596,7 +666,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَّا يَفۡعَلُ ٱللَّهُ بِعَذَابِكُمۡ إِن شَكَرۡتُمۡ وَءَامَنتُمۡۚ وَكَانَ ٱللَّهُ شَاكِرًا عَلِيمٗا﴾",
-              "es": "¿Para qué iba Dios a castigarlos [por sus ofensas pasadas] si son [ahora] agradecidos y creyentes? Dios todo lo aprecia, todo lo sabe.",
+              "es": "¿Para qué iba Dios a castigarlos [por sus ofensas pasadas] si son [ahora] agradecidos y creyentes? Dios todo lo aprecia, todo lo sabe. — Traducción de Isa García",
+              "esFr": "Allah n’a nul besoin de vous châtier si vous vous montrez reconnaissants et devenez croyants. Allah est Très Reconnaissant et Omniscient. — Traduction de Rashid Maash",
+              "esEn": "Why should Allâh punish you if you have thanked (Him) and have believed in Him. And Allâh is Ever All-Appreciative (of good), All-Knowing. — Translation by Hilali-Khan",
               "refAr": "[النساء: 147]",
               "refEs": "Corán 4:147 (An-Nisāʾ)"
             }
@@ -612,7 +684,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ﴾",
-              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante.",
+              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante, — Traducción de Isa García",
+              "esFr": "Si, par vos aumônes, vous faites à Allah un prêt sincère, Il vous accordera une récompense décuplée et Son pardon. Allah est Très Reconnaissant et Longanime. — Traduction de Rashid Maash",
+              "esEn": "If you lend Allâh a goodly loan (i.e. spend in Allâh’s Cause), He will double it for you, and will forgive you. And Allâh is Most Ready to appreciate and to reward, Most Forbearing, — Translation by Hilali-Khan",
               "refAr": "[التغابن: 17]",
               "refEs": "Corán 64:17 (At-Taghābun)"
             }
@@ -628,7 +702,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱلَّذِي لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ شَهِيدٌ﴾",
-              "es": "a Quien pertenece el reino de los cielos y de la tierra. Dios es testigo de todo.",
+              "es": "a Quien pertenece el reino de los cielos y de la tierra. Dios es testigo de todo. — Traducción de Isa García",
+              "esFr": "Maître absolu des cieux et de la terre. Mais Allah est, de toute chose, le témoin vigilant. — Traduction de Rashid Maash",
+              "esEn": "To Whom belongs the dominion of the heavens and the earth! And Allâh is Witness over everything. — Translation by Hilali-Khan",
               "refAr": "[البروج: 9]",
               "refEs": "Corán 85:9 (Al-Burūj)"
             }
@@ -644,7 +720,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱللَّهُ ٱلصَّمَدُ﴾",
-              "es": "Al-lah es el Absoluto.",
+              "es": "Al-lah es el Absoluto. — Traducción de Isa García",
+              "esFr": "Allah est le Maître dont nul ne peut se passer. — Traduction de Rashid Maash",
+              "esEn": "\"Allâh-us-Samad (السيد الذي يصمد إليه في الحاجات) [Allâh the Self-Sufficient Master, Whom all creatures need, (He neither eats nor drinks)]. — Translation by Hilali-Khan",
               "refAr": "[الإخلاص: 2]",
               "refEs": "Corán 112:2 (Al-Ikhlāṣ)"
             }
@@ -660,7 +738,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Conocedor de lo oculto y de lo manifiesto. Él es el Compasivo, el Misericordioso.",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Conocedor de lo oculto y de lo manifiesto. Él es el Compasivo, el Misericordioso. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité digne d’être adorée que Lui. Il connaît le monde visible comme le monde invisible. Il est le Tout Miséricordieux, le Très Miséricordieux. — Traduction de Rashid Maash",
+              "esEn": "He is Allâh, beside Whom Lâ ilâha illâ Huwa (none has the right to be worshipped but He) the All-Knower of the unseen and the seen. He is the Most Gracious, the Most Merciful. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 22]",
               "refEs": "Corán 59:22 (Al-Ḥashr)"
             }
@@ -676,7 +756,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلَّذِي يُصَوِّرُكُمۡ فِي ٱلۡأَرۡحَامِ كَيۡفَ يَشَآءُۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾",
-              "es": "Él es Quien, acorde a Su voluntad, les da forma en el útero. No hay otra divinidad salvo Él, el Poderoso, el Sabio.",
+              "es": "Él es Quien, acorde a Su voluntad, les da forma en el útero. No hay otra divinidad salvo Él, el Poderoso, el Sabio. — Traducción de Isa García",
+              "esFr": "C’est Lui qui vous forme à Son gré dans les matrices de vos mères. Il n’est de divinité en droit d’être adorée que Lui, le Tout-Puissant, l’infiniment Sage. — Traduction de Rashid Maash",
+              "esEn": "He it is Who shapes you in the wombs as He wills. Lâ ilâha illa Huwa (none has the right to be worshipped but He), the All-Mighty, the All-Wise. — Translation by Hilali-Khan",
               "refAr": "[آل عمران: 6]",
               "refEs": "Corán 3:6 (Āli ʿImrān)"
             }
@@ -693,6 +775,8 @@
               "type": "quran",
               "ar": "﴿فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ﴾",
               "es": "Glorifica el nombre de tu Señor, el Grandioso.",
+              "esFr": "Rends donc gloire au nom de ton Seigneur, le Très Grand ! — Fondation Montada",
+              "esEn": "Then glorify with praises the Name of your Lord, the Most Great. — Al-Hilali & Khan",
               "refAr": "[الواقعة: 74]",
               "refEs": "Corán 56:74 (Al-Wāqiʿah)"
             }
@@ -708,7 +792,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فَأُوْلَٰٓئِكَ عَسَى ٱللَّهُ أَن يَعۡفُوَ عَنۡهُمۡۚ وَكَانَ ٱللَّهُ عَفُوًّا غَفُورٗا﴾",
-              "es": "A ellos Dios los perdonará, porque Dios es Remisorio, Indulgente.",
+              "es": "A ellos Dios los perdonará, porque Dios es Remisorio, Indulgente. — Traducción de Isa García",
+              "esFr": "A ceux-là, Allah accordera certainement Son pardon. Allah est Très Indulgent et Très Clément. — Traduction de Rashid Maash",
+              "esEn": "These are they whom Allâh is likely to forgive them, and Allâh is Ever Oft-Pardoning, Oft-Forgiving. — Translation by Hilali-Khan",
               "refAr": "[النساء: 99]",
               "refEs": "Corán 4:99 (An-Nisāʾ)"
             }
@@ -724,7 +810,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قَالُواْ سُبۡحَٰنَكَ لَا عِلۡمَ لَنَآ إِلَّا مَا عَلَّمۡتَنَآۖ إِنَّكَ أَنتَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ﴾",
-              "es": "Dijeron: «¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio».",
+              "es": "Dijeron: “¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio”. — Traducción de Isa García",
+              "esFr": "Ils répondirent : « Gloire à Toi ! Nous ne savons que ce que Tu nous as enseigné. C’est Toi, en vérité, l’Omniscient, l’infiniment Sage. » — Traduction de Rashid Maash",
+              "esEn": "They (angels) said: \"Glory be to You, we have no knowledge except what you have taught us. Verily, it is You, the All-Knower, the All-Wise.\" — Translation by Hilali-Khan",
               "refAr": "[البقرة: 32]",
               "refEs": "Corán 2:32 (Al-Baqarah)"
             }
@@ -740,7 +828,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ وَأَنَّ مَا يَدۡعُونَ مِن دُونِهِ ٱلۡبَٰطِلُ وَأَنَّ ٱللَّهَ هُوَ ٱلۡعَلِيُّ ٱلۡكَبِيرُ﴾",
-              "es": "Dios es la Verdad, y todo lo que invocan fuera de Él es falso. Dios es el Sublime, el Supremo.",
+              "es": "Dios es la Verdad, y todo lo que invocan fuera de Él es falso. Dios es el Sublime, el Supremo. — Traducción de Isa García",
+              "esFr": "Il en est ainsi car Allah est la seule véritable divinité, tandis que ce qu’ils invoquent en dehors de Lui n’est que vanité, et qu’Allah est le Très Haut, le Très Grand. — Traduction de Rashid Maash",
+              "esEn": "That is because Allâh, He is the Truth, and that which they invoke besides Him is Al-Bâtil (falsehood, Satan and all other false deities); and that Allâh, He is the Most High, the Most Great. — Translation by Hilali-Khan",
               "refAr": "[لقمان: 30]",
               "refEs": "Corán 31:30 (Luqmān)"
             }
@@ -756,7 +846,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿رَبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا ٱلۡعَزِيزُ ٱلۡغَفَّٰرُ﴾",
-              "es": "Señor de los cielos, de la Tierra, y de todo cuanto existe entre ellos, el Poderoso, el Remisorio.",
+              "es": "Señor de los cielos, de la Tierra, y de todo cuanto existe entre ellos, el Poderoso, el Remisorio”. — Traducción de Isa García",
+              "esFr": "le Seigneur des cieux, de la terre et de ce qui se trouve entre eux, le Tout-Puissant, le Tout-Clément. » — Traduction de Rashid Maash",
+              "esEn": "\"The Lord of the heavens and the earth and all that is between them, the All-Mighty, the Oft-Forgiving.\" — Translation by Hilali-Khan",
               "refAr": "[ص: 66]",
               "refEs": "Corán 38:66 (Ṣād)"
             }
@@ -772,7 +864,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَقَالَ ٱرۡكَبُواْ فِيهَا بِسۡمِ ٱللَّهِ مَجۡر۪ىٰهَا وَمُرۡسَىٰهَآۚ إِنَّ رَبِّي لَغَفُورٞ رَّحِيمٞ﴾",
-              "es": "Dijo [Noé]: «¡Suban al arca! ¡Que en el nombre de Dios navegue y llegue a buen puerto! Mi Señor es Perdonador, Misericordioso.»",
+              "es": "Dijo [Noé]: “¡Suban al arca! ¡Que en el nombre de Dios navegue y llegue a buen puerto! Mi Señor es Perdonador, Misericordioso”. — Traducción de Isa García",
+              "esFr": "Noé dit : « Montez à bord. Qu’au nom d’Allah, l’Arche fende les flots et arrive à bon port. Mon Seigneur, en vérité, est Très Clément et Très Miséricordieux. » — Traduction de Rashid Maash",
+              "esEn": "And he [Nûh (Noah) عليه السلام] said: \"Embark therein: in the Name of Allâh will be its (moving) course and its (resting) anchorage. Surely, my Lord is Oft-Forgiving, Most Merciful.\" (Tafsir At-Tabarî) — Translation by Hilali-Khan",
               "refAr": "[هود: 41]",
               "refEs": "Corán 11:41 (Hūd)"
             }
@@ -788,7 +882,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يَٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلۡفُقَرَآءُ إِلَى ٱللَّهِۖ وَٱللَّهُ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ﴾",
-              "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene dominio absoluto y es digno de toda alabanza.",
+              "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene dominio absoluto y es digno de toda alabanza. — Traducción de Isa García",
+              "esFr": "Ô hommes ! C’est vous qui avez besoin d’Allah qui, pour Sa part, peut parfaitement se passer de vous et qui est digne de toute louange. — Traduction de Rashid Maash",
+              "esEn": "O mankind! it is you who stand in need of Allâh. But Allâh is Rich (Free of all needs), Worthy of all praise. — Translation by Hilali-Khan",
               "refAr": "[فاطر: 15]",
               "refEs": "Corán 35:15 (Fāṭir)"
             }
@@ -804,7 +900,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قُلۡ يَجۡمَعُ بَيۡنَنَا رَبُّنَا ثُمَّ يَفۡتَحُ بَيۡنَنَا بِٱلۡحَقِّ وَهُوَ ٱلۡفَتَّاحُ ٱلۡعَلِيمُ﴾",
-              "es": "Diles: «Nuestro Señor nos congregará [el Día del Juicio], luego juzgará entre nosotros con equidad; Él es el verdadero Juez, y Él todo lo sabe.»",
+              "es": "Diles: “Nuestro Señor nos congregará [el Día del Juicio], luego juzgará entre nosotros con equidad; Él es el verdadero Juez, y Él todo lo sabe”. — Traducción de Isa García",
+              "esFr": "Dis-leur encore : « Notre Seigneur nous rassemblera, puis tranchera en toute équité nos différends, Lui le Juge Suprême, l’Omniscient. » — Traduction de Rashid Maash",
+              "esEn": "Say: \"Our Lord will assemble us all together (on the Day of Resurrection), then He will judge between us with truth. And He is the Just Judge, the All-Knower of the true state of affairs [Tafsir Ibn Kathir] — Translation by Hilali-Khan",
               "refAr": "[سبأ: 26]",
               "refEs": "Corán 34:26 (Sabaʾ)"
             }
@@ -820,7 +918,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿أَلَيۡسَ ذَٰلِكَ بِقَٰدِرٍ عَلَىٰٓ أَن يُحۡـِۧيَ ٱلۡمَوۡتَىٰ﴾",
-              "es": "Quien ha hecho todo esto, ¿acaso no va a ser capaz de resucitar a los muertos.",
+              "es": "Quien ha hecho todo esto, ¿acaso no va a ser capaz de resucitar a los muertos? — Traducción de Isa García",
+              "esFr": "Celui qui a pu créer cet être n’est-Il pas capable de ressusciter les morts ?! — Traduction de Rashid Maash",
+              "esEn": "Is not He (Allâh Who does that) Able to give life to the dead? (Yes! He is Able to do all things). — Translation by Hilali-Khan",
               "refAr": "[القيامة: 40]",
               "refEs": "Corán 75:40 (Al-Qiyāmah)"
             }
@@ -843,7 +943,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَهُوَ ٱلۡقَاهِرُ فَوۡقَ عِبَادِهِۦۚ وَهُوَ ٱلۡحَكِيمُ ٱلۡخَبِيرُ﴾",
-              "es": "Él tiene total dominio sobre Sus siervos, y Él es el Sabio, el Conocedor.",
+              "es": "Él tiene total dominio sobre Sus siervos, y Él es el Sabio, el Conocedor. — Traducción de Isa García",
+              "esFr": "Il règne en Maître absolu sur Ses créatures. Il est le Dieu infiniment Sage qui connaît les réalités les mieux cachées. — Traduction de Rashid Maash",
+              "esEn": "And He is the Irresistible, (Supreme) above His slaves, and He is the All-Wise, Well-Acquainted with all things. — Translation by Hilali-Khan",
               "refAr": "[الأنعام: 18]",
               "refEs": "Corán 6:18 (Al-Anʿām)"
             }
@@ -859,7 +961,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian.",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
+              "esEn": "He is Allâh beside Whom Lâ ilâha illa Huwa (none has the right to be worshipped but He), the King, the Holy, the One Free from all defects, the Giver of security, the Watcher over His creatures, the All-Mighty, the Compeller, the Supreme. Glory be to Allâh! (High is He) above all that they associate as partners with Him. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -875,7 +979,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يُسَبِّحُ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ لَهُ ٱلۡمُلۡكُ وَلَهُ ٱلۡحَمۡدُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ﴾",
-              "es": "Todo cuanto existe en los cielos y en la Tierra glorifica a Dios. Suyo es el reino y Suyas son las alabanzas. Él tiene poder sobre todas las cosas.",
+              "es": "Todo cuanto existe en los cielos y en la Tierra glorifica a Dios. Suyo es el reino y Suyas son las alabanzas. Él tiene poder sobre todas las cosas. — Traducción de Isa García",
+              "esFr": "Tout ce qui se trouve dans les cieux et sur la terre célèbre la gloire d’Allah qui règne en Maître absolu sur la Création. Il est digne de toutes les louanges et Il a pouvoir sur toute chose. — Traduction de Rashid Maash",
+              "esEn": "Whatsoever is in the heavens and whatsoever is on the earth glorifies Allâh. His is the dominion, and to Him belong all the praises and thanks, and He is Able to do all things. — Translation by Hilali-Khan",
               "refAr": "[التغابن: 1]",
               "refEs": "Corán 64:1 (At-Taghābun)"
             }
@@ -891,7 +997,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ﴾",
-              "es": "Y cuando Mis siervos te pregunten por Mí [¡Oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán.",
+              "es": "Y cuando Mis siervos te pregunten por Mí [¡Oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán. — Traducción de Isa García",
+              "esFr": "Que ceux de Mes serviteurs qui t’interrogent sur Moi sachent que Je suis tout proche et que J’exauce quiconque M’invoque sincèrement. Qu’ils suivent donc la voie du salut en se soumettant à Mes commandements et en croyant en Moi. — Traduction de Rashid Maash",
+              "esEn": "And when My slaves ask you (O Muhammad صلى الله عليه وسلم) concerning Me, then (answer them), I am indeed near (to them by My Knowledge). I respond to the invocations of the supplicant when he calls on Me (without any mediator or intercessor). So let them obey Me and believe in Me, so that they may be led aright. — Translation by Hilali-Khan",
               "refAr": "[البقرة: 186]",
               "refEs": "Corán 2:186 (Al-Baqarah)"
             }
@@ -907,7 +1015,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ﴾",
-              "es": "No valoran ni enaltecen a Dios como Se merece. Dios es Fuerte, Poderoso.",
+              "es": "No valoran ni enaltecen a Dios como Se merece. Dios es Fuerte, Poderoso. — Traducción de Isa García",
+              "esFr": "Les impies ne mesurent pas la vraie grandeur d’Allah qui, en vérité, est Fort et Tout-Puissant. — Traduction de Rashid Maash",
+              "esEn": "They have not estimated Allâh His Rightful Estimate. Verily, Allâh is All-Strong, All-Mighty. — Translation by Hilali-Khan",
               "refAr": "[الحج: 74]",
               "refEs": "Corán 22:74 (Al-Ḥajj)"
             }
@@ -923,7 +1033,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿لَّوۡ أَرَادَ ٱللَّهُ أَن يَتَّخِذَ وَلَدٗا لَّٱصۡطَفَىٰ مِمَّا يَخۡلُقُ مَا يَشَآءُۚ سُبۡحَٰنَهُۥۖ هُوَ ٱللَّهُ ٱلۡوَٰحِدُ ٱلۡقَهَّارُ﴾",
-              "es": "Si Dios hubiera querido tomar a alguien como hijo, hubiera elegido a quien quisiera de entre Su creación. ¡Glorificado sea! Él es Dios, el Único, el Victorioso.",
+              "es": "Si Dios hubiera querido tomar a alguien como hijo, hubiera elegido a quien quisiera de entre Su creación. ¡Glorificado sea! Él es Dios, el Único, el Victorioso. — Traducción de Isa García",
+              "esFr": "Si Allah avait voulu se donner un enfant, Il l’aurait choisi parmi Ses créatures comme Il l’entend. Gloire à Lui ! Il est le Dieu unique qui a soumis l’ensemble de la Création à Son pouvoir. — Traduction de Rashid Maash",
+              "esEn": "Had Allâh willed to take a son (or offspring), He could have chosen whom He willed out of those whom He created. But glory be to Him! (He is above such things). He is Allâh, the One, the Irresistible. — Translation by Hilali-Khan",
               "refAr": "[الزمر: 4]",
               "refEs": "Corán 39:4 (Az-Zumar)"
             }
@@ -939,7 +1051,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ وَأَنَّ مَا يَدۡعُونَ مِن دُونِهِ ٱلۡبَٰطِلُ وَأَنَّ ٱللَّهَ هُوَ ٱلۡعَلِيُّ ٱلۡكَبِيرُ﴾",
-              "es": "Dios es la Verdad, y todo lo que invocan fuera de Él es falso. Dios es el Sublime, el Supremo.",
+              "es": "Dios es la Verdad, y todo lo que invocan fuera de Él es falso. Dios es el Sublime, el Supremo. — Traducción de Isa García",
+              "esFr": "Il en est ainsi car Allah est la seule véritable divinité, tandis que ce qu’ils invoquent en dehors de Lui n’est que vanité, et qu’Allah est le Très Haut, le Très Grand. — Traduction de Rashid Maash",
+              "esEn": "That is because Allâh, He is the Truth, and that which they invoke besides Him is Al-Bâtil (falsehood, Satan and all other false deities); and that Allâh, He is the Most High, the Most Great. — Translation by Hilali-Khan",
               "refAr": "[لقمان: 30]",
               "refEs": "Corán 31:30 (Luqmān)"
             }
@@ -955,7 +1069,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ﴾",
-              "es": "¡Oh, seres humanos! ¿Qué fue lo que los engañó para que se apartaran de su Señor Generoso.",
+              "es": "¡Oh, seres humanos! ¿Qué fue lo que los engañó para que se apartaran de su Señor Generoso? — Traducción de Isa García",
+              "esFr": "Ô homme ! Qu’est-ce qui a bien pu t’abuser au sujet de ton noble Seigneur — Traduction de Rashid Maash",
+              "esEn": "O man! What has made you careless about your Lord, the Most Generous? — Translation by Hilali-Khan",
               "refAr": "[الإنفطار: 6]",
               "refEs": "Corán 82:6 (Al-Infiṭār)"
             }
@@ -971,7 +1087,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ وَهُوَ يُدۡرِكُ ٱلۡأَبۡصَٰرَۖ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ﴾",
-              "es": "La vista [de los seres humanos] no puede abarcarlo, pero Él sí ve [a todos Sus siervos]. Él es el Sutil y el Conocedor.",
+              "es": "La vista [de los seres humanos] no puede abarcarlo, pero Él sí ve [a todos Sus siervos]. Él es el Sutil y el Conocedor. — Traducción de Isa García",
+              "esFr": "Les hommes ne sauraient l’embrasser du regard, tandis que Lui-même embrasse les regards de Sa science. Il est Celui qui connaît les réalités les plus subtiles et les mieux cachées. — Traduction de Rashid Maash",
+              "esEn": "No vision can grasp Him, but He grasps all vision. He is Al-Latîf (the Most Subtle and Courteous), Well-Acquainted with all things. — Translation by Hilali-Khan",
               "refAr": "[الأنعام: 103]",
               "refEs": "Corán 6:103 (Al-Anʿām)"
             }
@@ -987,7 +1105,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian.",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
+              "esEn": "He is Allâh beside Whom Lâ ilâha illa Huwa (none has the right to be worshipped but He), the King, the Holy, the One Free from all defects, the Giver of security, the Watcher over His creatures, the All-Mighty, the Compeller, the Supreme. Glory be to Allâh! (High is He) above all that they associate as partners with Him. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -1003,7 +1123,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ ٱلۡكَبِيرُ ٱلۡمُتَعَالِ﴾",
-              "es": "Él conoce lo oculto y lo manifiesto, es el Grande, el Sublime.",
+              "es": "Él conoce lo oculto y lo manifiesto, es el Grande, el Sublime. — Traducción de Isa García",
+              "esFr": "Il connaît le monde visible comme le monde invisible. Il est le Très Grand, le Transcendant. — Traduction de Rashid Maash",
+              "esEn": "All-Knower of the Unseen and the seen, the Most Great, the Most High. — Translation by Hilali-Khan",
               "refAr": "[الرعد: 9]",
               "refEs": "Corán 13:9 (Ar-Raʿd)"
             }
@@ -1019,7 +1141,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian.",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
+              "esEn": "He is Allâh beside Whom Lâ ilâha illa Huwa (none has the right to be worshipped but He), the King, the Holy, the One Free from all defects, the Giver of security, the Watcher over His creatures, the All-Mighty, the Compeller, the Supreme. Glory be to Allâh! (High is He) above all that they associate as partners with Him. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -1035,7 +1159,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلۡقُوَّةِ ٱلۡمَتِينُ﴾",
-              "es": "ya que Dios es el Sustentador, el Fuerte, el Firme.",
+              "es": "ya que Dios es el Sustentador, el Fuerte, el Firme. — Traducción de Isa García",
+              "esFr": "C’est Allah, en vérité, qui est le Dispensateur de toute grâce et le Détenteur de la force et de la toute-puissance. — Traduction de Rashid Maash",
+              "esEn": "Verily, Allâh is the All-Provider, Owner of Power, the Most Strong. — Translation by Hilali-Khan",
               "refAr": "[الذاريات: 58]",
               "refEs": "Corán 51:58 (Adh-Dhāriyāt)"
             }
@@ -1051,7 +1177,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِلَىٰ ثَمُودَ أَخَاهُمۡ صَٰلِحٗاۚ قَالَ يَٰقَوۡمِ ٱعۡبُدُواْ ٱللَّهَ مَا لَكُم مِّنۡ إِلَٰهٍ غَيۡرُهُۥۖ هُوَ أَنشَأَكُم مِّنَ ٱلۡأَرۡضِ وَٱسۡتَعۡمَرَكُمۡ فِيهَا فَٱسۡتَغۡفِرُوهُ ثُمَّ تُوبُوٓاْ إِلَيۡهِۚ إِنَّ رَبِّي قَرِيبٞ مُّجِيبٞ﴾",
-              "es": "Y al pueblo de Zamud le envié [como Profeta] a su hermano Sálih, quien les dijo: «¡Oh, pueblo mío! Adoren a Dios, pues no existe otra divinidad salvo Él. Él los creó de la tierra y los hizo vivir en ella. Imploren Su perdón y arrepiéntanse, porque mi Señor está próximo [cuando Lo invocan] y responde sus súplicas.»",
+              "es": "Y al pueblo de Zamud le envié [como Profeta] a su hermano Sálih, quien les dijo: “¡Oh, pueblo mío! Adoren a Dios, pues no existe otra divinidad salvo Él. Él los creó de la tierra y los hizo vivir en ella. Imploren Su perdón y arrepiéntanse, porque mi Señor está próximo [cuando Lo invocan] y responde sus súplicas”. — Traducción de Isa García",
+              "esFr": "Aux Thamoud, Nous avons envoyé l’un des leurs, Sâlih, qui leur dit : « Mon peuple, adorez Allah ! Vous n’avez d’autre divinité que Lui. C’est Lui qui vous a tirés de la terre et vous a permis de peupler ses contrées. Implorez Son pardon et revenez à Lui repentants. Mon Seigneur est si proche de Ses serviteurs, si prompt à exaucer leurs prières. » — Traduction de Rashid Maash",
+              "esEn": "And to Thamûd (people We sent) their brother Sâlih. He said: \"O my people! Worship Allâh: you have no other ilâh (god) but Him. He brought you forth from the earth and settled you therein, then ask forgiveness of Him and turn to Him in repentance. Certainly, my Lord is Near (to all by His Knowledge), Responsive.\" — Translation by Hilali-Khan",
               "refAr": "[هود: 61]",
               "refEs": "Corán 11:61 (Hūd)"
             }
@@ -1067,7 +1195,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ذُو ٱلۡعَرۡشِ ٱلۡمَجِيدُ﴾",
-              "es": "Señor del Trono, el Majestuoso.",
+              "es": "Señor del Trono, el Majestuoso. — Traducción de Isa García",
+              "esFr": "le Maître du Trône à la gloire infinie, — Traduction de Rashid Maash",
+              "esEn": "Owner of the throne, the Glorious, — Translation by Hilali-Khan",
               "refAr": "[البروج: 15]",
               "refEs": "Corán 85:15 (Al-Burūj)"
             }
@@ -1083,7 +1213,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿أَلَآ إِنَّهُمۡ فِي مِرۡيَةٖ مِّن لِّقَآءِ رَبِّهِمۡۗ أَلَآ إِنَّهُۥ بِكُلِّ شَيۡءٖ مُّحِيطُۢ﴾",
-              "es": "Ellos realmente dudan del encuentro con su Señor. Pero Él lo abarca todo.",
+              "es": "Ellos realmente dudan del encuentro con su Señor. Pero Él lo abarca todo. — Traducción de Isa García",
+              "esFr": "Ils doutent pourtant de la rencontre de leur Seigneur, alors que Sa science embrasse toute chose et que Son pouvoir est sans limite. — Traduction de Rashid Maash",
+              "esEn": "Verily they are in doubt concerning the Meeting with their Lord? (i.e. Resurrection after their death, and their return to their Lord). Verily! He it is Who is surrounding all things! — Translation by Hilali-Khan",
               "refAr": "[فصلت: 54]",
               "refEs": "Corán 41:54 (Fuṣṣilat)"
             }
@@ -1099,7 +1231,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾",
-              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio.",
+              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu, le Créateur qui tire toute chose du néant en lui donnant la forme qu’Il veut. Il possède les noms les plus sublimes. Tout ce qui se trouve dans les cieux et sur la terre célèbre Sa gloire. Il est le Tout-Puissant, l’infiniment Sage. — Traduction de Rashid Maash",
+              "esEn": "He is Allâh, the Creator, the Inventor of all things, the Bestower of forms. To Him belong the Best Names. All that is in the heavens and the earth glorify Him. And He is the All-Mighty, the All-Wise. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 24]",
               "refEs": "Corán 59:24 (Al-Ḥashr)"
             }
@@ -1115,7 +1249,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فِي مَقۡعَدِ صِدۡقٍ عِندَ مَلِيكٖ مُّقۡتَدِرِۭ﴾",
-              "es": "en un lugar honorable, junto al Soberano Todopoderoso.",
+              "es": "en un lugar honorable, junto al Soberano Todopoderoso. — Traducción de Isa García",
+              "esFr": "dans un séjour véritablement merveilleux, auprès d’un Roi omnipotent. — Traduction de Rashid Maash",
+              "esEn": "In a seat of truth (i.e. Paradise), near the Omnipotent King (Allâh, the One, the All-Blessed, the Most High, the Owner of Majesty and Honour). — Translation by Hilali-Khan",
               "refAr": "[القمر: 55]",
               "refEs": "Corán 54:55 (Al-Qamar)"
             }
@@ -1131,7 +1267,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَّن يَشۡفَعۡ شَفَٰعَةً حَسَنَةٗ يَكُن لَّهُۥ نَصِيبٞ مِّنۡهَاۖ وَمَن يَشۡفَعۡ شَفَٰعَةٗ سَيِّئَةٗ يَكُن لَّهُۥ كِفۡلٞ مِّنۡهَاۗ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ مُّقِيتٗا﴾",
-              "es": "Quien interceda por una causa justa obtendrá parte de la recompensa [de Dios], y quien interceda por una causa injusta obtendrá parte del pecado [que implica]. Dios tiene poder sobre todas las cosas.",
+              "es": "Quien interceda por una causa justa obtendrá parte de la recompensa [de Dios], y quien interceda por una causa injusta obtendrá parte del pecado [que implica]. Dios tiene poder sobre todas las cosas. — Traducción de Isa García",
+              "esFr": "Quiconque est la cause d’une bonne action obtiendra une part de la rétribution et quiconque est la cause d’une mauvaise action se chargera d’une part du péché. Allah veille à toute chose. — Traduction de Rashid Maash",
+              "esEn": "Whosoever intercedes for a good cause will have the reward thereof, and whosoever intercedes for an evil cause will have a share in its burden. And Allâh is Ever All-Able to do (and also an All-Witness to) everything. — Translation by Hilali-Khan",
               "refAr": "[النساء: 85]",
               "refEs": "Corán 4:85 (An-Nisāʾ)"
             }
@@ -1147,7 +1285,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۖ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡكَرِيمِ﴾",
-              "es": "¡Exaltado sea Dios! El único Soberano real, no hay otra divinidad salvo Él, Señor del noble Trono.",
+              "es": "¡Exaltado sea Dios! El único Soberano real, no hay otra divinidad salvo Él, Señor del noble Trono. — Traducción de Isa García",
+              "esFr": "Exalté soit Allah, le seul et véritable Souverain ! Il n’est de divinité digne d’être adorée que Lui, Maître du Trône sublime. — Traduction de Rashid Maash",
+              "esEn": "So Exalted be Allâh, the True King: Lâ ilâha illâ Huwa (none has the right to be worshipped but He), the Lord of the Supreme Throne! — Translation by Hilali-Khan",
               "refAr": "[المؤمنون: 116]",
               "refEs": "Corán 23:116 (Al-Muʾminūn)"
             }
@@ -1163,7 +1303,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فِي مَقۡعَدِ صِدۡقٍ عِندَ مَلِيكٖ مُّقۡتَدِرِۭ﴾",
-              "es": "en un lugar honorable, junto al Soberano Todopoderoso.",
+              "es": "en un lugar honorable, junto al Soberano Todopoderoso. — Traducción de Isa García",
+              "esFr": "dans un séjour véritablement merveilleux, auprès d’un Roi omnipotent. — Traduction de Rashid Maash",
+              "esEn": "In a seat of truth (i.e. Paradise), near the Omnipotent King (Allâh, the One, the All-Blessed, the Most High, the Owner of Majesty and Honour). — Translation by Hilali-Khan",
               "refAr": "[القمر: 55]",
               "refEs": "Corán 54:55 (Al-Qamar)"
             }
@@ -1179,7 +1321,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِن تَوَلَّوۡاْ فَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ مَوۡلَىٰكُمۡۚ نِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ﴾",
-              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor.",
+              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor! — Traducción de Isa García",
+              "esFr": "Mais s’ils persistent, alors sachez qu’Allah est votre Maître. Quel bon Maître et quel excellent Protecteur ! — Traduction de Rashid Maash",
+              "esEn": "And if they turn away, then know that Allâh is your Maulâ (Patron, Lord, Protector and Supporter) - (what) an Excellent Maulâ and (what) an Excellent Helper! — Translation by Hilali-Khan",
               "refAr": "[الأنفال: 40]",
               "refEs": "Corán 8:40 (Al-Anfāl)"
             }
@@ -1195,7 +1339,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian.",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
+              "esFr": "C’est Lui le vrai Dieu. Il n’est de divinité en droit d’être adorée que Lui. Il est le Souverain, le Saint, le Pur, le Dieu apaisant et l’Observateur vigilant, le Tout-Puissant, l’Impérieux et le Superbe. Gloire à Allah qui est bien au-dessus des faux dieux qu’ils peuvent Lui associer ! — Traduction de Rashid Maash",
+              "esEn": "He is Allâh beside Whom Lâ ilâha illa Huwa (none has the right to be worshipped but He), the King, the Holy, the One Free from all defects, the Giver of security, the Watcher over His creatures, the All-Mighty, the Compeller, the Supreme. Glory be to Allâh! (High is He) above all that they associate as partners with Him. — Translation by Hilali-Khan",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -1211,7 +1357,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِن تَوَلَّوۡاْ فَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ مَوۡلَىٰكُمۡۚ نِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ﴾",
-              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor.",
+              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor! — Traducción de Isa García",
+              "esFr": "Mais s’ils persistent, alors sachez qu’Allah est votre Maître. Quel bon Maître et quel excellent Protecteur ! — Traduction de Rashid Maash",
+              "esEn": "And if they turn away, then know that Allâh is your Maulâ (Patron, Lord, Protector and Supporter) - (what) an Excellent Maulâ and (what) an Excellent Helper! — Translation by Hilali-Khan",
               "refAr": "[الأنفال: 40]",
               "refEs": "Corán 8:40 (Al-Anfāl)"
             }
@@ -1227,7 +1375,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِلَٰهُكُمۡ إِلَٰهٞ وَٰحِدٞۖ لَّآ إِلَٰهَ إِلَّا هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ﴾",
-              "es": "Su Dios es un Dios Único, no hay divinidad [con derecho a ser adorada] salvo Él, el Compasivo, el Misericordioso.",
+              "es": "Su Dios es un Dios Único, no hay divinidad [con derecho a ser adorada] salvo Él, el Compasivo, el Misericordioso. — Traducción de Isa García",
+              "esFr": "Votre Dieu est un dieu unique. Il n’est de divinité digne d’être adorée que Lui, le Tout Miséricordieux, le Très Miséricordieux. — Traduction de Rashid Maash",
+              "esEn": "And your Ilâh (God) is One Ilâh (God - Allâh), Lâ ilâha illa Huwa (there is none who has the right to be worshipped but He), the Most Gracious, the Most Merciful. — Translation by Hilali-Khan",
               "refAr": "[البقرة: 163]",
               "refEs": "Corán 2:163 (Al-Baqarah)"
             }
@@ -1243,7 +1393,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَزَكَرِيَّآ إِذۡ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ﴾",
-              "es": "Cuando [el Profeta] Zacarías invocó a su Señor: «¡Señor mío! No me dejes solo [sin hijos]. Tú eres el más noble en cuidar lo que dejo tras de mí».",
+              "es": "Cuando [el Profeta] Zacarías invocó a su Señor: “¡Señor mío! No me dejes solo [sin hijos]. Tú eres el más noble en cuidar lo que dejo tras de mí”. — Traducción de Isa García",
+              "esFr": "Mentionne également Zacharie qui adressa cette prière à son Seigneur : « Ne me laisse pas, Seigneur, sans héritier, bien que Tu sois le plus parfait des héritiers ! » — Traduction de Rashid Maash",
+              "esEn": "And (remember) Zakariyyâ (Zachariah), when he cried to his Lord: \"O My Lord! Leave me not single (childless), though You are the Best of the inheritors.\" — Translation by Hilali-Khan",
               "refAr": "[الأنبياء: 89]",
               "refEs": "Corán 21:89 (Al-Anbiyaʾ)"
             }
@@ -1259,7 +1411,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِن يَتَفَرَّقَا يُغۡنِ ٱللَّهُ كُلّٗا مِّن سَعَتِهِۦۚ وَكَانَ ٱللَّهُ وَٰسِعًا حَكِيمٗا﴾",
-              "es": "Pero si se divorcian, Dios proveerá a cada uno de Su abundancia. Dios es Vasto, Sabio.",
+              "es": "Pero si se divorcian, Dios proveerá a cada uno de Su abundancia. Dios es Vasto, Sabio. — Traducción de Isa García",
+              "esFr": "Si les deux conjoints finissent par se séparer, Allah par Sa grâce permettra à chacun de se passer de l’autre. Les faveurs et la sagesse d’Allah sont infinies. — Traduction de Rashid Maash",
+              "esEn": "But if they separate (by divorce), Allâh will provide abundance for everyone of them from His Bounty. And Allâh is Ever All-Sufficient for His creatures’ need, All-Wise. — Translation by Hilali-Khan",
               "refAr": "[النساء: 130]",
               "refEs": "Corán 4:130 (An-Nisāʾ)"
             }
@@ -1275,7 +1429,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَهُوَ ٱلۡغَفُورُ ٱلۡوَدُودُ﴾",
-              "es": "Él es el Absolvedor, el Afectuoso.",
+              "es": "Él es el Absolvedor, el Afectuoso. — Traducción de Isa García",
+              "esFr": "C’est Lui le Très Clément, le Dieu d’amour, — Traduction de Rashid Maash",
+              "esEn": "And He is Oft-Forgiving, full of love (towards the pious who are real true believers of Islâmic Monotheism), — Translation by Hilali-Khan",
               "refAr": "[البروج: 14]",
               "refEs": "Corán 85:14 (Al-Burūj)"
             }
@@ -1291,7 +1447,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾",
-              "es": "A ellos les fue dicho: «Los enemigos se han agrupado contra ustedes, no podrán con ellos». Pero esto solo les aumentó la fe y dijeron: «Dios es suficiente para nosotros, porque Él es el mejor protector.»",
+              "es": "A ellos les fue dicho: “Los enemigos se han agrupado contra ustedes, no podrán con ellos”. Pero esto solo les aumentó la fe y dijeron: “Dios es suficiente para nosotros, porque Él es el mejor protector”, — Traducción de Isa García",
+              "esFr": "Ceux qui, lorsqu’il leur fut dit : « Prenez garde ! Vos ennemis ont rassemblé leurs forces contre vous », n’en furent que plus raffermis dans leur foi, affirmant : « Allah, notre plus sûr appui, nous suffit. » — Traduction de Rashid Maash",
+              "esEn": "Those (i.e. believers) unto whom the people (hypocrites) said, \"Verily, the people (pagans) have gathered against you (a great army), therefore, fear them.\" But it (only) increased them in Faith, and they said: \"Allâh (Alone) is Sufficient for us, and He is the Best Disposer of affairs (for us).\" — Translation by Hilali-Khan",
               "refAr": "[آل عمران: 173]",
               "refEs": "Corán 3:173 (Āli ʿImrān)"
             }
@@ -1307,7 +1465,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿أَمِ ٱتَّخَذُواْ مِن دُونِهِۦٓ أَوۡلِيَآءَۖ فَٱللَّهُ هُوَ ٱلۡوَلِيُّ وَهُوَ يُحۡيِ ٱلۡمَوۡتَىٰ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾",
-              "es": "¿Acaso toman a los ídolos como protectores en lugar de Dios? Dios es el Protector, Él resucitará a los muertos, porque tiene poder sobre todas las cosas [y por eso es que solo Él es Quien merece ser adorado].",
+              "es": "¿Acaso toman a los ídolos como protectores en lugar de Dios? Dios es el Protector, Él resucitará a los muertos, porque tiene poder sobre todas las cosas [y por eso es que solo Él es Quien merece ser adorado]. — Traducción de Isa García",
+              "esFr": "Ont-ils adopté des maîtres en dehors de Lui ? C’est pourtant Allah qui est leur seul Maître, Lui qui redonne vie aux morts et qui a pouvoir sur toute chose. — Traduction de Rashid Maash",
+              "esEn": "Or have they taken (for worship) Auliyâ’ (guardians, supporters, helpers, protectors, lords, gods) besides Him? But Allâh - He Alone is the Walî (Lord, God, Protector). And it is He Who gives life to the dead, and He is Able to do all things. — Translation by Hilali-Khan",
               "refAr": "[الشورى: 9]",
               "refEs": "Corán 42:9 (Ash-Shūrā)"
             }
@@ -1323,7 +1483,9 @@
             "proof": {
               "type": "quran",
               "ar": "﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ﴾",
-              "es": "¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado. Concédenos Tu misericordia, Tú eres el Dadivoso.",
+              "es": "¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado. Concédenos Tu misericordia, Tú eres el Dadivoso. — Traducción de Isa García",
+              "esFr": "Ils disent : « Seigneur ! Ne détourne pas nos cœurs de la foi après nous avoir guidés, mais accorde-nous, par un effet de Ta miséricorde, de Tes faveurs en nous maintenant fermement attachés à la foi. C’est Toi le Grand Donateur ! — Traduction de Rashid Maash",
+              "esEn": "(They say): \"Our Lord! Let not our hearts deviate (from the truth) after You have guided us, and grant us mercy from You. Truly, You are the Bestower.\" — Translation by Hilali-Khan",
               "refAr": "[آل عمران: 8]",
               "refEs": "Corán 3:8 (Āli ʿImrān)"
             }
@@ -1417,6 +1579,8 @@
               "type": "quran",
               "ar": "﴿ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ﴾",
               "es": "Todas las alabanzas son para Dios, Señor de todo cuanto existe.",
+              "esFr": "Louange à Allah, Seigneur de l’Univers. — Fondation Montada",
+              "esEn": "All the praises and thanks be to Allâh, the Lord of the ‘Âlamîn (mankind, jinn and all that exists). — Al-Hilali & Khan",
               "refAr": "[الفاتحة: 2]",
               "refEs": "Corán 1:2 (Al-Fātiḥah)"
             }

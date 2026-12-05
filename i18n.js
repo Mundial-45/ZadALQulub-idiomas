@@ -342,11 +342,21 @@
       if (g.__es.descEs) g.descEs = pick(T, g.__es.descEs, l);
       (g.items || []).forEach(function (it) {
         if (!it.__es) { it.__es = {}; FIELDS_ITEM.forEach(function (k) { it.__es[k] = it[k]; }); }
-        FIELDS_ITEM.forEach(function (k) { if (it.__es[k] !== undefined) it[k] = pick(T, it.__es[k], l); });
+        FIELDS_ITEM.forEach(function (k) {
+          if (it.__es[k] === undefined) return;
+          // Traducción guardada directamente en el elemento (p. ej. explanationFr/explanationEn desde los CSV del Corán): no depende del texto español.
+          var direct = (l === 'fr' || l === 'en') ? it[k.slice(0, -2) + (l === 'fr' ? 'Fr' : 'En')] : undefined;
+          it[k] = (direct !== undefined && direct !== '') ? direct : pick(T, it.__es[k], l);
+        });
         if (it.proof) {
           var pf = it.proof;
           if (!pf.__es) pf.__es = { es: pf.es, refEs: pf.refEs, gradeEs: pf.gradeEs };
-          ['es', 'refEs', 'gradeEs'].forEach(function (k) { if (pf.__es[k] !== undefined) pf[k] = pick(T, pf.__es[k], l); });
+          ['es', 'refEs', 'gradeEs'].forEach(function (k) {
+            if (pf.__es[k] === undefined) return;
+            // La prueba coránica (proof.es) puede traer su traducción directa en proof.esFr / proof.esEn.
+            var d2 = (k === 'es' && (l === 'fr' || l === 'en')) ? pf['es' + (l === 'fr' ? 'Fr' : 'En')] : undefined;
+            pf[k] = (d2 !== undefined && d2 !== '') ? d2 : pick(T, pf.__es[k], l);
+          });
         }
         if (it.xref && it.xref.phraseEs) { if (!it.xref.__es) it.xref.__es = it.xref.phraseEs; it.xref.phraseEs = pick(T, it.xref.__es, l); }
         if (it.table) {
