@@ -387,6 +387,7 @@
     if (typeof qalbData !== 'undefined') applyContent(qalbData, T, useL);
     if (typeof rosarioData !== 'undefined') applyContent(rosarioData, T, useL);
     if (typeof ahwalData !== 'undefined') applyContent(ahwalData, T, useL);
+    if (typeof ramadanData !== 'undefined') applyContent(ramadanData, T, useL);
     Object.keys(window.ZadSectionModules || {}).forEach(function (mk) {
       var mod = window.ZadSectionModules[mk];
       if (!mod || !mod.folders || mk === 'ahwal') return;
