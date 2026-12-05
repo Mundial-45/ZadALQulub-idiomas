@@ -49,6 +49,7 @@
   A('Guardado ✓', 'Enregistré ✓', 'Saved ✓'); A('Borrador sin guardar', 'Brouillon non enregistré', 'Unsaved draft'); A('Sin respuesta', 'Sans réponse', 'No answer');
   A('Escribe primero y luego elige', 'Écris d’abord, puis choisis', 'Write first, then choose'); A('No hay nada que guardar', 'Rien à enregistrer', 'Nothing to save'); A('Respuestas borradas', 'Réponses supprimées', 'Answers deleted');
   A('Súplicas según mi situación', 'Invocations selon ma situation', 'Supplications for my situation');
+  A('Elige lo que ocupa tu corazón y acerca tu súplica a ti', 'Choisis ce qui occupe ton cœur et rapproche ton invocation de toi', 'Choose what is on your heart and bring your supplication closer to you');
   A('Estoy preocupado', 'Je suis inquiet', 'I am worried'); A('Tengo miedo', 'J’ai peur', 'I am afraid'); A('Estoy enfermo', 'Je suis malade', 'I am ill');
   A('Necesito paciencia', 'J’ai besoin de patience', 'I need patience'); A('Busco sustento', 'Je cherche ma subsistance', 'I am seeking provision');
   A('Quiero arrepentirme', 'Je veux me repentir', 'I want to repent'); A('Necesito protección', 'J’ai besoin de protection', 'I need protection');

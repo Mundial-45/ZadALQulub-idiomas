@@ -319,7 +319,7 @@
     var fav = document.querySelector('#homeView button[onclick="showFavorites()"]');
     if (!fav || !fav.parentNode) return;
     var card = document.getElementById('zxHomeCard');
-    if (!true) { if (card) card.remove(); return; }
+    if (true) { if (card) card.remove(); return; } // «Súplicas según la situación» (antigua): oculta; la sustituye «según mi situación» (ahwal)
     if (!card) {
       card = mk('button', fav.className.replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim());
       card.id = 'zxHomeCard';
@@ -339,7 +339,7 @@
   function ensureAhwalCard() {
     var base = document.querySelector('#homeView button[onclick="showFavorites()"]');
     var card = document.getElementById('ahHomeCard');
-    var on = typeof isAdminMode === 'function' && isAdminMode();
+    var on = true; // sección pública
     if (!on) { if (card) card.remove(); return; }
     if (!base || !base.parentNode) return;
     if (!card) {

@@ -1312,7 +1312,6 @@ function openFolder(folderId) {
 function showSection(sec, skipPushState = false, folderId = null) {
   if (!sec) sec = 'azkar';
   if (sec === 'ramadan' && !isRamadanVisible()) sec = 'azkar';
-  if (sec === 'ahwal' && !isAdminMode()) sec = 'azkar';
   if (SECTION_FILES[sec] && !isSectionLoaded(sec)) {
     loadSection(sec).then(function () { if (isSectionLoaded(sec)) showSection(sec, skipPushState, folderId); });
     return;
