@@ -14,6 +14,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Puisses-Tu nous accorder un bienfait en ce bas monde et un bienfait dans l’autre monde, et nous préserver du supplice du Feu ! (2:201) — Traduction de Fondation Montada",
       "note": "سورة البقرة من الآية 201",
       "noteEs": "Corán 2:201 (fragmento)",
+      "noteFr": "Coran 2:201 (extrait)",
+      "noteEn": "Quran 2:201 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-201.opus"]
     },
     {
@@ -25,6 +27,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Déverse sur nous la patience, raffermis nos pas et fais-nous triompher du peuple mécréant ! (2:250) — Traduction de Fondation Montada",
       "note": "سورة البقرة من الآية 250",
       "noteEs": "Corán 2:250 (fragmento)",
+      "noteFr": "Coran 2:250 (extrait)",
+      "noteEn": "Quran 2:250 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-250.opus"
       ]
@@ -38,6 +42,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Ne nous en veux pas si nous avons oublié ou failli ! Seigneur ! Ne nous fais pas porter le fardeau dont Tu as chargé ceux qui nous ont précédés. Seigneur ! Ne nous fais pas supporter au-delà de nos capacités. Veuille nous accorder Ta clémence, pardonne-nous et accueille-nous dans Ton (infinie) miséricorde. Tu es Notre Maître, fais-nous donc triompher du peuple mécréant ! (2:286) — Traduction de Fondation Montada",
       "note": "سورة البقرة من الآية 286",
       "noteEs": "Corán 2:286 (fragmento)",
+      "noteFr": "Coran 2:286 (extrait)",
+      "noteEn": "Quran 2:286 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-286.opus"]
     },
     {
@@ -47,6 +53,8 @@ const adyaData = [
       explanationEs: "«¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado y concédenos una misericordia de Tu parte. Tú eres el Dadivoso.»",
       "note": "سورة آل عمران الآية 8",
       "noteEs": "Corán 3:8",
+      "noteFr": "Coran 3:8",
+      "noteEn": "Quran 3:8",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-008.opus"]
     },
     {
@@ -58,6 +66,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Tu rassembleras les hommes en un jour dont l’avènement ne fait absolument aucun doute. Allah ne manque jamais à Ses promesses. » (3:9) — Traduction de Rashid Maash",
       "note": "سورة آل عمران الآية 9",
       "noteEs": "Corán 3:9",
+      "noteFr": "Coran 3:9",
+      "noteEn": "Quran 3:9",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-009.opus"
       ]
@@ -68,9 +78,11 @@ const adyaData = [
       "latin": "❝Rabbanā innanā āmannā faghfir lanā dhunūbanā wa qinā ʿadhāban-nār.❞",
       "explanationEs": "¡Señor nuestro! Creemos en Ti. Perdónanos nuestros pecados y líbranos del castigo del Fuego. (3:16) — Traducción de Isa García",
       "explanationEn": "those who say, “Our Lord, we believe, so forgive us our sins and protect us from the punishment of the Fire.” (3:16) — Translation by Rowwad Translation Center",
-      "explanationFr": "Ô Seigneur ! Nous avons cru ! Alors pardonne-nous nos péchés et préserve-nous du supplice du Feu ! (3:16) — Traduction de Fondation Montada",
+      "explanationFr": "qui disent : « Nous croyons en Toi, Seigneur ! Veuille effacer nos péchés et nous préserver du châtiment de l’Enfer », (3:16) — Traduction de Rashid Maash",
       "note": "سورة آل عمران من الآية 16",
       "noteEs": "Corán 3:16 (fragmento)",
+      "noteFr": "Coran 3:16 (extrait)",
+      "noteEn": "Quran 3:16 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-016.opus"]
     },
     {
@@ -82,6 +94,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Donne-moi une bonne descendance, car c’est Toi Qui Entends Toute prière ! (3:38) — Traduction de Fondation Montada",
       "note": "سورة آل عمران من الآية 38",
       "noteEs": "Corán 3:38 (fragmento)",
+      "noteFr": "Coran 3:38 (extrait)",
+      "noteEn": "Quran 3:38 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-038.opus"]
     },
     {
@@ -91,6 +105,8 @@ const adyaData = [
       explanationEs: "«¡Señor nuestro! Creemos en lo que has revelado y seguimos al Mensajero. Cuéntanos entre los que dan testimonio de fe».",
       "note": "سورة آل عمران الآية 53",
       "noteEs": "Corán 3:53",
+      "noteFr": "Coran 3:53",
+      "noteEn": "Quran 3:53",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-053.opus"]
     },
     {
@@ -102,6 +118,8 @@ const adyaData = [
       "explanationFr": "Ô Seigneur ! Pardonne-nous nos péchés et nos excès dans notre comportement, affermis nos pas et fais-nous triompher des peuples mécréants. (3:147) — Traduction de Fondation Montada",
       "note": "سورة آل عمران من الآية 147",
       "noteEs": "Corán 3:147 (fragmento)",
+      "noteFr": "Coran 3:147 (extrait)",
+      "noteEn": "Quran 3:147 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-147.opus"]
     },
     {
@@ -110,9 +128,11 @@ const adyaData = [
       "latin": "❝Rabbanā mā khalaqta hādhā bāṭilan, subḥānaka fa-qinā ʿadhāban-nār. Rabbanā innaka man tudkhilin-nāra faqad akhzaytahū wa mā liẓ-ẓālimīna min anṣār. Rabbanā innanā samiʿnā munādiyan yunādī lil-īmāni an āminū bi-rabbikum fa-āmannā. Rabbanā faghfir lanā dhunūbanā wa kaffir ʿannā sayyiʾātinā wa tawaffanā maʿal-abrār. Rabbanā wa ātinā mā waʿadtanā ʿalā rusulika wa lā tukhzinā yawmal-qiyāmah, innaka lā tukhliful-mīʿād.❞",
       "explanationEs": "¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego. ¡Señor nuestro! A quien condenes al Fuego lo habrás deshonrado, y los opresores no tendrán quién los auxilie. ¡Señor nuestro! Hemos oído a quien convocaba a la fe, diciendo: ‘Crean en su Señor’, y creímos. ¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos. ¡Señor nuestro! Concédenos lo que has prometido a través de Tus Mensajeros y no nos humilles el Día de la Resurrección. Tú no faltas a Tu promesa. (3:191-194) — Traducción de Isa García",
       "explanationEn": "Our Lord, you have not created all this in vain. Glory be to You. Protect us from the punishment of the Fire. Our Lord, whoever You cause to enter the Fire, You have surely disgraced him, and the wrongdoers will have no helpers. Our Lord, we have heard the caller to faith calling, ‘Believe in your Lord,’ so we believed. Our Lord, forgive us our sins, expiate our misdeeds, and cause us to die among the righteous. Our Lord, give us what You have promised us through Your messengers, and do not disgrace us on the Day of Resurrection, for You never break Your promise. (3:191-194) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur ! Tu n’as point créé tout cela en pure perte. Gloire Te soit rendue ! Préserve-nous donc du supplice du Feu ! Seigneur ! Celui que Tu fais entrer dans le Feu, Tu l’as marqué d’infamie. Et aux injustes, personne ne porte secours. Seigneur ! Nous avons entendu quelqu’un appeler à la foi : “Croyez en votre Seigneur.” Et nous avons cru. Seigneur ! Pardonne alors nos péchés, rachète nos méfaits et, quand nous serons morts, reçois-nous avec les vertueux. Seigneur ! Accorde-nous ce que Tu nous as promis par le biais de Tes Messagers. Ne nous couvre pas d’opprobre au Jour de la Résurrection, car Tu ne manques jamais à Ta promesse ! (3:191-194) — Traduction de Fondation Montada",
+      "explanationFr": "qui, debout, assis ou allongés sur le côté, invoquent le nom d’Allah et méditent la création des cieux et de la terre, disant : « Tu n’as pas, Seigneur, créé tout ceci en vain. Gloire à Toi ! Préserve-nous des tourments de l’Enfer ! Seigneur ! Celui que Tu feras entrer en Enfer sera assurément couvert d’opprobre. Nul ne saurait sauver les impies. Nous avons, Seigneur, entendu un homme appeler à la foi et à croire en Toi, et avons répondu à son appel. Veuille, Seigneur, pardonner nos péchés, effacer nos fautes et nous faire rejoindre, à notre mort, les pieux croyants. Veuille, Seigneur, nous accorder ce que Tu nous as promis par la bouche de Tes Messagers et ne pas nous couvrir d’ignominie le Jour de la résurrection. Tu ne manques jamais à Ta promesse ! » (3:191-194) — Traduction de Rashid Maash",
       "note": "سورة آل عمران من الآيات 191-194",
       "noteEs": "Corán 3:191-194 (fragmento)",
+      "noteFr": "Coran 3:191-194 (extrait)",
+      "noteEn": "Quran 3:191-194 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-191-194.opus"]
     },
     {
@@ -124,6 +144,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Nous avons cru, inscris-nous alors parmi les témoins. (5:83) — Traduction de Fondation Montada",
       "note": "سورة المائدة من الآية 83",
       "noteEs": "Corán 5:83 (fragmento)",
+      "noteFr": "Coran 5:83 (extrait)",
+      "noteEn": "Quran 5:83 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q005-083.opus"
       ]
@@ -134,9 +156,11 @@ const adyaData = [
       "latin": "❝Rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.❞",
       "explanationEs": "¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos. (7:23) — Traducción de Isa García",
       "explanationEn": "They said, “Our Lord, we have wronged ourselves; if You do not forgive us and have mercy upon us, we will surely be among the losers.” (7:23) — Translation by Rowwad Translation Center",
-      "explanationFr": "Ô Seigneur ! répondirent-ils, nous nous sommes lésés nous-mêmes, et si Tu ne nous pardonnes pas et refuses de nous accorder Ta miséricorde, nous serons certainement du nombre des perdants. (7:23) — Traduction de Fondation Montada",
+      "explanationFr": "Ils dirent : « Seigneur ! Nous avons été injustes envers nous-mêmes. Si Tu nous refuses Ton pardon et nous prives de Ta miséricorde, nous serons à jamais perdus. » (7:23) — Traduction de Rashid Maash",
       "note": "سورة الأعراف من الآية 23",
       "noteEs": "Corán 7:23 (fragmento)",
+      "noteFr": "Coran 7:23 (extrait)",
+      "noteEn": "Quran 7:23 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.opus"]
     },
     {
@@ -148,6 +172,8 @@ const adyaData = [
       "explanationFr": "Ô Seigneur ! Ne nous mets pas avec les gens injustes. (7:47) — Traduction de Fondation Montada",
       "note": "سورة الأعراف من الآية 47",
       "noteEs": "Corán 7:47 (fragmento)",
+      "noteFr": "Coran 7:47 (extrait)",
+      "noteEn": "Quran 7:47 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-047.opus"]
     },
     {
@@ -159,6 +185,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Emplis-nous de patience et fais-nous mourir en parfaits Soumis. (7:126) — Traduction de Fondation Montada",
       "note": "سورة الأعراف من الآية 126",
       "noteEs": "Corán 7:126 (fragmento)",
+      "noteFr": "Coran 7:126 (extrait)",
+      "noteEn": "Quran 7:126 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-126.opus"]
     },
     {
@@ -166,8 +194,12 @@ const adyaData = [
       "text": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.",
       "latin": "Ḥasbiy-Allāhu lā ilāha illā huwa ʿalayhi tawakkaltu wa huwa Rabbul-ʿarshil-ʿaẓīm.",
       "explanationEs": "Allah me basta; no hay más divinidad que Él. En Él he depositado mi confianza y Él es el Señor del Trono Grandioso.",
+      "explanationFr": "Allah me suffit ; il n'y a de divinité que Lui. En Lui j'ai placé ma confiance, et Il est le Seigneur du Trône immense.",
+      "explanationEn": "Allah is sufficient for me; there is no deity but Him. In Him I have placed my trust, and He is the Lord of the Mighty Throne.",
       "note": "سورة التوبة من الآية 129",
       "noteEs": "Corán 9:129 (fragmento)",
+      "noteFr": "Coran 9:129 (extrait)",
+      "noteEn": "Quran 9:129 (excerpt)",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2011.opus"
                     ]
@@ -181,6 +213,8 @@ const adyaData = [
       "explanationFr": "C’est à Allah que nous nous en remettons. Seigneur ! Ne nous livre pas en proie aux gens injustes ! Et sauve-nous par Ta miséricorde du peuple mécréant ! (10:85-86) — Traduction de Fondation Montada",
       "note": "سورة يونس من الآيات 85-86",
       "noteEs": "Corán 10:85-86 (fragmento)",
+      "noteFr": "Coran 10:85-86 (extrait)",
+      "noteEn": "Quran 10:85-86 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-085-086.opus"]
     },
     {
@@ -192,6 +226,8 @@ const adyaData = [
       "explanationFr": "J’en appelle à Toi, Seigneur, pour me préserver des questions à propos de choses dont je n’ai pas connaissance. Si Tu ne m’accordes pas Ton pardon et Ta grâce, je serai du nombre des perdants. (11:47) — Traduction de Fondation Montada",
       "note": "سورة هود من الآية 47",
       "noteEs": "Corán 11:47 (fragmento)",
+      "noteFr": "Coran 11:47 (extrait)",
+      "noteEn": "Quran 11:47 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q011-047.opus"]
     },
     {
@@ -203,6 +239,8 @@ const adyaData = [
       "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation. (14:40) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم الآية 40",
       "noteEs": "Corán 14:40",
+      "noteFr": "Coran 14:40",
+      "noteEn": "Quran 14:40",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.opus"]
     },
     {
@@ -214,6 +252,8 @@ const adyaData = [
       "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. » (14:41) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم الآية 41",
       "noteEs": "Corán 14:41",
+      "noteFr": "Coran 14:41",
+      "noteEn": "Quran 14:41",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"]
     },
     {
@@ -225,6 +265,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Veuille me faire entrer d’une entrée heureuse et me faire sortir d’une sortie (tout aussi) heureuse. Fais que me soient accordés, de Ta part, pouvoir et soutien. (17:80) — Traduction de Fondation Montada",
       "note": "سورة الإسراء من الآية 80",
       "noteEs": "Corán 17:80 (fragmento)",
+      "noteFr": "Coran 17:80 (extrait)",
+      "noteEn": "Quran 17:80 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-080.opus"]
     },
     {
@@ -236,6 +278,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Donne-nous de Ta part une miséricorde et assure pour nous la voie de la droiture. (18:10) — Traduction de Fondation Montada",
       "note": "سورة الكهف من الآية 10",
       "noteEs": "Corán 18:10 (fragmento)",
+      "noteFr": "Coran 18:10 (extrait)",
+      "noteEn": "Quran 18:10 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q018-010.opus"]
     },
     {
@@ -247,6 +291,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Fais que ma poitrine s’ouvre (à Ta révélation) ! Rends ma mission facile. Défais le nœud (qui lie) ma langue, afin qu’ils comprennent ce que je (leur) dis. (20:25-28) — Traduction de Fondation Montada",
       "note": "سورة طه من الآيات 25-28",
       "noteEs": "Corán 20:25-28 (fragmento)",
+      "noteFr": "Coran 20:25-28 (extrait)",
+      "noteEn": "Quran 20:25-28 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-025-028.opus"]
     },
     {
@@ -258,6 +304,8 @@ const adyaData = [
       "explanationFr": "Exalté soit Allah, le seul et véritable Souverain. Ne répète pas avec empressement le Coran qui t’est révélé avant que sa récitation ne soit achevée. Et dis : « Veuille, Seigneur, accroître mon savoir ! » (20:114) — Traduction de Rashid Maash",
       "note": "سورة طه الآية 114",
       "noteEs": "Corán 20:114",
+      "noteFr": "Coran 20:114",
+      "noteEn": "Quran 20:114",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-114.opus"]
     },
     {
@@ -269,6 +317,8 @@ const adyaData = [
       "explanationFr": "Il n’est point d’autre divinité que Toi, gloire Te soit rendue, j’étais certes du nombre des injustes ! (21:87) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء من الآية 87",
       "noteEs": "Corán 21:87 (fragmento)",
+      "noteFr": "Coran 21:87 (extrait)",
+      "noteEn": "Quran 21:87 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"
       ]
@@ -282,6 +332,8 @@ const adyaData = [
       "explanationFr": "Seigneur, ne me laisse pas seul (sans descendance), Toi le meilleur des héritiers ! (21:89) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء من الآية 89",
       "noteEs": "Corán 21:89 (fragmento)",
+      "noteFr": "Coran 21:89 (extrait)",
+      "noteEn": "Quran 21:89 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-089.opus"]
     },
     {
@@ -293,6 +345,8 @@ const adyaData = [
       "explanationFr": "Seigneur, je cherche refuge auprès de Toi contre les suggestions des démons. Et je cherche refuge auprès de Toi, Seigneur, contre leur présence ! (23:97-98) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون من الآيات 97-98",
       "noteEs": "Corán 23:97-98 (fragmento)",
+      "noteFr": "Coran 23:97-98 (extrait)",
+      "noteEn": "Quran 23:97-98 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-097-098.opus"]
     },
     {
@@ -304,6 +358,8 @@ const adyaData = [
       "explanationFr": "Seigneur, nous avons cru, pardonne-nous donc (nos péchés) et fais-nous miséricorde, car Tu es le Meilleur des miséricordieux. (23:109) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون من الآية 109",
       "noteEs": "Corán 23:109 (fragmento)",
+      "noteFr": "Coran 23:109 (extrait)",
+      "noteEn": "Quran 23:109 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-109.opus"]
     },
     {
@@ -312,9 +368,11 @@ const adyaData = [
       "latin": "❝Rabbi ghfir warḥam wa Anta khayrur-rāḥimīn.❞",
       "explanationEs": "¡Señor mío! Perdona y ten misericordia, pues Tú eres el mejor de los misericordiosos. (23:118) — Traducción de Isa García",
       "explanationEn": "My Lord, forgive and have mercy, and you are the Best of those who show mercy. (23:118) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur, pardonne et fais miséricorde : Tu es le Meilleur des miséricordieux. (23:118) — Traduction de Fondation Montada",
+      "explanationFr": "Dis : « Veuille, Seigneur, m’accorder Ton pardon et Ta miséricorde qui dépasse toute miséricorde ! » (23:118) — Traduction de Rashid Maash",
       "note": "سورة المؤمنون من الآية 118",
       "noteEs": "Corán 23:118 (fragmento)",
+      "noteFr": "Coran 23:118 (extrait)",
+      "noteEn": "Quran 23:118 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-118.opus"]
     },
     {
@@ -323,9 +381,11 @@ const adyaData = [
       "latin": "❝Rabbanā-ṣrif ʿannā ʿadhāba jahannam, inna ʿadhābahā kāna gharāmā, innahā sāʾat mustaqarran wa muqāmā.❞",
       "explanationEs": "¡Señor nuestro! Sálvanos del castigo del Infierno, porque su castigo será permanente, será una morada terrible y un mal destino. (25:65-66) — Traducción de Isa García",
       "explanationEn": "and those who say, “Our Lord, turn the punishment of Hell away from us, for its punishment is unrelenting.” It is an evil place to settle and an evil abode.” (25:65-66) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur, évite-nous le supplice de la Géhenne , car son supplice est infini. Quel horrible lieu de retraite et quel affreux séjour ! (25:65-66) — Traduction de Fondation Montada",
+      "explanationFr": "ceux qui disent : « Epargne-nous, Seigneur, les tourments de la Géhenne, car son châtiment est sans fin. » La Géhenne est assurément la plus horrible des demeures et le plus affreux des séjours. (25:65-66) — Traduction de Rashid Maash",
       "note": "سورة الفرقان من الآيات 65-66",
       "noteEs": "Corán 25:65-66 (fragmento)",
+      "noteFr": "Coran 25:65-66 (extrait)",
+      "noteEn": "Quran 25:65-66 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q025-065-066.opus"
       ]
@@ -339,6 +399,8 @@ const adyaData = [
       "explanationFr": "Seigneur, Tu embrasses Toute chose par Ta miséricorde et par Ta science. Pardonne donc à ceux qui se sont repentis et ont suivi Ton chemin ! Et veuille les préserver du supplice de la Fournaise. Fais-les entrer, Seigneur, dans les Jardins d’Éden que Tu leur as promis, accompagnés des vertueux parmi leurs pères, leurs conjoints et leurs descendants. Tu es certes le Tout-Puissant, le Sage. Veuille les préserver (des conséquences) de leurs méfaits, car celui que Tu préserveras ce jour-là des (conséquences) de ses méfaits, Tu l’auras accueilli dans Ta miséricorde. Tel est le succès suprême ! (40:7-9) — Traduction de Fondation Montada",
       "note": "سورة غافر 7-9",
       "noteEs": "Corán 40:7-9",
+      "noteFr": "Coran 40:7-9",
+      "noteEn": "Quran 40:7-9",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q040-007-009.opus"
       ]
@@ -352,6 +414,8 @@ const adyaData = [
       "explanationFr": "Seigneur, veuille nous pardonner, ainsi qu’à nos frères qui nous ont précédés dans la foi ! Ne mets point de rancune dans nos cœurs envers ceux qui ont cru ! Seigneur, Tu es si Compatissant et Tout Miséricordieux ! (59:10) — Traduction de Fondation Montada",
       "note": "سورة الحشر من الآية 10",
       "noteEs": "Corán 59:10 (fragmento)",
+      "noteFr": "Coran 59:10 (extrait)",
+      "noteEn": "Quran 59:10 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q059-010.opus"
       ]
@@ -368,8 +432,12 @@ const adyaData = [
       "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
       "latin": "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa anā ʿabduk, wa anā ʿalā ʿahdika wa waʿdika mā staṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka bi-niʿmatika ʿalayya, wa abūʾu laka bi-dhanbī faghfir lī fa-innahū lā yaghfirudh-dhunūba illā ant.",
       "explanationEs": "¡Oh, Allah! Tú eres mi Señor, no hay divinidad digna de adoración excepto Tú. Tú me has creado y yo soy Tu siervo. Me mantengo fiel a Tu pacto y a Tu promesa tanto como puedo.\n\nMe refugio en Ti del mal de lo que he hecho. Reconozco ante Ti Tus bendiciones sobre mí y reconozco mis pecados. Así que perdóname, pues nadie puede perdonar los pecados excepto Tú.",
+      "explanationFr": "Ô Allah ! Tu es mon Seigneur, il n'y a de divinité digne d'adoration que Toi. Tu m'as créé et je suis Ton serviteur. Je demeure fidèle à Ton pacte et à Ta promesse autant que je le peux.\n\nJe cherche refuge auprès de Toi contre le mal de ce que j'ai fait. Je reconnais devant Toi Tes bienfaits envers moi et je reconnais mes péchés. Pardonne-moi donc, car nul ne peut pardonner les péchés si ce n'est Toi.",
+      "explanationEn": "O Allah! You are my Lord; there is no deity worthy of worship except You. You created me and I am Your servant. I hold to Your covenant and Your promise as much as I can.\n\nI seek refuge in You from the evil of what I have done. I acknowledge Your blessings upon me and I acknowledge my sins. So forgive me, for none can forgive sins except You.",
       "note": "رواه البخاري (6306) - سيد الاستغفار",
       "noteEs": "Bujari 6306 – Sayyid al-Istighfar",
+      "noteFr": "Boukhari 6306 – Sayyid al-Istighfar",
+      "noteEn": "Bukhari 6306 – Sayyid al-Istighfar",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.opus"
                     ]
@@ -379,8 +447,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الغَفُورُ الرَّحِيمُ.",
       "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru adh-dhunūba illā Anta, fagh-fir lī maghfiratan min ʿindik, war-ḥamnī, innaka Antal-Ghafūrur-Raḥīm.",
       "explanationEs": "Oh Allah, he sido muy injusto conmigo mismo, y nadie perdona los pecados sino Tú, así que perdóname con un perdón de Tu parte y ten misericordia de mí, pues Tú eres el Indulgente, el Misericordioso.",
+      "explanationFr": "Ô Allah, j'ai été très injuste envers moi-même, et nul ne pardonne les péchés si ce n'est Toi ; pardonne-moi donc d'un pardon venant de Toi et fais-moi miséricorde, car Tu es le Pardonneur, le Miséricordieux.",
+      "explanationEn": "O Allah, I have wronged myself greatly, and none forgives sins except You, so forgive me with a forgiveness from You and have mercy on me, for You are the Forgiving, the Merciful.",
       "note": "رواه البخاري ومسلم",
       "noteEs": "Bujari y Muslim",
+      "noteFr": "Bukhari et Muslim",
+      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20113.opus"
                     ]
@@ -390,8 +462,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي جِدِّي وَهَزْلِي، وَخَطَئِي وَعَمْدِي، وَكُلُّ ذَلِكَ عِنْدِي، اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
       "latin": "Allāhumma-ghfir lī khaṭīʾatī wa-jahlī, wa-isrāfī fī amrī, wa-mā anta aʿlamu bihi minnī. Allāhumma-ghfir lī jiddī wa-hazlī, wa-khaṭaʾī wa-ʿamdī, wa-kullu dhālika ʿindī. Allāhumma-ghfir lī mā qaddamtu wa-mā akhkhartu, wa-mā asrartu wa-mā aʿlantu, wa-mā anta aʿlamu bihi minnī. Anta-l-muqaddimu wa-anta-l-muʾakhkhiru, wa-anta ʿalā kulli shayʾin qadīr.",
       "explanationEs": "¡Oh, Allah! Perdona mis errores y mi ignorancia, mis excesos en mis asuntos y aquello que Tú sabes mejor que yo.\n¡Oh, Allah! Perdona lo que hago en serio y en broma, mis equivocaciones y mis acciones intencionadas, pues todo ello forma parte de mí.\n¡Oh, Allah! Perdona lo que he hecho anteriormente y lo que haga después, lo que he ocultado y lo que he manifestado, y aquello que Tú sabes mejor que yo.\nTú eres Quien adelanta y Quien retrasa, y Tú tienes poder sobre todas las cosas.",
+      "explanationFr": "Ô Allah ! Pardonne mes erreurs et mon ignorance, mes excès dans mes affaires et ce que Tu connais mieux que moi.\nÔ Allah ! Pardonne ce que je fais sérieusement et en plaisantant, mes méprises et mes actes intentionnels, car tout cela fait partie de moi.\nÔ Allah ! Pardonne ce que j'ai fait auparavant et ce que je ferai ensuite, ce que j'ai caché et ce que j'ai manifesté, et ce que Tu connais mieux que moi.\nTu es Celui qui avance et Celui qui retarde, et Tu as pouvoir sur toute chose.",
+      "explanationEn": "O Allah! Forgive my mistakes and my ignorance, my excesses in my affairs, and what You know better than I.\nO Allah! Forgive what I do in earnest and in jest, my errors and my deliberate acts, for all of that is part of me.\nO Allah! Forgive what I have done before and what I will do after, what I have concealed and what I have revealed, and what You know better than I.\nYou are the One who advances and the One who delays, and You have power over all things.",
       "note": "رواه البخاري ومسلم",
       "noteEs": "Bujari y Muslim",
+      "noteFr": "Bukhari et Muslim",
+      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2034.opus"
       ]
@@ -401,8 +477,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ: دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَّتَهُ وَسِرَّهُ.",
       "latin": "Allāhumma ighfir lī dhanbī kullah: diqqahu wa jillahu, wa awwalahu wa ākhirahu, wa ʿalāniyatahu wa sirrah.",
       "explanationEs": "¡Oh Allah! Perdóname todos mis pecados: los pequeños y los grandes, los primeros y los últimos, los públicos y los secretos.",
+      "explanationFr": "Ô Allah ! Pardonne-moi tous mes péchés : les petits et les grands, les premiers et les derniers, les publics et les secrets.",
+      "explanationEn": "O Allah! Forgive me all my sins: the small and the great, the first and the last, the open and the secret.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20105.opus"
                     ]
@@ -412,8 +492,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْجُبْنِ وَالْبُخْلِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ.",
       "latin": "Allāhumma innī aʿūdhu bika minal-hammi wal-ḥazani wal-ʿajzi wal-kasali wal-jubni wal-bukhli wa ḍalaʿid-dayni wa ghalabatir-rijāl.",
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la pereza, de la cobardía y la avaricia, del peso de las deudas y de que los hombres me dominen.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre le souci et la tristesse, l'incapacité et la paresse, la lâcheté et l'avarice, le poids des dettes et la domination des hommes.",
+      "explanationEn": "O Allah! I seek refuge in You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from the burden of debts and from being overpowered by men.",
       "note": "رواه البخاري",
       "noteEs": "Bujari",
+      "noteFr": "Boukhari",
+      "noteEn": "Bukhari",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2036.opus"
       ]
@@ -423,8 +507,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبُخْلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ، وَأَعُوذُ بِكَ أَنْ أُرَدَّ إِلَى أَرْذَلِ الْعُمُرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الدُّنْيَا، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ.",
       "latin": "Allāhumma innī aʿūdhu bika minal-bukhl, wa aʿūdhu bika minal-jubn, wa aʿūdhu bika min an uradda ilā ardhalil-ʿumur, wa aʿūdhu bika min fitnatid-dunyā, wa aʿūdhu bika min ʿadhābil-qabr.",
       "explanationEs": "¡Oh, Allah! Me refugio en Ti de la avaricia y de la cobardía. Me refugio en Ti de llegar a la etapa más débil y degradante de la vejez. Me refugio en Ti de las pruebas y tentaciones de esta vida mundanal, y me refugio en Ti del castigo de la tumba.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre l'avarice et la lâcheté. Je cherche refuge auprès de Toi contre l'arrivée à l'étape la plus faible et la plus dégradante de la vieillesse. Je cherche refuge auprès de Toi contre les épreuves et les tentations de cette vie ici-bas, et je cherche refuge auprès de Toi contre le châtiment de la tombe.",
+      "explanationEn": "O Allah! I seek refuge in You from miserliness and cowardice. I seek refuge in You from reaching the weakest and most degrading stage of old age. I seek refuge in You from the trials and temptations of this worldly life, and I seek refuge in You from the punishment of the grave.",
       "note": "رواه البخاري",
       "noteEs": "Bujari",
+      "noteFr": "Boukhari",
+      "noteEn": "Bukhari",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2037.opus"
       ]
@@ -434,8 +522,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكَسَلِ وَالْهَرَمِ، وَالْمَأْثَمِ وَالْمَغْرَمِ، وَمِنْ فِتْنَةِ الْقَبْرِ وَعَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ النَّارِ وَعَذَابِ النَّارِ، وَمِنْ شَرِّ فِتْنَةِ الْغِنَى، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْفَقْرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، اللَّهُمَّ اغْسِلْ عَنِّي خَطَايَايَ بِمَاءِ الثَّلْجِ وَالْبَرَدِ، وَنَقِّ قَلْبِي مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَبَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ.",
       "latin": "Allāhumma innī aʿūdhu bika minal-kasali wal-harami wal-maʾthami wal-maghram, wa min fitnatil-qabri wa ʿadhābil-qabr, wa min fitnatin-nāri wa ʿadhābin-nār, wa min sharri fitnatil-ghinā, wa aʿūdhu bika min fitnatil-faqr, wa aʿūdhu bika min fitnatil-masīḥid-dajjāl. Allāhummag-sil ʿannī khaṭāyāya bi-māʾith-thalji wal-barad, wa naqqi qalbī minal-khaṭāyā kamā naqqaytat-thawbal-abyaḍa minad-danas, wa bāʿid baynī wa bayna khaṭāyāya kamā bāʿadta baynal-mashriqi wal-maghrib.",
       "explanationEs": "¡Oh, Allah! Me refugio en Ti de la pereza, de la decrepitud de la vejez, de los pecados y de las deudas; me refugio en Ti de las pruebas de la tumba y de su castigo, de las pruebas del Fuego y de su castigo, del mal de las tentaciones de la riqueza y de las pruebas de la pobreza, y me refugio en Ti de la prueba del Falso Mesías (Al-Masih Ad-Dajjal).\n\n¡Oh, Allah! Lava mis pecados con agua de nieve y granizo, purifica mi corazón de las faltas como se purifica la ropa blanca de la suciedad, y aleja entre mí y mis pecados tanto como has alejado el Oriente del Occidente.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre la paresse, la décrépitude de la vieillesse, les péchés et les dettes ; je cherche refuge auprès de Toi contre les épreuves de la tombe et son châtiment, les épreuves du Feu et son châtiment, le mal des tentations de la richesse et les épreuves de la pauvreté, et je cherche refuge auprès de Toi contre l'épreuve du Faux Messie (Al-Masih Ad-Dajjal).\n\nÔ Allah ! Lave mes péchés avec de l'eau de neige et de grêle, purifie mon cœur des fautes comme on purifie un vêtement blanc de la saleté, et éloigne-moi de mes péchés autant que Tu as éloigné l'Orient de l'Occident.",
+      "explanationEn": "O Allah! I seek refuge in You from laziness, the decrepitude of old age, sins and debts; I seek refuge in You from the trials of the grave and its punishment, the trials of the Fire and its punishment, the evil of the temptations of wealth and the trials of poverty, and I seek refuge in You from the trial of the False Messiah (Al-Masih Ad-Dajjal).\n\nO Allah! Wash my sins with water of snow and hail, cleanse my heart of faults as a white garment is cleansed of dirt, and put as much distance between me and my sins as You have put between the East and the West.",
       "note": "رواه البخاري ومسلم",
       "noteEs": "Bujari y Muslim",
+      "noteFr": "Bukhari et Muslim",
+      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2038.opus"
       ]
@@ -445,8 +537,12 @@ const adyaData = [
       "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
       "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
       "explanationEs": "¡Oh Allah! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Allah! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
+      "explanationFr": "Ô Allah ! Seigneur des sept cieux, Seigneur de la terre et Seigneur du Trône immense, notre Seigneur et Seigneur de toute chose, Toi qui fais germer le grain et le noyau, qui as révélé la Torah, l'Évangile et le Discernement (le Coran). Je cherche refuge auprès de Toi contre le mal de toute chose qui est sous Ta domination. Ô Allah ! Tu es le Premier et rien n'est avant Toi ; Tu es le Dernier et rien n'est après Toi ; Tu es l'Apparent et rien n'est au-dessus de Toi ; Tu es le Caché et rien n'est plus proche que Toi. Acquitte nos dettes et enrichis-nous de la pauvreté.",
+      "explanationEn": "O Allah! Lord of the seven heavens, Lord of the earth and Lord of the Mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, who revealed the Torah, the Gospel and the Criterion (the Quran). I seek refuge in You from the evil of everything that is under Your control. O Allah! You are the First and there is nothing before You; You are the Last and there is nothing after You; You are the Manifest and there is nothing above You; You are the Hidden and there is nothing beyond You. Settle our debts and free us from poverty.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
                     ]
@@ -456,8 +552,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ.",
       "latin": "Allāhumma innī aʿūdhu bika min sharri mā ʿamiltu wa min sharri mā lam aʿmal.",
       "explanationEs": "¡Oh, Allah! Me refugio en Ti del mal de lo que he hecho y del mal de lo que aún no he hecho.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre le mal de ce que j'ai fait et le mal de ce que je n'ai pas encore fait.",
+      "explanationEn": "O Allah! I seek refuge in You from the evil of what I have done and the evil of what I have not yet done.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2040.opus"
       ]
@@ -467,8 +567,12 @@ const adyaData = [
       "text": "اللَّهُمَّ أَصْلِحْ لِي دِينِي الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ.",
       "latin": "Allāhumma aṣliḥ lī dīnilladhī huwa ʿiṣmatu amrī, wa aṣliḥ lī dunyāyal-latī fīhā maʿāshī, wa aṣliḥ lī ākhiratil-latī fīhā maʿādī, wajʿalil-ḥayāta ziyādatan lī fī kulli khayr, wajʿalil-mawta rāḥatan lī min kulli sharr.",
       "explanationEs": "¡Oh, Allah! Corrige y mejora mi religión, que es la protección de todos mis asuntos. Corrige y mejora mi vida mundanal, en la que transcurre mi existencia. Corrige y mejora mi vida en el Más Allá, hacia la que será mi regreso.\n\nHaz que la vida sea para mí un incremento en todo bien, y haz que la muerte sea un descanso para mí de todo mal.",
+      "explanationFr": "Ô Allah ! Corrige et améliore ma religion, qui est la sauvegarde de toutes mes affaires. Corrige et améliore ma vie ici-bas, dans laquelle se déroule mon existence. Corrige et améliore ma vie dans l'au-delà, vers laquelle sera mon retour.\n\nFais que la vie soit pour moi un surcroît en tout bien, et que la mort soit pour moi un repos de tout mal.",
+      "explanationEn": "O Allah! Set right and improve my religion, which is the safeguard of all my affairs. Set right and improve my worldly life, in which my existence passes. Set right and improve my life in the Hereafter, to which I will return.\n\nMake life for me an increase in every good, and make death a rest for me from every evil.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2041.opus"
       ]
@@ -478,8 +582,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.",
       "latin": "Allāhumma innī asʾalukal-hudā wat-tuqā wal-ʿafāfa wal-ghinā.",
       "explanationEs": "¡Oh, Allah! Te pido la guía, la piedad, la castidad y la autosuficiencia que me permita prescindir de los demás.",
+      "explanationFr": "Ô Allah ! Je Te demande la guidance, la piété, la chasteté et la suffisance qui me dispense de dépendre des autres.",
+      "explanationEn": "O Allah! I ask You for guidance, piety, chastity and self-sufficiency that spares me from depending on others.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2042.opus"
       ]
@@ -489,8 +597,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَالْهَرَمِ وَعَذَابِ الْقَبْرِ، اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا.",
       "latin": "Allāhumma innī aʿūdhu bika minal-ʿajzi wal-kasali, wal-jubni wal-bukhli, wal-harami wa ʿadhābil-qabr. Allāhumma āti nafsī taqwāhā wa zakkihā, Anta khayru man zakkāhā, Anta waliyyuhā wa mawlāhā. Allāhumma innī aʿūdhu bika min ʿilmin lā yanfaʿ, wa min qalbin lā yakhshaʿ, wa min nafsin lā tashbaʿ, wa min daʿwatin lā yustajābu lahā.",
       "explanationEs": "¡Oh, Allah! Me refugio en Ti de la incapacidad y la pereza, de la cobardía y la avaricia, de la decrepitud de la vejez y del castigo de la tumba.\n\n¡Oh, Allah! Concede a mi alma su piedad y purifícala, pues Tú eres el Mejor de quienes pueden purificarla. Tú eres su Protector y su Señor.\n\n¡Oh, Allah! Me refugio en Ti del conocimiento que no beneficia, de un corazón que no siente humildad ante Ti, de un alma que nunca se sacia y de una súplica que no es respondida.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre l'incapacité et la paresse, la lâcheté et l'avarice, la décrépitude de la vieillesse et le châtiment de la tombe.\n\nÔ Allah ! Accorde à mon âme sa piété et purifie-la, car Tu es le Meilleur de ceux qui peuvent la purifier. Tu en es le Protecteur et le Seigneur.\n\nÔ Allah ! Je cherche refuge auprès de Toi contre une science qui ne profite pas, un cœur qui ne s'humilie pas devant Toi, une âme qui n'est jamais rassasiée et une invocation qui n'est pas exaucée.",
+      "explanationEn": "O Allah! I seek refuge in You from incapacity and laziness, cowardice and miserliness, the decrepitude of old age and the punishment of the grave.\n\nO Allah! Grant my soul its piety and purify it, for You are the Best of those who can purify it. You are its Protector and its Lord.\n\nO Allah! I seek refuge in You from knowledge that does not benefit, a heart that does not humble itself before You, a soul that is never satisfied and a supplication that is not answered.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2043.opus"
       ]
@@ -500,8 +612,12 @@ const adyaData = [
       "text": "اللَّهُمَّ لَكَ أَسْلَمْتُ وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ وَإِلَيْكَ أَنَبْتُ وَبِكَ خَاصَمْتُ، اللَّهُمَّ إِنِّي أَعُوذُ بِعِزَّتِكَ لَا إِلَهَ إِلَّا أَنْتَ أَنْ تُضِلَّنِي، أَنْتَ الْحَيُّ الَّذِي لَا يَمُوتُ وَالْجِنُّ وَالْإِنْسُ يَمُوتُونَ.",
       "latin": "Allāhumma laka aslamtu wa bika āmantu, wa ʿalayka tawakkaltu wa ilayka anabtu wa bika khāṣamtu. Allāhumma innī aʿūdhu bi-ʿizzatika lā ilāha illā Anta an tuḍillanī, Antal-Ḥayyulladhī lā yamūtu wal-jinnu wal-insu yamūtūn.",
       "explanationEs": "¡Oh, Allah! A Ti me someto, en Ti creo, en Ti deposito mi confianza, hacia Ti me vuelvo arrepentido y por Ti contiendo.\n\n¡Oh, Allah! Me refugio en Tu poder y majestad para que no me desvíes del camino recto. No hay divinidad digna de adoración excepto Tú. Tú eres el Viviente que nunca muere, mientras que los genios y los seres humanos sí mueren.",
+      "explanationFr": "Ô Allah ! À Toi je me soumets, en Toi je crois, en Toi je place ma confiance, vers Toi je reviens repentant et par Toi je combats.\n\nÔ Allah ! Je cherche refuge dans Ta puissance et Ta majesté pour que Tu ne m'égares pas du droit chemin. Il n'y a de divinité digne d'adoration que Toi. Tu es le Vivant qui ne meurt jamais, tandis que les djinns et les êtres humains meurent.",
+      "explanationEn": "O Allah! To You I submit, in You I believe, in You I place my trust, to You I turn in repentance and by You I contend.\n\nO Allah! I seek refuge in Your power and majesty that You not let me stray from the straight path. There is no deity worthy of worship except You. You are the Ever-Living who never dies, while the jinn and humankind die.",
       "note": "رواه البخاري ومسلم",
       "noteEs": "Bujari y Muslim",
+      "noteFr": "Bukhari et Muslim",
+      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2044.opus"
       ]
@@ -511,8 +627,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ.",
       "latin": "Allāhumma innī aʿūdhu bika min zawāli niʿmatika wa taḥawwuli ʿāfiyatika wa fujāʾati niqmatika wa jamīʿi sakhaṭik.",
       "explanationEs": "¡Oh, Allah! Me refugio en Ti de que desaparezcan Tus bendiciones, de que cambie el bienestar con el que me has favorecido, de que Tu castigo me sobrevenga repentinamente y de todas las causas que puedan provocar Tu ira.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre la disparition de Tes bienfaits, le changement du bien-être dont Tu m'as favorisé, l'arrivée soudaine de Ton châtiment et toutes les causes qui peuvent provoquer Ta colère.",
+      "explanationEn": "O Allah! I seek refuge in You from the disappearance of Your blessings, the change of the well-being with which You have favoured me, the sudden arrival of Your punishment and all the causes that may provoke Your anger.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2045.opus"
       ]
@@ -522,8 +642,12 @@ const adyaData = [
       "text": "اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ.",
       "latin": "Allāhumma Muṣarrifal-qulūbi ṣarrif qulūbanā ʿalā ṭāʿatik.",
       "explanationEs": "¡Oh Allah! Orientador de los corazones, orienta nuestros corazones hacia Tu obediencia.",
+      "explanationFr": "Ô Allah ! Toi qui diriges les cœurs, oriente nos cœurs vers Ton obéissance.",
+      "explanationEn": "O Allah! Director of hearts, direct our hearts to Your obedience.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2046.opus"
       ]
@@ -533,8 +657,12 @@ const adyaData = [
       "text": "اللَّهُمَّ رَبَّ جَبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَوَاتِ وَالأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ، اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ.",
       "latin": "Allāhumma Rabba Jabrāʾīla wa Mīkāʾīla wa Isrāfīl, Fāṭiras-samāwāti wal-arḍ, ʿĀlimal-ghaybi wash-shahādah, Anta taḥkumu bayna ʿibādika fīmā kānū fīhi yakhtalifūn, ihdinī limākh-tulifa fīhi minal-ḥaqqi bi-idhnik, innaka tahdī man tashāʾu ilā ṣirāṭim-mustaqīm.",
       "explanationEs": "¡Oh Allah! Señor de Yibril, Mikail e Israfil. Creador de los cielos y de la tierra, Conocedor de lo oculto y de lo manifiesto. Tú juzgas entre Tus siervos en aquello en lo que diferían. Guíame con Tu permiso hacia la verdad en aquello en lo que se discrepa.",
+      "explanationFr": "Ô Allah ! Seigneur de Jibril, Mikaïl et Israfil. Créateur des cieux et de la terre, Connaisseur de l'invisible et du visible. Tu juges entre Tes serviteurs sur ce en quoi ils divergeaient. Guide-moi, avec Ta permission, vers la vérité dans ce en quoi l'on diverge.",
+      "explanationEn": "O Allah! Lord of Jibril, Mikail and Israfil. Originator of the heavens and the earth, Knower of the unseen and the seen. You judge between Your servants in what they used to differ. Guide me, by Your permission, to the truth in that over which there is disagreement.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2047.opus"
       ]
@@ -544,8 +672,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ.",
       "latin": "Allāhumma innī aʿūdhu bi-riḍāka min sakhaṭika, wa bi-muʿāfātika min ʿuqūbatika, wa aʿūdhu bika minka, lā uḥṣī thanāʾan ʿalayka, Anta kamā athnayta ʿalā nafsik.",
       "explanationEs": "¡Oh Allah! Me refugio en Tu complacencia de Tu ira, en Tu indulgencia frente a Tu castigo y me refugio en Ti de Ti. No puedo enumerar todos los elogios que Te corresponden; Tú eres tal como Te has elogiado a Ti mismo.",
+      "explanationFr": "Ô Allah ! Je me réfugie dans Ton agrément contre Ta colère, dans Ton pardon contre Ton châtiment, et je me réfugie en Toi contre Toi. Je ne saurais énumérer toutes les louanges qui Te reviennent ; Tu es tel que Tu T'es loué Toi-même.",
+      "explanationEn": "O Allah! I take refuge in Your pleasure from Your anger, in Your pardon from Your punishment, and I seek refuge in You from You. I cannot count all the praises that are due to You; You are as You have praised Yourself.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2048.opus"
       ]
@@ -555,8 +687,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَهْدِ الْبَلَاءِ وَدَرَكِ الشَّقَاءِ وَسُوءِ الْقَضَاءِ وَشَمَاتَةِ الْأَعْدَاءِ.",
       "latin": "Allāhumma innī aʿūdhu bika min jahdil-balāʾi wa darakish-shaqāʾi wa sūʾil-qaḍāʾi wa shamātatil-aʿdāʾ.",
       "explanationEs": "¡Oh Allah! Me refugio en Ti de las pruebas severas, de caer en la miseria, de un mal decreto y de la maliciosa alegría de los enemigos.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre les épreuves sévères, la chute dans le malheur, un mauvais décret et la joie malveillante des ennemis.",
+      "explanationEn": "O Allah! I seek refuge in You from severe trials, from falling into misery, from an evil decree and from the gloating of enemies.",
       "note": "رواه البخاري ومسلم",
       "noteEs": "Bujari y Muslim",
+      "noteFr": "Bukhari et Muslim",
+      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2049.opus"
       ]
@@ -566,8 +702,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اجْعَلْ لِي فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ بَيْنِ يَدَيَّ نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ فِي نَفْسِي نُورًا، وَأَعْظِمْ لِي نُورًا.",
       "latin": "Allāhummaj-ʿal fī qalbī nūran, wa fī lisānī nūran, wa fī samʿī nūran, wa fī baṣarī nūran, wa min fawqī nūran, wa min taḥtī nūran, wa ʿan yamīnī nūran, wa ʿan shimālī nūran, wa min bayni yadayya nūran, wa min khalfī nūran, waj-ʿal fī nafsī nūran, wa aʿẓim lī nūran.",
       "explanationEs": "«Oh Allah, pon en mi corazón luz, en mi lengua luz, en mi oído luz, en mi vista luz, por encima de mí luz, por debajo de mí luz, a mi derecha luz, a mi izquierda luz, delante de mí luz, detrás de mí luz, pon en mi alma luz, y aumenta mi luz».",
+      "explanationFr": "« Ô Allah, mets de la lumière dans mon cœur, de la lumière dans ma langue, de la lumière dans mon ouïe, de la lumière dans ma vue, de la lumière au-dessus de moi, de la lumière en dessous de moi, de la lumière à ma droite, de la lumière à ma gauche, de la lumière devant moi, de la lumière derrière moi, mets de la lumière dans mon âme, et augmente ma lumière. »",
+      "explanationEn": "“O Allah, place light in my heart, light in my tongue, light in my hearing, light in my sight, light above me, light below me, light on my right, light on my left, light in front of me, light behind me, place light in my soul, and increase my light.”",
       "note": "رواه البخاري ومسلم",
       "noteEs": "Bujari y Muslim",
+      "noteFr": "Bukhari et Muslim",
+      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2050.opus"
       ]
@@ -577,8 +717,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ عَاجِلِهِ وَآجِلِهِ مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ عَاجِلِهِ وَآجِلِهِ مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ عَبْدُكَ وَنَبِيُّكَ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا عَاذَ بِهِ عَبْدُكَ وَنَبِيُّكَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ وَأَسْأَلُكَ أَنْ تَجْعَلَ كُلَّ قَضَاءٍ قَضَيْتَهُ لِي خَيْرًا.",
       "latin": "Allāhumma innī asʾaluka minal-khayri kullih ʿājilihī wa ājilih, mā ʿalimtu minhu wa mā lam aʿlam, wa aʿūdhu bika minash-sharri kullih ʿājilihī wa ājilih, mā ʿalimtu minhu wa mā lam aʿlam. Allāhumma innī asʾaluka min khayri mā saʾalaka ʿabduka wa nabiyyuk, wa aʿūdhu bika min sharri mā ʿādha bihī ʿabduka wa nabiyyuk. Allāhumma innī asʾalukal-jannata wa mā qarraba ilayhā min qawlin aw ʿamal, wa aʿūdhu bika minan-nāri wa mā qarraba ilayhā min qawlin aw ʿamal, wa asʾaluka an tajʿala kulla qaḍāʾin qaḍaytahū lī khayrā.",
       "explanationEs": "¡Oh Allah! Te pido todo el bien, el presente y el futuro, lo que conozco y lo que ignoro. Me refugio en Ti de todo el mal, el presente y el futuro, lo que conozco y lo que ignoro. Te pido lo mejor de lo que Te pidió Tu siervo y Profeta, y me refugio en Ti del mal del que se refugió Tu siervo y Profeta. Te pido el Paraíso y lo que acerque a él de palabras o acciones, y me refugio en Ti del Fuego y lo que acerque a él. Y Te pido que hagas que cada decreto que hayas decretado para mí sea un bien.",
+      "explanationFr": "Ô Allah ! Je Te demande tout le bien, immédiat et futur, ce que je connais et ce que j'ignore. Je cherche refuge auprès de Toi contre tout le mal, immédiat et futur, ce que je connais et ce que j'ignore. Je Te demande le meilleur de ce que Te demanda Ton serviteur et Prophète, et je cherche refuge auprès de Toi contre le mal dont se réfugia Ton serviteur et Prophète. Je Te demande le Paradis et ce qui en rapproche en paroles ou en actes, et je cherche refuge auprès de Toi contre le Feu et ce qui en rapproche. Et je Te demande de faire que chaque décret que Tu as décrété pour moi soit un bien.",
+      "explanationEn": "O Allah! I ask You for all good, immediate and future, what I know and what I do not know. I seek refuge in You from all evil, immediate and future, what I know and what I do not know. I ask You for the best of what Your servant and Prophet asked You, and I seek refuge in You from the evil from which Your servant and Prophet sought refuge. I ask You for Paradise and whatever brings one closer to it in word or deed, and I seek refuge in You from the Fire and whatever brings one closer to it. And I ask You to make every decree You have decreed for me a good.",
       "note": "رواه ابن ماجه (إسناد صحيح)",
       "noteEs": "Ibn Maya (cadena sahih)",
+      "noteFr": "Ibn Majah (chaîne authentique)",
+      "noteEn": "Ibn Majah (authentic chain)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2051.opus"
       ]
@@ -588,8 +732,12 @@ const adyaData = [
       "text": "اللَّهُمَّ بِعِلْمِكَ الْغَيْبَ وَقُدْرَتِكَ عَلَى الْخَلْقِ أَحْيِنِي مَا عَلِمْتَ الْحَيَاةَ خَيْرًا لِي، وَتَوَفَّنِي إِذَا عَلِمْتَ الْوَفَاةَ خَيْرًا لِي، اللَّهُمَّ وَأَسْأَلُكَ خَشْيَتَكَ فِي الْغَيْبِ وَالشَّهَادَةِ، وَأَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ، وَأَسْأَلُكَ الْقَصْدَ فِي الْفَقْرِ وَالْغِنَى، وَأَسْأَلُكَ نَعِيمًا لَا يَنْفَدُ، وَأَسْأَلُكَ قُرَّةَ عَيْنٍ لَا تَنْقَطِعُ، وَأَسْأَلُكَ الرِّضَاءَ بَعْدَ الْقَضَاءِ، وَأَسْأَلُكَ بَرْدَ الْعَيْشِ بَعْدَ الْمَوْتِ، وَأَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ وَالشَّوْقَ إِلَى لِقَائِكَ فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ وَلَا فِتْنَةٍ مُضِلَّةٍ، اللَّهُمَّ زَيِّنَّا بِزِينَةِ الْإِيمَانِ، وَاجْعَلْنَا هُدَاةً مُهْتَدِينَ.",
       "latin": "Allāhumma bi-ʿilmikal-ghayba wa qudratika ʿalal-khalqi aḥyinī mā ʿalimtal-ḥayāta khayran lī, wa tawaffanī idhā ʿalimtal-wafāta khayran lī. Allāhumma wa asʾaluka khashyataka fil-ghaybi wash-shahādah, wa asʾaluka kalimatil-ḥaqqi fir-riḍā wal-ghaḍab, wa asʾalukal-qaṣda fil-faqri wal-ghinā, wa asʾaluka naʿīman lā yanfad, wa asʾaluka qurrata ʿaynin lā tanqaṭiʿ, wa asʾalukar-riḍāʾa baʿdal-qaḍāʾ, wa asʾaluka bardal-ʿayshi baʿdal-mawt, wa asʾaluka ladhdhatan-naẓari ilā wajhika wash-shawqa ilā liqāʾik fī ghayri ḍarrāʾa muḍirrah, wa lā fitnatin muḍillatin. Allāhumma zayyinnā bi-zīnatil-īmāni waj-ʿalnā hudātan muhtadīn.",
       "explanationEs": "¡Oh Allah! Por Tu conocimiento de lo oculto y Tu poder sobre la creación, mantenme con vida mientras sepas que la vida es mejor para mí, y hazme morir cuando sepas que la muerte es mejor para mí. Te pido que Te tema en privado y en público, que diga la verdad tanto en la satisfacción como en la ira, y que mantenga la moderación tanto en la pobreza como en la riqueza. Te pido un deleite que no se agote, una alegría que nunca se extinga, estar complacido después del decreto, una vida apacible después de la muerte, el placer de contemplar Tu Rostro y el anhelo de encontrarte, sin adversidad perjudicial ni prueba que me haga extraviarme. ¡Oh Allah! Adórnanos con la belleza de la fe y haz que seamos guías bien guiados.",
+      "explanationFr": "Ô Allah ! Par Ta science de l'invisible et Ton pouvoir sur la création, garde-moi en vie tant que Tu sais que la vie est meilleure pour moi, et fais-moi mourir quand Tu sais que la mort est meilleure pour moi. Je Te demande de Te craindre en privé comme en public, de dire la vérité dans la satisfaction comme dans la colère, et de garder la modération dans la pauvreté comme dans la richesse. Je Te demande un délice qui ne s'épuise pas, une joie qui ne s'éteigne jamais, d'être satisfait après le décret, une vie paisible après la mort, le plaisir de contempler Ton Visage et le désir de Te rencontrer, sans adversité nuisible ni épreuve qui m'égare. Ô Allah ! Pare-nous de la beauté de la foi et fais de nous des guides bien guidés.",
+      "explanationEn": "O Allah! By Your knowledge of the unseen and Your power over creation, keep me alive as long as You know life is better for me, and cause me to die when You know death is better for me. I ask You for fear of You in private and in public, for speaking the truth in both contentment and anger, and for moderation in both poverty and wealth. I ask You for a delight that does not run out, a joy that never fades, for contentment after the decree, a peaceful life after death, the pleasure of looking upon Your Face and a longing to meet You, without harmful hardship or a trial that leads me astray. O Allah! Adorn us with the beauty of faith and make us guides who are rightly guided.",
       "note": "رواه النسائي (إسناد حسن)",
       "noteEs": "Nasai (cadena hasan)",
+      "noteFr": "An-Nasa’i (chaîne bonne)",
+      "noteEn": "Nasa’i (hasan chain)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2052.opus"
       ]
@@ -599,8 +747,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي.",
       "latin": "Allāhumma innī asʾalukal-ʿafwa wal-ʿāfiyata fid-dunyā wal-ākhirah. Allāhumma innī asʾalukal-ʿafwa wal-ʿāfiyata fī dīnī wa dunyāya wa ahlī wa mālī. Allāhummas-tur ʿawrātī wa āmin rawʿātī. Allāhummaḥ-faẓnī min bayni yadayya wa min khalfī wa ʿan yamīnī wa ʿan shimālī wa min fawqī, wa aʿūdhu bi-ʿaẓamatika an ughtāla min taḥtī.",
       "explanationEs": "¡Oh Allah! Te pido el perdón y la salud en esta vida y en la otra. ¡Oh Allah! Te pido el perdón y la salud en mi religión, mis asuntos mundanales, mi familia y mis bienes. ¡Oh Allah! Cubre mis faltas y calma mis temores. ¡Oh Allah! Protégeme por delante, por detrás, a mi derecha, a mi izquierda y por encima de mí; y me refugio en Tu grandeza de ser tragado por la tierra.",
+      "explanationFr": "Ô Allah ! Je Te demande le pardon et la santé en cette vie et dans l'autre. Ô Allah ! Je Te demande le pardon et la santé dans ma religion, mes affaires d'ici-bas, ma famille et mes biens. Ô Allah ! Couvre mes défauts et apaise mes craintes. Ô Allah ! Protège-moi par devant, par derrière, à ma droite, à ma gauche et au-dessus de moi ; et je cherche refuge dans Ta grandeur contre le fait d'être englouti par la terre.",
+      "explanationEn": "O Allah! I ask You for forgiveness and well-being in this world and the next. O Allah! I ask You for forgiveness and well-being in my religion, my worldly affairs, my family and my wealth. O Allah! Conceal my faults and calm my fears. O Allah! Protect me from in front of me, from behind me, from my right, from my left and from above me; and I seek refuge in Your greatness from being swallowed up by the earth beneath me.",
       "note": "رواه أبو داود (إسناد صحيح)",
       "noteEs": "Abu Dawud (cadena sahih)",
+      "noteFr": "Abou Dawoud (chaîne authentique)",
+      "noteEn": "Abu Dawud (authentic chain)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2053.opus"
       ]
@@ -610,8 +762,12 @@ const adyaData = [
       "text": "اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ فَاطِرَ السَّمَاوَاتِ وَالأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءاً أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ.",
       "latin": "Allāhumma ʿālimal-ghaybi wash-shahādati fāṭiras-samāwāti wal-arḍ, Rabba kulli shayʾin wa malīkah, ash-hadu an lā ilāha illā ant, aʿūdhu bika min sharri nafsī, wa min sharrish-shayṭāni wa shirkihi, wa an aqtarifa ʿalā nafsī sūʾan aw ajurrahū ilā muslim.",
       "explanationEs": "¡Oh Allah! Conocedor de lo oculto y de lo manifiesto, Creador de los cielos y de la tierra, Señor de todas las cosas y su Soberano. Testifico que no hay más divinidad que Tú. Me refugio en Ti del mal de mi alma, del mal de Shaitán y de su idolatría, y de cometer un mal contra mí mismo o infligírselo a un musulmán.",
+      "explanationFr": "Ô Allah ! Connaisseur de l'invisible et du visible, Créateur des cieux et de la terre, Seigneur de toute chose et son Souverain. J'atteste qu'il n'y a de divinité que Toi. Je cherche refuge auprès de Toi contre le mal de mon âme, contre le mal de Satan et de son polythéisme, et contre le fait de commettre un mal contre moi-même ou de l'infliger à un musulman.",
+      "explanationEn": "O Allah! Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Sovereign of all things. I bear witness that there is no deity but You. I seek refuge in You from the evil of my soul, from the evil of Shaytan and his polytheism, and from committing evil against myself or inflicting it on a Muslim.",
       "note": "رواه الترمذي (إسناد صحيح)",
       "noteEs": "Tirmidhi (cadena sahih)",
+      "noteFr": "At-Tirmidhi (chaîne authentique)",
+      "noteEn": "Tirmidhi (authentic chain)",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2013.opus"
                     ]
@@ -621,8 +777,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الثَّبَاتَ فِي الأَمْرِ، وَالْعَزِيمَةَ عَلَى الرُّشْدِ، وَأَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَأَسْأَلُكَ شُكْرَ نِعْمَتِكَ، وَحُسْنَ عِبَادَتِكَ، وَأَسْأَلُكَ قَلْبًا سَلِيمًا، وَلِسَانًا صَادِقًا، وَأَسْأَلُكَ مِنْ خَيْرِ مَا تَعْلَمُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا تَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا تَعْلَمُ، إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ.",
       "latin": "Allāhumma innī asʾalukat-thabāta fil-amri wal-ʿazīmata ʿalar-rushd, wa asʾaluka mūjibāti raḥmatika wa ʿazāʾima maghfiratik, wa asʾaluka shukra niʿmatik, wa ḥusna ʿibādatik, wa asʾaluka qalban salīmā wa lisānan ṣādiqā, wa asʾaluka min khayri mā taʿlam, wa aʿūdhu bika min sharri mā taʿlam, wa astaghfiruka limā taʿlam, innaka Anta ʿAllāmul-ghuyūb.",
       "explanationEs": "¡Oh Allah! Te pido firmeza en todos mis asuntos y determinación para seguir la rectitud. Te pido aquello que atrae Tu misericordia y aquello que conduce a Tu perdón. Te pido que me inspires gratitud por Tus bendiciones y excelencia en Tu adoración. Te pido un corazón sano y una lengua veraz. Te pido todo el bien que Tú conoces, me refugio en Ti de todo el mal que Tú conoces y Te pido perdón por aquello que Tú conoces. Ciertamente, Tú eres el Conocedor de lo oculto.",
+      "explanationFr": "Ô Allah ! Je Te demande la fermeté dans toutes mes affaires et la détermination de suivre la droiture. Je Te demande ce qui attire Ta miséricorde et ce qui conduit à Ton pardon. Je Te demande de m'inspirer la gratitude pour Tes bienfaits et l'excellence dans Ton adoration. Je Te demande un cœur sain et une langue véridique. Je Te demande tout le bien que Tu connais, je cherche refuge auprès de Toi contre tout le mal que Tu connais et je Te demande pardon pour ce que Tu connais. Certes, Tu es le Connaisseur de l'invisible.",
+      "explanationEn": "O Allah! I ask You for firmness in all my affairs and determination to follow righteousness. I ask You for what attracts Your mercy and what leads to Your forgiveness. I ask You to inspire me with gratitude for Your blessings and excellence in worshipping You. I ask You for a sound heart and a truthful tongue. I ask You for all the good that You know, I seek refuge in You from all the evil that You know, and I ask Your forgiveness for what You know. Indeed, You are the Knower of the unseen.",
       "note": "رواه الطبراني في الكبير",
       "noteEs": "At-Tabarani en Al-Mu‘yam al-Kabir",
+      "noteFr": "At-Tabarani dans Al-Mu‘jam al-Kabir",
+      "noteEn": "At-Tabarani in Al-Mu‘jam al-Kabir",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2055.opus"
       ]
@@ -632,8 +792,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
       "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk.",
       "explanationEs": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
+      "explanationFr": "Ô Allah ! Fais que Ta subsistance licite me suffise face à l'illicite, et enrichis-moi par Ta grâce de façon à me passer de tout autre que Toi.",
+      "explanationEn": "O Allah! Make Your lawful provision sufficient for me against the unlawful, and enrich me by Your favour so that I need no one besides You.",
       "note": "رواه الترمذي (إسناد حسن)",
       "noteEs": "Tirmidhi (cadena hasan)",
+      "noteFr": "At-Tirmidhi (chaîne bonne)",
+      "noteEn": "Tirmidhi (hasan chain)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
       ]
@@ -643,8 +807,12 @@ const adyaData = [
       "text": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لاَ إِلَهَ إِلاَّ أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لاَ إِلَهَ إِلاَّ أَنْتَ.",
       "latin": "Allāhumma ʿāfinī fī badanī, Allāhumma ʿāfinī fī samʿī, Allāhumma ʿāfinī fī baṣarī, lā ilāha illā ant. Allāhumma innī aʿūdhu bika minal-kufri wal-faqr, wa aʿūdhu bika min ʿadhābil-qabr, lā ilāha illā ant.",
       "explanationEs": "¡Oh Allah! Concédeme salud en mi cuerpo. ¡Oh Allah! Concédeme salud en mi oído. ¡Oh Allah! Concédeme salud en mi vista. No hay más divinidad que Tú. ¡Oh Allah! Me refugio en Ti de la incredulidad y de la pobreza, y me refugio en Ti del castigo de la tumba. No hay más divinidad que Tú.",
+      "explanationFr": "Ô Allah ! Accorde la santé à mon corps. Ô Allah ! Accorde la santé à mon ouïe. Ô Allah ! Accorde la santé à ma vue. Il n'y a de divinité que Toi. Ô Allah ! Je cherche refuge auprès de Toi contre la mécréance et la pauvreté, et je cherche refuge auprès de Toi contre le châtiment de la tombe. Il n'y a de divinité que Toi.",
+      "explanationEn": "O Allah! Grant health to my body. O Allah! Grant health to my hearing. O Allah! Grant health to my sight. There is no deity but You. O Allah! I seek refuge in You from disbelief and poverty, and I seek refuge in You from the punishment of the grave. There is no deity but You.",
       "note": "رواه أبو داود (إسناد حسن)",
       "noteEs": "Abu Dawud (cadena hasan)",
+      "noteFr": "Abou Dawoud (chaîne bonne)",
+      "noteEn": "Abu Dawud (hasan chain)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2057.opus"
       ]
@@ -654,8 +822,12 @@ const adyaData = [
       "text": "رَبِّ أَعِنِّي وَلَا تُعِنْ عَلَيَّ، وَانْصُرْنِي وَلَا تَنْصُرْ عَلَيَّ، وَامْكُرْ لِي وَلَا تَمْكُرْ عَلَيَّ، وَاهْدِنِي وَيَسِّرِ الْهُدَى لِي، وَانْصُرْنِي عَلَى مَنْ بَغَى عَلَيَّ، رَبِّ اجْعَلْنِي لَكَ شَكَّارًا، لَكَ ذَكَّارًا، لَكَ رَهَّابًا، لَكَ مِطْوَاعًا، لَكَ مُخْبِتًا، إِلَيْكَ أَوَّاهًا مُنِيبًا، رَبِّ تَقَبَّلْ تَوْبَتِي، وَاغْسِلْ حَوْبَتِي، وَأَجِبْ دَعْوَتِي، وَثَبِّتْ حُجَّتِي، وَاهْدِ قَلْبِي، وَسَدِّدْ لِسَانِي، وَاسْلُلْ سَخِيمَةَ قَلْبِي",
       "latin": "Rabbi aʿinnī wa lā tuʿin ʿalayya, wanṣurnī wa lā tanṣur ʿalayya, wamkur lī wa lā tamkur ʿalayya, wahdinī wa yassiril-hudā lī, wanṣurnī ʿalā man baghā ʿalayya. Rabbi ajʿalnī laka shakkāran, laka dhakkāran, laka rahhāban, laka miṭwāʿan, laka mukhbitan, ilayka awwāhan munībā. Rabbi taqabbal tawbatī, waghsil ḥawbatī, wa ajib daʿwatī, wa thabbit ḥujjatī, wahdi qalbī, wa saddid lisānī, waslul sakhīmata qalbī.",
       "explanationEs": "«Señor mío, ayúdame y no ayudes contra mí; dame la victoria y no la des contra mí; urde a mi favor y no urdas contra mí; guíame y facilítame la guía; ayúdame contra quien me agravie. Señor mío, hazme muy agradecido hacia Ti, muy recordador de Ti, muy temeroso de Ti, muy obediente a Ti, humilde ante Ti, suplicante y arrepentido hacia Ti. Señor mío, acepta mi arrepentimiento, lava mi pecado, responde a mi súplica, afirma mi argumento, guía mi corazón, endereza mi lengua y arranca el rencor de mi corazón».",
+      "explanationFr": "« Mon Seigneur, aide-moi et ne m'oppose pas d'aide ; donne-moi la victoire et ne la donne pas contre moi ; ourdis en ma faveur et n'ourdis pas contre moi ; guide-moi et facilite-moi la guidance ; aide-moi contre celui qui me fait du tort. Mon Seigneur, fais de moi quelqu'un de très reconnaissant envers Toi, qui Te mentionne beaucoup, Te craint beaucoup, Te obéit beaucoup, humble devant Toi, suppliant et repentant envers Toi. Mon Seigneur, accepte mon repentir, lave mon péché, réponds à mon invocation, affermis mon argument, guide mon cœur, redresse ma langue et arrache la rancune de mon cœur. »",
+      "explanationEn": "“My Lord, help me and do not help against me; give me victory and do not give victory over me; plan for me and do not plan against me; guide me and make guidance easy for me; help me against whoever wrongs me. My Lord, make me ever grateful to You, ever mindful of You, ever fearful of You, ever obedient to You, humble before You, turning to You in supplication and repentance. My Lord, accept my repentance, wash away my sin, answer my supplication, make firm my proof, guide my heart, straighten my tongue and remove the malice from my heart.”",
       "note": "أبو داود والترمذي",
       "noteEs": "Abu Dawud y Tirmidhi",
+      "noteFr": "Abu Dawud et Tirmidhi",
+      "noteEn": "Abu Dawud and Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2058.opus"
       ]
@@ -665,8 +837,12 @@ const adyaData = [
       "text": "اللَّهُمَّ لَكَ الْحَمْدُ كُلُّهُ، اللَّهُمَّ لَا قَابِضَ لِمَا بَسَطْتَ، وَلَا بَاسِطَ لِمَا قَبَضْتَ، وَلَا هَادِيَ لِمَا أَضْلَلْتَ، وَلَا مُضِلَّ لِمَنْ هَدَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُقَرِّبَ لِمَا بَاعَدْتَ، وَلَا مُبَاعِدَ لِمَا قَرَّبْتَ.\nاللَّهُمَّ ابْسُطْ عَلَيْنَا مِنْ بَرَكَاتِكَ وَرَحْمَتِكَ وَفَضْلِكَ وَرِزْقِكَ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ النَّعِيمَ الْمُقِيمَ الَّذِي لَا يَحُولُ وَلَا يَزُولُ.\nاللَّهُمَّ إِنِّي أَسْأَلُكَ النَّعِيمَ يَوْمَ الْعَيْلَةِ، وَالْأَمْنَ يَوْمَ الْخَوْفِ.\nاللَّهُمَّ إِنِّي عَائِذٌ بِكَ مِنْ شَرِّ مَا أَعْطَيْتَنَا، وَشَرِّ مَا مَنَعْتَ.\nاللَّهُمَّ حَبِّبْ إِلَيْنَا الْإِيمَانَ، وَزَيِّنْهُ فِي قُلُوبِنَا، وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ، وَاجْعَلْنَا مِنَ الرَّاشِدِينَ.\nاللَّهُمَّ تَوَفَّنَا مُسْلِمِينَ، وَأَحْيِنَا مُسْلِمِينَ، وَأَلْحِقْنَا بِالصَّالِحِينَ، غَيْرَ خَزَايَا وَلَا مَفْتُونِينَ.\nاللَّهُمَّ قَاتِلِ الْكَفَرَةَ الَّذِينَ يُكَذِّبُونَ رُسُلَكَ، وَيَصُدُّونَ عَنْ سَبِيلِكَ، وَاجْعَلْ عَلَيْهِمْ رِجْزَكَ وَعَذَابَكَ.\nاللَّهُمَّ قَاتِلِ الْكَفَرَةَ الَّذِينَ أُوتُوا الْكِتَابَ، إِلَهَ الْحَقِّ.",
       "latin": "Allāhumma laka-l-ḥamdu kulluhū. Allāhumma lā qābiḍa limā basaṭta, wa-lā bāsiṭa limā qabaḍta, wa-lā hādiya limā aḍlalta, wa-lā muḍilla liman hadayta, wa-lā muʿṭiya limā manaʿta, wa-lā māniʿa limā aʿṭayta, wa-lā muqarriba limā bāʿadta, wa-lā mubāʿida limā qarrabta.\nAllāhumma-bsuṭ ʿalaynā min barakātika wa-raḥmatika wa-faḍlika wa-rizqika.\nAllāhumma innī asʾaluka-n-naʿīma-l-muqīma alladhī lā yaḥūlu wa-lā yazūl.\nAllāhumma innī asʾaluka-n-naʿīma yawma-l-ʿaylati, wa-l-amna yawma-l-khawfi.\nAllāhumma innī ʿāʾidhu bika min sharri mā aʿṭaytanā, wa-sharri mā manaʿta.\nAllāhumma ḥabbib ilaynā-l-īmāna, wa-zayyinhu fī qulūbinā, wa-karrih ilaynā-l-kufra wa-l-fusūqa wa-l-ʿiṣyāna, wa-jʿalnā mina-r-rāshidīn.\nAllāhumma tawaffanā muslimīn, wa-aḥyinā muslimīn, wa-alḥiqnā biṣ-ṣāliḥīn, ghayra khazāyā wa-lā maftūnīn.\nAllāhumma qātili-l-kafarata alladhīna yukadhdhibūna rusulaka, wa-yaṣuddūna ʿan sabīlika, wa-jʿal ʿalayhim rijzaka wa-ʿadhābaka.\nAllāhumma qātili-l-kafarata alladhīna ūtū-l-kitāba, ilāha-l-ḥaqq.",
       "explanationEs": "¡Oh, Allah! Tuya es toda alabanza.\n\n¡Oh, Allah! Nadie puede retener aquello que Tú has concedido, ni conceder aquello que Tú has retenido. Nadie puede guiar a quien Tú has extraviado, ni extraviar a quien Tú has guiado. Nadie puede dar aquello que Tú has negado, ni impedir aquello que Tú has concedido. Nadie puede acercar aquello que Tú has alejado, ni alejar aquello que Tú has acercado.\n\n¡Oh, Allah! Derrama sobre nosotros Tus bendiciones, Tu misericordia, Tu favor y Tu provisión.\n\n¡Oh, Allah! Te pido la dicha permanente, que nunca cambia ni desaparece.\n\n¡Oh, Allah! Te pido bienestar en tiempos de necesidad y seguridad en tiempos de temor.\n\n¡Oh, Allah! Me refugio en Ti del mal de aquello que nos has concedido y del mal de aquello que nos has negado.\n\n¡Oh, Allah! Haz que amemos la fe y embellece nuestros corazones con ella. Haz que detestemos la incredulidad, la perversidad y la desobediencia, y cuéntanos entre los bien encaminados.\n\n¡Oh, Allah! Haz que muramos siendo musulmanes, concédenos vivir como musulmanes y reúnenos con los justos, sin deshonra ni tribulación.\n\n¡Oh, Allah! Combate a los incrédulos que desmienten a Tus mensajeros y apartan a la gente de Tu camino. Haz que caigan sobre ellos Tu castigo y Tu tormento.\n\n¡Oh, Allah! Combate a los incrédulos de entre quienes recibieron el Libro. ¡Oh, Allah, Dios de la Verdad!",
+      "explanationFr": "Ô Allah ! À Toi toute la louange.\n\nÔ Allah ! Nul ne peut retenir ce que Tu as accordé, ni accorder ce que Tu as retenu. Nul ne peut guider celui que Tu as égaré, ni égarer celui que Tu as guidé. Nul ne peut donner ce que Tu as refusé, ni empêcher ce que Tu as accordé. Nul ne peut rapprocher ce que Tu as éloigné, ni éloigner ce que Tu as rapproché.\n\nÔ Allah ! Répands sur nous Tes bénédictions, Ta miséricorde, Ta grâce et Ta subsistance.\n\nÔ Allah ! Je Te demande la félicité permanente, qui jamais ne change ni ne disparaît.\n\nÔ Allah ! Je Te demande le bien-être aux temps de besoin et la sécurité aux temps de crainte.\n\nÔ Allah ! Je cherche refuge auprès de Toi contre le mal de ce que Tu nous as accordé et le mal de ce que Tu nous as refusé.\n\nÔ Allah ! Fais-nous aimer la foi et embellis-en nos cœurs. Fais-nous détester la mécréance, la perversité et la désobéissance, et compte-nous parmi les bien guidés.\n\nÔ Allah ! Fais-nous mourir musulmans, accorde-nous de vivre en musulmans et réunis-nous avec les justes, sans déshonneur ni épreuve.\n\nÔ Allah ! Combats les mécréants qui traitent de menteurs Tes messagers et détournent les gens de Ton chemin. Fais tomber sur eux Ton châtiment et Ton tourment.\n\nÔ Allah ! Combats les mécréants parmi ceux qui ont reçu le Livre. Ô Allah, Dieu de la Vérité !",
+      "explanationEn": "O Allah! All praise belongs to You.\n\nO Allah! None can withhold what You have granted, nor grant what You have withheld. None can guide whom You have led astray, nor lead astray whom You have guided. None can give what You have denied, nor prevent what You have granted. None can bring near what You have put far, nor put far what You have brought near.\n\nO Allah! Spread upon us Your blessings, Your mercy, Your favour and Your provision.\n\nO Allah! I ask You for lasting bliss that never changes or disappears.\n\nO Allah! I ask You for well-being in times of need and security in times of fear.\n\nO Allah! I seek refuge in You from the evil of what You have given us and the evil of what You have withheld from us.\n\nO Allah! Make us love faith and adorn our hearts with it. Make us hate disbelief, wickedness and disobedience, and count us among the rightly guided.\n\nO Allah! Make us die as Muslims, grant us to live as Muslims and join us with the righteous, without disgrace or tribulation.\n\nO Allah! Fight the disbelievers who deny Your messengers and turn people away from Your path. Let Your punishment and Your torment fall upon them.\n\nO Allah! Fight the disbelievers among those who received the Book. O Allah, God of Truth!",
       "note": "رواه الإمام أحمد (إسناد صحيح)",
       "noteEs": "Ahmad (cadena sahih)",
+      "noteFr": "Ahmad (chaîne authentique)",
+      "noteEn": "Ahmad (authentic chain)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2059.opus"
       ]
@@ -676,8 +852,12 @@ const adyaData = [
       "text": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ.",
       "latin": "Allāhumma ṣalli ʿalā Muḥammadin wa ʿalā āli Muḥammad, kamā ṣallayta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm, innaka Ḥamīdun Majīd. Allāhumma bārik ʿalā Muḥammadin wa ʿalā āli Muḥammad, kamā bārakta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm, innaka Ḥamīdun Majīd.",
       "explanationEs": "¡Oh Allah! Concede Tus bendiciones a Muhammad y a la familia de Muhammad, como las concediste a Ibrahim y a la familia de Ibrahim. Ciertamente, Tú eres Loable y Glorioso. ¡Oh Allah! Bendice a Muhammad y a la familia de Muhammad, como bendijiste a Ibrahim y a la familia de Ibrahim. Ciertamente, Tú eres Loable y Glorioso.",
+      "explanationFr": "Ô Allah ! Accorde Tes bénédictions à Muhammad et à la famille de Muhammad, comme Tu les as accordées à Ibrahim et à la famille d'Ibrahim. Certes, Tu es Digne de louange et Glorieux. Ô Allah ! Bénis Muhammad et la famille de Muhammad, comme Tu as béni Ibrahim et la famille d'Ibrahim. Certes, Tu es Digne de louange et Glorieux.",
+      "explanationEn": "O Allah! Send Your blessings upon Muhammad and the family of Muhammad, as You sent them upon Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious. O Allah! Bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious.",
       "note": "الصلاة الإبراهيمية",
       "noteEs": "La bendición ibrahimí",
+      "noteFr": "La prière ibrahimique",
+      "noteEn": "The Ibrahimic blessing",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2060.opus"
       ]
@@ -687,8 +867,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
       "latin": "Allāhumma-hdinī wa saddidnī.",
       "explanationEs": "¡Oh Allah! Guíame y dame acierto.",
+      "explanationFr": "Ô Allah ! Guide-moi et accorde-moi la justesse.",
+      "explanationEn": "O Allah! Guide me and grant me right judgement.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2061.opus"
       ]
@@ -698,8 +882,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِعْلَ الْخَيْرَاتِ، وَتَرْكَ الْمُنْكَرَاتِ، وَحُبَّ الْمَسَاكِينِ، وَأَنْ تَغْفِرَ لِي وَتَرْحَمَنِي، وَإِذَا أَرَدْتَ فِتْنَةَ قَوْمٍ فَتَوَفَّنِي غَيْرَ مَفْتُونٍ، أَسْأَلُكَ حُبَّكَ وَحُبَّ مَنْ يُحِبُّكَ، وَحُبَّ عَمَلٍ يُقَرِّبُ إِلَى حُبِّكَ",
       "latin": "Allāhumma innī asʾaluka fiʿlal-khayrāt, wa tarkal-munkarāt, wa ḥubbal-masākīn, wa an taghfira lī wa tarḥamanī, wa idhā aradta fitnata qawmin fa-tawaffanī ghayra maftūn, asʾaluka ḥubbaka wa ḥubba man yuḥibbuk, wa ḥubba ʿamalin yuqarribu ilā ḥubbik.",
       "explanationEs": "¡Oh Allah! Te pido hacer el bien, abandonar lo reprobable y amar a los pobres; que me perdones y tengas misericordia de mí; y si quieres someter a una gente a una prueba, llévame contigo sin haber caído en ella. Te pido Tu amor, el amor de quien Te ama y el amor de toda obra que acerque a Tu amor.",
+      "explanationFr": "Ô Allah ! Je Te demande de faire le bien, d'abandonner le blâmable et d'aimer les pauvres ; que Tu me pardonnes et me fasses miséricorde ; et si Tu veux soumettre des gens à une épreuve, reprends-moi à Toi sans que j'y sois tombé. Je Te demande Ton amour, l'amour de celui qui T'aime et l'amour de toute œuvre qui rapproche de Ton amour.",
+      "explanationEn": "O Allah! I ask You to do good deeds, to abandon what is reprehensible and to love the poor; that You forgive me and have mercy on me; and if You want to put a people to trial, take me to You without having fallen into it. I ask You for Your love, the love of those who love You and the love of every deed that brings me closer to Your love.",
       "note": "رواه الترمذي",
       "noteEs": "Tirmidhi",
+      "noteFr": "At-Tirmidhi",
+      "noteEn": "Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2062.opus"
       ]
@@ -709,8 +897,12 @@ const adyaData = [
       "text": "يَا مُقَلِّبَ الْقُلُوبِ، ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
       "latin": "Yā muqallibal-qulūb, thabbit qalbī ʿalā dīnik.",
       "explanationEs": "¡Oh Tú que haces cambiar los corazones! Afianza mi corazón en Tu religión.",
+      "explanationFr": "Ô Toi qui fais changer les cœurs ! Affermis mon cœur dans Ta religion.",
+      "explanationEn": "O Turner of hearts! Make my heart firm in Your religion.",
       "note": "رواه الترمذي",
       "noteEs": "Tirmidhi",
+      "noteFr": "At-Tirmidhi",
+      "noteEn": "Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2063.opus"
       ]
@@ -720,8 +912,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ سَمْعِي، وَمِنْ شَرِّ بَصَرِي، وَمِنْ شَرِّ لِسَانِي، وَمِنْ شَرِّ قَلْبِي، وَمِنْ شَرِّ مَنِيِّي",
       "latin": "Allāhumma innī aʿūdhu bika min sharri samʿī, wa min sharri baṣarī, wa min sharri lisānī, wa min sharri qalbī, wa min sharri maniyyī.",
       "explanationEs": "¡Oh Allah! Me refugio en Ti del mal de mi oído, del mal de mi vista, del mal de mi lengua, del mal de mi corazón y del mal de mi deseo carnal.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre le mal de mon ouïe, le mal de ma vue, le mal de ma langue, le mal de mon cœur et le mal de mon désir charnel.",
+      "explanationEn": "O Allah! I seek refuge in You from the evil of my hearing, the evil of my sight, the evil of my tongue, the evil of my heart and the evil of my carnal desire.",
       "note": "رواه أبو داود والترمذي",
       "noteEs": "Abu Dawud y Tirmidhi",
+      "noteFr": "Abu Dawud et Tirmidhi",
+      "noteEn": "Abu Dawud and Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2064.opus"
       ]
@@ -731,8 +927,12 @@ const adyaData = [
       "text": "اللَّهُمَّ أَحْيِنِي مَا كَانَتِ الْحَيَاةُ خَيْرًا لِي، وَتَوَفَّنِي إِذَا كَانَتِ الْوَفَاةُ خَيْرًا لِي",
       "latin": "Allāhumma aḥyinī mā kānatil-ḥayātu khayran lī, wa tawaffanī idhā kānatil-wafātu khayran lī.",
       "explanationEs": "¡Oh Allah! Dame vida mientras la vida sea un bien para mí, y hazme morir cuando la muerte sea un bien para mí.",
+      "explanationFr": "Ô Allah ! Fais-moi vivre tant que la vie est un bien pour moi, et fais-moi mourir quand la mort est un bien pour moi.",
+      "explanationEn": "O Allah! Keep me alive as long as life is good for me, and let me die when death is good for me.",
       "note": "متفق عليه",
       "noteEs": "Acordado (Bujari y Muslim)",
+      "noteFr": "Unanimement reconnu (Boukhari et Muslim)",
+      "noteEn": "Agreed upon (Bukhari and Muslim)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2065.opus"
       ]
@@ -742,8 +942,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ",
       "latin": "Allāhumma innī aʿūdhu bika minal-baraṣ, wal-junūn, wal-judhām, wa min sayyiʾil-asqām.",
       "explanationEs": "¡Oh Allah! Me refugio en Ti del albarazo, de la locura, de la lepra y de las enfermedades graves.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre la vitiligo, la folie, la lèpre et les maladies graves.",
+      "explanationEn": "O Allah! I seek refuge in You from vitiligo, madness, leprosy and serious illnesses.",
       "note": "رواه أبو داود والنسائي",
       "noteEs": "Abu Dawud y Nasai",
+      "noteFr": "Abou Dawoud et An-Nasa’i",
+      "noteEn": "Abu Dawud and Nasa’i",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2066.opus"
       ]
@@ -753,8 +957,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ، وَالْأَعْمَالِ، وَالْأَهْوَاءِ",
       "latin": "Allāhumma innī aʿūdhu bika min munkarātil-akhlāq, wal-aʿmāl, wal-ahwāʾ.",
       "explanationEs": "¡Oh Allah! Me refugio en Ti de los malos modales, de las malas obras y de las malas pasiones.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre les mauvaises manières, les mauvaises actions et les mauvaises passions.",
+      "explanationEn": "O Allah! I seek refuge in You from bad manners, evil deeds and evil desires.",
       "note": "رواه الترمذي",
       "noteEs": "Tirmidhi",
+      "noteFr": "At-Tirmidhi",
+      "noteEn": "Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2067.opus"
       ]
@@ -764,8 +972,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ، وَالْقِلَّةِ، وَالذِّلَّةِ، وَأَعُوذُ بِكَ مِنْ أَنْ أَظْلِمَ أَوْ أُظْلَمَ",
       "latin": "Allāhumma innī aʿūdhu bika minal-faqri wal-qillati wadh-dhillah, wa aʿūdhu bika min an aẓlima aw uẓlam.",
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la pobreza, de la escasez y de la humillación, y me refugio en Ti de oprimir o de ser oprimido.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre la pauvreté, le manque et l'humiliation, et je cherche refuge auprès de Toi contre l'oppression, que je l'exerce ou que je la subisse.",
+      "explanationEn": "O Allah! I seek refuge in You from poverty, scarcity and humiliation, and I seek refuge in You from oppressing or being oppressed.",
       "note": "رواه أبو داود والنسائي",
       "noteEs": "Abu Dawud y Nasai",
+      "noteFr": "Abou Dawoud et An-Nasa’i",
+      "noteEn": "Abu Dawud and Nasa’i",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2068.opus"
       ]
@@ -775,8 +987,12 @@ const adyaData = [
       "text": "اللَّهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي، وَاجْعَلْهُمَا الْوَارِثَ مِنِّي، وَانْصُرْنِي عَلَى مَنْ يَظْلِمُنِي، وَخُذْ مِنْهُ بِثَأْرِي",
       "latin": "Allāhumma mattiʿnī bi-samʿī wa baṣarī, wa-jʿalhumal-wāritha minnī, wa-nṣurnī ʿalā man yaẓlimunī, wa khudh minhu bi-thaʾrī.",
       "explanationEs": "¡Oh Allah! Permíteme disfrutar de mi oído y de mi vista, y haz que me duren hasta el final de mi vida; dame la victoria sobre quien me oprime y tómame el desquite sobre él.",
+      "explanationFr": "Ô Allah ! Permets-moi de jouir de mon ouïe et de ma vue, et fais qu'elles me durent jusqu'à la fin de ma vie ; donne-moi la victoire sur celui qui m'opprime et obtiens-moi réparation contre lui.",
+      "explanationEn": "O Allah! Let me enjoy my hearing and my sight, and let them last me until the end of my life; give me victory over whoever oppresses me and take retribution for me against him.",
       "note": "رواه الترمذي",
       "noteEs": "Tirmidhi",
+      "noteFr": "At-Tirmidhi",
+      "noteEn": "Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2069.opus"
       ]
@@ -786,8 +1002,12 @@ const adyaData = [
       "text": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي، وَعَلِّمْنِي مَا يَنْفَعُنِي، وَزِدْنِي عِلْمًا",
       "latin": "Allāhumma-nfaʿnī bimā ʿallamtanī, wa ʿallimnī mā yanfaʿunī, wa zidnī ʿilmā.",
       "explanationEs": "¡Oh Allah! Haz que me beneficie de lo que me has enseñado, enséñame lo que me beneficie y acrecienta mi conocimiento.",
+      "explanationFr": "Ô Allah ! Fais que je profite de ce que Tu m'as enseigné, enseigne-moi ce qui me profite et accrois mes connaissances.",
+      "explanationEn": "O Allah! Let me benefit from what You have taught me, teach me what benefits me and increase my knowledge.",
       "note": "رواه الترمذي وابن ماجه",
       "noteEs": "Tirmidhi e Ibn Maya",
+      "noteFr": "At-Tirmidhi et Ibn Majah",
+      "noteEn": "Tirmidhi and Ibn Majah",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2070.opus"
       ]
@@ -805,9 +1025,11 @@ const adyaData = [
       "latin": "❝Rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.❞",
       "explanationEs": "¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos. (7:23) — Traducción de Isa García",
       "explanationEn": "They said, “Our Lord, we have wronged ourselves; if You do not forgive us and have mercy upon us, we will surely be among the losers.” (7:23) — Translation by Rowwad Translation Center",
-      "explanationFr": "Ô Seigneur ! répondirent-ils, nous nous sommes lésés nous-mêmes, et si Tu ne nous pardonnes pas et refuses de nous accorder Ta miséricorde, nous serons certainement du nombre des perdants. (7:23) — Traduction de Fondation Montada",
+      "explanationFr": "Ils dirent : « Seigneur ! Nous avons été injustes envers nous-mêmes. Si Tu nous refuses Ton pardon et nous prives de Ta miséricorde, nous serons à jamais perdus. » (7:23) — Traduction de Rashid Maash",
       "note": "سورة الأعراف 23",
       "noteEs": "Corán 7:23",
+      "noteFr": "Coran 7:23",
+      "noteEn": "Quran 7:23",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.opus"
       ]
@@ -821,6 +1043,8 @@ const adyaData = [
       "explanationFr": "J’en appelle à Toi, Seigneur, pour me préserver des questions à propos de choses dont je n’ai pas connaissance. Si Tu ne m’accordes pas Ton pardon et Ta grâce, je serai du nombre des perdants. (11:47) — Traduction de Fondation Montada",
       "note": "سورة هود 47",
       "noteEs": "Corán 11:47",
+      "noteFr": "Coran 11:47",
+      "noteEn": "Quran 11:47",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q011-047.opus"
       ]
@@ -831,9 +1055,11 @@ const adyaData = [
       "latin": "❝Rabbi anzilnī munzalan mubārakan wa anta khayrul-munzilīn.❞",
       "explanationEs": "¡Señor mío! Hazme llegar a un destino bendito, pues Tú eres Quien mejor hace llegar a destino. (23:29) — Traducción de Isa García",
       "explanationEn": "And say: “My Lord, make my landing a blessed landing, for You provide the best landing’”. (23:29) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur, veuille me faire aborder sur des rivages bénis, car Tu es Celui Qui guide vers les meilleurs rivages ! (23:29) — Traduction de Fondation Montada",
+      "explanationFr": "Tu diras aussi : « Seigneur ! Fais-nous débarquer en une terre bénie. Car Toi seul peux nous faire arriver à bon port ! » (23:29) — Traduction de Rashid Maash",
       "note": "سورة المؤمنون 29",
       "noteEs": "Corán 23:29",
+      "noteFr": "Coran 23:29",
+      "noteEn": "Quran 23:29",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-029.opus"
       ]
@@ -844,9 +1070,11 @@ const adyaData = [
       "latin": "❝Rabbi inna qawmī kadhdhabūn, fa-ftaḥ baynī wa baynahum fatḥan wa najjinī wa man maʿiya minal-muʾminīn.❞",
       "explanationEs": "¡Señor mío! Mi pueblo me ha desmentido. Juzga definitivamente entre ellos y yo. Salva a los creyentes que están conmigo, y a mí con ellos. (26:117-118) — Traducción de Isa García",
       "explanationEn": "He said, “My Lord, my people have rejected me. So judge between me and them decisively, and save me and the believers who are with me.” (26:117-118) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur, mon peuple m’a traité de menteur. Décide donc entre eux et moi, sauve-moi ainsi que les croyants qui sont avec moi. (26:117-118) — Traduction de Fondation Montada",
+      "explanationFr": "Noé implora : « Seigneur ! Mon peuple me traite de menteur. Tranche donc notre différend de manière définitive. Sauve-moi, ainsi que les croyants qui me suivent. » (26:117-118) — Traduction de Rashid Maash",
       "note": "سورة الشعراء 117-118",
       "noteEs": "Corán 26:117-118",
+      "noteFr": "Coran 26:117-118",
+      "noteEn": "Quran 26:117-118",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-117-118.opus"
       ]
@@ -860,6 +1088,8 @@ const adyaData = [
       "explanationFr": "Je suis vaincu, à Toi donc de faire triompher (Ta cause) ! (54:10) — Traduction de Fondation Montada",
       "note": "سورة القمر 10",
       "noteEs": "Corán 54:10",
+      "noteFr": "Coran 54:10",
+      "noteEn": "Quran 54:10",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q054-010.opus"
       ]
@@ -873,6 +1103,8 @@ const adyaData = [
       "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère, à quiconque franchira le seuil de ma demeure le cœur rempli de foi, et à l’ensemble des croyants et des croyantes. Et veuille enfoncer plus encore les mécréants dans la ruine. » (71:28) — Traduction de Rashid Maash",
       "note": "سورة نوح 28",
       "noteEs": "Corán 71:28",
+      "noteFr": "Coran 71:28",
+      "noteEn": "Quran 71:28",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.opus"
       ]
@@ -886,6 +1118,8 @@ const adyaData = [
       "explanationFr": "Ô Seigneur ! Veuille accepter de nous (ceci) car c’est Toi Qui Entends Tout et c’est Toi l’Omniscient. (2:127) — Traduction de Fondation Montada",
       "note": "سورة البقرة 127",
       "noteEs": "Corán 2:127",
+      "noteFr": "Coran 2:127",
+      "noteEn": "Quran 2:127",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-127.opus"
       ]
@@ -899,6 +1133,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Fais de nous des êtres entièrement soumis à Toi et de nos descendants une nation soumise à Ta volonté. Indique-nous les rites de notre culte et accorde-nous Ton pardon. Tu es, en vérité, le Très Miséricordieux, Celui qui acceptes toujours le repentir de Ses serviteurs. (2:128) — Traduction de Rashid Maash",
       "note": "سورة البقرة 128",
       "noteEs": "Corán 2:128",
+      "noteFr": "Coran 2:128",
+      "noteEn": "Quran 2:128",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-128.opus"
       ]
@@ -909,9 +1145,11 @@ const adyaData = [
       "latin": "❝Rabbi-jʿal hādhal-balada āminan wa-jnubnī wa baniyya an naʿbudal-aṣnām.❞",
       "explanationEs": "¡Señor mío! Haz que esta ciudad sea un lugar seguro, y protégeme junto a mi descendencia de caer en la adoración de ídolos. (14:35) — Traducción de Isa García",
       "explanationEn": "My Lord, make this city [of Makkah] secure and save me and my children from worshiping idols. (14:35) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur ! Fais de ce pays un havre de paix, et évite-nous, à moi et à mes descendants, le culte des idoles. (14:35) — Traduction de Fondation Montada",
+      "explanationFr": "Mentionne, par ailleurs, cette invocation d’Abraham : « Veuille, Seigneur, faire de cette cité un sanctuaire et me préserver, ainsi que ma postérité, du culte des idoles. (14:35) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم 35",
       "noteEs": "Corán 14:35",
+      "noteFr": "Coran 14:35",
+      "noteEn": "Quran 14:35",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-035.opus"
       ]
@@ -925,6 +1163,8 @@ const adyaData = [
       "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation. (14:40) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم 40",
       "noteEs": "Corán 14:40",
+      "noteFr": "Coran 14:40",
+      "noteEn": "Quran 14:40",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.opus"
       ]
@@ -938,6 +1178,8 @@ const adyaData = [
       "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. » (14:41) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم 41",
       "noteEs": "Corán 14:41",
+      "noteFr": "Coran 14:41",
+      "noteEn": "Quran 14:41",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"
       ]
@@ -951,6 +1193,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Veuille me faire don de la sagesse et daigne me faire rejoindre les gens vertueux. Puisses-tu faire que je sois cité en bien par les langues des générations futures. Fais-moi l’un des héritiers du Jardin des délices. Ne me couvre pas d’infamie le jour où ils seront ressuscités, — Fondation Montada",
       "note": "سورة الشعراء 83، 84، 85، 87",
       "noteEs": "Corán 26:83, 84, 85, 87",
+      "noteFr": "Coran 26:83, 84, 85, 87",
+      "noteEn": "Quran 26:83, 84, 85, 87",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-083-085.opus",
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-087.opus"
@@ -965,6 +1209,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Fais-moi don d’un enfant vertueux. » (37:100) — Traduction de Rashid Maash",
       "note": "سورة الصافات 100",
       "noteEs": "Corán 37:100",
+      "noteFr": "Coran 37:100",
+      "noteEn": "Quran 37:100",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q037-100.opus"
       ]
@@ -978,6 +1224,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! C’est à Toi que nous nous en remettons, c’est auprès de Toi que nous nous repentons, et c’est vers Toi que sera le devenir ! Seigneur ! Ne fais pas de nous une tentation pour les mécréants ! Pardonne-nous, car Tu es le Tout-Puissant, le Sage ! (60:4-5) — Traduction de Fondation Montada",
       "note": "سورة الممتحنة 4-5",
       "noteEs": "Corán 60:4-5",
+      "noteFr": "Coran 60:4-5",
+      "noteEn": "Quran 60:4-5",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q060-004-005.opus"
       ]
@@ -991,6 +1239,8 @@ const adyaData = [
       "explanationFr": "avant d’implorer : « Veuille, Seigneur, me préserver, ainsi que les miens, du châtiment qui les attend pour prix de leurs agissements ! » (26:169) — Traduction de Rashid Maash",
       "note": "سورة الشعراء 169",
       "noteEs": "Corán 26:169",
+      "noteFr": "Coran 26:169",
+      "noteEn": "Quran 26:169",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-169.opus"
       ]
@@ -1004,6 +1254,8 @@ const adyaData = [
       "explanationFr": "Seigneur, dit-il alors, fais-moi triompher du peuple corrompu. (29:30) — Traduction de Fondation Montada",
       "note": "سورة العنكبوت 30",
       "noteEs": "Corán 29:30",
+      "noteFr": "Coran 29:30",
+      "noteEn": "Quran 29:30",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q029-030.opus"
       ]
@@ -1017,6 +1269,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Tu m’as investi d’une part d’autorité et m’as appris à interpréter les rêves. Toi, Créateur des cieux et de la terre, Tu es mon Maître ici-bas et dans l’au-delà. Fais-moi rejoindre, à ma mort, les croyants vertueux en homme entièrement soumis à Ta volonté ! » (12:101) — Traduction de Rashid Maash",
       "note": "سورة يوسف 101",
       "noteEs": "Corán 12:101",
+      "noteFr": "Coran 12:101",
+      "noteEn": "Quran 12:101",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q012-101.opus"
       ]
@@ -1030,6 +1284,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Fais le départ entre nous et notre peuple par la vérité. Car Tu es le Meilleur des arbitres. (7:89) — Traduction de Fondation Montada",
       "note": "سورة الأعراف 89",
       "noteEs": "Corán 7:89",
+      "noteFr": "Coran 7:89",
+      "noteEn": "Quran 7:89",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-089.opus"
       ]
@@ -1043,6 +1299,8 @@ const adyaData = [
       "explanationFr": "Le mal m’a atteint et Tu es le plus Miséricordieux des miséricordieux ! (21:83) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء 83",
       "noteEs": "Corán 21:83",
+      "noteFr": "Coran 21:83",
+      "noteEn": "Quran 21:83",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-083.opus"
       ]
@@ -1056,6 +1314,8 @@ const adyaData = [
       "explanationFr": "Il n’est point d’autre divinité que Toi, gloire Te soit rendue, j’étais certes du nombre des injustes ! (21:87) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء 87",
       "noteEs": "Corán 21:87",
+      "noteFr": "Coran 21:87",
+      "noteEn": "Quran 21:87",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"
       ]
@@ -1069,6 +1329,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Fais que ma poitrine s’ouvre (à Ta révélation) ! Rends ma mission facile. Défais le nœud (qui lie) ma langue, afin qu’ils comprennent ce que je (leur) dis. (20:25-28) — Traduction de Fondation Montada",
       "note": "سورة طه 25-28",
       "noteEs": "Corán 20:25-28",
+      "noteFr": "Coran 20:25-28",
+      "noteEn": "Quran 20:25-28",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-025-028.opus"
       ]
@@ -1082,6 +1344,8 @@ const adyaData = [
       "explanationFr": "Seigneur, je me suis lésé moi-même, veuille me pardonner. (28:16) — Traduction de Fondation Montada",
       "note": "سورة القصص 16",
       "noteEs": "Corán 28:16",
+      "noteFr": "Coran 28:16",
+      "noteEn": "Quran 28:16",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-016.opus"
       ]
@@ -1095,6 +1359,8 @@ const adyaData = [
       "explanationFr": "Seigneur, dit-il, sauve-moi des gens injustes. (28:21) — Traduction de Fondation Montada",
       "note": "سورة القصص 21",
       "noteEs": "Corán 28:21",
+      "noteFr": "Coran 28:21",
+      "noteEn": "Quran 28:21",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-021.opus"
       ]
@@ -1108,6 +1374,8 @@ const adyaData = [
       "explanationFr": "Seigneur, j’ai grandement besoin de ce que Tu daigneras m’envoyer comme bien. (28:24) — Traduction de Fondation Montada",
       "note": "سورة القصص 24",
       "noteEs": "Corán 28:24",
+      "noteFr": "Coran 28:24",
+      "noteEn": "Quran 28:24",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-024.opus"
       ]
@@ -1118,9 +1386,11 @@ const adyaData = [
       "latin": "❝Rabbi-ghfir lī wa li-akhī wa adkhilnā fī raḥmatik, wa anta arḥamur-rāḥimīn.❞",
       "explanationEs": "¡Señor mío! Perdona a mi hermano y a mí, y ten misericordia de nosotros. Tú eres el más Misericordioso. (7:151) — Traducción de Isa García",
       "explanationEn": "Moses said, “My Lord, forgive me and my brother, and admit us into Your mercy, for You are the Most Merciful of those who show mercy.” (7:151) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur ! Pardonne-moi et à mon frère ! Accueille-nous en Ta miséricorde, car Tu es le plus Miséricordieux des miséricordieux ! (7:151) — Traduction de Fondation Montada",
+      "explanationFr": "Moïse implora : « Veuille, Seigneur, me pardonner, ainsi qu’à mon frère, et nous recevoir en Ta miséricorde qui dépasse toute miséricorde. » (7:151) — Traduction de Rashid Maash",
       "note": "سورة الأعراف 151",
       "noteEs": "Corán 7:151",
+      "noteFr": "Coran 7:151",
+      "noteEn": "Quran 7:151",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-151.opus"
       ]
@@ -1134,6 +1404,8 @@ const adyaData = [
       "explanationFr": "Tu es notre Protecteur ; pardonne-nous et reçois-nous en Ta miséricorde, car Tu es le Meilleur de ceux qui pardonnent. Écris-nous, Seigneur, une heureuse part en ce bas monde comme dans l’autre ; nous revenons à Toi, bien guidés et pleins de repentir. (7:155-156) — Traduction de Fondation Montada",
       "note": "سورة الأعراف 155-156",
       "noteEs": "Corán 7:155-156",
+      "noteFr": "Coran 7:155-156",
+      "noteEn": "Quran 7:155-156",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-155-156.opus"
       ]
@@ -1144,9 +1416,11 @@ const adyaData = [
       "latin": "❝Rabbi awziʿnī an ashkura niʿmatakal-latī anʿamta ʿalayya wa ʿalā wālidayya wa an aʿmala ṣāliḥan tarḍāhu wa adkhilnī bi-raḥmatika fī ʿibādikaṣ-ṣāliḥīn.❞",
       "explanationEs": "¡Señor mío! Haz que Te agradezca los favores que nos has concedido, tanto a mí como a mis padres, que haga obras de bien que Te complazcan, y cuéntame, por Tu misericordia, entre Tus siervos justos. (27:19) — Traducción de Isa García",
       "explanationEn": "So he smiled in amusement at its words and said, “My Lord, inspire me to be grateful for Your favor which You have bestowed upon me and my parents, and to do righteous deeds that please you. And admit me, by Your mercy, among Your righteous slaves.” (27:19) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur, fais que je Te rende grâces des faveurs dont Tu m’as comblé, moi et mes parents, et que j’accomplisse les bonnes œuvres que Tu agrées. Veuille me recevoir en Ta miséricorde avec les plus vertueux de Tes serviteurs ! (27:19) — Traduction de Fondation Montada",
+      "explanationFr": "Ces mots firent sourire Salomon qui dit : « Fais, Seigneur, que je Te rende grâce des bienfaits dont Tu m’as comblé, ainsi que mes père et mère, et que j’accomplisse les œuvres qui Te sont agréables. Et veuille m’admettre, par un effet de Ta miséricorde, parmi Tes vertueux serviteurs ! » (27:19) — Traduction de Rashid Maash",
       "note": "سورة النمل 19",
       "noteEs": "Corán 27:19",
+      "noteFr": "Coran 27:19",
+      "noteEn": "Quran 27:19",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q027-019.opus"
       ]
@@ -1160,6 +1434,8 @@ const adyaData = [
       "explanationFr": "Seigneur, dit-il, pardonne-moi ! Et donne-moi un royaume qui sera, après moi, à nul autre pareil ! C’est Toi le Suprême Donateur ! (38:35) — Traduction de Fondation Montada",
       "note": "سورة ص 35",
       "noteEs": "Corán 38:35",
+      "noteFr": "Coran 38:35",
+      "noteEn": "Quran 38:35",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q038-035.opus"
       ]
@@ -1173,6 +1449,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Donne-moi une bonne descendance, car c’est Toi Qui Entends Toute prière ! (3:38) — Traduction de Fondation Montada",
       "note": "سورة آل عمران 38",
       "noteEs": "Corán 3:38",
+      "noteFr": "Coran 3:38",
+      "noteEn": "Quran 3:38",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-038.opus"
       ]
@@ -1186,6 +1464,8 @@ const adyaData = [
       "explanationFr": "Seigneur, ne me laisse pas seul (sans descendance), Toi le meilleur des héritiers ! (21:89) — Traduction de Fondation Montada",
       "note": "سورة الأنبياء 89",
       "noteEs": "Corán 21:89",
+      "noteFr": "Coran 21:89",
+      "noteEn": "Quran 21:89",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-089.opus"
       ]
@@ -1199,6 +1479,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Veuille me faire entrer d’une entrée heureuse et me faire sortir d’une sortie (tout aussi) heureuse. Fais que me soient accordés, de Ta part, pouvoir et soutien. (17:80) — Traduction de Fondation Montada",
       "note": "سورة الإسراء 80",
       "noteEs": "Corán 17:80",
+      "noteFr": "Coran 17:80",
+      "noteEn": "Quran 17:80",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-080.opus"
       ]
@@ -1212,6 +1494,8 @@ const adyaData = [
       "explanationFr": "Exalté soit Allah, le seul et véritable Souverain. Ne répète pas avec empressement le Coran qui t’est révélé avant que sa récitation ne soit achevée. Et dis : « Veuille, Seigneur, accroître mon savoir ! » (20:114) — Traduction de Rashid Maash",
       "note": "سورة طه 114",
       "noteEs": "Corán 20:114",
+      "noteFr": "Coran 20:114",
+      "noteEn": "Quran 20:114",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-114.opus"
       ]
@@ -1225,6 +1509,8 @@ const adyaData = [
       "explanationFr": "Seigneur, je cherche refuge auprès de Toi contre les suggestions des démons. Et je cherche refuge auprès de Toi, Seigneur, contre leur présence ! (23:97-98) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون 97-98",
       "noteEs": "Corán 23:97-98",
+      "noteFr": "Coran 23:97-98",
+      "noteEn": "Quran 23:97-98",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-097-098.opus"
       ]
@@ -1235,9 +1521,11 @@ const adyaData = [
       "latin": "❝Rabbi ghfir warḥam wa Anta khayrur-rāḥimīn.❞",
       "explanationEs": "¡Señor mío! Perdona y ten misericordia, pues Tú eres el mejor de los misericordiosos. (23:118) — Traducción de Isa García",
       "explanationEn": "My Lord, forgive and have mercy, and you are the Best of those who show mercy. (23:118) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur, pardonne et fais miséricorde : Tu es le Meilleur des miséricordieux. (23:118) — Traduction de Fondation Montada",
+      "explanationFr": "Dis : « Veuille, Seigneur, m’accorder Ton pardon et Ta miséricorde qui dépasse toute miséricorde ! » (23:118) — Traduction de Rashid Maash",
       "note": "سورة المؤمنون 118",
       "noteEs": "Corán 23:118",
+      "noteFr": "Coran 23:118",
+      "noteEn": "Quran 23:118",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-118.opus"
       ]
@@ -1257,7 +1545,9 @@ const adyaData = [
       "explanationEn": "All praise be to Allah, to Whom belongs all that is in the heavens and all that is on earth, and to Him is the praise in the Hereafter; He is the All-Wise, All-Aware. He knows whatever goes into the earth and whatever comes out of it, and whatever descends from the heaven and whatever ascends to it, and He is the Most Merciful, All-Forgiving. (34:1-2) — Translation by Rowwad Translation Center",
       "explanationFr": "Louange à Allah à qui appartient tout ce qui se trouve dans les cieux et sur la terre et qui, dans l’au-delà, sera seul digne d’être loué par Ses serviteurs. Il est l’infiniment Sage, Celui qui connaît les réalités les mieux cachées. Il sait ce qui pénètre dans la terre et ce qui en sort, ce qui descend du ciel et ce qui y monte. Il est le Très Miséricordieux, le Très Clément. (34:1-2) — Traduction de Rashid Maash",
       "note": "سورة سبأ 1–2",
-      "noteEs": "Corán 34:1-2"
+      "noteEs": "Corán 34:1-2",
+      "noteFr": "Coran 34:1-2",
+      "noteEn": "Quran 34:1-2"
     },
     {
       "itemNumber": 383,
@@ -1267,23 +1557,33 @@ const adyaData = [
       "explanationEn": "All praise be to Allah, the Originator of the heavens and earth, Who made the angels messengers with two, three, or four wings. He increases in creation whatever He wills. Indeed, Allah is Most Capable of all things. (35:1) — Translation by Rowwad Translation Center",
       "explanationFr": "Louange à Allah, Créateur - sans modèle préalable - des cieux et de la terre, qui a fait des anges des messagers dotés de deux, trois ou quatre ailes. Il ajoute ce qu’Il veut à Sa création. Allah, en vérité, a pouvoir sur toute chose. (35:1) — Traduction de Rashid Maash",
       "note": "سورة فاطر 1",
-      "noteEs": "Corán 35:1"
+      "noteEs": "Corán 35:1",
+      "noteFr": "Coran 35:1",
+      "noteEn": "Quran 35:1"
     },
     {
       "itemNumber": 384,
       "text": "اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ الْحَقُّ، وَوَعْدُكَ حَقٌّ، وَقَوْلُكَ حَقٌّ، وَلِقَاؤُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالسَّاعَةُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ ﷺ حَقٌّ، اللَّهُمَّ لَكَ أَسْلَمْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَبِكَ آمَنْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، وَإِلَيْكَ حَاكَمْتُ، فَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ",
       "latin": "Allāhumma laka l-ḥamd, anta nūrus-samāwāti wal-arḍi wa man fīhinn, wa laka l-ḥamd, anta qayyimus-samāwāti wal-arḍi wa man fīhinn, wa laka l-ḥamd, antal-ḥaqq, wa waʿduka ḥaqq, wa qawluka ḥaqq, wa liqāʾuka ḥaqq, wal-jannatu ḥaqq, wan-nāru ḥaqq, was-sāʿatu ḥaqq, wan-nabiyyūna ḥaqq, wa Muḥammadun ṣallallāhu ʿalayhi wa sallama ḥaqq. Allāhumma laka aslamtu, wa ʿalayka tawakkaltu, wa bika āmantu, wa ilayka anabtu, wa bika khāṣamtu, wa ilayka ḥākamtu, faghfir lī mā qaddamtu wa mā akhkhartu, wa mā asrartu wa mā aʿlantu, antal-muqaddimu wa antal-muʾakhkhiru, lā ilāha illā ant.",
       "explanationEs": "«Oh Allah, para Ti es la alabanza: Tú eres la luz de los cielos y de la tierra y de cuantos hay en ellos. Para Ti es la alabanza: Tú eres quien sostiene los cielos y la tierra y a cuantos hay en ellos. Para Ti es la alabanza: Tú eres la Verdad; tu promesa es verdad, tu palabra es verdad, el encuentro contigo es verdad, el Paraíso es verdad, el Fuego es verdad, la Hora es verdad, los Profetas son verdad y Muhammad ﷺ es verdad. Oh Allah, a Ti me he sometido, en Ti he puesto mi confianza, en Ti he creído, a Ti me he vuelto arrepentido, por Ti he discutido y a Ti he recurrido para que juzgues. Perdóname lo que he hecho antes y lo que haré después, lo que he ocultado y lo que he manifestado. Tú eres Quien adelanta y Quien atrasa; no hay más dios que Tú».",
+      "explanationFr": "« Ô Allah, à Toi la louange : Tu es la lumière des cieux et de la terre et de tous ceux qui s'y trouvent. À Toi la louange : Tu es Celui qui soutient les cieux et la terre et tous ceux qui s'y trouvent. À Toi la louange : Tu es la Vérité ; Ta promesse est vérité, Ta parole est vérité, la rencontre avec Toi est vérité, le Paradis est vérité, le Feu est vérité, l'Heure est vérité, les Prophètes sont vérité et Muhammad ﷺ est vérité. Ô Allah, à Toi je me suis soumis, en Toi j'ai placé ma confiance, en Toi j'ai cru, vers Toi je suis revenu repentant, par Toi j'ai plaidé et à Toi j'ai eu recours pour que Tu juges. Pardonne-moi ce que j'ai fait auparavant et ce que je ferai ensuite, ce que j'ai caché et ce que j'ai manifesté. Tu es Celui qui avance et Celui qui retarde ; il n'y a de dieu que Toi. »",
+      "explanationEn": "“O Allah, to You belongs praise: You are the light of the heavens and the earth and all within them. To You belongs praise: You are the Sustainer of the heavens and the earth and all within them. To You belongs praise: You are the Truth; Your promise is true, Your word is true, meeting You is true, Paradise is true, the Fire is true, the Hour is true, the Prophets are true and Muhammad ﷺ is true. O Allah, to You I have submitted, in You I have placed my trust, in You I have believed, to You I have turned in repentance, by You I have argued and to You I have referred for judgement. Forgive me what I have done before and what I will do after, what I have concealed and what I have revealed. You are the One who advances and the One who delays; there is no god but You.”",
       "note": "البخاري ومسلم",
-      "noteEs": "Bujari y Muslim"
+      "noteEs": "Bujari y Muslim",
+      "noteFr": "Bukhari et Muslim",
+      "noteEn": "Bukhari and Muslim"
     },
     {
       "itemNumber": 385,
       "text": "رَبِّ أَعِنِّي وَلَا تُعِنْ عَلَيَّ، وَانْصُرْنِي وَلَا تَنْصُرْ عَلَيَّ، وَامْكُرْ لِي وَلَا تَمْكُرْ عَلَيَّ، وَاهْدِنِي وَيَسِّرِ الْهُدَى لِي، وَانْصُرْنِي عَلَى مَنْ بَغَى عَلَيَّ، رَبِّ اجْعَلْنِي لَكَ شَكَّارًا، لَكَ ذَكَّارًا، لَكَ رَهَّابًا، لَكَ مِطْوَاعًا، لَكَ مُخْبِتًا، إِلَيْكَ أَوَّاهًا مُنِيبًا، رَبِّ تَقَبَّلْ تَوْبَتِي، وَاغْسِلْ حَوْبَتِي، وَأَجِبْ دَعْوَتِي، وَثَبِّتْ حُجَّتِي، وَاهْدِ قَلْبِي، وَسَدِّدْ لِسَانِي، وَاسْلُلْ سَخِيمَةَ قَلْبِي",
       "latin": "Rabbi aʿinnī wa lā tuʿin ʿalayya, wanṣurnī wa lā tanṣur ʿalayya, wamkur lī wa lā tamkur ʿalayya, wahdinī wa yassiril-hudā lī, wanṣurnī ʿalā man baghā ʿalayya. Rabbi ajʿalnī laka shakkāran, laka dhakkāran, laka rahhāban, laka miṭwāʿan, laka mukhbitan, ilayka awwāhan munībā. Rabbi taqabbal tawbatī, waghsil ḥawbatī, wa ajib daʿwatī, wa thabbit ḥujjatī, wahdi qalbī, wa saddid lisānī, waslul sakhīmata qalbī.",
       "explanationEs": "«Señor mío, ayúdame y no ayudes contra mí; dame la victoria y no la des contra mí; urde a mi favor y no urdas contra mí; guíame y facilítame la guía; ayúdame contra quien me agravie. Señor mío, hazme muy agradecido hacia Ti, muy recordador de Ti, muy temeroso de Ti, muy obediente a Ti, humilde ante Ti, suplicante y arrepentido hacia Ti. Señor mío, acepta mi arrepentimiento, lava mi pecado, responde a mi súplica, afirma mi argumento, guía mi corazón, endereza mi lengua y arranca el rencor de mi corazón».",
+      "explanationFr": "« Mon Seigneur, aide-moi et ne m'oppose pas d'aide ; donne-moi la victoire et ne la donne pas contre moi ; ourdis en ma faveur et n'ourdis pas contre moi ; guide-moi et facilite-moi la guidance ; aide-moi contre celui qui me fait du tort. Mon Seigneur, fais de moi quelqu'un de très reconnaissant envers Toi, qui Te mentionne beaucoup, Te craint beaucoup, Te obéit beaucoup, humble devant Toi, suppliant et repentant envers Toi. Mon Seigneur, accepte mon repentir, lave mon péché, réponds à mon invocation, affermis mon argument, guide mon cœur, redresse ma langue et arrache la rancune de mon cœur. »",
+      "explanationEn": "“My Lord, help me and do not help against me; give me victory and do not give victory over me; plan for me and do not plan against me; guide me and make guidance easy for me; help me against whoever wrongs me. My Lord, make me ever grateful to You, ever mindful of You, ever fearful of You, ever obedient to You, humble before You, turning to You in supplication and repentance. My Lord, accept my repentance, wash away my sin, answer my supplication, make firm my proof, guide my heart, straighten my tongue and remove the malice from my heart.”",
       "note": "أبو داود والترمذي",
       "noteEs": "Abu Dawud y Tirmidhi",
+      "noteFr": "Abu Dawud et Tirmidhi",
+      "noteEn": "Abu Dawud and Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2058.opus"
       ]
@@ -1293,8 +1593,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الثَّبَاتَ فِي الأَمْرِ، وَالْعَزِيمَةَ عَلَى الرُّشْدِ، وَأَسْأَلُكَ شُكْرَ نِعْمَتِكَ، وَحُسْنَ عِبَادَتِكَ، وَأَسْأَلُكَ قَلْبًا سَلِيمًا، وَلِسَانًا صَادِقًا، وَأَسْأَلُكَ مِنْ خَيْرِ مَا تَعْلَمُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا تَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا تَعْلَمُ، إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ.",
       "latin": "Allāhumma innī asʾaluka th-thabāta fil-amr, wal-ʿazīmata ʿalar-rushd, wa asʾaluka shukra niʿmatika, wa ḥusna ʿibādatik, wa asʾaluka qalban salīman, wa lisānan ṣādiqā, wa asʾaluka min khayri mā taʿlam, wa aʿūdhu bika min sharri mā taʿlam, wa astaghfiruka limā taʿlam, innaka anta ʿallāmul-ghuyūb.",
       "explanationEs": "«Oh Allah, te pido firmeza en el asunto y determinación en la rectitud; te pido agradecer tu favor y adorarte de la mejor manera; te pido un corazón sano y una lengua veraz; te pido de lo mejor que Tú conoces, me refugio en Ti de lo peor que Tú conoces y te pido perdón por lo que Tú conoces. Ciertamente, Tú eres el Conocedor de lo oculto».",
+      "explanationFr": "« Ô Allah, je Te demande la fermeté dans l'affaire et la détermination dans la droiture ; je Te demande de savoir remercier Ton bienfait et de T'adorer de la meilleure manière ; je Te demande un cœur sain et une langue véridique ; je Te demande le meilleur de ce que Tu connais, je cherche refuge auprès de Toi contre le pire de ce que Tu connais et je Te demande pardon pour ce que Tu connais. Certes, Tu es le Connaisseur de l'invisible. »",
+      "explanationEn": "“O Allah, I ask You for steadfastness in the matter and determination in righteousness; I ask You to be grateful for Your favour and to worship You in the best manner; I ask You for a sound heart and a truthful tongue; I ask You for the best of what You know, I seek refuge in You from the worst of what You know and I ask Your forgiveness for what You know. Indeed, You are the Knower of the unseen.”",
       "note": "النسائي وأحمد",
       "noteEs": "Nasai y Ahmad",
+      "noteFr": "Nasai et Ahmad",
+      "noteEn": "Nasai and Ahmad",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2055.opus"
       ]
@@ -1304,96 +1608,144 @@ const adyaData = [
       "text": "الْحَمْدُ لِلَّهِ عَدَدَ مَا خَلَقَ، وَالْحَمْدُ لِلَّهِ مِلْءَ مَا خَلَقَ، وَالْحَمْدُ لِلَّهِ عَدَدَ مَا فِي الْأَرْضِ وَالسَّمَاءِ، وَالْحَمْدُ لِلَّهِ مِلْءَ مَا فِي الْأَرْضِ وَالسَّمَاءِ، وَالْحَمْدُ لِلَّهِ عَدَدَ مَا أَحْصَى كِتَابُهُ، وَالْحَمْدُ لِلَّهِ مِلْءَ مَا أَحْصَى كِتَابُهُ، وَالْحَمْدُ لِلَّهِ عَدَدَ كُلِّ شَيْءٍ، وَالْحَمْدُ لِلَّهِ مِلْءَ كُلِّ شَيْءٍ",
       "latin": "Al-ḥamdu lillāhi ʿadada mā khalaq, wal-ḥamdu lillāhi milʾa mā khalaq, wal-ḥamdu lillāhi ʿadada mā fil-arḍi was-samāʾ, wal-ḥamdu lillāhi milʾa mā fil-arḍi was-samāʾ, wal-ḥamdu lillāhi ʿadada mā aḥṣā kitābuh, wal-ḥamdu lillāhi milʾa mā aḥṣā kitābuh, wal-ḥamdu lillāhi ʿadada kulli shayʾ, wal-ḥamdu lillāhi milʾa kulli shayʾ.",
       "explanationEs": "«Alabado sea Allah en número de lo que ha creado; alabado sea Allah en plenitud de lo que ha creado; alabado sea Allah en número de lo que hay en la tierra y en el cielo; alabado sea Allah en plenitud de lo que hay en la tierra y en el cielo; alabado sea Allah en número de lo que ha registrado su Libro; alabado sea Allah en plenitud de lo que ha registrado su Libro; alabado sea Allah en número de todas las cosas; alabado sea Allah en plenitud de todas las cosas».",
+      "explanationFr": "« Louange à Allah autant que ce qu'Il a créé ; louange à Allah pour la plénitude de ce qu'Il a créé ; louange à Allah autant que ce qu'il y a sur la terre et dans le ciel ; louange à Allah pour la plénitude de ce qu'il y a sur la terre et dans le ciel ; louange à Allah autant que ce que Son Livre a consigné ; louange à Allah pour la plénitude de ce que Son Livre a consigné ; louange à Allah autant que toutes choses ; louange à Allah pour la plénitude de toutes choses. »",
+      "explanationEn": "“Praise be to Allah, as many as what He has created; praise be to Allah, filling what He has created; praise be to Allah, as many as what is on the earth and in the sky; praise be to Allah, filling what is on the earth and in the sky; praise be to Allah, as many as what His Book has recorded; praise be to Allah, filling what His Book has recorded; praise be to Allah, as many as all things; praise be to Allah, filling all things.”",
       "note": "النسائي وابن حبان",
-      "noteEs": "Nasai e Ibn Hibban"
+      "noteEs": "Nasai e Ibn Hibban",
+      "noteFr": "Nasai et Ibn Hibban",
+      "noteEn": "Nasai and Ibn Hibban"
     },
     {
       "itemNumber": 388,
       "text": "اللَّهُمَّ لَكَ الْحَمْدُ كَالَّذِي نَقُولُ، وَخَيْرًا مِمَّا نَقُولُ، اللَّهُمَّ لَكَ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي، وَإِلَيْكَ مَآبِي، وَلَكَ رَبِّ تُرَاثِي، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَوَسْوَسَةِ الصَّدْرِ، وَشَتَاتِ الْأَمْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا تَجِيءُ بِهِ الرِّيحُ",
       "latin": "Allāhumma laka l-ḥamdu kalladhī naqūl, wa khayran mimmā naqūl. Allāhumma laka ṣalātī wa nusukī wa maḥyāya wa mamātī, wa ilayka maʾābī, wa laka rabbi turāthī. Allāhumma innī aʿūdhu bika min ʿadhābil-qabr, wa waswasatiṣ-ṣadr, wa shatātil-amr. Allāhumma innī aʿūdhu bika min sharri mā tajīʾu bihir-rīḥ.",
       "explanationEs": "«Oh Allah, para Ti es la alabanza, como la que decimos y mejor que la que decimos. Oh Allah, para Ti son mi oración, mi sacrificio, mi vida y mi muerte; a Ti será mi retorno y a Ti, Señor mío, pertenece mi herencia. Oh Allah, me refugio en Ti del castigo de la tumba, de los susurros del pecho y de la dispersión del asunto. Oh Allah, me refugio en Ti del mal de lo que trae el viento».",
+      "explanationFr": "« Ô Allah, à Toi la louange, comme celle que nous disons et meilleure que celle que nous disons. Ô Allah, à Toi sont ma prière, mon sacrifice, ma vie et ma mort ; vers Toi sera mon retour et à Toi, mon Seigneur, appartient mon héritage. Ô Allah, je cherche refuge auprès de Toi contre le châtiment de la tombe, les murmures de la poitrine et la dispersion de l'affaire. Ô Allah, je cherche refuge auprès de Toi contre le mal de ce qu'apporte le vent. »",
+      "explanationEn": "“O Allah, to You belongs praise, like the one we say and better than the one we say. O Allah, to You belong my prayer, my sacrifice, my life and my death; to You will be my return and to You, my Lord, belongs my inheritance. O Allah, I seek refuge in You from the punishment of the grave, the whisperings of the chest and the scattering of affairs. O Allah, I seek refuge in You from the evil of what the wind brings.”",
       "note": "الترمذي (ضعيف)",
-      "noteEs": "Tirmidhi (débil)"
+      "noteEs": "Tirmidhi (débil)",
+      "noteFr": "Tirmidhi (faible)",
+      "noteEn": "Tirmidhi (weak)"
     },
     {
       "itemNumber": 389,
       "text": "اللَّهُمَّ لَكَ الْحَمْدُ كُلُّهُ، وَلَكَ الشُّكْرُ كُلُّهُ، وَإِلَيْكَ يَرْجِعُ الْأَمْرُ كُلُّهُ عَلَانِيَتُهُ وَسِرُّهُ، فَأَهْلٌ أَنْتَ أَنْ تُحْمَدَ، وَأَهْلٌ أَنْتَ أَنْ تُعْبَدَ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
       "latin": "Allāhumma laka l-ḥamdu kulluh, wa lakash-shukru kulluh, wa ilayka yarjiʿul-amru kulluh ʿalāniyatuhū wa sirruh, fa-ahlun anta an tuḥmad, wa ahlun anta an tuʿbad, wa anta ʿalā kulli shayʾin qadīr.",
       "explanationEs": "«Oh Allah, para Ti es toda la alabanza y para Ti todo el agradecimiento; a Ti retorna todo el asunto, en público y en secreto. Eres digno de ser alabado y digno de ser adorado, y Tú tienes poder sobre todas las cosas».",
+      "explanationFr": "« Ô Allah, à Toi toute la louange et à Toi toute la reconnaissance ; à Toi revient toute l'affaire, en public et en secret. Tu es digne d'être loué et digne d'être adoré, et Tu as pouvoir sur toute chose. »",
+      "explanationEn": "“O Allah, to You belongs all praise and to You all gratitude; to You returns the whole matter, in public and in secret. You are worthy of being praised and worthy of being worshipped, and You have power over all things.”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     },
     {
       "itemNumber": 390,
       "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، يُحِبُّ مَنْ دَعَاهُ خَفِيًّا، وَيُجِيبُ مَنْ نَادَاهُ نَجِيًّا، وَيَزِيدُ مَنْ كَانَ مِنْهُ حَيِيًّا، وَيُكْرِمُ مَنْ كَانَ لَهُ وَفِيًّا، وَيَهْدِي مَنْ كَانَ صَادِقَ الْوَعْدِ رَضِيًّا",
       "latin": "Al-ḥamdu lillāhi rabbil-ʿālamīn, yuḥibbu man daʿāhu khafiyyā, wa yujību man nādāhu najiyyā, wa yazīdu man kāna minhu ḥayiyyā, wa yukrimu man kāna lahū wafiyyā, wa yahdī man kāna ṣādiqal-waʿdi raḍiyyā.",
       "explanationEs": "«Alabado sea Allah, Señor de los mundos: ama a quien le invoca en secreto, responde a quien le llama en confidencia, aumenta a quien siente recato ante Él, honra a quien le es fiel y guía a quien es sincero en su promesa y está complacido».",
+      "explanationFr": "« Louange à Allah, Seigneur des mondes : Il aime celui qui L'invoque en secret, répond à celui qui L'appelle en confidence, accroît celui qui Le révère, honore celui qui Lui est fidèle et guide celui qui est sincère dans sa promesse et satisfait. »",
+      "explanationEn": "“Praise be to Allah, Lord of the worlds: He loves whoever calls upon Him in secret, answers whoever calls on Him in confidence, increases whoever is modest before Him, honours whoever is faithful to Him and guides whoever is sincere in his promise and content.”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     },
     {
       "itemNumber": 391,
       "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ الَّذِي أَحْصَى كُلَّ شَيْءٍ عَدَدًا، وَجَعَلَ لِكُلِّ شَيْءٍ أَمَدًا، وَلَا يُشْرِكُ فِي حُكْمِهِ أَحَدًا، وَخَلَقَ الْجِنَّ وَجَعَلَهُمْ طَرَائِقَ قِدَدًا",
       "latin": "Al-ḥamdu lillāhi rabbil-ʿālamīn alladhī aḥṣā kulla shayʾin ʿadadā, wa jaʿala likulli shayʾin amadā, wa lā yushriku fī ḥukmihī aḥadā, wa khalaqal-jinna wa jaʿalahum ṭarāʾiqa qidadā.",
       "explanationEs": "«Alabado sea Allah, Señor de los mundos, que ha contado todas las cosas una a una, ha puesto a cada cosa un plazo, no asocia a nadie en su decreto y creó a los genios haciéndolos de sendas diversas».",
+      "explanationFr": "« Louange à Allah, Seigneur des mondes, qui a compté toute chose une à une, a fixé à chaque chose un terme, n'associe personne à Son décret et a créé les djinns en les faisant de voies diverses. »",
+      "explanationEn": "“Praise be to Allah, Lord of the worlds, who has counted all things one by one, set a term for everything, associates no one in His decree and created the jinn making them of diverse paths.”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     },
     {
       "itemNumber": 392,
       "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ الَّذِي جَعَلَ لِكُلِّ شَيْءٍ قَدَرًا، وَجَعَلَ لِكُلِّ قَدَرٍ أَجَلًا، وَجَعَلَ لِكُلِّ أَجَلٍ كِتَابًا",
       "latin": "Al-ḥamdu lillāhi rabbil-ʿālamīn alladhī jaʿala likulli shayʾin qadarā, wa jaʿala likulli qadarin ajalā, wa jaʿala likulli ajalin kitābā.",
       "explanationEs": "«Alabado sea Allah, Señor de los mundos, que ha puesto a cada cosa una medida, a cada medida un término y a cada término un registro».",
+      "explanationFr": "« Louange à Allah, Seigneur des mondes, qui a donné à chaque chose une mesure, à chaque mesure un terme et à chaque terme un registre. »",
+      "explanationEn": "“Praise be to Allah, Lord of the worlds, who has given everything a measure, every measure a term and every term a record.”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     },
     {
       "itemNumber": 393,
       "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، حَمْدًا لِشُكْرِهِ أَدَاءً، وَلِحَقِّهِ قَضَاءً، وَلِحُبِّهِ رَجَاءً، وَلِفَضْلِهِ نَمَاءً، وَلِثَوَابِهِ عَطَاءً",
       "latin": "Al-ḥamdu lillāhi rabbil-ʿālamīn, ḥamdan lishukrihī adāʾā, wa liḥaqqihī qaḍāʾā, wa liḥubbihī rajāʾā, wa lifaḍlihī namāʾā, wa lithawābihī ʿaṭāʾā.",
       "explanationEs": "«Alabado sea Allah, Señor de los mundos, con una alabanza que cumple con su agradecimiento, salda su derecho, anhela su amor, hace crecer su favor y espera su recompensa».",
+      "explanationFr": "« Louange à Allah, Seigneur des mondes, d'une louange qui accomplit sa gratitude, acquitte son droit, aspire à Son amour, accroît Sa grâce et espère Sa récompense. »",
+      "explanationEn": "“Praise be to Allah, Lord of the worlds, with a praise that fulfils its gratitude, pays its due, yearns for His love, increases His favour and hopes for His reward.”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     },
     {
       "itemNumber": 394,
       "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، الَّذِي سَبَّحَتْ لَهُ الشَّمْسُ وَالنُّجُومُ وَالشُّهُبُ، وَنَاجَاهُ الشَّجَرُ وَالْوَحْشُ وَالدَّوَابُّ، وَالطَّيْرُ فِي أَوْكَارِهَا كُلٌّ لَهُ أَوَّابٌ، فَسُبْحَانَكَ يَا مَنْ إِلَيْهِ الْمَرْجِعُ وَالْمَآبُ",
       "latin": "Al-ḥamdu lillāhi rabbil-ʿālamīn, alladhī sabbaḥat lahush-shamsu wan-nujūmu wash-shuhub, wa nājāhush-shajaru wal-waḥshu wad-dawābb, waṭ-ṭayru fī awkārihā kullun lahū awwāb, fa-subḥānaka yā man ilayhil-marjiʿu wal-maʾāb.",
       "explanationEs": "«Alabado sea Allah, Señor de los mundos, a Quien glorificaron el sol, las estrellas y los astros, a Quien susurraron los árboles, las fieras y los animales, y todas las aves en sus nidos se vuelven a Él. ¡Glorificado seas, Aquel a Quien es el retorno y el regreso!».",
+      "explanationFr": "« Louange à Allah, Seigneur des mondes, que le soleil, les étoiles et les astres ont glorifié, que les arbres, les fauves et les animaux ont murmuré, et vers qui tous les oiseaux dans leurs nids reviennent. Gloire à Toi, Celui vers qui sont le retour et le recours ! »",
+      "explanationEn": "“Praise be to Allah, Lord of the worlds, whom the sun, the stars and the celestial bodies have glorified, whom the trees, the beasts and the animals have whispered to, and to whom all the birds in their nests return. Glory be to You, the One to whom belong the return and the refuge!”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     },
     {
       "itemNumber": 395,
       "text": "اللَّهُمَّ إِنَّ شُكْرَكَ نِعْمَةٌ تَسْتَحِقُّ الشُّكْرَ، فَأَعِنِّي عَلَى شُكْرِكَ، يَا مَنْ لَهُ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِهِ وَعَظِيمِ سُلْطَانِهِ",
       "latin": "Allāhumma inna shukraka niʿmatun tastaḥiqqush-shukr, fa-aʿinnī ʿalā shukrik, yā man lahul-ḥamdu kamā yanbaghī lijalāli wajhihī wa ʿaẓīmi sulṭānih.",
       "explanationEs": "«Oh Allah, agradecerte es en sí un favor que merece agradecimiento; ayúdame a agradecerte, Tú, a Quien pertenece la alabanza como conviene a la majestad de su Rostro y a la grandeza de su soberanía».",
+      "explanationFr": "« Ô Allah, Te remercier est en soi un bienfait qui mérite gratitude ; aide-moi à Te remercier, Toi à qui appartient la louange comme il convient à la majesté de Ton Visage et à la grandeur de Ta souveraineté. »",
+      "explanationEn": "“O Allah, thanking You is itself a favour deserving of thanks; help me to thank You, You to whom praise belongs as befits the majesty of Your Face and the greatness of Your sovereignty.”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     },
     {
       "itemNumber": 396,
       "text": "اللَّهُمَّ أَرْضِنَا بِقَضَائِكَ وَبِمَا قَسَمْتَهُ لَنَا، وَاجْعَلْنَا مِنَ الْحَامِدِينَ لَكَ فِي السَّرَّاءِ وَالضَّرَّاءِ، اللَّهُمَّ يَا مَنْ لُطْفُهُ بِخَلْقِهِ شَامِلٌ، وَخَيْرُهُ لِعَبْدِهِ وَاصِلٌ، لَا تُخْرِجْنِي وَذُرِّيَّتِي وَأَهْلِي وَأَحِبَّائِي مِنْ دَائِرَةِ أَلْطَافِكَ، وَآمِنَّا مِنْ كُلِّ مَا نَخَافُ، وَكُنْ لَنَا بِلُطْفِكَ الْخَفِيِّ",
       "latin": "Allāhumma arḍinā biqaḍāʾik wa bimā qasamtahū lanā, wajʿalnā minal-ḥāmidīna laka fis-sarrāʾi waḍ-ḍarrāʾ. Allāhumma yā man luṭfuhū bikhalqihī shāmil, wa khayruhū liʿabdihī wāṣil, lā tukhrijnī wa dhurriyyatī wa ahlī wa aḥibbāʾī min dāʾirati alṭāfik, wa āminnā min kulli mā nakhāf, wa kun lanā biluṭfikal-khafiyy.",
       "explanationEs": "«Oh Allah, haznos conformes con tu decreto y con lo que nos has repartido, y haznos de quienes te alaban en la prosperidad y en la adversidad. Oh Allah, Aquel cuya bondad abarca a su creación y cuyo bien llega a su siervo: no me excluyas, ni a mi descendencia, mi familia y mis seres queridos, del círculo de tus favores; protégenos de todo lo que tememos y está con nosotros con tu bondad sutil».",
+      "explanationFr": "« Ô Allah, rends-nous satisfaits de Ton décret et de ce que Tu nous as réparti, et fais de nous de ceux qui Te louent dans la prospérité et dans l'adversité. Ô Allah, Toi dont la bonté embrasse Sa création et dont le bien parvient à Son serviteur : ne m'exclus pas, ni ma descendance, ma famille et mes proches, du cercle de Tes bienfaits ; protège-nous de tout ce que nous craignons et qui est avec nous par Ta bonté subtile. »",
+      "explanationEn": "“O Allah, make us content with Your decree and with what You have apportioned to us, and make us among those who praise You in prosperity and in adversity. O Allah, You whose kindness encompasses His creation and whose good reaches His servant: do not exclude me, nor my descendants, my family and my loved ones, from the circle of Your favours; protect us from all that we fear and that is with us through Your subtle kindness.”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     },
     {
       "itemNumber": 397,
       "text": "اللَّهُمَّ لَكَ الْحَمْدُ حَتَّى تَرْضَى، وَلَكَ الْحَمْدُ إِذَا رَضِيتَ، وَلَكَ الْحَمْدُ بَعْدَ الرِّضَا",
       "latin": "Allāhumma laka l-ḥamdu ḥattā tarḍā, wa laka l-ḥamdu idhā raḍīt, wa laka l-ḥamdu baʿdar-riḍā.",
       "explanationEs": "«Oh Allah, para Ti es la alabanza hasta que te complazcas, para Ti es la alabanza cuando te has complacido y para Ti es la alabanza después de la complacencia».",
+      "explanationFr": "« Ô Allah, à Toi la louange jusqu'à ce que Tu sois satisfait, à Toi la louange lorsque Tu es satisfait et à Toi la louange après la satisfaction. »",
+      "explanationEn": "“O Allah, to You belongs praise until You are pleased, to You belongs praise when You are pleased and to You belongs praise after being pleased.”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     },
     {
       "itemNumber": 398,
       "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، خَلَقَ اللَّوْحَ وَالْقَلَمَ، وَخَلَقَ الْخَلْقَ مِنَ الْعَدَمِ، وَدَبَّرَ الْأَرْزَاقَ وَالْآجَالَ بِالْمَقَادِيرِ وَحَكَمَ، وَجَمَّلَ اللَّيْلَ بِالنُّجُومِ فِي الظُّلَمِ",
       "latin": "Al-ḥamdu lillāhi rabbil-ʿālamīn, khalaqal-lawḥa wal-qalam, wa khalaqal-khalqa minal-ʿadam, wa dabbaral-arzāqa wal-āqāla bil-maqādīri wa ḥakam, wa jammalal-layla bin-nujūmi fiẓ-ẓulam.",
       "explanationEs": "«Alabado sea Allah, Señor de los mundos, que creó la Tabla y el cálamo, creó a las criaturas de la nada, dispuso los sustentos y los plazos según las medidas y decretó, y embelleció la noche con las estrellas en las tinieblas».",
+      "explanationFr": "« Louange à Allah, Seigneur des mondes, qui a créé la Table et le calame, a créé les créatures à partir du néant, a disposé les subsistances et les termes selon les mesures, a décrété, et a embelli la nuit par les étoiles dans les ténèbres. »",
+      "explanationEn": "“Praise be to Allah, Lord of the worlds, who created the Tablet and the pen, created the creatures out of nothing, arranged provisions and terms according to measures, decreed, and adorned the night with stars in the darkness.”",
       "note": "دعاء عام",
-      "noteEs": "Súplica general"
+      "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication"
     }
   ]
   },
@@ -1407,8 +1759,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنْ كَانَ رِزْقِي فِي السَّمَاءِ فَأَنْزِلْهُ، وَإِنْ كَانَ فِي الأَرْضِ فَأَخْرِجْهُ، وَإِنْ كَانَ بَعِيدًا فَقَرِّبْهُ، وَإِنْ كَانَ قَرِيبًا فَيَسِّرْهُ، وَإِنْ كَانَ قَلِيلًا فَكَثِّرْهُ، وَإِنْ كَانَ كَثِيرًا فَبَارِكْ لِي فِيهِ.",
       "latin": "Allāhumma in kāna rizqī fis-samāʾi fa-anzilhu, wa in kāna fil-arḍi fa-akhrijhu, wa in kāna baʿīdan fa-qarribhu, wa in kāna qarīban fa-yassirhu, wa in kāna qalīlan fa-kaththirhu, wa in kāna kathīran fa-bārik lī fīh.",
       "explanationEs": "Oh Allah, si mi sustento está en el cielo, hazlo bajar; si está en la tierra, hazlo salir; si está lejos, acércalo; si está cerca, facilítalo; si es poco, multiplícalo; y si es mucho, bendícelo para mí.",
+      "explanationFr": "Ô Allah, si ma subsistance est dans le ciel, fais-la descendre ; si elle est sur la terre, fais-la sortir ; si elle est loin, rapproche-la ; si elle est proche, facilite-la ; si elle est peu, multiplie-la ; et si elle est abondante, bénis-la pour moi.",
+      "explanationEn": "O Allah, if my provision is in the sky, bring it down; if it is in the earth, bring it out; if it is far, bring it near; if it is near, make it easy; if it is little, multiply it; and if it is plentiful, bless it for me.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20105.opus"
       ]
@@ -1418,8 +1774,12 @@ const adyaData = [
       "text": "اللَّهُمَّ مَالِكَ المُلْكِ تُؤْتِي المُلْكَ مَنْ تَشَاءُ وَتَنْزِعُ المُلْكَ مِمَّنْ تَشَاءُ وَتُعِزُّ مَنْ تَشَاءُ وَتُذِلُّ مَنْ تَشَاءُ بِيَدِكَ الخَيْرُ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَحْمَنَ الدُّنْيَا وَالآخِرَةِ تُعْطِيهِمَا مَنْ تَشَاءُ وَتَمْنَعُ مِنْهُمَا مَنْ تَشَاءُ، ارْحَمْنِي رَحْمَةً تُغْنِينِي بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.",
       "latin": "Allāhumma Mālikal-mulki tuʾtil-mulka man tashāʾu wa tanziʿul-mulka mimman tashāʾu wa tuʿizzu man tashāʾu wa tudhillu man tashāʾu biyadikal-khayru innaka ʿalā kulli shayʾin qadīr. Raḥmānad-dunyā wal-ākhirati tuʿṭīhimā man tashāʾu wa tamnaʿu minhumā man tashāʾu, irḥamnī raḥmatan tughnīnī bihā ʿan raḥmati man siwāk.",
       "explanationEs": "¡Oh Allah, Soberano del dominio! Concedes el dominio a quien quieres y se lo quitas a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien. Ciertamente, Tú tienes poder sobre todas las cosas. ¡Misericordioso de esta vida y de la otra! Concedes ambas a quien quieres y se las niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga prescindir de la misericordia de cualquiera fuera de Ti.",
+      "explanationFr": "Ô Allah, Souverain de la royauté ! Tu donnes la royauté à qui Tu veux et Tu la retires à qui Tu veux ; Tu honores qui Tu veux et Tu humilies qui Tu veux. Dans Ta main est tout bien. Certes, Tu as pouvoir sur toute chose. Miséricordieux de ce monde et de l'autre ! Tu donnes les deux à qui Tu veux et Tu les refuses à qui Tu veux. Fais-moi miséricorde d'une miséricorde qui me dispense de la miséricorde de quiconque en dehors de Toi.",
+      "explanationEn": "O Allah, Owner of sovereignty! You give sovereignty to whom You will and You take it from whom You will; You honour whom You will and You humble whom You will. In Your hand is all good. Indeed, You have power over all things. Merciful in this world and the next! You give both to whom You will and withhold them from whom You will. Have mercy on me with a mercy that spares me the mercy of anyone besides You.",
       "note": "دعاء قضاء الدين وتوسيع الرزق",
       "noteEs": "Súplica para saldar la deuda y ampliar el sustento",
+      "noteFr": "Invocation pour s’acquitter de la dette et élargir la subsistance",
+      "noteEn": "Supplication to settle debt and expand provision",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20106.opus"
       ]
@@ -1429,8 +1789,12 @@ const adyaData = [
       "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
       "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
       "explanationEs": "¡Oh Allah! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Allah! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
+      "explanationFr": "Ô Allah ! Seigneur des sept cieux, Seigneur de la terre et Seigneur du Trône immense, notre Seigneur et Seigneur de toute chose, Toi qui fais germer le grain et le noyau, qui as révélé la Torah, l'Évangile et le Discernement (le Coran). Je cherche refuge auprès de Toi contre le mal de toute chose qui est sous Ta domination. Ô Allah ! Tu es le Premier et rien n'est avant Toi ; Tu es le Dernier et rien n'est après Toi ; Tu es l'Apparent et rien n'est au-dessus de Toi ; Tu es le Caché et rien n'est plus proche que Toi. Acquitte nos dettes et enrichis-nous de la pauvreté.",
+      "explanationEn": "O Allah! Lord of the seven heavens, Lord of the earth and Lord of the Mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, who revealed the Torah, the Gospel and the Criterion (the Quran). I seek refuge in You from the evil of everything that is under Your control. O Allah! You are the First and there is nothing before You; You are the Last and there is nothing after You; You are the Manifest and there is nothing above You; You are the Hidden and there is nothing beyond You. Settle our debts and free us from poverty.",
       "note": "دعاء قضاء الدين والفقر",
       "noteEs": "Súplica para saldar la deuda y contra la pobreza",
+      "noteFr": "Invocation pour s’acquitter de la dette et contre la pauvreté",
+      "noteEn": "Supplication to settle debt and against poverty",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
                     ]
@@ -1440,8 +1804,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الهَمِّ وَالحَزَنِ، وَأَعُوذُ بِكَ مِنَ العَجْزِ وَالكَسَلِ، وَأَعُوذُ بِكَ مِنَ الجُبْنِ وَالبُخْلِ، وَأَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ وَقَهْرِ الرِّجَالِ.",
       "latin": "Allāhumma innī aʿūdhu bika minal-hammi wal-ḥazan, wa aʿūdhu bika minal-ʿajzi wal-kasal, wa aʿūdhu bika minal-jubni wal-bukhl, wa aʿūdhu bika min ghalabatid-dayni wa qahrir-rijāl.",
       "explanationEs": "Oh Allah, me refugio en Ti de la ansiedad y la tristeza, de la incapacidad y la pereza, de la cobardía y la tacañería, y del peso de las deudas y la opresión de los hombres.",
+      "explanationFr": "Ô Allah, je cherche refuge auprès de Toi contre l'anxiété et la tristesse, l'incapacité et la paresse, la lâcheté et la pingrerie, et contre le poids des dettes et l'oppression des hommes.",
+      "explanationEn": "O Allah, I seek refuge in You from anxiety and sadness, incapacity and laziness, cowardice and stinginess, and from the burden of debts and the oppression of men.",
       "note": "رواه أبو داود",
       "noteEs": "Abu Dawud",
+      "noteFr": "Abou Dawoud",
+      "noteEn": "Abu Dawud",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20108.opus"
       ]
@@ -1451,8 +1819,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الكَسَلِ وَالهَرَمِ، وَالمَأْثَمِ وَالمَغْرَمِ، وَمِنْ فِتْنَةِ القَبْرِ وَعَذَابِ القَبْرِ، وَمِنْ فِتْنَةِ النَّارِ وَعَذَابِ النَّارِ، وَمِنْ شَرِّ فِتْنَةِ الغِنَى، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الفَقْرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ المَسِيحِ الدَّجَّالِ، اللَّهُمَّ اغْسِلْ عَنِّي خَطَايَايَ بِمَاءِ الثَّلْجِ وَالبَرَدِ، وَنَقِّ قَلْبِي مِنَ الخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ، وَبَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ المَشْرِقِ وَالمَغْرِبِ.",
       "latin": "Allāhumma innī aʿūdhu bika minal-kasali wal-haram, wal-maʾthami wal-maghram, wa min fitnatil-qabri wa ʿadhābil-qabr, wa min fitnatin-nāri wa ʿadhābin-nār, wa min sharri fitnatil-ghinā, wa aʿūdhu bika min fitnatil-faqr, wa aʿūdhu bika min fitnatil-masīḥid-dajjāl, Allāhummag-sil ʿannī khaṭāyāya bi-māʾith-thalji wal-barad, wa naqqi qalbī minal-khaṭāyā kamā naqqaytat-thawbal-abyaḍa minad-danas, wa bāʿid baynī wa bayna khaṭāyāya kamā bāʿadta baynal-mashriqi wal-maghrib.",
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la pereza, de la vejez extrema, del pecado y de las deudas; de las pruebas y del castigo de la tumba; de las pruebas y del castigo del Fuego; y del mal de la prueba de la riqueza. Me refugio en Ti de la prueba de la pobreza y de la prueba del Falso Mesías.\n\n¡Oh Allah! Lava mis pecados con agua de nieve y granizo, purifica mi corazón de los pecados como limpias la vestidura blanca de la suciedad, y establece una gran distancia entre mí y mis pecados, como la que hay entre el Oriente y el Occidente.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre la paresse, la vieillesse extrême, le péché et les dettes ; contre les épreuves et le châtiment de la tombe ; contre les épreuves et le châtiment du Feu ; et contre le mal de l'épreuve de la richesse. Je cherche refuge auprès de Toi contre l'épreuve de la pauvreté et l'épreuve du Faux Messie.\n\nÔ Allah ! Lave mes péchés avec de l'eau de neige et de grêle, purifie mon cœur des péchés comme on nettoie le vêtement blanc de la saleté, et mets une grande distance entre moi et mes péchés, comme celle qui existe entre l'Orient et l'Occident.",
+      "explanationEn": "O Allah! I seek refuge in You from laziness, extreme old age, sin and debts; from the trials and punishment of the grave; from the trials and punishment of the Fire; and from the evil of the trial of wealth. I seek refuge in You from the trial of poverty and from the trial of the False Messiah.\n\nO Allah! Wash my sins with water of snow and hail, cleanse my heart of sins as a white garment is cleansed of dirt, and put a great distance between me and my sins, like that between the East and the West.",
       "note": "صحيح البخاري",
       "noteEs": "Sahih al-Bujari",
+      "noteFr": "Sahih al-Boukhari",
+      "noteEn": "Sahih al-Bukhari",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2038.opus"
       ]
@@ -1462,8 +1834,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
       "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk.",
       "explanationEs": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
+      "explanationFr": "Ô Allah ! Fais que Ta subsistance licite me suffise face à l'illicite, et enrichis-moi par Ta grâce de façon à me passer de tout autre que Toi.",
+      "explanationEn": "O Allah! Make Your lawful provision sufficient for me against the unlawful, and enrich me by Your favour so that I need no one besides You.",
       "note": "سنن الترمذي",
       "noteEs": "Sunan at-Tirmidhi",
+      "noteFr": "Sunan at-Tirmidhi",
+      "noteEn": "Sunan at-Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
       ]
@@ -1473,8 +1849,12 @@ const adyaData = [
       "text": "اللَّهُمَّ مَالِكَ المُلْكِ تُؤْتِي المُلْكَ مَنْ تَشَاءُ، وَتَنْزِعُ المُلْكَ مِمَّنْ تَشَاءُ، وَتُعِزُّ مَنْ تَشَاءُ، وَتُذِلُّ مَنْ تَشَاءُ، بِيَدِكَ الخَيْرُ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. رَحْمَنُ الدُّنْيَا وَالآخِرَةِ وَرَحِيمُهُمَا، تُعْطِيهِمَا مَنْ تَشَاءُ، وَتَمْنَعُ مِنْهُمَا مَنْ تَشَاءُ، ارْحَمْنِي رَحْمَةً تُغْنِينِي بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.",
       "latin": "Allāhumma Mālikal-mulki tuʾtil-mulka man tashāʾ, wa tanziʿul-mulka mimman tashāʾ, wa tuʿizzu man tashāʾ, wa tudhillu man tashāʾ, biyadikal-khayru innaka ʿalā kulli shayʾin qadīr. Raḥmānud-dunyā wal-ākhirati wa raḥīmahumā, tuʿṭīhimā man tashāʾ, wa tamnaʿu minhumā man tashāʾ, irḥamnī raḥmatan tughnīnī bihā ʿan raḥmati man siwāk.",
       "explanationEs": "¡Oh Allah, Dueño de todo el dominio! Concedes el dominio a quien quieres y se lo retiras a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien. Ciertamente, Tú tienes poder sobre todas las cosas.\n\n¡Oh Misericordioso de este mundo y del Más Allá, y Compasivo con ambos! Concedes sus bienes a quien quieres y se los niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga prescindir de la misericordia de cualquiera fuera de Ti.",
+      "explanationFr": "Ô Allah, Maître de toute la royauté ! Tu donnes la royauté à qui Tu veux et Tu la retires à qui Tu veux ; Tu honores qui Tu veux et Tu humilies qui Tu veux. Dans Ta main est tout bien. Certes, Tu as pouvoir sur toute chose.\n\nÔ Miséricordieux de ce monde et de l'au-delà, et Compatissant envers les deux ! Tu donnes leurs biens à qui Tu veux et Tu les refuses à qui Tu veux. Fais-moi miséricorde d'une miséricorde qui me dispense de la miséricorde de quiconque en dehors de Toi.",
+      "explanationEn": "O Allah, Owner of all sovereignty! You give sovereignty to whom You will and You take it from whom You will; You honour whom You will and You humble whom You will. In Your hand is all good. Indeed, You have power over all things.\n\nO Merciful of this world and the Hereafter, and Compassionate to both! You give their goods to whom You will and withhold them from whom You will. Have mercy on me with a mercy that spares me the mercy of anyone besides You.",
       "note": "دعاء توسيع الرزق (تكرار)",
       "noteEs": "Súplica para ampliar el sustento (repetición)",
+      "noteFr": "Invocation pour élargir la subsistance (répétition)",
+      "noteEn": "Supplication to expand provision (repeated)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20111.opus"
       ]
@@ -1484,8 +1864,12 @@ const adyaData = [
       "text": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الجَدِّ مِنْكَ الجَدُّ.",
       "latin": "Allāhumma lā māniʿa limā aʿṭayt, wa lā muʿṭiya limā manaʿt, wa lā yanfaʿu dhal-jaddi minkal-jadd.",
       "explanationEs": "Oh Allah, nadie puede impedir lo que Tú das, ni nadie puede dar lo que Tú impides, y la riqueza no beneficia a su dueño frente a Ti.",
+      "explanationFr": "Ô Allah, nul ne peut empêcher ce que Tu donnes, nul ne peut donner ce que Tu empêches, et la richesse ne profite pas à son possesseur face à Toi.",
+      "explanationEn": "O Allah, none can prevent what You give, none can give what You prevent, and wealth does not benefit its owner before You.",
       "note": "صحيح البخاري",
       "noteEs": "Sahih al-Bujari",
+      "noteFr": "Sahih al-Boukhari",
+      "noteEn": "Sahih al-Bukhari",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20112.opus"
       ]
@@ -1495,8 +1879,12 @@ const adyaData = [
       "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
       "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
       "explanationEs": "¡Oh Allah! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Allah! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
+      "explanationFr": "Ô Allah ! Seigneur des sept cieux, Seigneur de la terre et Seigneur du Trône immense, notre Seigneur et Seigneur de toute chose, Toi qui fais germer le grain et le noyau, qui as révélé la Torah, l'Évangile et le Discernement (le Coran). Je cherche refuge auprès de Toi contre le mal de toute chose qui est sous Ta domination. Ô Allah ! Tu es le Premier et rien n'est avant Toi ; Tu es le Dernier et rien n'est après Toi ; Tu es l'Apparent et rien n'est au-dessus de Toi ; Tu es le Caché et rien n'est plus proche que Toi. Acquitte nos dettes et enrichis-nous de la pauvreté.",
+      "explanationEn": "O Allah! Lord of the seven heavens, Lord of the earth and Lord of the Mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, who revealed the Torah, the Gospel and the Criterion (the Quran). I seek refuge in You from the evil of everything that is under Your control. O Allah! You are the First and there is nothing before You; You are the Last and there is nothing after You; You are the Manifest and there is nothing above You; You are the Hidden and there is nothing beyond You. Settle our debts and free us from poverty.",
       "note": "دعاء قضاء الدين",
       "noteEs": "Súplica para saldar la deuda",
+      "noteFr": "Invocation pour s’acquitter de la dette",
+      "noteEn": "Supplication to settle debt",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
                     ]
@@ -1506,8 +1894,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي، وَارْزُقْنِي.",
       "latin": "Allāhummagh-fir lī, war-ḥamnī, wah-dinī, wa ʿāfinī, war-zuqnī.",
       "explanationEs": "Oh Allah, perdóname, ten misericordia de mí, guíame, dame salud y concédeme sustento.",
+      "explanationFr": "Ô Allah, pardonne-moi, fais-moi miséricorde, guide-moi, accorde-moi la santé et accorde-moi la subsistance.",
+      "explanationEn": "O Allah, forgive me, have mercy on me, guide me, grant me health and grant me provision.",
       "note": "صحيح مسلم",
       "noteEs": "Sahih Muslim",
+      "noteFr": "Sahih Muslim",
+      "noteEn": "Sahih Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20114.opus"
       ]
@@ -1521,6 +1913,8 @@ const adyaData = [
       "explanationFr": "Je leur ai dit : “Implorez le pardon de votre Seigneur qui est si Clément ! Il arrosera vos terres de pluies abondantes, multipliera vos richesses et vos enfants, et vous accordera des jardins et des rivières. (71:10-12) — Traduction de Rashid Maash",
       "note": "سورة نوح الآيات 10-12",
       "noteEs": "Corán 71:10-12",
+      "noteFr": "Coran 71:10-12",
+      "noteEn": "Quran 71:10-12",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-010-012.opus"
       ]
@@ -1530,8 +1924,12 @@ const adyaData = [
       "text": "يَا ذَا الجَلَالِ وَالإِكْرَامِ، يَا قَاضِيَ الحَاجَاتِ، يَا أَرْحَمَ الرَّاحِمِينَ، يَا حَيُّ يَا قَيُّومُ، لَا إِلَهَ إِلَّا أَنْتَ المَلِكُ الحَقُّ المُبِينُ. اللَّهُمَّ إِنِّي أَحْمَدُكَ حَمْدًا كَثِيرًا وَأَشْكُرُكَ شُكْرًا كَثِيرًا يَلِيقُ بِجَلَالِ وَجْهِكَ وَعَظِيمِ سُلْطَانِكَ. اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ. يَا اللَّهُ، يَا رَبُّ، يَا حَيُّ يَا قَيُّومُ، يَا ذَا الجَلَالِ وَالإِكْرَامِ، أَسْأَلُكَ بِاسْمِكَ العَظِيمِ الأَعْظَمِ أَنْ تَرْزُقَنِي رِزْقًا وَاسِعًا حَلَالًا طَيِّبًا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
       "latin": "Yā Dhal-Jalāli wal-Ikrām, yā Qāḍiyal-ḥājāt, yā Arḥamar-rāḥimīn, yā Ḥayyu yā Qayyūm, lā ilāha illā Antal-Malikul-Ḥaqqul-Mubīn. Allāhumma innī aḥmaduka ḥamdan kathīrā, wa ashkuruka shukran kathīrā, yalīqu bi-jalāli wajhika wa ʿaẓīmi sulṭānik. Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk. Yā Allāh, yā Rabb, yā Ḥayyu yā Qayyūm, yā Dhal-Jalāli wal-Ikrām, asʾaluka bis-mikal-ʿaẓīmil-aʿẓam an tarzuqanī rizqan wāsiʿan ḥalālan ṭayyiban, bi-raḥmatika yā Arḥamar-rāḥimīn.",
       "explanationEs": "«¡Oh Poseedor de la Majestad y la Generosidad!, ¡Oh Cumplidor de las necesidades!, ¡Oh el más Misericordioso de los misericordiosos!, ¡Oh Viviente, Oh Sustentador!, no hay divinidad excepto Tú, el Rey, la Verdad Evidente. \n\nOh Allah, Te alabo con abundante alabanza y Te agradezco con abundante agradecimiento, como corresponde a la majestad de Tu Rostro y a la grandeza de Tu soberanía. \n\nOh Allah, haz que me baste lo lícito que Tú me concedes para no recurrir a lo ilícito, y enriquéceme con Tu favor para no necesitar de nadie más que de Ti. \n\n¡Oh Allah, Oh Señor, Oh Viviente, Oh Sustentador!, ¡Oh Poseedor de la Majestad y la Generosidad!, Te pido por Tu Nombre Grandioso, el más Grande, que me concedas un sustento amplio, lícito y puro, por Tu misericordia, ¡Oh el más Misericordioso de los misericordiosos!».",
+      "explanationFr": "« Ô Détenteur de la Majesté et de la Générosité ! Ô Celui qui comble les besoins ! Ô le plus Miséricordieux des miséricordieux ! Ô Vivant, Ô Subsistant par Lui-même ! Il n'y a de divinité que Toi, le Roi, la Vérité évidente. \n\nÔ Allah, je Te loue d'une louange abondante et je Te remercie d'une gratitude abondante, comme il convient à la majesté de Ton Visage et à la grandeur de Ta souveraineté. \n\nÔ Allah, fais que le licite que Tu m'accordes me suffise pour ne pas recourir à l'illicite, et enrichis-moi par Ta grâce pour n'avoir besoin de personne d'autre que Toi. \n\nÔ Allah, ô Seigneur, ô Vivant, ô Subsistant par Lui-même, ô Détenteur de la Majesté et de la Générosité ! Je Te demande par Ton Nom Immense, le plus Grand, de m'accorder une subsistance ample, licite et pure, par Ta miséricorde, ô le plus Miséricordieux des miséricordieux ! »",
+      "explanationEn": "“O Possessor of Majesty and Generosity! O Fulfiller of needs! O Most Merciful of the merciful! O Ever-Living, O Self-Sustaining! There is no deity except You, the King, the Evident Truth. \n\nO Allah, I praise You with abundant praise and thank You with abundant gratitude, as befits the majesty of Your Face and the greatness of Your sovereignty. \n\nO Allah, make what is lawful that You grant me sufficient so that I do not resort to the unlawful, and enrich me by Your favour so that I need no one but You. \n\nO Allah, O Lord, O Ever-Living, O Self-Sustaining, O Possessor of Majesty and Generosity! I ask You by Your Mighty Name, the Greatest, to grant me ample, lawful and pure provision, by Your mercy, O Most Merciful of the merciful!”",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20116.opus"
       ]
@@ -1541,8 +1939,12 @@ const adyaData = [
       "text": "اللَّهُمَّ ارْزُقْنَا رِزْقًا حَلَالًا طَيِّبًا مُبَارَكًا فِيهِ كَمَا تُحِبُّ وَتَرْضَى يَا رَبَّ العَالَمِينَ. حَسْبُنَا اللَّهُ سَيُؤْتِينَا اللَّهُ مِنْ فَضْلِهِ إِنَّا إِلَى اللَّهِ رَاغِبُونَ.",
       "latin": "Allāhummar-zuqnā rizqan ḥalālan ṭayyiban mubārakan fīhi kamā tuḥibbu wa tarḍā yā Rabbal-ʿālamīn. Ḥasbunallāhu sayuʾtīnallāhu min faḍlih, innā ilallāhi rāghibūn.",
       "explanationEs": "«Oh Allah, concédenos un sustento lícito, puro y bendito, tal como Amas y Te agrada, ¡Oh Señor de los mundos! Allah nos basta; Allah nos dará de Su favor, y ciertamente hacia Allah dirigimos nuestros deseos».",
+      "explanationFr": "« Ô Allah, accorde-nous une subsistance licite, pure et bénie, telle que Tu l'aimes et qu'elle Te plaît, ô Seigneur des mondes ! Allah nous suffit ; Allah nous donnera de Sa grâce, et c'est certes vers Allah que nous tournons nos désirs. »",
+      "explanationEn": "“O Allah, grant us lawful, pure and blessed provision, such as You love and are pleased with, O Lord of the worlds! Allah is sufficient for us; Allah will give us from His bounty, and indeed to Allah we direct our desires.”",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20117.opus"
       ]
@@ -1552,8 +1954,12 @@ const adyaData = [
       "text": "الحَمْدُ للَّهِ الَّذِي لَا يَنْسَى مَنْ ذَكَرَهُ.\n الحَمْدُ للَّهِ الَّذِي لَا يَخِيبُ مَنْ رَجَاهُ.\n الحَمْدُ للَّهِ الَّذِي مَنْ تَوَكَّلَ عَلَيْهِ كَفَاهُ\n الحَمْدُ للَّهِ الَّذِي مَنْ وَثِقَ بِهِ لَمْ يَكِلْهُ إِلَى غَيْرِهِ.\n الحَمْدُ للَّهِ الَّذِي هُوَ ثِقَتُنَا حِينَ تَسُوءُ ظُنُونُنَا بِأَعْمَالِنَا.\n الحَمْدُ للَّهِ الَّذِي هُوَ رَجَاؤُنَا حِينَ يَنْقَطِعُ الحِيَلُ وَالحَبْلُ مِنَّا.",
       "latin": "Al-ḥamdu llahi alladhī lā yansā man dhakarah.\nAl-ḥamdu llahi alladhī lā yakhību man rajāh.\nAl-ḥamdu llahi alladhī man tawakkala ʿalayhi kafāh\nAl-ḥamdu llahi alladhī man wathiqa bihi lam yakilhu ilā ghayrih.\nAl-ḥamdu llahi alladhī huwa thiqatunā ḥīna tasūʾu ẓunūnunā bi-aʿmālinā.\nAl-ḥamdu llahi alladhī huwa rajāʾunā ḥīna yanqaṭiʿul-ḥiyalu wal-ḥablu minnā.",
       "explanationEs": "Alabado sea Allah, Quien no olvida a quien Le recuerda. Alabado sea Allah, Quien no decepciona a quien deposita en Él su esperanza. Alabado sea Allah, Quien basta a quien confía en Él. Alabado sea Allah, Quien no abandona a quien confía en Él en manos de nadie más.\n\nAlabado sea Allah, Quien es nuestro apoyo cuando tenemos una mala opinión de nuestras propias obras. Alabado sea Allah, Quien es nuestra esperanza cuando se agotan nuestros recursos y se rompen todos nuestros vínculos.",
+      "explanationFr": "Louange à Allah, Qui n'oublie pas celui qui Le mentionne. Louange à Allah, Qui ne déçoit pas celui qui place en Lui son espérance. Louange à Allah, Qui suffit à celui qui s'en remet à Lui. Louange à Allah, Qui n'abandonne pas entre les mains de quiconque celui qui se confie en Lui.\n\nLouange à Allah, Qui est notre appui lorsque nous avons une mauvaise opinion de nos propres œuvres. Louange à Allah, Qui est notre espoir lorsque nos ressources s'épuisent et que tous nos liens se rompent.",
+      "explanationEn": "Praise be to Allah, Who does not forget whoever remembers Him. Praise be to Allah, Who does not disappoint whoever places hope in Him. Praise be to Allah, Who suffices whoever trusts in Him. Praise be to Allah, Who does not abandon into the hands of anyone else whoever trusts in Him.\n\nPraise be to Allah, Who is our support when we have a poor opinion of our own deeds. Praise be to Allah, Who is our hope when our resources run out and all our ties are severed.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20118.opus"
       ]
@@ -1563,8 +1969,12 @@ const adyaData = [
       "text": "اللَّهُمَّ يَا ذَا الرَّحْمَةِ الْوَاسِعَةِ، يَا مُطَّلِعاً عَلَى السَّرَائِرِ وَالضَّمَائِرِ وَالْهَوَاجِسِ وَالْخَوَاطِرِ، لَا يَعْزُبُ عَنْكَ شَيْءٌ، نَسْأَلُكَ مِنْ وَاسِعِ فَضْلِكَ وَرَحْمَتِكَ، وَأُنْساً وَفَرَجاً مِنْ بَحْرِ كَرَمِكَ، أَنْتَ بِيَدِكَ الْأَمْرُ كُلُّهُ وَمَقَالِيدُ كُلِّ شَيْءٍ، فَهَبْ لَنَا مَا تَقَرُّ بِهِ أَعْيُنُنَا وَتُغْنِينَا عَنْ سُؤَالِ غَيْرِكَ، فَإِنَّكَ وَاسِعُ الْكَرَمِ، كَثِيرُ الْجُودِ، فَبِبَابِكَ وَاقِفُونَ وَلِجُودِكَ الْوَاسِعِ الْمَعْرُوفِ مُنْتَظِرُونَ يَا كَرِيمُ يَا رَحِيمُ.",
       "latin": "Allāhumma yā dhar-raḥmati al-wāsiʿati, yā muṭṭaliʿan ʿalā al-sarāʾiri waḍ-ḍamāʾiri wal-hawājisi wal-khawāṭiri, lā yaʿzubu ʿanka shayʾun, nasʾaluka min wāsiʿi faḍlika wa raḥmatika, wa unsan wa farajan min baḥri karamika, anta biyadika al-amru kulluhu wa maqālīdu kulli shayʾin, fahab lanā mā taqarru bihi aʿyununā wa tughnīnā ʿan suʾāli ghayrika, fa-innaka wāsiʿu al-karami, kathīru al-jūdi, fa-bibābika wāqifūna wa lijūdika al-wāsiʿi al-maʿrūfi muntaẓirūna, yā Karīmu yā Raḥīm.",
       "explanationEs": "¡Oh, Allah! ¡Oh, Dueño de la inmensa misericordia! ¡Oh, Quien conoce todos los secretos, las intenciones ocultas, los pensamientos y las inquietudes del corazón! Nada se oculta a Ti.\nTe pedimos de Tu inmenso favor y de Tu misericordia, y consuelo y alivio procedentes del océano de Tu bondad.\nTú tienes en Tus manos todos los asuntos y las llaves de todas las cosas. Concédenos aquello que alegre nuestros ojos y nos haga innecesario pedir a nadie más que a Ti.\nCiertamente, Tú eres inmenso en generosidad y abundante en dádivas.\nEstamos de pie ante Tu puerta, esperando Tu inmensa y conocida generosidad.\n¡Oh Generoso! ¡Oh Misericordioso!",
+      "explanationFr": "Ô Allah ! Ô Maître de l'immense miséricorde ! Ô Toi qui connais tous les secrets, les intentions cachées, les pensées et les inquiétudes du cœur ! Rien ne T'est caché.\nNous Te demandons de Ta grande grâce et de Ta miséricorde, ainsi que réconfort et soulagement issus de l'océan de Ta bonté.\nTu tiens entre Tes mains toutes les affaires et les clés de toute chose. Accorde-nous ce qui réjouit nos yeux et nous dispense de demander à quiconque d'autre que Toi.\nCertes, Tu es immense en générosité et abondant en dons.\nNous nous tenons devant Ta porte, attendant Ta générosité immense et connue.\nÔ Généreux ! Ô Miséricordieux !",
+      "explanationEn": "O Allah! O Owner of immense mercy! O You who know all secrets, hidden intentions, thoughts and the worries of the heart! Nothing is hidden from You.\nWe ask You of Your great favour and Your mercy, and for comfort and relief from the ocean of Your kindness.\nIn Your hands are all affairs and the keys to all things. Grant us what will gladden our eyes and make us need to ask no one but You.\nIndeed, You are immense in generosity and abundant in gifts.\nWe stand at Your door, awaiting Your immense and well-known generosity.\nO Generous One! O Merciful One!",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20119.opus"
       ]
@@ -1574,8 +1984,12 @@ const adyaData = [
       "text": "اللَّهُمَّ ارْزُقْنِي عِلْمًا نَافِعًا، وَرِزْقًا وَاسِعًا، وَشِفَاءً مِنْ كُلِّ دَاءٍ وَسَقَمٍ، يَا مَنْ تَرْزُقُ مَنْ تَشَاءُ بِغَيْرِ حِسَابٍ. رَحْمَنَ الدُّنْيَا وَالآخِرَةِ وَرَحِيمَهُمَا، اللَّهُمَّ ارْحَمْنِي رَحْمَةً تُغْنِينِي بِهَا عَمَّنْ سِوَاكَ.",
       "latin": "Allāhummar-zuqnī ʿilman nāfiʿan, wa rizqan wāsiʿan, wa shifāʾan min kulli dāʾin wa saqam, yā man tarzuqu man tashāʾu bi-ghayri ḥisāb. Raḥmānad-dunyā wal-ākhirati wa raḥīmahumā, Allāhumma irḥamnī raḥmatan tughnīnī bihā ʿamman siwāk.",
       "explanationEs": "«Oh Allah, concédeme un conocimiento beneficioso, un sustento abundante y la curación de toda enfermedad y dolencia, ¡Oh Quien sustentas a quien quieres sin medida! Oh Compasivo de este mundo y del Más Allá, y Misericordioso de ambos, Oh Allah, ten misericordia de mí con una misericordia que me dispense de la de cualquier otro que no seas Tú».",
+      "explanationFr": "« Ô Allah, accorde-moi une science bénéfique, une subsistance abondante et la guérison de toute maladie et de tout mal, ô Toi qui pourvois qui Tu veux sans compter ! Ô Compatissant de ce monde et de l'au-delà, et Miséricordieux envers les deux, ô Allah, fais-moi miséricorde d'une miséricorde qui me dispense de celle de tout autre que Toi. »",
+      "explanationEn": "“O Allah, grant me beneficial knowledge, abundant provision and the cure of every illness and ailment, O You who provide for whom You will without measure! O Compassionate of this world and the Hereafter, and Merciful to both, O Allah, have mercy on me with a mercy that spares me the mercy of anyone other than You.”",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20120.opus"
       ]
@@ -1585,8 +1999,12 @@ const adyaData = [
       "text": "إِلَهِي أَدْعُوكَ دُعَاءَ مَنِ اشْتَدَّتْ فَاقَتُهُ، وَضَعُفَتْ قُوَّتُهُ، وَقَلَّتْ حِيلَتُهُ.\nدُعَاءَ الغَرِيقِ، المُضْطَرِّ، البَائِسِ، الفَقِيرِ، الَّذِي لَا يَجِدُ لِكَشْفِ مَا هُوَ فِيهِ مِنَ الذُّنُوبِ إِلَّا أَنْتَ.\nيَا حَيُّ يَا قَيُّومُ، بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.",
       "latin": "Ilāhī adʿūka duʿāʾa manishtaddat fāqatuh, waḍaʿufat quwwatuh, waqallat ḥīlatuh.\nDuʿāʾal-gharīq, al-muḍṭarr, al-bāʾis, al-faqīr, alladhī lā yajidu likashfi mā huwa fīhi minadh-dhunūbi illā ant.\nYā ḥayyu yā qayyūm, biraḥmatika astaghīth, aṣliḥ lī shaʾnī kullah, walā takilnī ilā nafsī ṭarfata ʿayn.",
       "explanationEs": "¡Dios mío! Te suplico con la súplica de quien se encuentra en una necesidad extrema, cuya fuerza se ha debilitado y cuyos recursos son escasos; con la súplica de quien se ahoga, desesperado, afligido y pobre, y no encuentra a nadie salvo a Ti que lo libre de la situación en la que se encuentra.\n\n¡Oh Viviente, oh Sustentador! En Tu misericordia busco auxilio: arregla todos mis asuntos y no me dejes a merced de mí mismo ni un abrir y cerrar de ojos.",
+      "explanationFr": "Mon Dieu ! Je T'implore de l'imploration de celui qui est dans un besoin extrême, dont la force s'est affaiblie et dont les ressources sont rares ; de l'imploration de celui qui se noie, désespéré, affligé et pauvre, et qui ne trouve que Toi pour le délivrer de la situation où il se trouve.\n\nÔ Vivant, ô Subsistant par Lui-même ! Dans Ta miséricorde je cherche secours : arrange toutes mes affaires et ne me laisse pas à moi-même, ne serait-ce que le temps d'un clin d'œil.",
+      "explanationEn": "My God! I beseech You with the supplication of one in extreme need, whose strength has weakened and whose resources are scarce; with the supplication of one who is drowning, desperate, afflicted and poor, and finds no one but You to free him from the situation he is in.\n\nO Ever-Living, O Self-Sustaining! In Your mercy I seek relief: set right all my affairs and do not leave me to myself even for the blink of an eye.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20121.opus"
       ]
@@ -1596,8 +2014,12 @@ const adyaData = [
       "text": "اللَّهُمَّ أَغْنِنَا بِحَلَالِكَ عَنْ حَرَامِكَ، وَتَوَلَّنَا فَأَنْتَ أَرْحَمُ الرَّاحِمِينَ.",
       "latin": "Allāhumma aghninā bi-ḥalālika ʿan ḥarāmik, wa tawallanā fa-Anta Arḥamar-rāḥimīn.",
       "explanationEs": "Oh Allah, haz que nos baste lo lícito que Tú nos concedes para no recurrir a lo prohibido, y cuida de nosotros, pues Tú eres el más misericordioso de los misericordiosos.",
+      "explanationFr": "Ô Allah, fais que le licite que Tu nous accordes nous suffise pour ne pas recourir à l'interdit, et prends soin de nous, car Tu es le plus miséricordieux des miséricordieux.",
+      "explanationEn": "O Allah, make the lawful that You grant us sufficient so that we do not resort to the forbidden, and take care of us, for You are the Most Merciful of the merciful.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20122.opus"
       ]
@@ -1607,8 +2029,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ وَرَحْمَتِكَ، فَإِنَّهُ لَا يَمْلِكُهَا إِلَّا أَنْتَ.",
       "latin": "Allāhumma innī asʾaluka min faḍlika wa raḥmatik, fa-innahu lā yamlikuhā illā Ant.",
       "explanationEs": "¡Oh Allah! Te pido de Tu favor y de Tu misericordia, pues nadie los posee salvo Tú.",
+      "explanationFr": "Ô Allah ! Je Te demande de Ta grâce et de Ta miséricorde, car nul ne les possède hormis Toi.",
+      "explanationEn": "O Allah! I ask You for Your favour and Your mercy, for no one possesses them except You.",
       "note": "الطبراني",
       "noteEs": "At-Tabarani",
+      "noteFr": "At-Tabarani",
+      "noteEn": "At-Tabarani",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20123.opus"
       ]
@@ -1618,8 +2044,12 @@ const adyaData = [
       "text": "اللَّهُمَّ يَا رَازِقَ السَّائِلِينَ، يَا رَاحِمَ المَسَاكِينِ، وَيَا ذَا القُوَّةِ المَتِينِ، وَيَا خَيْرَ النَّاصِرِينَ، يَا وَلِيَّ المُؤْمِنِينَ، يَا غِيَاثَ المُسْتَغِيثِينَ، إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ، اللَّهُمَّ إِنِّي أَسْأَلُكَ رِزْقًا وَاسِعًا طَيِّبًا مِنْ رِزْقِكَ.",
       "latin": "Allāhumma yā Rāziqas-sāʾilīn, yā Rāḥimal-masākīn, wa yā Dhal-quwwatil-matīn, wa yā Khayran-nāṣirīn, yā Waliyyal-muʾminīn, yā Ghiyāthal-mustaghīthīn, iyyāka naʿbudu wa iyyāka nastaʿīn, Allāhumma innī asʾaluka rizqan wāsiʿan ṭayyiban min rizqik.",
       "explanationEs": "«Oh Allah, Oh Proveedor de quienes Le piden, Oh Misericordioso con los necesitados, Oh Poseedor de la fuerza inquebrantable, Oh el Mejor de los socorredores, Oh Protector de los creyentes, Oh Auxiliador de quienes buscan auxilio, Solo a Ti adoramos y solo a Ti pedimos ayuda. Oh Allah, Te pido un sustento amplio y puro de Tu provisión».",
+      "explanationFr": "« Ô Allah, ô Pourvoyeur de ceux qui Te demandent, ô Miséricordieux envers les nécessiteux, ô Détenteur de la force inébranlable, ô le Meilleur des secoureurs, ô Protecteur des croyants, ô Secoureur de ceux qui cherchent secours, c'est Toi seul que nous adorons et c'est Toi seul dont nous implorons l'aide. Ô Allah, je Te demande une subsistance ample et pure de Ta provision. »",
+      "explanationEn": "“O Allah, O Provider for those who ask of Him, O Merciful to the needy, O Possessor of unshakable strength, O Best of helpers, O Protector of the believers, O Aid of those who seek aid, You alone we worship and You alone we ask for help. O Allah, I ask You for ample and pure provision from Your sustenance.”",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20124.opus"
       ]
@@ -1629,8 +2059,12 @@ const adyaData = [
       "text": "يَا مُقِيلَ العَثَرَاتِ، يَا قَاضِيَ الحَاجَاتِ، اقْضِ حَاجَتِي، وَفَرِّجْ كُرْبَتِي، وَارْزُقْنِي مِنْ حَيْثُ لَا أَحْتَسِبُ.",
       "latin": "Yā Muqīlal-ʿatharāt, yā Qāḍiyal-ḥājāt, iqḍi ḥājatī, wa farrij kurbatī, war-zuqnī min ḥaythu lā aḥtasib.",
       "explanationEs": "Oh Quien pasa por alto los tropiezos, Oh Quien satisface las necesidades, satisface mi necesidad, alivia mi angustia y susténtame de donde no lo espero.",
+      "explanationFr": "Ô Toi qui passes sur les faux pas, ô Toi qui combles les besoins, comble mon besoin, soulage mon angoisse et pourvois-moi d'où je ne m'y attends pas.",
+      "explanationEn": "O You who overlook slips, O You who fulfil needs, fulfil my need, relieve my distress and provide for me from where I do not expect.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20125.opus"
       ]
@@ -1640,8 +2074,12 @@ const adyaData = [
       "text": "اللَّهُمَّ ارْزُقْنِي رِزْقًا وَاسِعًا حَلَالًا طَيِّبًا مِنْ غَيْرِ كَدٍّ، وَاسْتَجِبْ دُعَائِي مِنْ غَيْرِ رَدٍّ، وَأَعُوذُ بِكَ مِنَ الفَقْرِ وَالدَّيْنِ.",
       "latin": "Allāhummar-zuqnī rizqan wāsiʿan ḥalālan ṭayyiban min ghayri kadd, was-tajib duʿāʾī min ghayri radd, wa aʿūdhu bika minal-faqri wad-dayn.",
       "explanationEs": "Oh Allah, concédeme un sustento amplio, lícito y puro sin fatiga, acepta mi súplica sin rechazo, y me refugio en Ti de la pobreza y de la deuda.",
+      "explanationFr": "Ô Allah, accorde-moi une subsistance ample, licite et pure, sans fatigue, accepte mon invocation sans la rejeter, et je cherche refuge auprès de Toi contre la pauvreté et la dette.",
+      "explanationEn": "O Allah, grant me ample, lawful and pure provision without hardship, accept my supplication without rejection, and I seek refuge in You from poverty and debt.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20126.opus"
       ]
@@ -1659,9 +2097,11 @@ const adyaData = [
       "latin": "❝Rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata aʿyunin waj-ʿalnā lil-muttaqīna imāmā.❞",
       "explanationEs": "¡Señor nuestro! Agrácianos con cónyuges y descendientes que sean un motivo de alegría y tranquilidad para nosotros, y haz que seamos un ejemplo para los que tienen temor (de Allah). (25:74) — Traducción de Isa García",
       "explanationEn": "and those who say, “Our Lord, let our spouses and children be a source of joy for us, and make us good examples for the righteous.” (25:74) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur ! Daigne faire de nos épouses et de notre progéniture une joie pour nos cœurs et pour nos yeux, et veuille faire de nous des exemples à suivre par les gens pieux. (25:74) — Traduction de Fondation Montada",
+      "explanationFr": "ceux qui disent : « Veuille, Seigneur, faire de nos épouses et de nos enfants une source de joie pour nous et faire de nous des modèles de piété. » (25:74) — Traduction de Rashid Maash",
       "note": "سورة الفرقان من الآية 74",
       "noteEs": "Corán 25:74 (fragmento)",
+      "noteFr": "Coran 25:74 (extrait)",
+      "noteEn": "Quran 25:74 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q025-074.opus"
       ]
@@ -1671,8 +2111,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَدْعُوكَ بِاسْمِكَ الوَاحِدِ الأَحَدِ الفَرْدِ الصَّمَدِ، وَأَدْعُوكَ بِاسْمِكَ الأَعْظَمِ الَّذِي إِذَا دُعِيتَ بِهِ أَجَبْتَ، وَإِذَا سُئِلْتَ بِهِ أَعْطَيْتَ، أَنْ تَمُنَّ عَلَيَّ بِصَلَاحِ أَحْوَالِ أَهْلِي وَذُرِّيَّتِي.",
       "latin": "Allāhumma innī adʿūka bis-mikal-Wāḥidil-Aḥadil-Fardis-Ṣamad, wa adʿūka bis-mikal-Aʿẓamil-ladhī idhā duʿīta bihī ajabt, wa idhā suʾilta bihī aʿṭayt, an tamunna ʿalayya bi-ṣalāḥi aḥwāli ahlī wa dhurriyyatī.",
       "explanationEs": "¡Oh Allah! Te invoco por Tu nombre, el Uno, el Único, el Singular, el Autosuficiente, y Te invoco por Tu Nombre Supremo, por el cual, cuando se Te invoca, respondes y, cuando se Te pide, concedes. Te pido que me favorezcas concediendo rectitud y bienestar a mi familia y a mi descendencia.",
+      "explanationFr": "Ô Allah ! Je T'invoque par Ton nom, l'Unique, l'Un, le Singulier, le Suffisant par Lui-même, et je T'invoque par Ton Nom Suprême, par lequel, lorsqu'on T'invoque, Tu réponds et, lorsqu'on Te demande, Tu accordes. Je Te demande de me favoriser en accordant droiture et bien-être à ma famille et à ma descendance.",
+      "explanationEn": "O Allah! I call upon You by Your name, the One, the Only, the Unique, the Self-Sufficient, and I call upon You by Your Supreme Name, by which, when You are called upon, You respond and, when You are asked, You give. I ask You to favour me by granting righteousness and well-being to my family and my descendants.",
       "note": "دعاء الصلاح للأسرة باسم الله الأعظم",
       "noteEs": "Súplica por la rectitud de la familia por el Nombre Supremo de Allah",
+      "noteFr": "Invocation pour la droiture de la famille par le Nom Suprême d’Allah",
+      "noteEn": "Supplication for the righteousness of the family by Allah’s Greatest Name",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20128.opus"
       ]
@@ -1682,8 +2126,12 @@ const adyaData = [
       "text": "اللَّهُمَّ امْدُدْ فِي أَعْمَارِهِمْ مَعَ الصِّحَّةِ وَالعَافِيَةِ فِي طَاعَتِكَ وَرِضَاكَ، اللَّهُمَّ عَافِهِمْ فِي أَبْدَانِهِمْ وَأَسْمَاعِهِمْ وَأَبْصَارِهِمْ وَأَنْفُسِهِمْ وَجَوَارِحِهِمْ، وَاجْعَلْهُمْ مِنَ المُعَافَيْنَ مِنَ البَلَاءِ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
       "latin": "Allāhumma-mdud fī aʿmārihim maʿaṣ-ṣiḥḥati wal-ʿāfiyati fī ṭāʿatika wa riḍāk. Allāhumma ʿāfihim fī abdānihim wa asmāʿihim wa abṣārihim wa anfusihim wa jawāriḥihim, wajʿalhum minal-muʿāfayna minal-balāʾi bi-raḥmatika yā Arḥamar-rāḥimīn.",
       "explanationEs": "«Oh Allah, prolonga sus vidas con salud y bienestar en Tu obediencia y complacencia. Oh Allah, concédeles salud en sus cuerpos, en su oído, en su vista, en sus almas y en sus miembros, y haz que estén entre los preservados de las aflicciones por Tu misericordia, ¡Oh el más Misericordioso de los misericordiosos!».",
+      "explanationFr": "« Ô Allah, prolonge leur vie dans la santé et le bien-être, dans Ton obéissance et Ton agrément. Ô Allah, accorde-leur la santé dans leur corps, leur ouïe, leur vue, leur âme et leurs membres, et fais qu'ils soient parmi ceux qui sont préservés des afflictions par Ta miséricorde, ô le plus Miséricordieux des miséricordieux ! »",
+      "explanationEn": "“O Allah, prolong their lives in health and well-being, in obedience to You and in Your pleasure. O Allah, grant them health in their bodies, their hearing, their sight, their souls and their limbs, and make them among those protected from afflictions by Your mercy, O Most Merciful of the merciful!”",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20129.opus"
       ]
@@ -1693,8 +2141,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اجْعَلْهُمْ مِنَ السُّعَدَاءِ الأَتْقِيَاءِ الأَنْقِيَاءِ الأَغْنِيَاءِ الأَسْخِيَاءِ الحُلَمَاءِ الرُّحَمَاءِ العُلَمَاءِ الأَصِحَّاءِ، اللَّهُمَّ اجْعَلْ مَخَافَتَكَ فِي قُلُوبِهِمْ، وَاجْعَلْ مُرَاقَبَةَ سَمْعِكَ وَبَصَرِكَ أَمَامَ أَعْيُنِهِمْ وَفِي أَقْوَالِهِمْ وَأَفْعَالِهِمْ وَحَرَكَاتِهِمْ وَسَكَنَاتِهِمْ، رَبِّ آتِ كُلًّا مِنْهُمْ مَا يَتَمَنَّاهُ وَمَا يَشْتَهِيهِ مِمَّا تُحِبُّهُ وَتَرْضَاهُ.",
       "latin": "Allāhumma-jʿalhum mina as-suʿadāʾil-atqiyāʾil-anqiyāʾil-aghniyāʾil-askhiyāʾil-ḥulamāʾir-ruḥamāʾil-ʿulamāʾil-aṣiḥḥāʾ. Allāhumma-jʿal makhāfataka fī qulūbihim, wajʿal murāqabata samʿika wa baṣarika amāma aʿyunihim wa fī aqwālihim wa afʿālihim wa ḥarakātihim wa sakanātihim. Rabbi āti kullan minhum mā yatamannāhu wa mā yashtahīhi mimmā tuḥibbuhu wa tarḍāh.",
       "explanationEs": "¡Oh Allah! Haz que sean felices, piadosos, puros, ricos, generosos, indulgentes, misericordiosos, sabios y sanos. Pon el temor de Ti en sus corazones y haz que tengan siempre presente que Tú los oyes y los ves, en sus palabras, acciones, movimientos y reposo. Señor mío, concede a cada uno de ellos aquello que desea y anhela, siempre que sea de lo que amas y Te complace.",
+      "explanationFr": "Ô Allah ! Fais qu'ils soient heureux, pieux, purs, riches, généreux, cléments, miséricordieux, sages et en bonne santé. Mets la crainte de Toi dans leurs cœurs et fais qu'ils aient toujours présent à l'esprit que Tu les entends et les vois, dans leurs paroles, leurs actes, leurs mouvements et leur repos. Mon Seigneur, accorde à chacun d'eux ce qu'il désire et ce à quoi il aspire, pourvu que ce soit de ce que Tu aimes et qui Te plaît.",
+      "explanationEn": "O Allah! Make them happy, pious, pure, rich, generous, forgiving, merciful, wise and healthy. Place the fear of You in their hearts and make them always aware that You hear and see them, in their words, deeds, movement and rest. My Lord, grant each of them what he desires and longs for, provided it is of what You love and are pleased with.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20130.opus"
       ]
@@ -1704,8 +2156,12 @@ const adyaData = [
       "text": "اللَّهُمَّ حَبِّبْ إِلَيْهِمُ الإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِهِمْ، وَكَرِّهْ إِلَيْهِمُ الكُفْرَ وَالفُسُوقَ وَالعِصْيَانَ، وَاجْعَلْهُمْ مِنَ الرَّاشِدِينَ، فَضْلًا مِنْكَ وَنِعْمَةً وَأَنْتَ خَيْرُ الرَّازِقِينَ.",
       "latin": "Allāhumma ḥabbib ilayhimul-īmāna wa zayyinhu fī qulūbihim, wa karrih ilayhimul-kufra wal-fusūqa wal-ʿiṣyān, waj-ʿalhum minar-rāshidīn, faḍlan minka wa niʿmatan wa Anta Khayrur-rāziqīn.",
       "explanationEs": "¡Oh Allah! Haz que amen la fe y embellécela en sus corazones; haz que detesten la incredulidad, la inmoralidad y la desobediencia, y haz que se encuentren entre los bien guiados. Todo ello como favor y bendición de Tu parte, pues Tú eres el mejor de los proveedores.",
+      "explanationFr": "Ô Allah ! Fais qu'ils aiment la foi et embellis-la dans leurs cœurs ; fais qu'ils détestent la mécréance, l'immoralité et la désobéissance, et fais qu'ils soient parmi les bien guidés. Tout cela comme grâce et bénédiction de Ta part, car Tu es le meilleur des pourvoyeurs.",
+      "explanationEn": "O Allah! Make them love faith and adorn it in their hearts; make them hate disbelief, immorality and disobedience, and make them among the rightly guided. All of this as a favour and blessing from You, for You are the best of providers.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20131.opus"
       ]
@@ -1715,8 +2171,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اجْعَلْنَا مِمَّنْ تَوَكَّلَ عَلَيْكَ فَكَفَيْتَهُ، وَاسْتَهْدَاكَ فَهَدَيْتَهُ، وَاسْتَغْفَرَكَ فَغَفَرْتَ لَهُ، وَاسْتَنْصَرَكَ فَنَصَرْتَهُ، وَدَعَاكَ فَأَجَبْتَهُ.",
       "latin": "Allāhumma-jʿalnā mimman tawakkala ʿalayka fa-kafaytahu, wa-stahdāka fa-hadaytahu, wa-staghfaraka fa-ghafarta lahu, wa-stanṣaraka fa-naṣartahu, wa daʿāka fa-ajabtahu.",
       "explanationEs": "Oh Allah, haznos de quienes confían en Ti y les eres suficiente, Te piden guía y los guías, Te piden perdón y los perdonas, Te piden auxilio y los auxilias, y Te invocan y les respondes.",
+      "explanationFr": "Ô Allah, fais de nous de ceux qui s'en remettent à Toi et auxquels Tu suffis, qui Te demandent la guidance et que Tu guides, qui Te demandent pardon et que Tu pardonnes, qui Te demandent secours et que Tu secours, et qui T'invoquent et que Tu exauces.",
+      "explanationEn": "O Allah, make us among those who trust in You and whom You suffice, who ask You for guidance and whom You guide, who ask Your forgiveness and whom You forgive, who ask Your help and whom You help, and who call upon You and whom You answer.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20132.opus"
       ]
@@ -1726,8 +2186,12 @@ const adyaData = [
       "text": "رَبِّ اصْرِفْ عَنْهُمُ السُّوءَ وَالفَحْشَاءَ، وَاجْعَلْهُمْ مِنْ عِبَادِكَ المُخْلَصِينَ.",
       "latin": "Rabbiṣ-rif ʿanhumus-sūʾa wal-faḥshāʾ, waj-ʿalhum min ʿibādikal-mukhlaṣīn.",
       "explanationEs": "Señor mío, aleja de ellos el mal y la inmoralidad, y hazlos de Tus siervos sinceros.",
+      "explanationFr": "Mon Seigneur, éloigne d'eux le mal et l'immoralité, et fais d'eux de Tes serviteurs sincères.",
+      "explanationEn": "My Lord, keep evil and immorality away from them, and make them among Your sincere servants.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20133.opus"
       ]
@@ -1737,8 +2201,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْتَوْدِعُكَ ذُرِّيَّتِي وَأَهْلِي يَا مَنْ لَا تَضِيعُ عِنْدَهُ الوَدَائِعُ، فَاحْفَظْهُمْ وَعَافِهِمْ مِنْ كُلِّ آفَةٍ وَعَاهَةٍ، وَمِنْ سُوءِ الأَسْقَامِ وَالأَمْرَاضِ، وَمِنْ شَرِّ طَوَارِقِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ عَيْنِ كُلِّ حَاسِدٍ وَغِلِّ كُلِّ حَاقِدٍ وَمِنْ أَصْدِقَاءِ السُّوءِ، اللَّهُمَّ احْفَظْهُمْ مِنْ بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ وَعَنْ أَيْمَانِهِمْ وَعَنْ شَمَائِلِهِمْ وَمِنْ فَوْقِهِمْ وَمِنْ تَحْتِهِمْ.",
       "latin": "Allāhumma innī astawdiʿuka dhurriyyatī wa ahlī, yā man lā taḍīʿu ʿindahul-wadāʾiʿ. Faḥfaẓhum wa ʿāfihim min kulli āfatin wa ʿāhah, wa min sūʾil-asqāmi wal-amrāḍ, wa min sharri ṭawāriqil-layli wan-nahār, wa min sharri ʿayni kulli ḥāsidin wa ghilli kulli ḥāqid, wa min aṣdiqāʾis-sūʾ. Allāhummaḥfaẓhum min bayni aydīhim wa min khalfihim wa ʿan aymānihim wa ʿan shamāʾilihim wa min fawqihim wa min taḥtihim.",
       "explanationEs": "¡Oh Allah! Te encomiendo a mi descendencia y a mi familia, ¡oh Aquel junto a Quien nunca se pierden los depósitos confiados! Protégelos y concédeles bienestar frente a toda calamidad y dolencia, frente a las enfermedades y sus males, frente a los peligros que sobrevienen durante la noche y el día, frente al mal de ojo de todo envidioso, al rencor de todo resentido y a las malas compañías. ¡Oh Allah! Protégelos por delante y por detrás, por la derecha y por la izquierda, por encima y por debajo.",
+      "explanationFr": "Ô Allah ! Je Te confie ma descendance et ma famille, ô Toi auprès de Qui les dépôts confiés ne se perdent jamais ! Protège-les et accorde-leur le bien-être face à toute calamité et tout mal, face aux maladies et à leurs maux, face aux dangers qui surviennent la nuit et le jour, face au mauvais œil de tout envieux, à la rancune de tout ressentiment et aux mauvaises fréquentations. Ô Allah ! Protège-les par devant et par derrière, à droite et à gauche, au-dessus et en dessous.",
+      "explanationEn": "O Allah! I entrust to You my descendants and my family, O You with whom entrusted deposits are never lost! Protect them and grant them well-being against every calamity and ailment, against illnesses and their harms, against dangers that arrive by night and by day, against the evil eye of every envier, the malice of every resentful person and bad company. O Allah! Protect them from in front and behind, right and left, above and below.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20134.opus"
       ]
@@ -1748,8 +2216,12 @@ const adyaData = [
       "text": "اللَّهُمَّ أَلْهِمْنَا فِي أَمْرِنَا الصَّوَابَ، وَيَسِّرْ لَنَا فِي كُلِّ مَسْأَلَةٍ جَوَابًا، وَنَجِّنَا مِنْ كُلِّ أَلْوَانِ العَذَابِ، وَبَيِّضْ وُجُوهَنَا يَوْمَ يَشْتَدُّ الحِسَابُ، وَزَيِّنْ مَجْلِسَنَا بِخَيْرِ الأَصْحَابِ، وَاجْعَلْ دُعَاءَنَا دُعَاءً مُسْتَجَابًا.",
       "latin": "Allāhumma alhimnā fī amrināṣ-ṣawāb, wa yassir lanā fī kulli masʾalatin jawābā, wa najjinā min kulli alwānil-ʿadhāb, wa bayyiḍ wujūhanā yawma yashtaddul-ḥisāb, wa zayyin majlisanā bi-khayril-aṣḥāb, waj-ʿal duʿāʾanā duʿāʾan mustajābā.",
       "explanationEs": "¡Oh Allah! Inspíranos lo correcto en nuestros asuntos, facilítanos encontrar una respuesta en cada cuestión, sálvanos de todas las formas de castigo, ilumina nuestros rostros el día en que el Juicio sea difícil, adorna nuestras reuniones con los mejores compañeros y haz que nuestras súplicas sean respondidas.",
+      "explanationFr": "Ô Allah ! Inspire-nous le juste dans nos affaires, facilite-nous de trouver une réponse à chaque question, sauve-nous de toutes les formes de châtiment, illumine nos visages le jour où le Jugement sera difficile, orne nos assemblées des meilleurs compagnons et fais que nos invocations soient exaucées.",
+      "explanationEn": "O Allah! Inspire us with what is right in our affairs, make it easy for us to find an answer to every question, save us from all forms of punishment, brighten our faces on the day when the Reckoning is hard, adorn our gatherings with the best companions and let our supplications be answered.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20135.opus"
       ]
@@ -1763,6 +2235,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Accorde-moi d’être reconnaissant pour les faveurs dont Tu m’as gratifié ainsi que mes deux parents, et de faire œuvre de bien comme Tu l’agrées. Fais que ma descendance soit bonne et vertueuse, je reviens à Toi, repentant, et je suis du nombre des Soumis. (46:15) — Traduction de Fondation Montada",
       "note": "سورة الأحقاف من الآية 15",
       "noteEs": "Corán 46:15 (fragmento)",
+      "noteFr": "Coran 46:15 (extrait)",
+      "noteEn": "Quran 46:15 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20136.opus"
       ]
@@ -1772,8 +2246,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنَّا نَسْأَلُكَ بِاسْمِكَ العَظِيمِ الأَعْظَمِ، الَّذِي إِذَا دُعِيتَ بِهِ أَجَبْتَ، وَإِذَا سُئِلْتَ بِهِ أَعْطَيْتَ، وَبِأَسْمَائِكَ الحُسْنَى كُلِّهَا، مَا عَلِمْنَا مِنْهَا وَمَا لَمْ نَعْلَمْ، أَنْ تَسْتَجِيبَ لَنَا دَعَوَاتِنَا، وَتُحَقِّقَ رَغَبَاتِنَا، وَتَقْضِيَ حَوَائِجَنَا، وَتُفَرِّجَ كُرُوبَنَا، وَتَغْفِرَ ذُنُوبَنَا، وَتَسْتُرَ عُيُوبَنَا، وَتَتُوبَ عَلَيْنَا، وَتُعَافِيَنَا وَتَعْفُوَ عَنَّا، وَتُصْلِحَ أَهْلِينَا وَذُرِّيَّتَنَا، وَتَرْحَمَنَا بِرَحْمَتِكَ الوَاسِعَةِ، رَحْمَةً تُغْنِينَا بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.",
       "latin": "Allāhumma innā nasʾaluka bismika al-ʿaẓīmi al-aʿẓam, alladhī idhā duʿīta bihī ajabta, wa idhā suʾilta bihī aʿṭayta, wa bi-asmāʾikal-ḥusnā kullihā, mā ʿalimnā minhā wa mā lam naʿlam, an tastajība lanā daʿawātinā, wa tuḥaqqiqa raghabātinā, wa taqḍiya ḥawāʾijanā, wa tufarrija kurūbanā, wa taghfira dhunūbanā, wa tastura ʿuyūbanā, wa tatūba ʿalaynā, wa tuʿāfiyanā wa taʿfu ʿannā, wa tuṣliḥa ahlīnā wa dhurriyyatanā, wa tarḥamanā bi-raḥmatikal-wāsiʿah, raḥmatan tughnīnā bihā ʿan raḥmati man siwāk.",
       "explanationEs": "¡Oh Allah! Te suplicamos por Tu Nombre grandioso, el más grandioso, por el cual, cuando se Te invoca, respondes y, cuando se Te pide, concedes; y por todos Tus bellos nombres, los que conocemos y los que desconocemos: responde a nuestras súplicas, cumple nuestros deseos, satisface nuestras necesidades, alivia nuestras aflicciones, perdona nuestros pecados, cubre nuestros defectos, acepta nuestro arrepentimiento, concédenos bienestar y perdónanos, mejora la situación de nuestras familias y de nuestra descendencia, y ten misericordia de nosotros con Tu inmensa misericordia, una misericordia que nos haga prescindir de la misericordia de cualquiera fuera de Ti.",
+      "explanationFr": "Ô Allah ! Nous Te supplions par Ton Nom immense, le plus immense, par lequel, lorsqu'on T'invoque, Tu réponds et, lorsqu'on Te demande, Tu accordes ; et par tous Tes beaux noms, ceux que nous connaissons et ceux que nous ignorons : exauce nos invocations, comble nos désirs, satisfais nos besoins, soulage nos afflictions, pardonne nos péchés, couvre nos défauts, accepte notre repentir, accorde-nous le bien-être et pardonne-nous, améliore la situation de nos familles et de notre descendance, et fais-nous miséricorde de Ta miséricorde immense, une miséricorde qui nous dispense de la miséricorde de quiconque en dehors de Toi.",
+      "explanationEn": "O Allah! We beseech You by Your Mighty Name, the Greatest, by which, when You are called upon, You respond and, when You are asked, You give; and by all Your beautiful names, those we know and those we do not know: answer our supplications, fulfil our wishes, meet our needs, relieve our afflictions, forgive our sins, conceal our faults, accept our repentance, grant us well-being and forgive us, improve the condition of our families and descendants, and have mercy on us with Your immense mercy, a mercy that spares us the mercy of anyone besides You.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20137.opus"
       ]
@@ -1791,9 +2269,11 @@ const adyaData = [
       "latin": "❝Rabbanā ẓalamnā anfusanā wa in lam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.❞",
       "explanationEs": "¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos. (7:23) — Traducción de Isa García",
       "explanationEn": "They said, “Our Lord, we have wronged ourselves; if You do not forgive us and have mercy upon us, we will surely be among the losers.” (7:23) — Translation by Rowwad Translation Center",
-      "explanationFr": "Ô Seigneur ! répondirent-ils, nous nous sommes lésés nous-mêmes, et si Tu ne nous pardonnes pas et refuses de nous accorder Ta miséricorde, nous serons certainement du nombre des perdants. (7:23) — Traduction de Fondation Montada",
+      "explanationFr": "Ils dirent : « Seigneur ! Nous avons été injustes envers nous-mêmes. Si Tu nous refuses Ton pardon et nous prives de Ta miséricorde, nous serons à jamais perdus. » (7:23) — Traduction de Rashid Maash",
       "note": "سورة الأعراف الآية 23",
       "noteEs": "Corán 7:23",
+      "noteFr": "Coran 7:23",
+      "noteEn": "Quran 7:23",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.opus"
       ]
@@ -1805,6 +2285,8 @@ const adyaData = [
       explanationEs: "Dijo: «¡Señor mío! He sido injusto conmigo mismo, perdóname.» Y Él lo perdonó, porque Él es el Indulgente, el Misericordioso. (Al-Qasas: 16)",
       "note": "سورة القصص من الآية 16",
       "noteEs": "Corán 28:16 (fragmento)",
+      "noteFr": "Coran 28:16 (extrait)",
+      "noteEn": "Quran 28:16 (excerpt)",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q028-016.opus"]
     },
     {
@@ -1816,6 +2298,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Fais de nous des êtres entièrement soumis à Toi et de nos descendants une nation soumise à Ta volonté. Indique-nous les rites de notre culte et accorde-nous Ton pardon. Tu es, en vérité, le Très Miséricordieux, Celui qui acceptes toujours le repentir de Ses serviteurs. (2:128) — Traduction de Rashid Maash",
       "note": "سورة البقرة الآية 128",
       "noteEs": "Corán 2:128",
+      "noteFr": "Coran 2:128",
+      "noteEn": "Quran 2:128",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-128.opus"
       ]
@@ -1829,6 +2313,8 @@ const adyaData = [
       "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. » (14:41) — Traduction de Rashid Maash",
       "note": "سورة إبراهيم الآية 41",
       "noteEs": "Corán 14:41",
+      "noteFr": "Coran 14:41",
+      "noteEn": "Quran 14:41",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"
       ]
@@ -1839,9 +2325,11 @@ const adyaData = [
       "latin": "❝Rabbanā innanā āmannā fagh-fir lanā dhunūbanā wa qinā ʿadhāban-nār.❞",
       "explanationEs": "¡Señor nuestro! Creemos en Ti. Perdónanos nuestros pecados y líbranos del castigo del Fuego. (3:16) — Traducción de Isa García",
       "explanationEn": "those who say, “Our Lord, we believe, so forgive us our sins and protect us from the punishment of the Fire.” (3:16) — Translation by Rowwad Translation Center",
-      "explanationFr": "Ô Seigneur ! Nous avons cru ! Alors pardonne-nous nos péchés et préserve-nous du supplice du Feu ! (3:16) — Traduction de Fondation Montada",
+      "explanationFr": "qui disent : « Nous croyons en Toi, Seigneur ! Veuille effacer nos péchés et nous préserver du châtiment de l’Enfer », (3:16) — Traduction de Rashid Maash",
       "note": "سورة آل عمران الآية 16",
       "noteEs": "Corán 3:16",
+      "noteFr": "Coran 3:16",
+      "noteEn": "Quran 3:16",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-016.opus"
       ]
@@ -1855,6 +2343,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Pardonne alors nos péchés, rachète nos méfaits et, quand nous serons morts, reçois-nous avec les vertueux. (3:193) — Traduction de Fondation Montada",
       "note": "سورة آل عمران من الآية 193",
       "noteEs": "Corán 3:193 (fragmento)",
+      "noteFr": "Coran 3:193 (extrait)",
+      "noteEn": "Quran 3:193 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-193.opus"
       ]
@@ -1868,6 +2358,8 @@ const adyaData = [
       "explanationFr": "Seigneur, nous avons cru, pardonne-nous donc (nos péchés) et fais-nous miséricorde, car Tu es le Meilleur des miséricordieux. (23:109) — Traduction de Fondation Montada",
       "note": "سورة المؤمنون الآية 109",
       "noteEs": "Corán 23:109",
+      "noteFr": "Coran 23:109",
+      "noteEn": "Quran 23:109",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q023-109.opus"
       ]
@@ -1881,6 +2373,8 @@ const adyaData = [
       "explanationFr": "Seigneur, veuille parfaire notre lumière ! Pardonne-nous ! Tu es de Toute chose Infiniment Capable ! (66:8) — Traduction de Fondation Montada",
       "note": "سورة التحريم من الآية 8",
       "noteEs": "Corán 66:8 (fragmento)",
+      "noteFr": "Coran 66:8 (extrait)",
+      "noteEn": "Quran 66:8 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q066-008.opus"
       ]
@@ -1894,6 +2388,8 @@ const adyaData = [
       "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère, à quiconque franchira le seuil de ma demeure le cœur rempli de foi, et à l’ensemble des croyants et des croyantes. Et veuille enfoncer plus encore les mécréants dans la ruine. » (71:28) — Traduction de Rashid Maash",
       "note": "سورة نوح من الآية 28",
       "noteEs": "Corán 71:28 (fragmento)",
+      "noteFr": "Coran 71:28 (extrait)",
+      "noteEn": "Quran 71:28 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.opus"
       ]
@@ -1905,6 +2401,8 @@ const adyaData = [
       explanationEs: "«No hay otra divinidad excepto Tú; ¡glorificado seas! Ciertamente he sido de los injustos.» (Al-Anbiya: 87)",
       "note": "سورة الأنبياء الآية 87",
       "noteEs": "Corán 21:87",
+      "noteFr": "Coran 21:87",
+      "noteEn": "Quran 21:87",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"]
     },
     {
@@ -1913,9 +2411,11 @@ const adyaData = [
       "latin": "❝Rabbigh-fir lī wa li-akhī wa adkhilnā fī raḥmatika wa Anta arḥamar-rāḥimīn.❞",
       "explanationEs": "¡Señor mío! Perdona a mi hermano y a mí, y ten misericordia de nosotros. Tú eres el más Misericordioso. (7:151) — Traducción de Isa García",
       "explanationEn": "Moses said, “My Lord, forgive me and my brother, and admit us into Your mercy, for You are the Most Merciful of those who show mercy.” (7:151) — Translation by Rowwad Translation Center",
-      "explanationFr": "Seigneur ! Pardonne-moi et à mon frère ! Accueille-nous en Ta miséricorde, car Tu es le plus Miséricordieux des miséricordieux ! (7:151) — Traduction de Fondation Montada",
+      "explanationFr": "Moïse implora : « Veuille, Seigneur, me pardonner, ainsi qu’à mon frère, et nous recevoir en Ta miséricorde qui dépasse toute miséricorde. » (7:151) — Traduction de Rashid Maash",
       "note": "سورة الأعراف الآية 151",
       "noteEs": "Corán 7:151",
+      "noteFr": "Coran 7:151",
+      "noteEn": "Quran 7:151",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-151.opus"
       ]
@@ -1925,8 +2425,12 @@ const adyaData = [
       "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
       "latin": "Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa anā ʿabduk, wa anā ʿalā ʿahdika wa waʿdika mā staṭaʿtu, aʿūdhu bika min sharri mā ṣanaʿtu, abūʾu laka bi-niʿmatika ʿalayya, wa abūʾu laka bi-dhanbī faghfir lī fa-innahū lā yaghfirudh-dhunūba illā ant.",
       "explanationEs": "¡Oh, Allah! Tú eres mi Señor, no hay divinidad digna de adoración excepto Tú. Tú me has creado y yo soy Tu siervo. Me mantengo fiel a Tu pacto y a Tu promesa tanto como puedo.\n\nMe refugio en Ti del mal de lo que he hecho. Reconozco ante Ti Tus bendiciones sobre mí y reconozco mis pecados. Así que perdóname, pues nadie puede perdonar los pecados excepto Tú.",
+      "explanationFr": "Ô Allah ! Tu es mon Seigneur, il n'y a de divinité digne d'adoration que Toi. Tu m'as créé et je suis Ton serviteur. Je demeure fidèle à Ton pacte et à Ta promesse autant que je le peux.\n\nJe cherche refuge auprès de Toi contre le mal de ce que j'ai fait. Je reconnais devant Toi Tes bienfaits envers moi et je reconnais mes péchés. Pardonne-moi donc, car nul ne peut pardonner les péchés si ce n'est Toi.",
+      "explanationEn": "O Allah! You are my Lord; there is no deity worthy of worship except You. You created me and I am Your servant. I hold to Your covenant and Your promise as much as I can.\n\nI seek refuge in You from the evil of what I have done. I acknowledge Your blessings upon me and I acknowledge my sins. So forgive me, for none can forgive sins except You.",
       "note": "سيد الاستغفار (صحيح البخاري)",
       "noteEs": "Sayyid al-Istighfar (Sahih al-Bujari)",
+      "noteFr": "Sayyid al-Istighfar (Sahih al-Boukhari)",
+      "noteEn": "Sayyid al-Istighfar (Sahih al-Bukhari)",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.opus"
                     ]
@@ -1936,8 +2440,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الغَفُورُ الرَّحِيمُ.",
       "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru adh-dhunūba illā Anta, fagh-fir lī maghfiratan min ʿindik, war-ḥamnī, innaka Antal-Ghafūrur-Raḥīm.",
       "explanationEs": "Oh Allah, he sido muy injusto conmigo mismo, y nadie perdona los pecados sino Tú, así que perdóname con un perdón de Tu parte y ten misericordia de mí, pues Tú eres el Indulgente, el Misericordioso.",
+      "explanationFr": "Ô Allah, j'ai été très injuste envers moi-même, et nul ne pardonne les péchés si ce n'est Toi ; pardonne-moi donc d'un pardon venant de Toi et fais-moi miséricorde, car Tu es le Pardonneur, le Miséricordieux.",
+      "explanationEn": "O Allah, I have wronged myself greatly, and none forgives sins except You, so forgive me with a forgiveness from You and have mercy on me, for You are the Forgiving, the Merciful.",
       "note": "صحيح البخاري ومسلم (دعاء أبي بكر الصديق)",
       "noteEs": "Sahih al-Bujari y Sahih Muslim (súplica de Abu Bakr as-Siddiq)",
+      "noteFr": "Sahih al-Boukhari et Sahih Muslim (invocation d’Abou Bakr as-Siddiq)",
+      "noteEn": "Sahih al-Bukhari and Sahih Muslim (supplication of Abu Bakr as-Siddiq)",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20113.opus"
                     ]
@@ -1947,8 +2455,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي جِدِّي وَهَزْلِي، وَخَطَئِي وَعَمْدِي، وَكُلُّ ذَلِكَ عِنْدِي، اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ المُقَدِّمُ وَأَنْتَ المُؤَخِّرُ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
       "latin": "Allāhummaghfir lī khaṭīʾatī wa jahlī, wa isrāfī fī amrī, wa mā Anta aʿlamu bihī minnī. Allāhumma-ghfir lī jiddī wa hazlī, wa khaṭaʾī wa ʿamdī, wa kullu dhālika ʿindī. Allāhumma-ghfir lī mā qaddamtu wa mā akhkhartu, wa mā asrartu wa mā aʿlantu, wa mā Anta aʿlamu bihī minnī. Antal-Muqaddimu wa Antal-Muʾakhkhiru, wa Anta ʿalā kulli shayʾin qadīr.",
       "explanationEs": "¡Oh Allah! Perdona mi error y mi ignorancia, mis excesos en mis asuntos y aquello que Tú conoces mejor que yo. ¡Oh Allah! Perdona lo que hago en serio y en broma, mis errores y lo que hago deliberadamente; todo eso está en mí. ¡Oh Allah! Perdona lo que hice antes y lo que haga después, lo que oculté y lo que manifesté, y aquello que Tú conoces mejor que yo. Tú eres Quien adelanta y Quien retrasa, y Tú tienes poder sobre todas las cosas.",
+      "explanationFr": "Ô Allah ! Pardonne mon erreur et mon ignorance, mes excès dans mes affaires et ce que Tu connais mieux que moi. Ô Allah ! Pardonne ce que je fais sérieusement et en plaisantant, mes erreurs et ce que je fais délibérément ; tout cela est en moi. Ô Allah ! Pardonne ce que j'ai fait auparavant et ce que je ferai ensuite, ce que j'ai caché et ce que j'ai manifesté, et ce que Tu connais mieux que moi. Tu es Celui qui avance et Celui qui retarde, et Tu as pouvoir sur toute chose.",
+      "explanationEn": "O Allah! Forgive my error and my ignorance, my excesses in my affairs and what You know better than I. O Allah! Forgive what I do in earnest and in jest, my errors and what I do deliberately; all of that is in me. O Allah! Forgive what I did before and what I will do after, what I concealed and what I revealed, and what You know better than I. You are the One who advances and the One who delays, and You have power over all things.",
       "note": "صحيح البخاري ومسلم",
       "noteEs": "Sahih al-Bujari y Sahih Muslim",
+      "noteFr": "Sahih al-Boukhari et Sahih Muslim",
+      "noteEn": "Sahih al-Bukhari and Sahih Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2034.opus"
       ]
@@ -1958,8 +2470,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي.",
       "latin": "Allāhummagh-fir lī, war-ḥamnī, wa ʿāfinī, wah-dinī, war-zuqnī.",
       "explanationEs": "Oh Allah, perdóname, ten misericordia de mí, dame salud, guíame y concédeme sustento.",
+      "explanationFr": "Ô Allah, pardonne-moi, fais-moi miséricorde, accorde-moi la santé, guide-moi et accorde-moi la subsistance.",
+      "explanationEn": "O Allah, forgive me, have mercy on me, grant me health, guide me and grant me provision.",
       "note": "أحاديث الدعاء في كتب السنة",
       "noteEs": "Hadices de súplica en los libros de la Sunna",
+      "noteFr": "Hadiths d’invocation dans les livres de la Sunna",
+      "noteEn": "Hadiths of supplication in the Sunnah books",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20114.opus"
       ]
@@ -1969,8 +2485,12 @@ const adyaData = [
       "text": "رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.",
       "latin": "Rabbigh-fir lī wa tub ʿalay, innaka Antat-Tawwābur-Raḥīm.",
       "explanationEs": "¡Señor mío! Perdóname y acepta mi arrepentimiento, pues ciertamente Tú eres Quien acepta el arrepentimiento, el Misericordioso.",
+      "explanationFr": "Mon Seigneur ! Pardonne-moi et accepte mon repentir, car Tu es certes Celui qui accepte le repentir, le Miséricordieux.",
+      "explanationEn": "My Lord! Forgive me and accept my repentance, for indeed You are the Accepting of repentance, the Merciful.",
       "note": "سنن أبي داود",
       "noteEs": "Sunan Abi Dawud",
+      "noteFr": "Sunan Abi Dawoud",
+      "noteEn": "Sunan Abi Dawud",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20153.opus"
       ]
@@ -1980,8 +2500,12 @@ const adyaData = [
       "text": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ.",
       "latin": "Astaghfirullāha wa atūbu ilayh.",
       "explanationEs": "Pido perdón a Allah y me arrepiento ante Él.",
+      "explanationFr": "Je demande pardon à Allah et je me repens devant Lui.",
+      "explanationEn": "I seek Allah's forgiveness and I repent to Him.",
       "note": "ثابت بالإكثار عنه ﷺ",
       "noteEs": "Confirmado: lo repetía mucho ﷺ",
+      "noteFr": "Établi : il l’invoquait souvent ﷺ",
+      "noteEn": "Established: he ﷺ repeated it often",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20154.opus"
       ]
@@ -1991,8 +2515,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْتَغْفِرُكَ مِنْ كُلِّ ذَنْبٍ أَذْنَبْتُهُ، وَأَتُوبُ إِلَيْكَ تَوْبَةً صَادِقَةً نَصُوحًا.",
       "latin": "Allāhumma innī astaghfiruka min kulli dhanbin adhnabtuhu, wa atūbu ilayka tawbatan ṣādiqatan naṣūḥā.",
       "explanationEs": "Oh Allah, Te pido perdón por cada pecado que cometí, y me arrepiento ante Ti con un arrepentimiento sincero y recto.",
+      "explanationFr": "Ô Allah, je Te demande pardon pour chaque péché que j'ai commis, et je me repens devant Toi d'un repentir sincère et droit.",
+      "explanationEn": "O Allah, I ask Your forgiveness for every sin I committed, and I repent to You with a sincere and upright repentance.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20155.opus"
       ]
@@ -2002,8 +2530,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي كُلَّهَا، صَغِيرَهَا وَكَبِيرَهَا، أَوَّلَهَا وَآخِرَهَا، سِرَّهَا وَعَلَانِيَتَهَا.",
       "latin": "Allāhummagh-fir lī dhunūbī kullahā, ṣaghīrahā wa kabīrahā, awwalahā wa ākhirahā, sirrahā wa ʿalāniyatahā.",
       "explanationEs": "Oh Allah, perdona todos mis pecados, los pequeños y los grandes, los primeros y los últimos, los secretos y los públicos.",
+      "explanationFr": "Ô Allah, pardonne tous mes péchés, les petits et les grands, les premiers et les derniers, les secrets et les publics.",
+      "explanationEn": "O Allah, forgive all my sins, the small and the great, the first and the last, the secret and the public.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20156.opus"
       ]
@@ -2013,8 +2545,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اقْبَلْ تَوْبَتِي، وَاغْسِلْ حَوْبَتِي، وَاغْفِرْ زَلَّتِي، وَارْحَمْ ضَعْفِي.",
       "latin": "Allāhummaq-bal tawbatī, wagh-sil ḥawbatī, wagh-fir zallatī, war-ḥam ḍaʿfī.",
       "explanationEs": "Oh Allah, acepta mi arrepentimiento, lava mi pecado, perdona mi tropiezo y ten piedad de mi debilidad.",
+      "explanationFr": "Ô Allah, accepte mon repentir, lave mon péché, pardonne mon faux pas et aie pitié de ma faiblesse.",
+      "explanationEn": "O Allah, accept my repentance, wash away my sin, forgive my slip and have pity on my weakness.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20157.opus"
       ]
@@ -2024,8 +2560,12 @@ const adyaData = [
       "text": "اللَّهُمَّ لَا تَجْعَلْ ذُنُوبِي حِجَابًا بَيْنِي وَبَيْنَ رَحْمَتِكَ، وَافْتَحْ لِي أَبْوَابَ التَّوْبَةِ وَالمَغْفِرَةِ.",
       "latin": "Allāhumma lā tajʿal dhunūbī ḥijāban baynī wa bayna raḥmatik, waf-taḥ lī abwābat-tawbati wal-maghfirah.",
       "explanationEs": "Oh Allah, no hagas de mis pecados una barrera entre mí y Tu misericordia, y ábreme las puertas del arrepentimiento y el perdón.",
+      "explanationFr": "Ô Allah, ne fais pas de mes péchés une barrière entre moi et Ta miséricorde, et ouvre-moi les portes du repentir et du pardon.",
+      "explanationEn": "O Allah, do not make my sins a barrier between me and Your mercy, and open for me the doors of repentance and forgiveness.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20158.opus"
       ]
@@ -2035,8 +2575,12 @@ const adyaData = [
       "text": "اللَّهُمَّ ارْزُقْنِي قَلْبًا تَائِبًا، وَلِسَانًا ذَاكِرًا، وَعَمَلًا صَالِحًا مُتَقَبَّلًا.",
       "latin": "Allāhummar-zuqnī qalban tāʾiban, wa lisānan dhākiran, wa ʿamalan ṣāliḥan mutaqabbalā.",
       "explanationEs": "Oh Allah, concédeme un corazón arrepentido, una lengua que Te recuerde y una obra justa y aceptada.",
+      "explanationFr": "Ô Allah, accorde-moi un cœur repentant, une langue qui Te mentionne et une œuvre juste et acceptée.",
+      "explanationEn": "O Allah, grant me a repentant heart, a tongue that remembers You and a righteous, accepted deed.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20159.opus"
       ]
@@ -2046,8 +2590,12 @@ const adyaData = [
       "text": "اللَّهُمَّ أَعِنِّي عَلَى تَرْكِ المَعَاصِي، وَحَبِّبْ إِلَيَّ الإِيمَانَ وَالطَّاعَةَ، وَكَرِّهْ إِلَيَّ الكُفْرَ وَالفُسُوقَ وَالعِصْيَانَ.",
       "latin": "Allāhumma aʿinnī ʿalā tarkil-maʿāṣī, wa ḥabbib ilayya al-īmāna waṭ-ṭāʿah, wa karrih ilayya al-kufra wal-fusūqa wal-ʿiṣyān.",
       "explanationEs": "Oh Allah, ayúdame a abandonar los pecados, haz que ame la fe y la obediencia, y haz que deteste la incredulidad, la inmoralidad y la desobediencia.",
+      "explanationFr": "Ô Allah, aide-moi à abandonner les péchés, fais-moi aimer la foi et l'obéissance, et fais-moi détester la mécréance, l'immoralité et la désobéissance.",
+      "explanationEn": "O Allah, help me to abandon sins, make me love faith and obedience, and make me hate disbelief, immorality and disobedience.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20160.opus"
       ]
@@ -2057,8 +2605,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنَّكَ تَعْلَمُ سِرِّي وَعَلَانِيَتِي، فَاغْفِرْ لِي مَا عَلِمْتُ وَمَا لَمْ أَعْلَمْ.",
       "latin": "Allāhumma innaka taʿlamu sirrī wa ʿalāniyatī, fagh-fir lī mā ʿalimtu wa mā lam aʿlam.",
       "explanationEs": "Oh Allah, ciertamente sabes lo oculto y lo manifiesto de mí, así que perdona lo que sé y lo que no sé.",
+      "explanationFr": "Ô Allah, Tu connais certes ce qui est caché et ce qui est apparent en moi, pardonne donc ce que je sais et ce que je ne sais pas.",
+      "explanationEn": "O Allah, You indeed know what is hidden and what is apparent in me, so forgive what I know and what I do not know.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20161.opus"
       ]
@@ -2068,8 +2620,12 @@ const adyaData = [
       "text": "اللَّهُمَّ لَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، وَاغْفِرْ لِي مَا مَضَى مِنْ ذَنْبِي.",
       "latin": "Allāhumma lā takilnī ilā nafsī ṭarfata ʿayn, wa aṣliḥ lī shaʾnī kullah, wagh-fir lī mā maḍā min dhanbī.",
       "explanationEs": "Oh Allah, no me encomiendes a mí mismo ni por un parpadeo, rectifica todos mis asuntos y perdona lo pasado de mis pecados.",
+      "explanationFr": "Ô Allah, ne me confie pas à moi-même, ne serait-ce que le temps d'un clin d'œil, rectifie toutes mes affaires et pardonne mes péchés passés.",
+      "explanationEn": "O Allah, do not entrust me to myself even for the blink of an eye, set right all my affairs and forgive my past sins.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20162.opus"
       ]
@@ -2079,8 +2635,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ، وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.",
       "latin": "Allāhummaj-ʿalnī minat-tawwābīn, waj-ʿalnī minal-muṭahharīn.",
       "explanationEs": "Oh Allah, hazme de los que se arrepienten con frecuencia y hazme de los purificados.",
+      "explanationFr": "Ô Allah, fais de moi l'un de ceux qui se repentent souvent et l'un des purifiés.",
+      "explanationEn": "O Allah, make me among those who repent often and among those who purify themselves.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20163.opus"
       ]
@@ -2090,8 +2650,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اخْتِمْ لِي بِالتَّوْبَةِ النَّصُوحِ، وَالمَغْفِرَةِ الوَاسِعَةِ، وَالرَّحْمَةِ، وَحُسْنِ الخَاتِمَةِ.",
       "latin": "Allāhumma ikhtim lī bit-tawbatin-naṣūḥ, wal-maghfiratil-wāsiʿah, war-raḥmah, wa ḥusnil-khātimah.",
       "explanationEs": "Oh Allah, sella mi vida con el arrepentimiento sincero, el perdón amplio, la misericordia y un buen final.",
+      "explanationFr": "Ô Allah, scelle ma vie par un repentir sincère, un large pardon, la miséricorde et une belle fin.",
+      "explanationEn": "O Allah, seal my life with sincere repentance, ample forgiveness, mercy and a good end.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20164.opus"
       ]
@@ -2101,8 +2665,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِي مَا كَانَ مِنِّي مِنْ تَقْصِيرٍ فِي حَقِّكَ وَحَقِّ عِبَادِكَ، وَأَعِنِّي عَلَى رَدِّ الحُقُوقِ إِلَى أَهْلِهَا.",
       "latin": "Allāhummagh-fir lī mā kāna minnī min taqṣīrin fī ḥaqqika wa ḥaqqi ʿibādik, wa aʿinnī ʿalā raddil-ḥuqūqi ilā ahlihā.",
       "explanationEs": "¡Oh Allah! Perdona cualquier negligencia en la que haya incurrido respecto a los derechos que Te corresponden y a los derechos de Tus siervos, y ayúdame a devolver a cada uno lo que le corresponde.",
+      "explanationFr": "Ô Allah ! Pardonne toute négligence dont je me suis rendu coupable à l'égard des droits qui Te reviennent et des droits de Tes serviteurs, et aide-moi à rendre à chacun ce qui lui revient.",
+      "explanationEn": "O Allah! Forgive any negligence I have fallen into regarding the rights that are Yours and the rights of Your servants, and help me give each one what is due to him.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20165.opus"
       ]
@@ -2112,8 +2680,12 @@ const adyaData = [
       "text": "اللَّهُمَّ بَدِّلْ سَيِّئَاتِي حَسَنَاتٍ، وَأَصْلِحْ قَلْبِي وَعَمَلِي، وَاهْدِنِي إِلَى صِرَاطِكَ المُسْتَقِيمِ.",
       "latin": "Allāhumma baddil sayyiʾātī ḥasanāt, wa aṣliḥ qalbī wa ʿamalī, wah-dinī ilā ṣirāṭikal-mustaqīm.",
       "explanationEs": "Oh Allah, cambia mis malas acciones por buenas obras, rectifica mi corazón y mi obra, y guíame hacia Tu camino recto.",
+      "explanationFr": "Ô Allah, change mes mauvaises actions en bonnes œuvres, rectifie mon cœur et mon œuvre, et guide-moi vers Ton droit chemin.",
+      "explanationEn": "O Allah, change my bad deeds into good deeds, set right my heart and my work, and guide me to Your straight path.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20166.opus"
       ]
@@ -2123,8 +2695,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَرْجُو رَحْمَتَكَ، فَلَا تَحْرُمْنِي مَغْفِرَتَكَ، وَتَجَاوَزْ عَنِّي بِعَفْوِكَ وَكَرَمِكَ.",
       "latin": "Allāhumma innī arjū raḥmatak, falā taḥrimnī maghfiratak, wa tajāwaz ʿannī bi-ʿafwika wa karamik.",
       "explanationEs": "Oh Allah, espero Tu misericordia, así que no me prives de Tu perdón y pasa por alto mis faltas con Tu indulgencia y generosidad.",
+      "explanationFr": "Ô Allah, j'espère Ta miséricorde, ne me prive donc pas de Ton pardon et passe sur mes fautes par Ta clémence et Ta générosité.",
+      "explanationEn": "O Allah, I hope for Your mercy, so do not deprive me of Your forgiveness and overlook my faults with Your clemency and generosity.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20167.opus"
       ]
@@ -2134,8 +2710,12 @@ const adyaData = [
       "text": "اللَّهُمَّ ارْزُقْنِي النَّدَمَ الصَّادِقَ عَلَى الذُّنُوبِ، وَالعَزْمَ عَلَى عَدَمِ العَوْدَةِ إِلَيْهَا، وَالثَّبَاتَ عَلَى طَاعَتِكَ.",
       "latin": "Allāhummar-zuqnin-nadamaṣ-ṣādiqa ʿalad-dhunūb, wal-ʿazma ʿalā ʿadamil-ʿawdati ilayhā, wath-thabāta ʿalā ṭāʿatik.",
       "explanationEs": "¡Oh Allah! Concédeme un remordimiento sincero por mis pecados, la firme resolución de no volver a cometerlos y la constancia en Tu obediencia.",
+      "explanationFr": "Ô Allah ! Accorde-moi un remords sincère pour mes péchés, la ferme résolution de ne plus les commettre et la constance dans Ton obéissance.",
+      "explanationEn": "O Allah! Grant me sincere remorse for my sins, the firm resolve not to commit them again and steadfastness in obeying You.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20168.opus"
       ]
@@ -2145,8 +2725,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اجْعَلْ تَوْبَتِي خَالِصَةً لِوَجْهِكَ الكَرِيمِ، وَأَبْعِدْنِي عَنْ أَسْبَابِ المَعْصِيَةِ وَطُرُقِهَا.",
       "latin": "Allāhummaj-ʿal tawbatī khāliṣatan li-wajhikal-karīm, wa abʿidnī ʿan asbābil-maʿṣiyati wa ṭuruqihā.",
       "explanationEs": "Oh Allah, haz que mi arrepentimiento sea sincero por Tu Rostro Noble, y aléjame de las causas y caminos del pecado.",
+      "explanationFr": "Ô Allah, fais que mon repentir soit sincère pour Ton Noble Visage, et éloigne-moi des causes et des chemins du péché.",
+      "explanationEn": "O Allah, make my repentance sincere for Your Noble Face, and keep me away from the causes and paths of sin.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20169.opus"
       ]
@@ -2156,8 +2740,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِأَهْلِي وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، الأَحْيَاءِ مِنْهُمْ وَالأَمْوَاتِ.",
       "latin": "Allāhummagh-fir lī wa li-wālidayya wa li-ahlī wa lil-muʾminīna wal-muʾmināt, al-aḥyāʾi minhum wal-amwāt.",
       "explanationEs": "¡Oh Allah! Perdóname a mí, a mis padres, a mi familia, a los creyentes y a las creyentes, tanto a los vivos como a los fallecidos.",
+      "explanationFr": "Ô Allah ! Pardonne-moi, ainsi qu'à mes parents, à ma famille, aux croyants et aux croyantes, vivants comme défunts.",
+      "explanationEn": "O Allah! Forgive me, my parents, my family, and the believing men and women, the living and the deceased.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20170.opus"
       ]
@@ -2167,8 +2755,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اُسْتُرْ عُيُوبِي، وَآمِنْ رَوْعَاتِي، وَاغْفِرْ خَطِيئَاتِي، وَارْحَمْ ضَعْفِي.",
       "latin": "Allāhummas-tur ʿuyūbī, wa āmin rawʿātī, wagh-fir khaṭīʾātī, war-ḥam ḍaʿfī.",
       "explanationEs": "Oh Allah, oculta mis defectos, da paz a mis temores, perdona mis faltas y ten piedad de mi debilidad.",
+      "explanationFr": "Ô Allah, couvre mes défauts, apaise mes craintes, pardonne mes fautes et aie pitié de ma faiblesse.",
+      "explanationEn": "O Allah, conceal my faults, calm my fears, forgive my mistakes and have pity on my weakness.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20171.opus"
       ]
@@ -2178,8 +2770,12 @@ const adyaData = [
       "text": "اللَّهُمَّ ارْزُقْنِي حُسْنَ الظَّنِّ بِكَ، وَالرَّجَاءَ فِي رَحْمَتِكَ، وَالخَوْفَ مِنْ مَعْصِيَتِكَ.",
       "latin": "Allāhummar-zuqnī ḥusnaẓ-ẓanni bik, war-rajāʾa fī raḥmatik, wal-khawfa min maʿṣiyatik.",
       "explanationEs": "Oh Allah, concédeme tener una buena opinión de Ti, la esperanza en Tu misericordia y el temor a desobedecerte.",
+      "explanationFr": "Ô Allah, accorde-moi d'avoir bonne opinion de Toi, l'espoir en Ta miséricorde et la crainte de Te désobéir.",
+      "explanationEn": "O Allah, grant me a good opinion of You, hope in Your mercy and fear of disobeying You.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20172.opus"
       ]
@@ -2189,8 +2785,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنْ كَثُرَتْ ذُنُوبِي فَعَفْوُكَ أَعْظَمُ، وَإِنْ عَظُمَ تَقْصِيرِي فَرَحْمَتُكَ أَوْسَعُ، فَاغْفِرْ لِي وَارْحَمْنِي.",
       "latin": "Allāhumma in kathurat dhunūbī fa-ʿafwuka aʿẓam, wa in ʿaẓuma taqṣīrī fa-raḥmatuka awsaʿ, fagh-fir lī war-ḥamnī.",
       "explanationEs": "Oh Allah, si mis pecados son muchos, Tu perdón es más grandioso; y si mi negligencia es grande, Tu misericordia es más amplia, así que perdóname y ten piedad de mí.",
+      "explanationFr": "Ô Allah, si mes péchés sont nombreux, Ton pardon est plus grand ; et si ma négligence est grande, Ta miséricorde est plus vaste, pardonne-moi donc et aie pitié de moi.",
+      "explanationEn": "O Allah, if my sins are many, Your forgiveness is greater; and if my negligence is great, Your mercy is wider, so forgive me and have pity on me.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20173.opus"
       ]
@@ -2200,8 +2800,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اجْعَلْنِي مِمَّنْ إِذَا أَذْنَبَ اسْتَغْفَرَ، وَإِذَا تَابَ ثَبَتَ، وَإِذَا أُنْعِمَ عَلَيْهِ شَكَرَ.",
       "latin": "Allāhummaj-ʿalnī mimman idhā adhnaba istaghfar, wa idhā tāba thabat, wa idhā unʿima ʿalayhi shakar.",
       "explanationEs": "Oh Allah, hazme de aquellos que cuando pecan piden perdón, cuando se arrepienten se mantienen firmes y cuando se les bendice dan las gracias.",
+      "explanationFr": "Ô Allah, fais de moi l'un de ceux qui, lorsqu'ils pèchent, demandent pardon, lorsqu'ils se repentent, restent fermes, et lorsqu'ils sont comblés, remercient.",
+      "explanationEn": "O Allah, make me among those who, when they sin, ask forgiveness, when they repent, remain steadfast, and when they are blessed, give thanks.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20174.opus"
       ]
@@ -2211,8 +2815,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَتُبْ عَلَيَّ، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.",
       "latin": "Allāhummagh-fir lī war-ḥamnī wa tub ʿalayya, innaka Antat-Tawwābur-Raḥīm.",
       "explanationEs": "¡Oh Allah! Perdóname, ten misericordia de mí y acepta mi arrepentimiento. Ciertamente, Tú eres Quien acepta el arrepentimiento, el Misericordioso.",
+      "explanationFr": "Ô Allah ! Pardonne-moi, fais-moi miséricorde et accepte mon repentir. Certes, Tu es Celui qui accepte le repentir, le Miséricordieux.",
+      "explanationEn": "O Allah! Forgive me, have mercy on me and accept my repentance. Indeed, You are the Accepting of repentance, the Merciful.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20175.opus"
       ]
@@ -2222,8 +2830,12 @@ const adyaData = [
       "text": "اللَّهُمَّ طَهِّرْ قَلْبِي مِنَ الذُّنُوبِ، وَاغْفِرْ لِي تَقْصِيرِي، وَأَصْلِحْ نِيَّتِي وَعَمَلِي.",
       "latin": "Allāhumma ṭahhir qalbī minadh-dhunūb, wagh-fir lī taqṣīrī, wa aṣliḥ niyyatī wa ʿamalī.",
       "explanationEs": "Oh Allah, purifica mi corazón de los pecados, perdona mi negligencia y rectifica mi intención y mis obras.",
+      "explanationFr": "Ô Allah, purifie mon cœur des péchés, pardonne ma négligence et rectifie mon intention et mes œuvres.",
+      "explanationEn": "O Allah, purify my heart of sins, forgive my negligence and set right my intention and my deeds.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20176.opus"
       ]
@@ -2233,8 +2845,12 @@ const adyaData = [
       "text": "اللَّهُمَّ ارْزُقْنِي تَوْبَةً لَا أَرْجِعُ بَعْدَهَا إِلَى المَعْصِيَةِ، وَثَبِّتْنِي عَلَى طَاعَتِكَ مَا حَيِيتُ.",
       "latin": "Allāhummar-zuq-nī tawbatan lā arjiʿu baʿdahā ilal-maʿṣiyah, wa thabbitnī ʿalā ṭāʿatika mā ḥayītu.",
       "explanationEs": "¡Oh Allah! Concédeme un arrepentimiento tras el cual no vuelva a cometer pecados, y mantenme firme en Tu obediencia mientras viva.",
+      "explanationFr": "Ô Allah ! Accorde-moi un repentir après lequel je ne commettrai plus de péchés, et affermis-moi dans Ton obéissance tant que je vivrai.",
+      "explanationEn": "O Allah! Grant me a repentance after which I will not commit sins again, and keep me firm in Your obedience as long as I live.",
       "note": "صيغة عامة مقترحة",
       "noteEs": "Fórmula general sugerida",
+      "noteFr": "Formule générale suggérée",
+      "noteEn": "Suggested general formula",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20177.opus"
       ]
@@ -2253,6 +2869,8 @@ const adyaData = [
       explanationEs: "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 41)",
       "note": "سورة إبراهيم الآية 41",
       "noteEs": "Corán 14:41",
+      "noteFr": "Coran 14:41",
+      "noteEn": "Quran 14:41",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"]
     },
     {
@@ -2264,6 +2882,8 @@ const adyaData = [
       "explanationFr": "Seigneur, veuille leur accorder miséricorde, comme ils m’ont élevé tout petit ! (17:24) — Traduction de Fondation Montada",
       "note": "سورة الإسراء من الآية 24",
       "noteEs": "Corán 17:24 (fragmento)",
+      "noteFr": "Coran 17:24 (extrait)",
+      "noteEn": "Quran 17:24 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-024.opus"
       ]
@@ -2277,6 +2897,8 @@ const adyaData = [
       "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère, à quiconque franchira le seuil de ma demeure le cœur rempli de foi, et à l’ensemble des croyants et des croyantes. Et veuille enfoncer plus encore les mécréants dans la ruine. » (71:28) — Traduction de Rashid Maash",
       "note": "سورة نوح من الآية 28",
       "noteEs": "Corán 71:28 (fragmento)",
+      "noteFr": "Coran 71:28 (extrait)",
+      "noteEn": "Quran 71:28 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.opus"
       ]
@@ -2286,8 +2908,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِوَالِدَيَّ وَارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا. اللَّهُمَّ يَا بَاسِطَ الْيَدَيْنِ بِالْعَطَايَا، ابْسُطْ عَلَى وَالِدَيَّ مِنْ فَضْلِكَ الْعَظِيمِ وَجُودِكَ الْوَاسِعِ مَا تَشْرَحُ بِهِ صَدْرَيْهِمَا لِعِبَادَتِكَ وَطَاعَتِكَ، وَالْأُنْسِ بِكَ، وَالْعَمَلِ بِمَا يُرْضِيكَ. وَبَارِكْ لَهُمَا فِي عُمُرَيْهِمَا، وَأَغْنِهِمَا مِنْ فَضْلِكَ، وَأَعِنْهُمَا فِي حِلِّهِمَا وَتَرْحَالِهِمَا، وَذَهَابِهِمَا وَإِيَابِهِمَا. وَأَطِلْ فِي عُمُرَيْهِمَا، وَأَمْتِعْهُمَا بِالصِّحَّةِ وَالْعَافِيَةِ فِي أَبْدَانِهِمَا وَدِينِهِمَا. وَاجْعَلْ آخِرَ كَلَامِهِمَا مِنَ الدُّنْيَا: لَا إِلَهَ إِلَّا اللَّهُ، مُحَمَّدٌ رَسُولُ اللَّهِ.",
       "latin": "Allāhumma ighfir li-wālidayya warḥamhumā kamā rabbayānī ṣaghīrā. Allāhumma yā bāsiṭa al-yadayni bil-ʿaṭāyā, absuṭ ʿalā wālidayya min faḍlika al-ʿaẓīmi wa-jūdika al-wāsiʿi mā tashraḥu bihi ṣadrayhimā li-ʿibādatika wa-ṭāʿatika, wal-uns bika, wal-ʿamali bimā yurḍīka. Wa-bārik lahumā fī ʿumrayhimā, wa-aghnihimā min faḍlika, wa-aʿinhumā fī ḥillihimā wa-tarḥālihimā, wa-dhahābihimā wa-iyābihimā. Wa-aṭil fī ʿumrayhimā, wa-amtiʿhumā biṣ-ṣiḥḥati wal-ʿāfiyati fī abdānihimā wa-dīnihimā. Wajʿal ākhira kalāmihimā mina ad-dunyā: Lā ilāha illā Allāh, Muḥammadun Rasūlu Allāh.",
       "explanationEs": "¡Oh, Allah! Perdona a mis padres y ten misericordia de ellos, así como me criaron cuando era pequeño.\n\n¡Oh, Allah! Tú, que extiendes Tus manos con generosidad y dádivas, concede a mis padres de Tu inmenso favor y de Tu ilimitada generosidad aquello que ensanche sus corazones para adorarte, obedecerte, encontrar consuelo en Ti y obrar de manera que estés complacido con ellos.\n\nBendice sus vidas, enriquécelos con Tu favor y ayúdalos en sus desplazamientos, viajes, idas y regresos. Prolonga sus vidas y concédeles salud y bienestar en sus cuerpos y en su religión.\n\nY haz que sus últimas palabras en este mundo sean: «No hay divinidad digna de adoración excepto Allah; Muhammad es el Mensajero de Allah».",
+      "explanationFr": "Ô Allah ! Pardonne à mes parents et fais-leur miséricorde, comme ils m'ont élevé lorsque j'étais petit.\n\nÔ Allah ! Toi qui étends Tes mains avec générosité et dons, accorde à mes parents, de Ta grande grâce et de Ta générosité illimitée, ce qui élargisse leurs cœurs pour T'adorer, T'obéir, trouver réconfort en Toi et agir de manière à ce que Tu sois satisfait d'eux.\n\nBénis leurs vies, enrichis-les par Ta grâce et assiste-les dans leurs déplacements, voyages, allées et venues. Prolonge leurs vies et accorde-leur santé et bien-être dans leur corps et dans leur religion.\n\nEt fais que leurs dernières paroles en ce monde soient : « Il n'y a de divinité digne d'adoration qu'Allah ; Muhammad est le Messager d'Allah ».",
+      "explanationEn": "O Allah! Forgive my parents and have mercy on them, as they raised me when I was small.\n\nO Allah! You who extend Your hands with generosity and gifts, grant my parents from Your immense favour and Your boundless generosity what will expand their hearts to worship You, obey You, find comfort in You and act in a way with which You are pleased with them.\n\nBless their lives, enrich them with Your favour and help them in their movements, journeys, comings and goings. Prolong their lives and grant them health and well-being in their bodies and in their religion.\n\nAnd make their last words in this world be: “There is no deity worthy of worship except Allah; Muhammad is the Messenger of Allah.”",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20181.opus"
       ]
@@ -2297,8 +2923,12 @@ const adyaData = [
       "text": "اللَّهُمَّ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ، نَدْعُوكَ بِاسْمِكَ الْأَعْظَمِ الَّذِي إِذَا دُعِيتَ بِهِ أَجَبْتَ، أَنْ تَبْسُطَ عَلَى وَالِدَيَّ مِنْ بَرَكَاتِكَ وَرَحْمَتِكَ وَرِزْقِكَ. اللَّهُمَّ أَلْبِسْهُمَا الْعَافِيَةَ، وَاخْتِمْ لَهُمَا بِالْمَغْفِرَةِ، حَتَّى لَا تَضُرَّهُمَا ذُنُوبُهُمَا. اللَّهُمَّ اكْفِهِمَا كُلَّ هَوْلٍ دُونَ الْجَنَّةِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
       "latin": "Allāhumma yā dhal-jalāli wal-ikrām, yā Ḥayyu yā Qayyūm, nadʿūka bi-smika al-aʿẓami alladhī idhā duʿīta bihi ajabta, an tabsuṭa ʿalā wālidayya min barakātika wa-raḥmatika wa-rizqika. Allāhumma albis-humā al-ʿāfiyata, wakhtim lahumā bil-maghfirati, ḥattā lā taḍurrahumā dhunūbuhumā. Allāhumma ikfihimā kulla hawlin dūna al-jannati, bi-raḥmatika yā arḥama ar-rāḥimīn.",
       "explanationEs": "¡Oh, Allah, Dueño de la Majestad y la Generosidad! ¡Oh, Viviente, Sustentador de toda existencia! Te invocamos por Tu Nombre Supremo, por el cual, cuando se Te invoca, respondes, para que concedas a mis padres abundancia de Tus bendiciones, misericordia y provisión.\n\n¡Oh, Allah! Cúbrelos con salud y bienestar, y concede que sus vidas culminen con Tu perdón, de modo que sus pecados no les perjudiquen.\n\n¡Oh, Allah! Protégelos de todo terror y dificultad antes de alcanzar el Paraíso, por Tu misericordia, ¡Oh, el Más Misericordioso de quienes muestran misericordia!",
+      "explanationFr": "Ô Allah, Maître de la Majesté et de la Générosité ! Ô Vivant, Subsistant par Lui-même, qui soutiens toute existence ! Nous T'invoquons par Ton Nom Suprême, par lequel, lorsqu'on T'invoque, Tu réponds, afin que Tu accordes à mes parents l'abondance de Tes bénédictions, de Ta miséricorde et de Ta provision.\n\nÔ Allah ! Couvre-les de santé et de bien-être, et fais que leurs vies s'achèvent par Ton pardon, de sorte que leurs péchés ne leur nuisent pas.\n\nÔ Allah ! Protège-les de toute terreur et de toute difficulté avant qu'ils atteignent le Paradis, par Ta miséricorde, ô le Plus Miséricordieux de ceux qui font miséricorde !",
+      "explanationEn": "O Allah, Owner of Majesty and Generosity! O Ever-Living, Sustainer of all existence! We call upon You by Your Supreme Name, by which, when You are called upon, You respond, that You grant my parents an abundance of Your blessings, mercy and provision.\n\nO Allah! Cover them with health and well-being, and let their lives end with Your forgiveness, so that their sins do not harm them.\n\nO Allah! Protect them from every terror and hardship before they reach Paradise, by Your mercy, O Most Merciful of those who show mercy!",
       "note": "دعاء البركة والعافية باسم الله الأعظم",
       "noteEs": "Súplica de bendición y bienestar por el Nombre Supremo de Allah",
+      "noteFr": "Invocation de bénédiction et de bien-être par le Nom Suprême d’Allah",
+      "noteEn": "Supplication for blessing and well-being by Allah’s Greatest Name",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20182.opus"
       ]
@@ -2308,8 +2938,12 @@ const adyaData = [
       "text": "اللَّهُمَّ ارْزُقْ وَالِدَيَّ عَيْشًا قَارًّا، وَرِزْقًا دَارًّا، وَعَمَلًا بَارًّا، اللَّهُمَّ ارْزُقْهُمَا الجَنَّةَ وَمَا يُقَرِّبُهُمَا إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَبَاعِدْ بَيْنَهُمَا وَبَيْنَ النَّارِ وَبَيْنَ مَا يُقَرِّبُهُمَا إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ.",
       "latin": "Allāhummar-zuq wālidayya ʿayshan qārran, wa rizqan dārran, wa ʿamalan bārran. Allāhummar-zuqhumal-jannata wa mā yuqarribuhumā ilayhā min qawlin aw ʿamal, wa bāʿid baynahumā wa baynan-nāri wa bayna mā yuqarribuhumā ilayhā min qawlin aw ʿamal.",
       "explanationEs": "¡Oh Allah! Concédeles a mis padres una vida tranquila, un sustento abundante y obras piadosas. Concédeles el Paraíso y todo aquello que los acerque a él, ya sean palabras o acciones. Aléjalos del Fuego y de todo aquello que los acerque a él, ya sean palabras o acciones.",
+      "explanationFr": "Ô Allah ! Accorde à mes parents une vie paisible, une subsistance abondante et des œuvres pieuses. Accorde-leur le Paradis et tout ce qui en rapproche, qu'il s'agisse de paroles ou d'actes. Éloigne-les du Feu et de tout ce qui en rapproche, qu'il s'agisse de paroles ou d'actes.",
+      "explanationEn": "O Allah! Grant my parents a peaceful life, abundant provision and pious deeds. Grant them Paradise and everything that brings them closer to it, whether words or deeds. Keep them away from the Fire and everything that brings them closer to it, whether words or deeds.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20183.opus"
       ]
@@ -2319,8 +2953,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اجْعَلْ وَالِدَيَّ مِنَ الذَّاكِرِينَ لَكَ، الشَّاكِرِينَ لَكَ، الطَّائِعِينَ لَكَ. اللَّهُمَّ أَسْعِدْهُمَا بِتَقْوَاكَ.",
       "latin": "Allāhumma ijʿal wālidayya mina adh-dhākirīna laka, ash-shākirīna laka, aṭ-ṭāʾiʿīna laka. Allāhumma asʿidhumā bi-taqwāka.",
       "explanationEs": "¡Oh, Allah! Haz que mis padres estén entre quienes Te recuerdan, Te agradecen y Te obedecen. ¡Oh, Allah! Concédeles la felicidad por medio de su temor reverencial y su devoción hacia Ti.",
+      "explanationFr": "Ô Allah ! Fais que mes parents soient parmi ceux qui Te mentionnent, Te remercient et T'obéissent. Ô Allah ! Accorde-leur le bonheur par leur crainte révérencielle et leur dévotion envers Toi.",
+      "explanationEn": "O Allah! Make my parents among those who remember You, thank You and obey You. O Allah! Grant them happiness through their reverential fear and devotion to You.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20184.opus"
       ]
@@ -2330,8 +2968,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اجْعَلْ أَوْقَاتَهُمَا بِذِكْرِكَ مَعْمُورَةً. اللَّهُمَّ تَقَبَّلْ تَوْبَتَهُمَا، وَأَجِبْ دَعْوَتَهُمَا. اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ أَنْ تَرُدَّهُمَا إِلَى أَرْذَلِ الْعُمُرِ. اللَّهُمَّ اخْتِمْ بِالْحَسَنَاتِ أَعْمَالَهُمَا، وَاجْعَلْ أُمِّي وَأَبِي مِنَ السَّبْعِينَ أَلْفًا الَّذِينَ يَدْخُلُونَ الْجَنَّةَ بِغَيْرِ حِسَابٍ وَلَا عَذَابٍ.",
       "latin": "Allāhumma ijʿal awqātahumā bi-dhikrika maʿmūrah. Allāhumma taqabbal tawbatahumā, wa-ajib daʿwatahumā. Allāhumma innā naʿūdhu bika min an taruddahumā ilā ardhali al-ʿumur. Allāhumma ikhtim bil-ḥasanāti aʿmālahumā, wajʿal ummī wa-abī mina as-sabʿīna alfan alladhīna yadkhulūna al-jannata bi-ghayri ḥisābin wa-lā ʿadhāb.",
       "explanationEs": "¡Oh, Allah! Llena sus momentos con Tu recuerdo.\n\n¡Oh, Allah! Acepta su arrepentimiento y responde a sus súplicas.\n\n¡Oh, Allah! Nos refugiamos en Ti de que lleguen a la etapa más débil y avanzada de la vejez.\n\n¡Oh, Allah! Haz que sus obras culminen con buenas acciones, e incluye a mi madre y a mi padre entre los setenta mil que entrarán en el Paraíso sin rendir cuentas ni recibir castigo.",
+      "explanationFr": "Ô Allah ! Remplis leurs moments de Ton rappel.\n\nÔ Allah ! Accepte leur repentir et exauce leurs invocations.\n\nÔ Allah ! Nous cherchons refuge auprès de Toi pour qu'ils n'atteignent pas l'étape la plus faible et la plus avancée de la vieillesse.\n\nÔ Allah ! Fais que leurs œuvres s'achèvent par de bonnes actions, et inclus ma mère et mon père parmi les soixante-dix mille qui entreront au Paradis sans rendre de comptes ni subir de châtiment.",
+      "explanationEn": "O Allah! Fill their moments with Your remembrance.\n\nO Allah! Accept their repentance and answer their supplications.\n\nO Allah! We seek refuge in You from their reaching the weakest and most advanced stage of old age.\n\nO Allah! Let their deeds end with good actions, and include my mother and my father among the seventy thousand who will enter Paradise without reckoning or punishment.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20185.opus"
       ]
@@ -2341,8 +2983,12 @@ const adyaData = [
       "text": "اللَّهُمَّ احْفَظْ لِي أُمِّي وَأَبِي وَلَا تُرِنِي فِيهِمَا أَيَّ مَكْرُوهٍ.",
       "latin": "Allāhummaḥ-faẓ lī ummī wa abī wa lā turinī fīhimā ayya makrūh.",
       "explanationEs": "Oh Allah, protege a mi madre y a mi padre y no me muestres ningún mal en ellos.",
+      "explanationFr": "Ô Allah, protège ma mère et mon père et ne me montre en eux aucun mal.",
+      "explanationEn": "O Allah, protect my mother and my father and do not show me any harm in them.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20186.opus"
       ]
@@ -2352,8 +2998,12 @@ const adyaData = [
       "text": "اللَّهُمَّ زِدْهُمَا عُمُرًا وَعَافِيَةً، وَأَبْعِدْ عَنْهُمَا مَتَاعِبَ الدُّنْيَا وَلَا تُذِقْهُمَا دُمُوعَ الضِّيقِ، اللَّهُمَّ أَرِحْ قَلْبَيْهِمَا رَاحَةً وَاسِعَةً، وَأَسْعِدْهُمَا سَعَادَةً لَا تَفْنَى وَلَا تَزُولُ.",
       "latin": "Allāhumma zid-humā ʿumran wa ʿāfiyah, wa abʿid ʿanhumā matāʿibad-dunyā wa lā tudhiqhumā dumūʿaḍ-ḍīq, Allāhumma ariḥ qalbayhimā rāḥatan wāsiʿah, wa asʿid-humā saʿādatan lā tafnā wa lā tazūl.",
       "explanationEs": "Oh Allah, auméntales vida y salud, aléjalos de las fatigas del mundo, y del suplicio de las lágrimas de angustia. Oh Allah, da a sus corazones un descanso amplio y concédeles felicidad eterna.",
+      "explanationFr": "Ô Allah, accrois leur vie et leur santé, éloigne-les des fatigues du monde et du supplice des larmes d'angoisse. Ô Allah, accorde à leurs cœurs un vaste repos et donne-leur un bonheur éternel.",
+      "explanationEn": "O Allah, increase their life and health, keep them away from the weariness of the world and the torment of tears of anguish. O Allah, give their hearts ample rest and grant them eternal happiness.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20187.opus"
       ]
@@ -2363,8 +3013,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْتَوْدِعُكَ مَبْسَمَ أَبِي وَقَلْبَ أُمِّي وَفَرْحَتَهُمَا، اللَّهُمَّ إِنِّي اسْتَوْدَعْتُكَ أَغْلَى مَا أَمْلِكُ فَاحْفَظْهُمَا بِعَيْنِكَ الَّتِي لَا تَنَامُ، وَأَبْعِدْ عَنْ وَالِدَيَّ ثِقْلَ الحَيَاةِ وَمُرَّهَا.",
       "latin": "Allāhumma innī astawdiʿuka mabsama abī wa qalba ummī wa farḥatahumā, Allāhumma innī istawdaʿtuka aghlā mā amliku faḥfaẓhumā bi-ʿaynikal-latī lā tanām, wa abʿid ʿan wālidayya thiqlal-ḥayāti wa murrahā.",
       "explanationEs": "¡Oh Allah! Te encomiendo la sonrisa de mi padre, el corazón de mi madre y la felicidad de ambos. Te encomiendo lo más preciado que poseo. Protégelos bajo Tu mirada, que nunca duerme, y aparta de mis padres el peso y la amargura de la vida.",
+      "explanationFr": "Ô Allah ! Je Te confie le sourire de mon père, le cœur de ma mère et le bonheur des deux. Je Te confie ce que je possède de plus précieux. Protège-les sous Ton regard qui ne dort jamais, et écarte de mes parents le poids et l'amertume de la vie.",
+      "explanationEn": "O Allah! I entrust to You my father's smile, my mother's heart and the happiness of both. I entrust to You the most precious thing I own. Protect them under Your gaze, which never sleeps, and remove from my parents the weight and bitterness of life.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20188.opus"
       ]
@@ -2374,8 +3028,12 @@ const adyaData = [
       "text": "اللَّهُمَّ احْفَظْ قَلْبَيْهِمَا، وَصِحَّتَهُمَا، وَعَافِيَتَهُمَا، وَأَطِلْ فِي عُمُرَيْهِمَا، وَاحْفَظْهُمَا يَا رَبِّ، بِعَيْنِكَ الَّتِي لَا تَنَامُ.",
       "latin": "Allāhumma iḥfaẓ qalbayhimā, wa-ṣiḥḥatahumā, wa-ʿāfiyatahumā, wa-aṭil fī ʿumrayhimā, wa-iḥfaẓhumā yā Rabbi, bi-ʿaynika allatī lā tanām.",
       "explanationEs": "¡Oh, Allah! Protege sus corazones, su salud y su bienestar. Prolonga sus vidas y protégelos, Señor mío, bajo Tu mirada protectora que nunca duerme.",
+      "explanationFr": "Ô Allah ! Protège leurs cœurs, leur santé et leur bien-être. Prolonge leurs vies et protège-les, mon Seigneur, sous Ton regard protecteur qui ne dort jamais.",
+      "explanationEn": "O Allah! Protect their hearts, their health and their well-being. Prolong their lives and protect them, my Lord, under Your protective gaze that never sleeps.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20189.opus"
       ]
@@ -2385,8 +3043,12 @@ const adyaData = [
       "text": "اللَّهُمَّ زِدْ أُمِّي وَأَبِي مَكَانَةً حِينَ يَرْكَعَانِ، وَزِدْهُمَا مَحَبَّةً حِينَ يَرْفَعَانِ، وَزِدْهُمَا إِخْلَاصًا حِينَ يَسْجُدَانِ، وَزِدْهُمَا تَوْفِيقًا وَتَيْسِيرًا، وَلَا تَحْرِمْهُمَا مِنْ جَنَّتِكَ.",
       "latin": "Allāhumma zid ummī wa-abī makānatan ḥīna yarkaʿāni, wa-zidhumā maḥabbatan ḥīna yarfaʿāni, wa-zidhumā ikhlāṣan ḥīna yasjudāni, wa-zidhumā tawfīqan wa-taysīran, wa-lā taḥrimhumā min jannatika.",
       "explanationEs": "¡Oh Allah! Aumenta la posición de mi madre y de mi padre cuando se inclinen en la oración, aumenta su amor cuando se incorporen de la inclinación, aumenta su sinceridad cuando se postren y concédeles éxito y facilidad. No los prives de Tu Paraíso.",
+      "explanationFr": "Ô Allah ! Élève le rang de ma mère et de mon père lorsqu'ils s'inclinent dans la prière, accrois leur amour lorsqu'ils se relèvent de l'inclinaison, accrois leur sincérité lorsqu'ils se prosternent, et accorde-leur la réussite et la facilité. Ne les prive pas de Ton Paradis.",
+      "explanationEn": "O Allah! Raise the rank of my mother and my father when they bow in prayer, increase their love when they rise from bowing, increase their sincerity when they prostrate, and grant them success and ease. Do not deprive them of Your Paradise.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20190.opus"
       ]
@@ -2396,8 +3058,12 @@ const adyaData = [
       "text": "اللَّهُمَّ احْفَظْ لِي أُمِّي وَأَبِي أَيْنَمَا حَلَّتْ خُطَاهُمَا، اللَّهُمَّ إِنِّي أَسْتَوْدِعُكَ حَيَاتَهُمَا وَصِحَّتَهُمَا وَسَعَادَتَهُمَا، فَعِنْدَكَ يَا رَبِّ لَا تَضِيعُ الْوَدَائِعُ.",
       "latin": "Allāhumma iḥfaẓ lī ummī wa-abī aynamā ḥallat khuṭāhumā. Allāhumma innī astawdiʿuka ḥayātahumā wa-ṣiḥḥatahumā wa-saʿādatahumā, fa-ʿindaka yā Rabbi lā taḍīʿu al-wadāʾiʿ.",
       "explanationEs": "¡Oh, Allah! Protege a mi madre y a mi padre allá donde los lleven sus pasos. ¡Oh, Allah! Te confío sus vidas, su salud y su felicidad, pues junto a Ti, Señor mío, nada de lo que se confía se pierde.",
+      "explanationFr": "Ô Allah ! Protège ma mère et mon père où que leurs pas les mènent. Ô Allah ! Je Te confie leurs vies, leur santé et leur bonheur, car auprès de Toi, mon Seigneur, rien de ce qui est confié ne se perd.",
+      "explanationEn": "O Allah! Protect my mother and my father wherever their steps take them. O Allah! I entrust to You their lives, their health and their happiness, for with You, my Lord, nothing that is entrusted is lost.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20191.opus"
       ]
@@ -2407,8 +3073,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي اسْتَوْدَعْتُكَ مَنْ هُمْ أَعَزُّ عَلَيَّ مِنْ نَفْسِي، اللَّهُمَّ احْفَظْ لِي أُمِّي وَأَبِي، وَارْزُقْهُمَا فَوْقَ عُمُرِهِمَا عُمُرًا، وَفَوْقَ عَافِيَتِهِمَا عَافِيَةً.",
       "latin": "Allāhumma innī istawdaʿtuka man hum aʿazzu ʿalayya min nafsī, Allāhummaḥfaẓ lī ummī wa abī warzuqhumā fawqa ʿumrihimā ʿumran wa fawqa ʿāfiyatihimā ʿāfiyah.",
       "explanationEs": "Oh Allah, Te he confiado a quienes son más caros para mí que mi propia vida. Protégelos y concédeles más vida sobre su vida y más salud sobre su salud.",
+      "explanationFr": "Ô Allah, je Te confie ceux qui me sont plus chers que ma propre vie. Protège-les et accorde-leur plus de vie sur leur vie et plus de santé sur leur santé.",
+      "explanationEn": "O Allah, I have entrusted to You those who are dearer to me than my own life. Protect them and grant them more life upon their life and more health upon their health.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20192.opus"
       ]
@@ -2418,8 +3088,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي اسْتَوْدَعْتُكَ قَلْبَ أُمِّي وَقَلْبَ أَبِي مِنْ كُلِّ ذَرَّةِ أَلَمٍ.",
       "latin": "Allāhumma innī istawdaʿtuka qalba ummī wa qalba abī min kulli dharrati alam.",
       "explanationEs": "¡Oh Allah! Te encomiendo el corazón de mi madre y el de mi padre. Protégelos de cualquier dolor, por pequeño que sea.",
+      "explanationFr": "Ô Allah ! Je Te confie le cœur de ma mère et celui de mon père. Protège-les de toute douleur, si petite soit-elle.",
+      "explanationEn": "O Allah! I entrust to You the heart of my mother and that of my father. Protect them from any pain, however small.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20193.opus"
       ]
@@ -2429,8 +3103,12 @@ const adyaData = [
       "text": "اللَّهُمَّ رَاحَةً وَسَعَادَةً تُلَامِسُ قَلْبَ أُمِّي، وَرَحْمَةً وَمَغْفِرَةً تُلَامِسُ رُوحَ أَبِي.",
       "latin": "Allāhumma rāḥatan wa saʿādatan tulāmisu qalba ummī, wa raḥmatan wa maghfiratan tulāmisu rūḥa abī.",
       "explanationEs": "Oh Allah, concede paz y felicidad que rocen el corazón de mi madre, y misericordia y perdón que rocen el alma de mi padre.",
+      "explanationFr": "Ô Allah, accorde la paix et le bonheur qui effleurent le cœur de ma mère, et la miséricorde et le pardon qui effleurent l'âme de mon père.",
+      "explanationEn": "O Allah, grant peace and happiness that touch the heart of my mother, and mercy and forgiveness that touch the soul of my father.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20194.opus"
       ]
@@ -2440,8 +3118,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنَّكَ كَرِيمٌ عَفُوٌّ تُحِبُّ العَفْوَ فَاعْفُ عَنْ وَالِدَيَّ.",
       "latin": "Allāhumma innaka karīmun ʿafuwwun tuḥibbul-ʿafwa faʿfu ʿan wālidayya.",
       "explanationEs": "Oh Allah, Tú eres Generoso, Indulgente y amas el perdón, así que perdona a mis padres.",
+      "explanationFr": "Ô Allah, Tu es Généreux, Clément et Tu aimes le pardon, pardonne donc à mes parents.",
+      "explanationEn": "O Allah, You are Generous, Forbearing and You love pardon, so forgive my parents.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20195.opus"
       ]
@@ -2451,8 +3133,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِوَالِدَيَّ جَمِيعَ مَا مَضَى مِنْ ذُنُوبِهِمَا، وَاعْصِمْهُمَا فِيمَا بَقِيَ مِنْ عُمُرِهِمَا، وَارْزُقْهُمَا عَمَلًا زَكِيًّا تَرْضَى بِهِ عَنْهُمَا.",
       "latin": "Allāhummagh-fir li-wālidayya jamīʿa mā maḍā min dhunūbihimā, waʿṣimhumā fīmā baqiya min ʿumrihimā, warzuqhumā ʿamalan zakiyyan tarḍā bihī ʿanhumā.",
       "explanationEs": "Oh Allah, perdona a mis padres todos sus pecados pasados, protégelos en lo que queda de sus vidas y concédeles una obra pura con la que estés complacido.",
+      "explanationFr": "Ô Allah, pardonne à mes parents tous leurs péchés passés, protège-les pour le reste de leurs vies et accorde-leur une œuvre pure qui Te satisfasse.",
+      "explanationEn": "O Allah, forgive my parents all their past sins, protect them for the rest of their lives and grant them a pure deed with which You are pleased.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20196.opus"
       ]
@@ -2462,8 +3148,12 @@ const adyaData = [
       "text": "اللَّهُمَّ لَا تَجْعَلْ لَهُمَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا لَهُمَا فِيهَا صَلَاحٌ إِلَّا قَضَيْتَهَا.",
       "latin": "Allāhumma lā tajʿal lahumā dhanban illā ghafartah, wa lā hamman illā farrajtah, wa lā ḥājatan min ḥawāʾijid-dunyā lahumā fīhā ṣalāḥun illā qaḍaytah.",
       "explanationEs": "Oh Allah, no dejes ningún pecado de ellos sin perdonar, ni preocupación suya sin aliviar, ni necesidad mundana que les convenga sin satisfacer.",
+      "explanationFr": "Ô Allah, ne laisse aucun de leurs péchés sans pardon, aucun de leurs soucis sans soulagement, ni aucun besoin de ce monde qui leur convienne sans être satisfait.",
+      "explanationEn": "O Allah, do not leave any of their sins unforgiven, any of their worries unrelieved, or any worldly need that suits them unmet.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20197.opus"
       ]
@@ -2473,8 +3163,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِوَالِدَيَّ وَارْحَمْهُمَا، وَتَجَاوَزْ عَنْهُمَا. اللَّهُمَّ اجْعَلْنَا مِنْ أَحَبِّ النَّاسِ إِلَيْهِمَا، وَمِنْ أَقْرَبِ الْأَبْنَاءِ لَهُمَا، وَأَكْرِمْنَا بِحُسْنِ السُّؤَالِ عَنْهُمَا، وَالْحِرْصِ عَلَيْهِمَا. اللَّهُمَّ لَا تُشْغِلْنَا عَنْهُمَا، لَا بِمَالٍ، وَلَا بِزَوْجَاتٍ، وَلَا بِأَوْلَادٍ. اللَّهُمَّ ارْزُقْنَا بِرَّهُمَا فِي حَيَاتِهِمَا وَبَعْدَ وَفَاتِهِمَا.",
       "latin": "Allāhumma ighfir li-wālidayya wa-rḥamhumā, wa-tajāwaz ʿanhumā. Allāhumma ijʿalnā min aḥabbi an-nāsi ilayhimā, wa-min aqrabi al-abnāʾi lahumā, wa-akrimnā bi-ḥusni as-suʾāli ʿanhumā, wa-l-ḥirṣi ʿalayhimā. Allāhumma lā tushghilnā ʿanhumā, lā bi-mālin, wa-lā bi-zawjātin, wa-lā bi-awlādin. Allāhumma-rzuqnā birrahumā fī ḥayātihimā wa-baʿda wafātihimā.",
       "explanationEs": "¡Oh, Allah! Perdona a mis padres, ten misericordia de ellos y absuélvelos. ¡Oh, Allah! Haz que seamos de las personas más queridas para ellos y de los hijos que más cerca estén de sus corazones. Hónranos permitiéndonos preguntar por ellos con cariño y preocuparnos por su bienestar. ¡Oh, Allah! No permitas que nada nos distraiga de ellos, ni el dinero, ni los cónyuges, ni los hijos. ¡Oh, Allah! Concédenos la virtud de tratarlos con bondad y honrarlos durante sus vidas y después de su fallecimiento.",
+      "explanationFr": "Ô Allah ! Pardonne à mes parents, fais-leur miséricorde et absous-les. Ô Allah ! Fais que nous soyons parmi les personnes les plus chères à leurs yeux et parmi les enfants les plus proches de leurs cœurs. Honore-nous en nous permettant de prendre de leurs nouvelles avec affection et de nous soucier de leur bien-être. Ô Allah ! Ne permets pas que quoi que ce soit nous détourne d'eux, ni l'argent, ni les conjoints, ni les enfants. Ô Allah ! Accorde-nous la vertu de les traiter avec bonté et de les honorer durant leur vie et après leur décès.",
+      "explanationEn": "O Allah! Forgive my parents, have mercy on them and absolve them. O Allah! Make us among the dearest people to them and the children closest to their hearts. Honour us by allowing us to ask after them with affection and to care for their well-being. O Allah! Do not let anything distract us from them, neither money, nor spouses, nor children. O Allah! Grant us the virtue of treating them with kindness and honouring them during their lives and after their passing.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20198.opus"
       ]
@@ -2484,8 +3178,12 @@ const adyaData = [
       "text": "اللَّهُمَّ لَا تَحْرِمْهُمَا سَعَةَ رَحْمَتِكَ، وَشُمُولَ عَافِيَتِكَ، وَجَزِيلَ عَطَائِكَ، وَلَا تَمْنَعْ عَنْهُمَا مَوَاهِبَكَ لِسُوءِ مَا عِنْدَهُمَا، وَلَا تَصْرِفْ وَجْهَكَ الْكَرِيمَ عَنْهُمَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
       "latin": "Allāhumma lā taḥrimhumā saʿata raḥmatik, wa shumūla ʿāfiyatik, wa jazīla ʿaṭāʾik, wa lā tamnaʿ ʿanhumā mawāhibaka li-sūʾi mā ʿindahumā, wa lā taṣrif wajhakal-karīma ʿanhumā bi-raḥmatika yā Arḥamar-rāḥimīn.",
       "explanationEs": "«Oh Allah, no los prives de la amplitud de Tu misericordia, de la plenitud de Tu bienestar ni de la abundancia de Tu concesión; no les niegues Tus dones por el mal que pueda haber en ellos, y no apartes de ellos Tu Noble Rostro, por Tu misericordia, ¡Oh el más Misericordioso de los misericordiosos!».",
+      "explanationFr": "« Ô Allah, ne les prive pas de l'ampleur de Ta miséricorde, de la plénitude de Ton bien-être ni de l'abondance de Ton don ; ne leur refuse pas Tes dons à cause du mal qui pourrait se trouver en eux, et n'écarte pas d'eux Ton Noble Visage, par Ta miséricorde, ô le plus Miséricordieux des miséricordieux ! »",
+      "explanationEn": "“O Allah, do not deprive them of the breadth of Your mercy, the fullness of Your well-being or the abundance of Your giving; do not withhold Your gifts from them because of any evil that may be in them, and do not turn Your Noble Face away from them, by Your mercy, O Most Merciful of the merciful!”",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20199.opus"
       ]
@@ -2495,8 +3193,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لِوَالِدَيْنَا، وَارْحَمْهُمَا، وَتَجَاوَزْ عَنْهُمَا أَحْيَاءً وَأَمْوَاتًا.",
       "latin": "Allāhummagh-fir li-wālidaynā war-ḥamhumā wa tajāwaz ʿanhumā aḥyāʾan wa amwātā.",
       "explanationEs": "Oh Allah, perdona a nuestros padres, ten misericordia de ellos y pasa por alto sus faltas, tanto en vida como después de su muerte.",
+      "explanationFr": "Ô Allah, pardonne à nos parents, fais-leur miséricorde et passe sur leurs fautes, de leur vivant comme après leur mort.",
+      "explanationEn": "O Allah, forgive our parents, have mercy on them and overlook their faults, both in life and after their death.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20200.opus"
       ]
@@ -2506,8 +3208,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اغْفِرْ لَهُمَا، وَعَافِهِمَا، وَاعْفُ عَنْهُمَا، وَنَقِّهِمَا مِنَ الذُّنُوبِ وَالخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ.",
       "latin": "Allāhummagh-fir lahumā, wa ʿāfihimā, waʿfu ʿanhumā, wa naqqihimā minadh-dhunūbi wal-khaṭāyā kamā yunaqqāth-thawbul-abyaḍu minad-danas.",
       "explanationEs": "Oh Allah, perdónalos, concédeles salud, absuélvelos y purifícalos de los pecados y faltas como se limpia el vestido blanco de la suciedad.",
+      "explanationFr": "Ô Allah, pardonne-leur, accorde-leur la santé, absous-les et purifie-les des péchés et des fautes comme on nettoie le vêtement blanc de la saleté.",
+      "explanationEn": "O Allah, forgive them, grant them health, absolve them and cleanse them of sins and faults as a white garment is cleansed of dirt.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20201.opus"
       ]
@@ -2517,8 +3223,12 @@ const adyaData = [
       "text": "اللَّهُمَّ أَجْزِهِمَا عَنِ الإِحْسَانِ إِحْسَانًا، وَعَنِ الإِسَاءَةِ عَفْوًا وَغُفْرَانًا.",
       "latin": "Allāhumma ijzihimā ʿanil-iḥsāni iḥsānan, wa ʿanil-isāʾati ʿafwan wa ghufrānā.",
       "explanationEs": "Oh Allah, recompensa su bondad con más bondad, y sus faltas con perdón y absolución.",
+      "explanationFr": "Ô Allah, récompense leur bonté par plus de bonté, et leurs fautes par le pardon et l'absolution.",
+      "explanationEn": "O Allah, reward their kindness with more kindness, and their faults with forgiveness and absolution.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20202.opus"
       ]
@@ -2528,8 +3238,12 @@ const adyaData = [
       "text": "يَا حَيُّ يَا قَيُّومُ، يَا نُورُ يَا قُدُّوسُ، يَا حَيُّ يَا اللَّهُ، يَا رَحْمَنُ، اغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تَحُلُّ النِّقَمَ، وَاغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تُورِثُ النَّدَمَ، وَاغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تَحْبِسُ الرِّزْقَ، وَاغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تَهْتِكُ الْعِصَمَ، وَاغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تَقْطَعُ الرَّجَاءَ، وَاغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تُعَجِّلُ الْفَنَاءَ، وَاغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تَرُدُّ الدُّعَاءَ، وَاغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تُمْسِكُ غَيْثَ السَّمَاءِ، وَاغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تُظْلِمُ الْقُلُوبَ، وَاغْفِرْ لَهُمَا الذُّنُوبَ الَّتِي تَكْشِفُ الْغِطَاءَ.\n\nاللَّهُمَّ إِنِّي أَسْأَلُكَ، يَا فَارِجَ الْهَمِّ، يَا كَاشِفَ الْغَمِّ، يَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّ، يَا رَحْمَنَ الدُّنْيَا وَالْآخِرَةِ وَرَحِيمَهُمَا، أَنْ تَرْحَمَهُمَا بِرَحْمَةٍ مِنْ عِنْدِكَ، تُغْنِيهِمَا بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ، يَا أَرْحَمَ الرَّاحِمِينَ.",
       "latin": "Yā Ḥayyu, yā Qayyūm, yā Nūru, yā Quddūs, yā Ḥayyu, yā Allāh, yā Raḥmān. Ighfir lahumā adh-dhunūba allatī taḥullu an-niqama, wa-ighfir lahumā adh-dhunūba allatī tūrithu an-nadama, wa-ighfir lahumā adh-dhunūba allatī taḥbisu ar-rizqa, wa-ighfir lahumā adh-dhunūba allatī tahtiku al-ʿiṣama, wa-ighfir lahumā adh-dhunūba allatī taqṭaʿu ar-rajāʾa, wa-ighfir lahumā adh-dhunūba allatī tuʿajjilu al-fanāʾa, wa-ighfir lahumā adh-dhunūba allatī taruddu ad-duʿāʾa, wa-ighfir lahumā adh-dhunūba allatī tumsiku ghaytha as-samāʾi, wa-ighfir lahumā adh-dhunūba allatī tuẓlimu al-qulūba, wa-ighfir lahumā adh-dhunūba allatī takshifu al-ghiṭāʾa.\n\nAllāhumma innī asʾaluka, yā fārija al-hammi, yā kāshifa al-ghammi, yā mujība daʿwati al-muḍṭarri, yā Raḥmāna ad-dunyā wa-al-ākhirati wa-Raḥīmahumā, an tarḥamahumā bi-raḥmatin min ʿindika, tughnīhimā bihā ʿan raḥmati man siwāk, yā arḥama ar-rāḥimīn.",
       "explanationEs": "¡Oh, Viviente, Sustentador de toda existencia! ¡Oh, Luz, Santísimo! ¡Oh, Allah, el Viviente y el Misericordioso!\n\nPerdona a mis padres los pecados que atraen las calamidades, los que provocan arrepentimiento, los que retienen el sustento, los que quebrantan las protecciones, los que hacen perder la esperanza, los que aceleran el final de la vida, los que hacen que las súplicas sean rechazadas, los que retienen la lluvia del cielo, los que oscurecen los corazones y los que dejan al descubierto lo que estaba oculto.\n\n¡Oh, Allah! Te suplico a Ti, que alivias las preocupaciones, apartas las angustias y respondes a las súplicas de quienes se encuentran en extrema necesidad. Tú eres el Misericordioso en esta vida y en la otra, y el Compasivo en ambas. Te pido que tengas misericordia de mis padres con una misericordia procedente de Ti, tan inmensa que no necesiten la misericordia de nadie más que de Ti. ¡Oh, el Más Misericordioso de los misericordiosos!",
+      "explanationFr": "Ô Vivant, Subsistant par Lui-même, qui soutiens toute existence ! Ô Lumière, Très Saint ! Ô Allah, le Vivant et le Miséricordieux !\n\nPardonne à mes parents les péchés qui attirent les calamités, ceux qui provoquent le regret, ceux qui retiennent la subsistance, ceux qui brisent les protections, ceux qui font perdre l'espoir, ceux qui hâtent la fin de la vie, ceux qui font rejeter les invocations, ceux qui retiennent la pluie du ciel, ceux qui obscurcissent les cœurs et ceux qui dévoilent ce qui était caché.\n\nÔ Allah ! Je T'implore, Toi qui soulages les soucis, écartes les angoisses et exauces les invocations de ceux qui sont dans un besoin extrême. Tu es le Miséricordieux en ce monde et dans l'autre, et le Compatissant dans les deux. Je Te demande de faire miséricorde à mes parents d'une miséricorde venant de Toi, si immense qu'ils n'aient besoin de la miséricorde de personne d'autre que Toi. Ô le Plus Miséricordieux des miséricordieux !",
+      "explanationEn": "O Ever-Living, Self-Sustaining, Sustainer of all existence! O Light, Most Holy! O Allah, the Ever-Living and the Merciful!\n\nForgive my parents the sins that bring calamities, those that cause regret, those that withhold provision, those that break protections, those that make hope lost, those that hasten the end of life, those that cause supplications to be rejected, those that withhold the rain from the sky, those that darken hearts and those that expose what was hidden.\n\nO Allah! I beseech You, who relieve worries, remove distress and answer the supplications of those in extreme need. You are the Merciful in this world and the next, and the Compassionate in both. I ask You to have mercy on my parents with a mercy from You so immense that they need the mercy of no one but You. O Most Merciful of the merciful!",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20203.opus"
       ]
@@ -2539,8 +3253,12 @@ const adyaData = [
       "text": "اللَّهُمَّ لَا تَجْعَلْ فِي قَلْبَيْ وَالِدَيَّ مِنَ الْحُزْنِ وَالْهَمِّ مِثْقَالَ ذَرَّةٍ، رَبِّ أَسْعِدْ قَلْبَيْهِمَا لِيَسْعَدَ قَلْبِي، يَا كَرِيمُ، يَا اللَّهُ.\n",
       "latin": "Allāhumma lā tajʿal fī qalbay wālidayya mina al-ḥuzni wa-al-hammi mithqāla dharratin. Rabbi asʿid qalbayhimā li-yasʿada qalbī, yā Karīm, yā Allāh.",
       "explanationEs": "¡Oh, Allah! No permitas que haya en los corazones de mis padres ni el más mínimo peso de tristeza o preocupación. Señor mío, llena sus corazones de felicidad para que mi corazón también sea feliz. ¡Oh, Generoso! ¡Oh, Allah!",
+      "explanationFr": "Ô Allah ! Ne permets pas qu'il y ait dans le cœur de mes parents le moindre poids de tristesse ou de souci. Mon Seigneur, remplis leurs cœurs de bonheur pour que mon cœur aussi soit heureux. Ô Généreux ! Ô Allah !",
+      "explanationEn": "O Allah! Do not allow there to be in the hearts of my parents even the slightest weight of sadness or worry. My Lord, fill their hearts with happiness so that my heart too may be happy. O Generous One! O Allah!",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20204.opus"
       ]
@@ -2550,8 +3268,12 @@ const adyaData = [
       "text": "\nيَا فَارِجَ الْهَمِّ، وَيَا كَاشِفَ الْغَمِّ، فَرِّجْ هَمَّهُمَا، وَيَسِّرْ أَمْرَهُمَا، وَارْحَمْ ضَعْفَهُمَا وَقِلَّةَ حِيلَتِهِمَا، وَارْزُقْهُمَا يَا رَبَّ الْعَالَمِينَ.\n\nيَا وَدُودُ، يَا كَرِيمُ، يَا جَبَّارَ السَّمَاوَاتِ وَالْأَرْضِ، يَا هَادِيَ الْقُلُوبِ، اهْدِ قَلْبَيْهِمَا، يَا مُغِيثُ، أَغِثْهُمَا، يَا مُغِيثُ، أَغِثْهُمَا، يَا مُغِيثُ، أَغِثْهُمَا.\n\nاللَّهُمَّ أَعِنَّا عَلَى بِرِّهِمَا حَتَّى يَرْضَيَا عَنَّا فَتَرْضَى، وَأَعِنَّا عَلَى الْإِحْسَانِ إِلَيْهِمَا فِي كِبَرِهِمَا.\n",
       "latin": "\nYā Fārija al-hammi, wa-yā Kāshifa al-ghammi, farrij hammahumā, wa-yassir amrahumā, warḥam ḍaʿfahumā wa-qillata ḥīlatihimā, warzuqhumā yā Rabba al-ʿālamīn.\n\nYā Wadūd, yā Karīm, yā Jabbāra as-samāwāti wa-al-arḍ, yā Hādiya al-qulūb, ihdi qalbayhimā. Yā Mughīth, aghithhumā, yā Mughīth, aghithhumā, yā Mughīth, aghithhumā.\n\nAllāhumma aʿinnā ʿalā birrihimā ḥattā yarḍayā ʿannā fa-tarḍā, wa-aʿinnā ʿalā al-iḥsāni ilayhimā fī kibarihimā.\n",
       "explanationEs": "\n¡Oh, Quien alivia las preocupaciones y disipa las angustias! Alivia las preocupaciones de mis padres, facilita sus asuntos, ten misericordia de su debilidad y de su falta de recursos, y concédeles sustento, Señor de todos los mundos.\n\n¡Oh, el Más Amoroso! ¡Oh, el Generoso! ¡Oh, Poderoso y Dominador de los cielos y de la Tierra! ¡Oh, Guía de los corazones, guía los corazones de mis padres! ¡Oh, Quien socorre a quienes necesitan ayuda, socórrelos! ¡Socórrelos! ¡Socórrelos!\n\n¡Oh, Allah! Ayúdanos a honrar y tratar bien a nuestros padres, hasta que ellos estén satisfechos con nosotros y Tú estés complacido con nosotros. Ayúdanos también a tratarlos con bondad y excelencia durante su vejez.\n",
+      "explanationFr": "\nÔ Toi qui soulages les soucis et dissipes les angoisses ! Soulage les soucis de mes parents, facilite leurs affaires, aie pitié de leur faiblesse et de leur manque de ressources, et accorde-leur la subsistance, Seigneur de tous les mondes.\n\nÔ le Plus Aimant ! Ô le Généreux ! Ô Puissant et Souverain des cieux et de la Terre ! Ô Guide des cœurs, guide les cœurs de mes parents ! Ô Toi qui secours ceux qui ont besoin d'aide, secours-les ! Secours-les ! Secours-les !\n\nÔ Allah ! Aide-nous à honorer nos parents et à bien les traiter, jusqu'à ce qu'ils soient satisfaits de nous et que Tu sois agréé de nous. Aide-nous aussi à les traiter avec bonté et excellence durant leur vieillesse.",
+      "explanationEn": "\nO You who relieve worries and dispel distress! Relieve the worries of my parents, ease their affairs, have pity on their weakness and lack of resources, and grant them provision, Lord of all the worlds.\n\nO Most Loving! O Generous One! O Almighty and Sovereign of the heavens and the Earth! O Guide of hearts, guide the hearts of my parents! O You who rescue those in need of help, rescue them! Rescue them! Rescue them!\n\nO Allah! Help us to honour and treat our parents well, until they are satisfied with us and You are pleased with us. Help us also to treat them with kindness and excellence in their old age.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20205.opus"
       ]
@@ -2561,8 +3283,12 @@ const adyaData = [
       "text": "اللَّهُمَّ مَنْ كَانَ مِنْ وَالِدَيَّ مَهْمُومًا فَفَرِّجْ هَمَّهُ،\nوَمَنْ كَانَ مَدْيُونًا فَفُكَّ دَيْنَهُ،\nوَمَنْ كَانَ مَرِيضًا فَرُدَّ عَلَيْهِ عَافِيَتَهُ،\nاللَّهُمَّ اجْعَلْ وَالِدَيَّ مِنْ أَسْعَدِ السُّعَدَاءِ.",
       "latin": "Allāhumma man kāna min wālidayya mahmūman fafarrij hammah,\nWaman kāna madyūnan fafukka daynah,\nWaman kāna marīḍan farudda ʿalayhi ʿāfiyatah,\nAllāhummajʿal wālidayya min asʿadis-suʿadāʾ.",
       "explanationEs": "¡Oh Allah!\nAlivia la preocupación de aquel de mis padres que esté angustiado, libera de su deuda a aquel que esté endeudado y devuelve la salud a aquel que esté enfermo.\n¡Oh Allah!\nHaz que mis padres estén entre los más felices.",
+      "explanationFr": "Ô Allah ! Soulage le souci de celui de mes parents qui est angoissé, libère de sa dette celui qui est endetté et rends la santé à celui qui est malade. Ô Allah ! Fais que mes parents soient parmi les plus heureux.",
+      "explanationEn": "O Allah! Relieve the worry of whichever of my parents is distressed, free from his debt whichever is indebted and restore health to whichever is ill. O Allah! Make my parents among the happiest.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20206.opus"
       ]
@@ -2572,8 +3298,12 @@ const adyaData = [
       "text": "\nاللَّهُمَّ لَا تَجْمَعْ لَهُمَا بَيْنَ حُزْنِ الدُّنْيَا وَشَقَاءِ الْآخِرَةِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ رَحْمَاكَ، رَحْمَاكَ، يَا اللَّهُ.\nاللَّهُمَّ ارْزُقْنَا وَإِيَّاهُمَا حُسْنَ الْخَاتِمَةِ.\n",
       "latin": "\nAllāhumma lā tajmaʿ lahumā bayna ḥuzni ad-dunyā wa-shaqāʾi al-ākhirah, bi-raḥmatika yā Arḥama ar-rāḥimīn.\nAllāhumma raḥmāka, raḥmāka, yā Allāh.\nAllāhumma urzuqnā wa-iyyāhumā ḥusna al-khātimah.\n",
       "explanationEs": "\n¡Oh, Allah! No permitas que se unan para mis padres la tristeza de esta vida y la desgracia de la otra vida. Por Tu misericordia, ¡oh, el Más Misericordioso de quienes muestran misericordia!\n¡Oh, Allah, Te imploramos Tu misericordia! ¡Tu misericordia, oh Allah!\n¡Oh, Allah! Concédenos a nosotros y a ellos un buen final.\n",
+      "explanationFr": "\nÔ Allah ! Ne permets pas que se joignent pour mes parents la tristesse de cette vie et le malheur de l'autre vie. Par Ta miséricorde, ô le Plus Miséricordieux de ceux qui font miséricorde !\nÔ Allah, nous implorons Ta miséricorde ! Ta miséricorde, ô Allah !\nÔ Allah ! Accorde-nous, à nous et à eux, une belle fin.",
+      "explanationEn": "\nO Allah! Do not let the sadness of this life and the misfortune of the next life come together for my parents. By Your mercy, O Most Merciful of those who show mercy!\nO Allah, we implore Your mercy! Your mercy, O Allah!\nO Allah! Grant us and them a good end.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20207.opus"
       ]
@@ -2583,8 +3313,12 @@ const adyaData = [
       "text": "\nاللَّهُمَّ اكْفِهِمَا مَا أَهَمَّهُمَا، اللَّهُمَّ زَوِّدْهُمَا بِالتَّقْوَى، وَاغْفِرْ لَهُمَا ذُنُوبَهُمَا، وَوَجِّهْهُمَا لِلْخَيْرِ أَيْنَمَا تَوَجَّهَا.\nاللَّهُمَّ يَسِّرْهُمَا لِلْيُسْرَى، وَجَنِّبْهُمَا الْعُسْرَى.\nاللَّهُمَّ اجْعَلْ لَهُمَا مِنْ كُلِّ مَا أَهَمَّهُمَا وَكَرَّبَهُمَا مِنْ أُمُورِ الدُّنْيَا وَالْآخِرَةِ فَرَجًا وَمَخْرَجًا، وَارْزُقْهُمَا، وَاغْفِرْ لَهُمَا ذُنُوبَهُمَا.\n",
       "latin": "\nAllāhummakfihimā mā ahammahumā, Allāhumma zawwidhumā bit-taqwā, waghfir lahumā dhunūbahumā, wawajjihhumā lil-khayri aynamā tawajjahā.\nAllāhumma yassirhumā lil-yusrā, wajannibhumal-ʿusrā.\nAllāhummajʿal lahumā min kulli mā ahammahumā wakarrabahumā min umūrid-dunyā wal-ākhirati farajan wamakhrajā, warzuqhumā, waghfir lahumā dhunūbahumā.\n",
       "explanationEs": "¡Oh Allah! Sé suficiente para mis padres frente a todo aquello que les preocupa. ¡Oh Allah! Provéelos de piedad, perdona sus pecados y guíalos hacia el bien adondequiera que se dirijan. Facilítales el camino de la facilidad y apártalos de las dificultades. Concédeles alivio y una salida ante cada preocupación y angustia de esta vida y de la otra. Provéeles de sustento y perdona sus pecados.",
+      "explanationFr": "Ô Allah ! Suffis à mes parents face à tout ce qui les préoccupe. Ô Allah ! Pourvois-les de piété, pardonne leurs péchés et guide-les vers le bien où qu'ils se dirigent. Facilite-leur le chemin de la facilité et écarte-les des difficultés. Accorde-leur soulagement et issue face à chaque souci et angoisse de cette vie et de l'autre. Pourvois-les de subsistance et pardonne leurs péchés.",
+      "explanationEn": "O Allah! Be sufficient for my parents against everything that concerns them. O Allah! Provide them with piety, forgive their sins and guide them to good wherever they head. Make easy for them the path of ease and keep them away from hardships. Grant them relief and a way out from every worry and distress of this life and the next. Provide for them and forgive their sins.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20208.opus"
       ]
@@ -2594,8 +3328,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اكْشِفْ عَنْهُمَا كُلَّ بَلْوَى، يَا عَالِمَ كُلِّ خَفِيَّةٍ، يَا صَارِفَ كُلِّ بَلِيَّةٍ، أَغِثْهُمَا، وَالْطُفْ بِهِمَا، وَتَدَارَكْهُمَا بِإِغَاثَتِكَ.\n",
       "latin": "Allāhummak-shif ʿanhumā kulla balwā, yā ʿālima kulli khafiyyah, yā ṣārafa kulli baliyyah, aghithhumā, wal-ṭuf bihimā, wa tadārak-humā bi-ighātatik.",
       "explanationEs": "Oh Allah, aparta de ellos toda prueba, Oh Conocedor de lo oculto, Oh Apartador de calamidades. Socórrelos, sé clemente con ellos y ampáralos con Tu auxilio.",
+      "explanationFr": "Ô Allah, écarte d'eux toute épreuve, ô Connaisseur de l'invisible, ô Toi qui écartes les calamités. Secours-les, sois clément envers eux et abrite-les par Ton aide.",
+      "explanationEn": "O Allah, keep every trial away from them, O Knower of the unseen, O Remover of calamities. Help them, be gentle with them and shelter them with Your support.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20209.opus"
       ]
@@ -2605,8 +3343,12 @@ const adyaData = [
       "text": "اللَّهُمَّ فَرِّجْ عَنْ وَالِدَيَّ كُلَّ مَا ضَاقَ بِهِ صَدْرَاهُمَا، وَعَجَزَ مَعَهُ صَبْرُهُمَا، وَقَلَّتْ فِيهِ حِيلَتُهُمَا، وَضَعُفَتْ لَهُ قُوَّتُهُمَا.\n",
       "latin": "Allāhumma farrij ʿan wālidayya kulla mā ḍāqa bihī ṣadrahumā, wa ʿajaza maʿahu ṣabruhumā, wa qallat fīhi ḥīlatuhumā, wa ḍaʿufat lahu quwwatuhumā.",
       "explanationEs": "Oh Allah, alivia a mis padres de todo lo que angustie sus pechos, agote su paciencia, reduzca sus recursos y debilite sus fuerzas.",
+      "explanationFr": "Ô Allah, soulage mes parents de tout ce qui angoisse leur poitrine, épuise leur patience, réduit leurs ressources et affaiblit leurs forces.",
+      "explanationEn": "O Allah, relieve my parents of everything that distresses their chests, exhausts their patience, reduces their resources and weakens their strength.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20210.opus"
       ]
@@ -2616,8 +3358,12 @@ const adyaData = [
       "text": "اللَّهُمَّ يَا مَنْ بِيَدِكَ تَسْهِيلُ كُلِّ شَدِيدٍ، وَإِنْجَازُ الْوَعْدِ وَالْوَعِيدِ، وَكُلَّ يَوْمٍ هُوَ فِي شَأْنٍ وَأَمْرٍ جَدِيدٍ، أَسْأَلُكَ يَا اللَّهُ أَنْ تُخْرِجَهُمَا مِنَ الْكَرْبِ وَالضِّيقِ إِلَى أَوْسَعِ السُّبُلِ وَأَيْسَرِ الطُّرُقِ، وَأَسْأَلُكَ أَنْ تَدْفَعَ عَنْهُمَا مَا لَا يُطِيقَانِ.\n",
       "latin": "Allāhumma yā man bi-yadika tashīlu kulli shadīd, wa-injāzu al-waʿdi wa-al-waʿīd, wa-kulla yawmin huwa fī shaʾnin wa-amrin jadīd. Asʾaluka yā Allāhu an tukhrijahumā mina al-karbi wa-aḍ-ḍīqi ilā awsaʿi as-subuli wa-aysari aṭ-ṭuruq, wa-asʾaluka an tadfaʿa ʿanhumā mā lā yuṭīqān.",
       "explanationEs": "¡Oh, Allah! Tú, en cuyas manos está facilitar toda dificultad, cumplir la promesa y hacer realidad la advertencia, y que cada día estás ocupado en un asunto nuevo.\n\nTe suplico, ¡oh, Allah!, que saques a mis padres de la angustia y la estrechez y los conduzcas hacia los caminos más amplios y fáciles. Te suplico también que apartes de ellos todo aquello que no pueden soportar.",
+      "explanationFr": "Ô Allah ! Toi dans les mains de Qui est de faciliter toute difficulté, d'accomplir la promesse et de réaliser l'avertissement, et qui chaque jour es occupé d'une affaire nouvelle.\n\nJe T'implore, ô Allah, de faire sortir mes parents de l'angoisse et de l'étroitesse et de les conduire vers les chemins les plus larges et les plus faciles. Je T'implore aussi d'écarter d'eux tout ce qu'ils ne peuvent supporter.",
+      "explanationEn": "O Allah! You in whose hands is the easing of every difficulty, the fulfilment of the promise and the realisation of the warning, and who is every day engaged in a new matter.\n\nI implore You, O Allah, to bring my parents out of distress and constriction and lead them to the widest and easiest paths. I also implore You to keep away from them everything they cannot bear.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20211.opus"
       ]
@@ -2638,6 +3384,8 @@ const adyaData = [
       "explanationFr": "Seigneur, veuille leur accorder miséricorde, comme ils m’ont élevé tout petit ! (17:24) — Traduction de Fondation Montada",
       "note": "سورة الإسراء من الآية 24",
       "noteEs": "Corán 17:24 (fragmento)",
+      "noteFr": "Coran 17:24 (extrait)",
+      "noteEn": "Quran 17:24 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q017-024.opus"
       ]
@@ -2649,6 +3397,8 @@ const adyaData = [
       explanationEs: "¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica. ¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 40-41)",
       "note": "سورة إبراهيم الآيات 40-41",
       "noteEs": "Corán 14:40-41",
+      "noteFr": "Coran 14:40-41",
+      "noteEn": "Quran 14:40-41",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040-041.opus"]
     },
     {
@@ -2660,6 +3410,8 @@ const adyaData = [
       "explanationFr": "Seigneur, fais que je Te rende grâces des faveurs dont Tu m’as comblé, moi et mes parents, et que j’accomplisse les bonnes œuvres que Tu agrées. Veuille me recevoir en Ta miséricorde avec les plus vertueux de Tes serviteurs ! (27:19) — Traduction de Fondation Montada",
       "note": "سورة النمل من الآية 19",
       "noteEs": "Corán 27:19 (fragmento)",
+      "noteFr": "Coran 27:19 (extrait)",
+      "noteEn": "Quran 27:19 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q027-019.opus"
       ]
@@ -2673,6 +3425,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Puisses-Tu nous accorder un bienfait en ce bas monde et un bienfait dans l’autre monde, et nous préserver du supplice du Feu ! (2:201) — Traduction de Fondation Montada",
       "note": "سورة البقرة الآية 201",
       "noteEs": "Corán 2:201",
+      "noteFr": "Coran 2:201",
+      "noteEn": "Quran 2:201",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-201.opus"
       ]
@@ -2686,6 +3440,8 @@ const adyaData = [
       "explanationFr": "Seigneur ! Ne nous en veux pas si nous avons oublié ou failli ! Seigneur ! Ne nous fais pas porter le fardeau dont Tu as chargé ceux qui nous ont précédés. Seigneur ! Ne nous fais pas supporter au-delà de nos capacités. Veuille nous accorder Ta clémence, pardonne-nous et accueille-nous dans Ton (infinie) miséricorde. Tu es Notre Maître, fais-nous donc triompher du peuple mécréant ! (2:286) — Traduction de Fondation Montada",
       "note": "سورة البقرة من الآية 286",
       "noteEs": "Corán 2:286 (fragmento)",
+      "noteFr": "Coran 2:286 (extrait)",
+      "noteEn": "Quran 2:286 (excerpt)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-286.opus"
       ]
@@ -2695,8 +3451,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اجْعَلْ نَسَائِمَ الجَنَّةِ تَهُبُّ عَلَيْهِمْ يَا أَرْحَمَ الرَّاحِمِينَ.",
       "latin": "Allāhummaj-ʿal nasāʾimal-jannati tahubbu ʿalayhim yā Arḥamar-rāḥimīn.",
       "explanationEs": "¡Oh Allah! Haz que las brisas del Paraíso soplen sobre ellos, ¡oh, el Más Misericordioso de quienes tienen misericordia!",
+      "explanationFr": "Ô Allah ! Fais souffler sur eux les brises du Paradis, ô le Plus Miséricordieux de ceux qui font miséricorde !",
+      "explanationEn": "O Allah! Let the breezes of Paradise blow upon them, O Most Merciful of those who show mercy!",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20217.opus"
       ]
@@ -2706,8 +3466,12 @@ const adyaData = [
     "text": "اللَّهُمَّ كَمَا أَمْطَرْتَ عَلَيْنَا مِنْ خَيْرِكَ، أَمْطِرْ عَلَى قُبُورِ مَنْ رَحَلُوا مِنْ سَحَائِبِ رَحْمَتِكَ، وَاجْعَلْ لَهُمْ فِي كُلِّ قَطْرَةِ مَطَرٍ رَاحَةً وَمَغْفِرَةً يَا رَبَّ العَالَمِينَ.",
     "latin": "Allāhumma kamā amṭarta ʿalaynā min khayrik, amṭir ʿalā qubūri man raḥalū min saḥāʾibi raḥmatik, waj-ʿal lahum fī kulli qaṭrati maṭarin rāḥatan wa maghfiratan yā Rabbal-ʿālamīn.",
     "explanationEs": "Oh Allah, así como nos has enviado Tu lluvia de bien, envía sobre las tumbas de quienes partieron las nubes de Tu misericordia, y concédeles con cada gota descanso y perdón, ¡oh, Señor de los mundos!",
+    "explanationFr": "Ô Allah, de même que Tu nous as envoyé Ta pluie de bien, envoie sur les tombes de ceux qui sont partis les nuages de Ta miséricorde, et accorde-leur à chaque goutte repos et pardon, ô Seigneur des mondes !",
+    "explanationEn": "O Allah, just as You have sent us Your rain of good, send upon the graves of those who have departed the clouds of Your mercy, and grant them with every drop rest and forgiveness, O Lord of the worlds!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20218.opus"
     ]
@@ -2717,8 +3481,12 @@ const adyaData = [
     "text": "رَبِّ بَلِّلْ تُرْبَةَ مَنْ فَارَقُونَا بِقَطَرَاتٍ مِنْ خَيْرِكَ، وَبَلِّلْ قَبْرَيْ وَالِدَيَّ مِنْ أَنْهَارِ جَنَّتِكَ، وَاجْعَلْ لَهُمَا فِي كُلِّ قَطْرَةِ مَطَرٍ رَاحَةً وَمَغْفِرَةً يَا رَبَّ العَالَمِينَ.",
     "latin": "Rabbi ballil turbata man fāraqūnā bi-qaṭarātin min khayrik, wa ballil qabray wālidayya min anhāri jannatik, waj-ʿal lahumā fī kulli qaṭrati maṭarin rāḥatan wa maghfiratan yā Rabbal-ʿālamīn.",
     "explanationEs": "¡Señor mío! Riega la tierra de quienes nos han dejado con gotas de Tu bondad. Riega las tumbas de mis padres con los ríos de Tu Paraíso y concede a ambos, con cada gota de lluvia, descanso y perdón, ¡oh, Señor de los mundos!",
+    "explanationFr": "Mon Seigneur ! Arrose la terre de ceux qui nous ont quittés de gouttes de Ta bonté. Arrose les tombes de mes parents des fleuves de Ton Paradis et accorde-leur à tous deux, à chaque goutte de pluie, repos et pardon, ô Seigneur des mondes !",
+    "explanationEn": "My Lord! Water the earth of those who have left us with drops of Your kindness. Water the graves of my parents with the rivers of Your Paradise and grant them both, with every drop of rain, rest and forgiveness, O Lord of the worlds!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20219.opus"
     ]
@@ -2728,8 +3496,12 @@ const adyaData = [
     "text": "اللَّهُمَّ أَرْوِ قُبُورَ مَنْ انْقَطَعَتْ حِيلَتُهُمْ مِنَ الدُّنْيَا، وَاجْعَلْهُمْ مِنَ المُكَرَّمِينَ المُنَعَّمِينَ.",
     "latin": "Allāhummar-wi qubūra man inqaṭaʿat ḥīlatuhum minad-dunyā, waj-ʿalhum minal-mukarramīnal-munaʿʿamīn.",
     "explanationEs": "Oh Allah, sacia las tumbas de aquellos cuyos recursos en este mundo se han terminado y hazlos de los honrados y colmados de bendiciones.",
+    "explanationFr": "Ô Allah, désaltère les tombes de ceux dont les ressources en ce monde ont pris fin et fais d'eux des honorés et des comblés de bénédictions.",
+    "explanationEn": "O Allah, quench the graves of those whose resources in this world have come to an end and make them among the honoured and those overflowing with blessings.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20220.opus"
     ]
@@ -2739,8 +3511,12 @@ const adyaData = [
     "text": "اللَّهُمَّ ارْحَمْ مَنْ عَجَزَتْ عُقُولُنَا عَنْ اسْتِيعَابِ فِرَاقِهِمْ، وَاجْعَلْ قُبُورَهُمْ نُورًا وَضِيَاءً إِلَى يَوْمِ يُبْعَثُونَ.",
     "latin": "Allāhummar-ḥam man ʿajazat ʿuqūlunā ʿan istīʿābi firāqihim, waj-ʿal qubūrahum nūran wa ḍiyāʾan ilā yawmi yubʿathūn.",
     "explanationEs": "Oh Allah, ten misericordia de aquellos cuya partida nuestras mentes no pueden asimilar, y haz que sus tumbas sean luz y resplandor hasta el Día de la Resurrección.",
+    "explanationFr": "Ô Allah, fais miséricorde à ceux dont le départ dépasse notre entendement, et fais de leurs tombes lumière et éclat jusqu'au Jour de la Résurrection.",
+    "explanationEn": "O Allah, have mercy on those whose departure our minds cannot take in, and make their graves light and radiance until the Day of Resurrection.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20221.opus"
     ]
@@ -2750,8 +3526,12 @@ const adyaData = [
     "text": "اللَّهُمَّ ارْحَمْ أَبِي وَأُمِّي وَعَوِّضْهُمَا عَنْ كُلِّ أَلَمٍ أَصَابَهُمَا بِجَنَّةٍ عَرْضُهَا السَّمَاوَاتُ وَالأَرْضُ.",
     "latin": "Allāhummar-ḥam abī wa ummī wa ʿawwiḍ-humā ʿan kulli alamin aṣābahumā bi-jannatin ʿarḍuhās-samāwātu wal-arḍ.",
     "explanationEs": "Oh Allah, ten misericordia de mi padre y de mi madre y recompénsalos por cada dolor con un Paraíso tan vasto como los cielos y la tierra.",
+    "explanationFr": "Ô Allah, fais miséricorde à mon père et à ma mère et récompense-les pour chaque douleur par un Paradis aussi vaste que les cieux et la terre.",
+    "explanationEn": "O Allah, have mercy on my father and my mother and reward them for every pain with a Paradise as vast as the heavens and the earth.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20222.opus"
     ]
@@ -2761,8 +3541,12 @@ const adyaData = [
     "text": "اللَّهُمَّ اجْعَلْ قَبْرَيْ أُمِّي وَأَبِي رَوْضَتَيْنِ وَبُسْتَانَيْنِ، فِي نَعِيمٍ دَائِمٍ وَدَارِ خُلْدٍ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Allāhumma-jʿal qabray ummī wa-abī rawḍatayn wa-bustānayn, fī naʿīmin dāʾimin wa dāri khuldin, bi-raḥmatika yā Arḥamar-rāḥimīn.",
     "explanationEs": "¡Oh, Allah! Haz que las tumbas de mi madre y de mi padre sean dos jardines y dos vergeles, en una dicha eterna y en una morada de eternidad, por Tu misericordia, ¡oh el más Misericordioso de los misericordiosos!",
+    "explanationFr": "Ô Allah ! Fais que les tombes de ma mère et de mon père soient deux jardins et deux vergers, dans un bonheur éternel et une demeure d'éternité, par Ta miséricorde, ô le Plus Miséricordieux des miséricordieux !",
+    "explanationEn": "O Allah! Make the graves of my mother and my father two gardens and two orchards, in everlasting bliss and an abode of eternity, by Your mercy, O Most Merciful of the merciful!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20223.opus"
     ]
@@ -2772,8 +3556,12 @@ const adyaData = [
     "text": "اللَّهُمَّ اجْعَلْ عَنْ يَمِينِ وَالِدَيَّ نُورًا، حَتَّى تَبْعَثَهُمَا آمِنَيْنِ مُطْمَئِنَّيْنِ فِي نُورٍ مِنْ نُورِكَ.",
     "latin": "Allāhummaj-ʿal ʿan yamīni wālidayya nūran, ḥattā tabʿathahumā āminayni muṭmaʾinnayni fī nūrin min nūrik.",
     "explanationEs": "Oh Allah, pon a la derecha de mis padres una luz, para que los resucites seguros y tranquilos en una luz procedente de Tu luz.",
+    "explanationFr": "Ô Allah, place à la droite de mes parents une lumière, afin que Tu les ressuscites en sécurité et tranquilles dans une lumière issue de Ta lumière.",
+    "explanationEn": "O Allah, place a light on the right of my parents, so that You resurrect them safe and at peace in a light from Your light.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20224.opus"
     ]
@@ -2783,8 +3571,12 @@ const adyaData = [
     "text": "اللَّهُمَّ افْسَحْ لِأَبِي فِي قَبْرِهِ مَدَّ بَصَرِهِ، وَافْرُشْ قَبْرَهُ بِفِرَاشٍ مِنْ فُرُشِ الجَنَّةِ، وَأَعِذْ أُمِّي مِنْ عَذَابِ القَبْرِ وَوَحْشَتِهِ، وَامْلَأْ قُبُورَهُمَا بِالرِّضَا وَالنُّورِ وَالفُسْحَةِ وَالسُّرُورِ.",
     "latin": "Allāhummaf-saḥ li-abī fī qabrihī madda baṣarih, waf-rush qabrahū bi-firāshin min furushil-jannah, wa aʿidh ummī min ʿadhābil-qabri wa waḥshatih, wam-laʾ qubūrahumā bir-riḍā wan-nūri wal-fusḥati was-surūr.",
     "explanationEs": "¡Oh Allah! Amplía la tumba de mi padre hasta donde alcance su vista y extiéndele un lecho de los lechos del Paraíso. Protege a mi madre del castigo y de la soledad de la tumba, y llena las tumbas de ambos de satisfacción, luz, amplitud y alegría.",
+    "explanationFr": "Ô Allah ! Élargis la tombe de mon père aussi loin que porte sa vue et étends-lui une couche parmi les couches du Paradis. Protège ma mère du châtiment et de la solitude de la tombe, et remplis leurs deux tombes de satisfaction, de lumière, d'ampleur et de joie.",
+    "explanationEn": "O Allah! Widen my father's grave as far as his sight reaches and spread out for him a bed from the beds of Paradise. Protect my mother from the punishment and the loneliness of the grave, and fill both their graves with contentment, light, spaciousness and joy.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20225.opus"
     ]
@@ -2794,8 +3586,12 @@ const adyaData = [
     "text": "اللَّهُمَّ إِنْ كَانَ وَالِدَايَ مُحْسِنَيْنِ فَزِدْهُمَا مِنْ حَسَنَاتِهِمَا، وَإِنْ كَانَا مُسِيئَيْنِ فَتَجَاوَزْ عَنْ سَيِّئَاتِهِمَا. اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُمَا، وَلَا تَفْتِنَّا بَعْدَهُمَا، وَاغْفِرْ لَنَا وَلَهُمَا، وَأَدْخِلْهُمَا الْجَنَّةَ بِغَيْرِ حِسَابٍ وَلَا سَابِقَةِ عَذَابٍ، وَاجْعَلْ قَبْرَيْهِمَا رَوْضَةً مِنْ رِيَاضِ الْجَنَّةِ.",
     "latin": "Allāhumma in kāna wālidāya muḥsinayni fazidhumā min ḥasanātihimā, wa-in kānā musīʾayni fatajāwaz ʿan sayyiʾātihimā. Allāhumma lā taḥrimnā ajrahumā, wa-lā taftinnā baʿdahumā, waghfir lanā wa-lahumā, wa-adkhilhumā l-jannata bighayri ḥisābin wa-lā sābiqati ʿadhābin, wajʿal qabrayhimā rawḍatan min riyāḍi l-jannah.",
     "explanationEs": "¡Oh, Allah! Si mis padres fueron de quienes hicieron el bien, aumenta sus recompensas y sus buenas obras; y si cometieron faltas, pasa por alto sus pecados y perdónalos.\n\n¡Oh, Allah! No nos prives de su recompensa, no permitas que caigamos en pruebas y extravíos después de su partida, y perdónanos a nosotros y a ellos.\n\nHaz que entren en el Paraíso sin rendir cuentas y sin sufrir ningún castigo previo, y convierte sus tumbas en jardines de los jardines del Paraíso.",
+    "explanationFr": "Ô Allah ! Si mes parents étaient de ceux qui ont fait le bien, accrois leurs récompenses et leurs bonnes œuvres ; et s'ils ont commis des fautes, passe sur leurs péchés et pardonne-leur.\n\nÔ Allah ! Ne nous prive pas de leur récompense, ne permets pas que nous tombions dans des épreuves et des égarements après leur départ, et pardonne-nous, à nous et à eux.\n\nFais-les entrer au Paradis sans rendre de comptes et sans subir aucun châtiment préalable, et fais de leurs tombes des jardins parmi les jardins du Paradis.",
+    "explanationEn": "O Allah! If my parents were among those who did good, increase their rewards and their good deeds; and if they committed faults, overlook their sins and forgive them.\n\nO Allah! Do not deprive us of their reward, do not let us fall into trials and misguidance after their departure, and forgive us and them.\n\nLet them enter Paradise without reckoning and without suffering any prior punishment, and make their graves gardens from the gardens of Paradise.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20226.opus"
     ]
@@ -2805,8 +3601,12 @@ const adyaData = [
     "text": "اللَّهُمَّ فِي يَوْمِ الجُمُعَةِ المُبَارَكِ ارْحَمْ أُمِّي وَأَبِي وَاغْفِرْ لَهُمَا وَانْظُرْ إِلَيْهِمَا بِعَيْنِ لُطْفِكَ وَكَرَمِكَ، وَارْفَعْ دَرَجَاتِهِمَا فِي المَهْدِيِّينَ وَافْسَحْ لَهُمَا فِي قَبْرَيْهِمَا.",
     "latin": "Allāhumma fī yawmil-jumuʿatil-mubāraki irḥam ummī wa abī wagh-fir lahumā wan-ẓur ilayhimā bi-ʿayni luṭfika wa karamik, war-faʿ darajātihimā fil-mahdiyyīn waf-saḥ lahumā fī qabrayhimā.",
     "explanationEs": "¡Oh Allah! En este bendito viernes, ten misericordia de mi madre y de mi padre, perdónalos y míralos con Tu mirada de bondad y generosidad. Eleva sus rangos entre los guiados y amplía sus tumbas.",
+    "explanationFr": "Ô Allah ! En ce vendredi béni, fais miséricorde à ma mère et à mon père, pardonne-leur et regarde-les de Ton regard de bonté et de générosité. Élève leurs rangs parmi les bien guidés et élargis leurs tombes.",
+    "explanationEn": "O Allah! On this blessed Friday, have mercy on my mother and my father, forgive them and look upon them with Your gaze of kindness and generosity. Raise their ranks among the guided and widen their graves.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20227.opus"
     ]
@@ -2816,8 +3616,12 @@ const adyaData = [
     "text": "اللَّهُمَّ أَبْدِلْهُمَا دَارًا خَيْرًا مِنْ دَارِهِمَا، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِمَا، وَأَدْخِلْهُمَا الجَنَّةَ، وَأَعِذْهُمَا مِنْ عَذَابِ القَبْرِ وَمِنْ عَذَابِ النَّارِ.",
     "latin": "Allāhumma abdil-humā dāran khayran min dārihimā, wa ahlan khayran min ahlihimā, wa adkhil-humāl-jannata, wa aʿidh-humā min ʿadhābil-qabri wa min ʿadhābin-nār.",
     "explanationEs": "Oh Allah, concédeles una morada mejor que la suya y una familia mejor que la suya; introdúcelos en el Paraíso y protégelos del castigo de la tumba y del Fuego.",
+    "explanationFr": "Ô Allah, accorde-leur une demeure meilleure que la leur et une famille meilleure que la leur ; fais-les entrer au Paradis et protège-les du châtiment de la tombe et du Feu.",
+    "explanationEn": "O Allah, grant them a home better than their home and a family better than their family; admit them to Paradise and protect them from the punishment of the grave and the Fire.",
     "note": "دعاء التبديل والوقاية من العذاب",
     "noteEs": "Súplica de sustitución y protección del castigo",
+    "noteFr": "Invocation de substitution et de protection contre le châtiment",
+    "noteEn": "Supplication for replacement and protection from punishment",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20228.opus"
     ]
@@ -2827,8 +3631,12 @@ const adyaData = [
     "text": "اللَّهُمَّ ارْحَمْهُمَا فَوْقَ الأَرْضِ، وَتَحْتَ الأَرْضِ، وَيَوْمَ العَرْضِ عَلَيْكَ، اللَّهُمَّ قِهِمَا عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ.",
     "latin": "Allāhummar-ḥamhumā fawqal-arḍ, wa taḥtal-arḍ, wa yawmal-ʿarḍi ʿalayk, Allāhumma qihimā ʿadhābaka yawma tabʿathu ʿibādak.",
     "explanationEs": "Oh Allah, ten misericordia de ellos sobre la tierra, debajo de la tierra y el Día en que comparezcan ante Ti. Oh Allah, protégelos de Tu castigo el Día en que resucites a Tus siervos.",
+    "explanationFr": "Ô Allah, fais-leur miséricorde sur la terre, sous la terre et le Jour où ils comparaîtront devant Toi. Ô Allah, protège-les de Ton châtiment le Jour où Tu ressusciteras Tes serviteurs.",
+    "explanationEn": "O Allah, have mercy on them on the earth, beneath the earth and on the Day they appear before You. O Allah, protect them from Your punishment on the Day You resurrect Your servants.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20229.opus"
     ]
@@ -2838,8 +3646,12 @@ const adyaData = [
     "text": "اللَّهُمَّ يَا ذَا الجَلَالِ وَالإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ، نَدْعُوكَ بِاسْمِكَ الأَعْظَمِ أَنْ تَبْسُطَ عَلَى وَالِدَيَّ مِنْ بَرَكَاتِكَ وَرَحْمَتِكَ وَرِزْقِكَ، وَأَنْ تُلْبِسَهُمَا العَافِيَةَ وَتَخْتِمَ لَهُمَا بِالمَغْفِرَةِ، وَتَكْفِيَهُمَا كُلَّ هَوْلٍ دُونَ الجَنَّةِ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Allāhumma yā dhal-jalāli wal-ikrām, yā Ḥayyu yā Qayyūm, nadʿūka bismika al-aʿẓami an tabsuṭa ʿalā wālidayya min barakātika wa raḥmatika wa rizqika, wa an tulbisahumā al-ʿāfiyata wa takhtima lahumā bil-maghfirati, wa takfiyahumā kulla hawlin dūna al-jannati biraḥmatika yā Arḥama ar-rāḥimīn.",
     "explanationEs": "¡Oh Allah, Dueño de la Majestad y la Generosidad! ¡Oh, Viviente, Sustentador de toda existencia! Te invocamos por Tu Nombre más grandioso: colma a mis padres de Tus bendiciones, misericordia y sustento; cúbrelos de bienestar y salud, sella sus vidas con el perdón y protégelos de todo temor antes de entrar en el Paraíso, por Tu misericordia, ¡oh, el Más Misericordioso!",
+    "explanationFr": "Ô Allah, Maître de la Majesté et de la Générosité ! Ô Vivant, Subsistant par Lui-même, qui soutiens toute existence ! Nous T'invoquons par Ton Nom le plus grand : comble mes parents de Tes bénédictions, de Ta miséricorde et de Ta subsistance ; couvre-les de bien-être et de santé, scelle leurs vies par le pardon et protège-les de toute crainte avant d'entrer au Paradis, par Ta miséricorde, ô le Plus Miséricordieux !",
+    "explanationEn": "O Allah, Owner of Majesty and Generosity! O Ever-Living, Sustainer of all existence! We call upon You by Your greatest Name: fill my parents with Your blessings, mercy and provision; cover them with well-being and health, seal their lives with forgiveness and protect them from every fear before entering Paradise, by Your mercy, O Most Merciful!",
     "note": "دعاء الجامعة والبركة باسم الله الأعظم",
     "noteEs": "Súplica integral y de bendición por el Nombre Supremo de Allah",
+    "noteFr": "Invocation globale et de bénédiction par le Nom Suprême d’Allah",
+    "noteEn": "Comprehensive supplication and blessing by Allah’s Greatest Name",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20230.opus"
     ]
@@ -2849,8 +3661,12 @@ const adyaData = [
     "text": "اللَّهُمَّ اغْفِرْ لَهُمَا، وَعَافِهِمَا، وَاعْفُ عَنْهُمَا، وَأَكْرِمْ نُزُلَهُمَا، وَوَسِّعْ مَدْخَلَهُمَا، وَاغْسِلْهُمَا بِالمَاءِ وَالثَّلْجِ وَالبَرَدِ، وَنَقِّهِمَا مِنَ الذُّنُوبِ وَالخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ.",
     "latin": "Allāhummagh-fir lahumā, wa ʿāfihimā, waʿfu ʿanhumā, wa akrim nuzulahumā, wa wassiʿ madkhalahumā, wagh-sil-humā bil-māʾi wath-thalji wal-barad, wa naqqihimā minal-dhunūbi wal-khaṭāyā kamā yunaqqāth-thawbul-abyaḍu minad-danas.",
     "explanationEs": "¡Oh, Allah! Perdona a mis padres, concédeles bienestar y absuélvelos de sus faltas. Honra su morada, ensancha su lugar de descanso y lávalos con agua, nieve y granizo. Purifícalos de sus pecados y faltas como se purifica una vestidura blanca de toda suciedad.",
+    "explanationFr": "Ô Allah ! Pardonne à mes parents, accorde-leur le bien-être et absous-les de leurs fautes. Honore leur demeure, élargis leur lieu de repos et lave-les avec de l'eau, de la neige et de la grêle. Purifie-les de leurs péchés et fautes comme on purifie un vêtement blanc de toute saleté.",
+    "explanationEn": "O Allah! Forgive my parents, grant them well-being and absolve them of their faults. Honour their dwelling, widen their resting place and wash them with water, snow and hail. Cleanse them of their sins and faults as a white garment is cleansed of all dirt.",
     "note": "صحيح مسلم",
     "noteEs": "Sahih Muslim",
+    "noteFr": "Sahih Muslim",
+    "noteEn": "Sahih Muslim",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20231.opus"
     ]
@@ -2860,8 +3676,12 @@ const adyaData = [
     "text": "اللَّهُمَّ، فِي الْعَشْرِ الْأَوَاخِرِ مِنْ رَمَضَانَ، ارْحَمْ أُمِّي وَأَبِي، وَاجْعَلِ الْمِسْكَ تُرَابَهُمَا، وَالْحَرِيرَ فِرَاشَهُمَا، وَأَسْكِنْهُمَا فِي جَنَّاتِ النَّعِيمِ.",
     "latin": "Allāhumma fīl-ʿashril-awākhiri min Ramaḍāna irḥam ummī wa abī, waj-ʿalil-miska turābahumā, wal-ḥarīra firāshahumā, wa askinhumā fī jannātin-naʿīm.",
     "explanationEs": "¡Oh Allah! En los últimos diez días de Ramadán, ten misericordia de mi madre y de mi padre. Haz que el almizcle sea la fragancia de la tierra de sus tumbas y que la seda sea su lecho, y concédeles morada en los Jardines de las Delicias.",
+    "explanationFr": "Ô Allah ! Durant les dix derniers jours de Ramadan, fais miséricorde à ma mère et à mon père. Fais que le musc soit le parfum de la terre de leurs tombes et que la soie soit leur couche, et accorde-leur une demeure dans les Jardins des Délices.",
+    "explanationEn": "O Allah! In the last ten days of Ramadan, have mercy on my mother and my father. Let musk be the fragrance of the soil of their graves and silk their bed, and grant them an abode in the Gardens of Delight.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20232.opus"
     ]
@@ -2871,8 +3691,12 @@ const adyaData = [
     "text": "اللَّهُمَّ ارْحَمْ وَاغْفِرْ لِكُلِّ مَنْ رَحَلَ عَنَّا وَفَجَعَنَا رَحِيلُهُ، اللَّهُمَّ آنِسْهُمْ فِي قُبُورِهِمْ وَاجْعَلْهُمْ فِي مَسَاكِنِ جَنَّتِكَ آمِنِينَ مُطْمَئِنِّينَ يَا رَبَّ العَالَمِينَ.",
     "latin": "Allāhummar-ḥam wagh-fir likulli man raḥala ʿannā wa fajaʿanā raḥīluh, Allāhumma ānis-hum fī qubūrihim waj-ʿalhum fī masākini jannatika āminīna muṭmaʾinnīna yā Rabbal-ʿālamīn.",
     "explanationEs": "¡Oh, Allah! Ten misericordia y perdona a todos aquellos que nos han dejado y cuya partida nos ha causado un profundo dolor.\n\n¡Oh, Allah! Sé su compañía y consuelo en sus tumbas, y haz que habiten seguros y tranquilos en las moradas de Tu Paraíso, ¡oh, Señor de los mundos!",
+    "explanationFr": "Ô Allah ! Fais miséricorde et pardonne à tous ceux qui nous ont quittés et dont le départ nous a causé une profonde douleur.\n\nÔ Allah ! Sois leur compagnie et leur réconfort dans leurs tombes, et fais qu'ils demeurent en sécurité et tranquilles dans les demeures de Ton Paradis, ô Seigneur des mondes !",
+    "explanationEn": "O Allah! Have mercy on and forgive all those who have left us and whose departure has caused us deep pain.\n\nO Allah! Be their companion and comfort in their graves, and let them dwell safe and at peace in the abodes of Your Paradise, O Lord of the worlds!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20233.opus"
     ]
@@ -2882,8 +3706,12 @@ const adyaData = [
     "text": "اللَّهُمَّ ارْحَمْ أُمِّي وَاغْفِرْ لَهَا وَأَدْخِلْهَا جَنَّتَكَ مَعَ الصِّدِّيقِينَ وَالأَبْرَارِ وَالصَّالِحِينَ، وَارْحَمْ أَبِي وَتُبْ عَلَيْهِ وَتَقَبَّلْ دُعَاءَنَا لَهُ، وَاكْتُبْ لَنَا رُؤْيَتَهُمَا فِي جَنَّاتِ النَّعِيمِ.",
     "latin": "Allāhumma irḥam ummī wagh-fir lahā wa adkhilhā jannataka maʿaṣ-ṣiddīqīna wal-abrāri waṣ-ṣāliḥīn, war-ḥam abī wa tub ʿalayhi wa taqabbal duʿāʾanā lah, wak-tub lanā ruʾyatahumā fī jannātin-naʿīm.",
     "explanationEs": "¡Oh Allah! Ten misericordia de mi madre, perdónala e introdúcela en Tu Paraíso junto a los veraces, los piadosos y los virtuosos. Ten misericordia de mi padre, acepta su arrepentimiento y acoge nuestras súplicas por él. Y concédenos volver a encontrarnos con ambos en los Jardines de las Delicias.",
+    "explanationFr": "Ô Allah ! Fais miséricorde à ma mère, pardonne-lui et fais-la entrer dans Ton Paradis avec les véridiques, les pieux et les vertueux. Fais miséricorde à mon père, accepte son repentir et accueille nos invocations pour lui. Et accorde-nous de les retrouver tous deux dans les Jardins des Délices.",
+    "explanationEn": "O Allah! Have mercy on my mother, forgive her and admit her to Your Paradise with the truthful, the pious and the righteous. Have mercy on my father, accept his repentance and receive our supplications for him. And grant us to meet them both again in the Gardens of Delight.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20234.opus"
     ]
@@ -2893,8 +3721,12 @@ const adyaData = [
     "text": "اللَّهُمَّ اغْفِرْ لِأُمِّي وَأَبِي وَارْحَمْهُمَا وَاعْفُ عَنْهُمَا، وَأَسْكِنْهُمَا فَسِيحَ جَنَّاتِكَ وَلَا تَجْعَلْهُمَا فِي الآخِرَةِ مِنَ الظَّالِمِينَ بِرَحْمَتِكَ يَا أَكْرَمَ الأَكْرَمِينَ.",
     "latin": "Allāhummagh-fir li-ummī wa abī war-ḥamhumā waʿfu ʿanhumā, wa askin-humā fasīḥa jannātika wa lā tajʿal-humā fil-ākhirati minaẓ-ẓālimīna bi-raḥmatika yā Akramal-akramīn.",
     "explanationEs": "¡Oh, Allah! Perdona a mi madre y a mi padre, ten misericordia de ambos y absuélvelos de sus faltas. Concédeles una morada en la inmensidad de Tus jardines del Paraíso y no permitas que, en la otra vida, formen parte de quienes se han perjudicado a sí mismos. Por Tu misericordia, ¡oh, el Más Generoso de los generosos!",
+    "explanationFr": "Ô Allah ! Pardonne à ma mère et à mon père, fais-leur miséricorde à tous deux et absous-les de leurs fautes. Accorde-leur une demeure dans l'immensité de Tes jardins du Paradis et ne permets pas que, dans l'autre vie, ils fassent partie de ceux qui se sont lésés eux-mêmes. Par Ta miséricorde, ô le Plus Généreux des généreux !",
+    "explanationEn": "O Allah! Forgive my mother and my father, have mercy on them both and absolve them of their faults. Grant them an abode in the vastness of Your gardens of Paradise and do not let them, in the next life, be among those who have harmed themselves. By Your mercy, O Most Generous of the generous!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20235.opus"
     ]
@@ -2904,8 +3736,12 @@ const adyaData = [
     "text": "اللَّهُمَّ عَامِلْ أَبِي وَأُمِّي بِمَا أَنْتَ أَهْلُهُ، وَلَا تُعَامِلْهُمَا بِمَا هُمَا أَهْلُهُ، اللَّهُمَّ اجْزِهِمَا عَنِ الإِحْسَانِ إِحْسَانًا وَعَنِ الإِسَاءَةِ عَفْوًا وَغُفْرَانًا.",
     "latin": "Allāhumma ʿāmil abī wa ummī bimā Anta ahluh, wa lā tuʿāmil-humā bimā humā ahluh, Allāhummaj-zihimā ʿanil-iḥsāni iḥsānā wa ʿanil-isāʾati ʿafwan wa ghufrānā.",
     "explanationEs": "¡Oh, Allah! Trata a mi padre y a mi madre conforme a lo que Tú mereces por Tu grandeza y misericordia, y no conforme a lo que ellos merecen por sus propias obras.\n\n¡Oh, Allah! Recompénsalos por sus buenas acciones con aún más bondad, y perdona sus malas acciones con Tu indulgencia y Tu perdón.",
+    "explanationFr": "Ô Allah ! Traite mon père et ma mère selon ce que Tu mérites par Ta grandeur et Ta miséricorde, et non selon ce qu'ils méritent par leurs propres œuvres.\n\nÔ Allah ! Récompense-les pour leurs bonnes actions par plus de bonté encore, et pardonne leurs mauvaises actions par Ta clémence et Ton pardon.",
+    "explanationEn": "O Allah! Treat my father and my mother according to what You deserve by Your greatness and mercy, and not according to what they deserve by their own deeds.\n\nO Allah! Reward them for their good deeds with even more kindness, and forgive their bad deeds with Your clemency and Your pardon.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20236.opus"
     ]
@@ -2915,8 +3751,12 @@ const adyaData = [
     "text": "اللَّهُمَّ ارْحَمْ رُوحًا صَعِدَتْ إِلَيْكَ لَمْ يَعُدْ بَيْنَنَا وَبَيْنَهَا إِلَّا الدُّعَاءُ، اللَّهُمَّ ارْحَمْهَا وَاغْفِرْ لَهَا وَانْظُرْ إِلَيْهَا بِعَيْنِ لُطْفِكَ وَكَرَمِكَ يَا رَبَّ العَالَمِينَ.",
     "latin": "Allāhummar-ḥam rūḥan ṣaʿidat ilayka lam yaʿud baynanā wa baynahā illād-duʿāʾ, Allāhummar-ḥamhā wagh-fir lahā wan-ẓur ilayhā bi-ʿayni luṭfika wa karamika yā Rabbal-ʿālamīn.",
     "explanationEs": "¡Oh, Allah! Ten misericordia de un alma que ha ascendido hasta Ti y entre la cual y nosotros ya no queda más que la súplica.\n\n¡Oh, Allah! Ten misericordia de ella, perdónala y mírala con Tu mirada de bondad y generosidad, ¡oh, Señor de todos los mundos!",
+    "explanationFr": "Ô Allah ! Fais miséricorde à une âme qui s'est élevée jusqu'à Toi et entre laquelle et nous il ne reste plus que l'invocation.\n\nÔ Allah ! Fais-lui miséricorde, pardonne-lui et regarde-la de Ton regard de bonté et de générosité, ô Seigneur de tous les mondes !",
+    "explanationEn": "O Allah! Have mercy on a soul that has ascended to You and between whom and us nothing remains but supplication.\n\nO Allah! Have mercy on it, forgive it and look upon it with Your gaze of kindness and generosity, O Lord of all the worlds!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20237.opus"
     ]
@@ -2926,8 +3766,12 @@ const adyaData = [
     "text": "اللَّهُمَّ فِي يَوْمِ عَرَفَةَ الْفَاضِلِ أَدْعُوكَ لِوَالِدَيَّ: رَبِّ أَبْدِلْهُمَا دَارًا خَيْرًا مِنْ دَارِهِمَا، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِمَا، وَأَدْخِلْهُمَا الجَنَّةَ، وَأَعِذْهُمَا مِنْ عَذَابِ القَبْرِ وَمِنْ عَذَابِ النَّارِ.",
     "latin": "Allāhumma fī yawmi ʿArafata l-fāḍili adʿūka li-wālidayya: Rabbi abdil-humā dāran khayran min dārihimā, wa ahlan khayran min ahlihimā, wa adkhil-humāl-jannata wa aʿidh-humā min ʿadhābil-qabri wa min ʿadhābin-nār.",
     "explanationEs": "¡Oh Allah! En este virtuoso Día de Arafat, Te suplico por mis padres: Señor mío, concédeles una morada mejor que la suya y una familia mejor que la suya. Hazlos entrar en el Paraíso y protégelos del castigo de la tumba y del tormento del Fuego.",
+    "explanationFr": "Ô Allah ! En ce vertueux Jour d'Arafat, je T'implore pour mes parents : mon Seigneur, accorde-leur une demeure meilleure que la leur et une famille meilleure que la leur. Fais-les entrer au Paradis et protège-les du châtiment de la tombe et du tourment du Feu.",
+    "explanationEn": "O Allah! On this virtuous Day of Arafat, I implore You for my parents: my Lord, grant them a home better than their home and a family better than their family. Admit them to Paradise and protect them from the punishment of the grave and the torment of the Fire.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20238.opus"
     ]
@@ -2937,8 +3781,12 @@ const adyaData = [
     "text": "اللَّهُمَّ فِي هَذَا اليَوْمِ الفَضِيلِ أَسْأَلُكَ أَنْ تُحْسِنَ إِلَى وَالِدَيَّ إِنْ كَانَا مُحْسِنَيْنِ، وَإِنْ كَانَا مُسِيئَيْنِ فَتَجَاوَزْ عَنْهُمَا، وَأَدْخِلْهُمَا الجَنَّةَ مِنْ غَيْرِ حِسَابٍ وَلَا سَابِقَةِ عَذَابٍ.",
     "latin": "Allāhumma fī hādhāl-yawmil-faḍīli asʾaluka an tuḥsina ilā wālidayya in kānā muḥsinayn, wa in kānā musīʾayni fa-tajāwaz ʿanhumā, wa adkhil-humāl-jannata min ghayri ḥisābin wa lā sābiqati ʿadhāb.",
     "explanationEs": "¡Oh Allah! En este día virtuoso, Te pido que colmes de bien a mis padres si fueron de los bienhechores y que pases por alto sus faltas si obraron mal. Hazlos entrar en el Paraíso sin rendir cuentas y sin que hayan sufrido un castigo previo.",
+    "explanationFr": "Ô Allah ! En ce jour vertueux, je Te demande de combler de bien mes parents s'ils étaient de ceux qui font le bien et de passer sur leurs fautes s'ils ont mal agi. Fais-les entrer au Paradis sans rendre de comptes et sans qu'ils aient subi de châtiment préalable.",
+    "explanationEn": "O Allah! On this virtuous day, I ask You to fill my parents with good if they were among those who did good, and to overlook their faults if they did wrong. Admit them to Paradise without reckoning and without their having suffered any prior punishment.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20239.opus"
     ]
@@ -2948,8 +3796,12 @@ const adyaData = [
     "text": "اللَّهُمَّ ارْحَمْ وَالِدَيَّ وَاغْفِرْ لَهُمَا وَارْضَ عَنْهُمَا رِضًى تَحِلُّ بِهِ عَلَيْهِمَا جَوَامِعُ رِضْوَانِكَ، وَتُحِلُّهُمَا بِهِ دَارَ كَرَامَتِكَ وَأَمَانِكَ وَمَوَاطِنَ عَفْوِكَ وَغُفْرَانِكَ.",
     "latin": "Allāhumma irḥam wālidayya wagh-fir lahumā war-ḍa ʿanhumā riḍan taḥillu bihī ʿalayhimā jawāmiʿu riḍwānik, wa tuḥilluhumā bihī dāra karāmatika wa amānika wa mawāṭina ʿafwika wa ghufrānik.",
     "explanationEs": "¡Oh Allah! Ten misericordia de mis padres, perdónalos y concédeles Tu complacencia: una complacencia que les otorgue la plenitud de Tu beneplácito y los haga entrar en la morada de Tu honor y seguridad, y en los lugares de Tu perdón y absolución.",
+    "explanationFr": "Ô Allah ! Fais miséricorde à mes parents, pardonne-leur et accorde-leur Ton agrément : un agrément qui leur donne la plénitude de Ton contentement et les fasse entrer dans la demeure de Ton honneur et de Ta sécurité, et dans les lieux de Ton pardon et de Ton absolution.",
+    "explanationEn": "O Allah! Have mercy on my parents, forgive them and grant them Your pleasure: a pleasure that gives them the fullness of Your approval and admits them to the abode of Your honour and security, and to the places of Your forgiveness and absolution.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20240.opus"
     ]
@@ -2959,8 +3811,12 @@ const adyaData = [
     "text": "رَبِّ فِي هَذَا اليَوْمِ الَّذِي تُبَاهِي فِيهِ بِعِبَادِكَ اِغْفِرْ لِوَالِدَيَّ مَغْفِرَةً جَامِعَةً تَمْحُو بِهَا سَالِفَ أَوْزَارِهِمَا وَسَيِّئَاتِ إِصْرَارِهِمَا، وَارْحَمْهُمَا رَحْمَةً تُنِيرُ لَهُمَا المَضْجَعَ فِي قُبُورِهِمَا، وَتُؤَمِّنُهُمَا يَوْمَ الفَزَعِ عِنْدَ نُشُورِهِمَا.",
     "latin": "Rabbi fī hādhāl-yawmil-ladhī tubāhī fīhi bi-ʿibādik igh-fir li-wālidayya maghfiratan jāmiʿatan tamḥū bihā sālif awzārihimā wa sayyiʾāti iṣrārihimā, war-ḥamhumā raḥmatan tunīru lahumāl-maḍjaʿa fī qubūrihimā, wa tuʾamminuhumā yawmal-fazaʿi ʿinda nushūrihimā.",
     "explanationEs": "Señor mío, en este día en el que Te enorgulleces de Tus siervos, perdona a mis padres con un perdón integral que borre sus faltas pasadas y la persistencia en sus errores. Ten misericordia de ellos con una misericordia que ilumine su lecho en sus tumbas y los ponga a salvo el Día del Gran Terror, cuando sean resucitados.",
+    "explanationFr": "Mon Seigneur, en ce jour où Tu Te glorifies de Tes serviteurs, pardonne à mes parents d'un pardon intégral qui efface leurs fautes passées et leur persistance dans leurs erreurs. Fais-leur miséricorde d'une miséricorde qui illumine leur couche dans leurs tombes et les mette à l'abri le Jour de la Grande Terreur, lorsqu'ils seront ressuscités.",
+    "explanationEn": "My Lord, on this day when You boast of Your servants, forgive my parents with a comprehensive forgiveness that erases their past faults and their persistence in error. Have mercy on them with a mercy that illuminates their bed in their graves and keeps them safe on the Day of the Great Terror, when they are resurrected.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20241.opus"
     ]
@@ -2970,8 +3826,12 @@ const adyaData = [
     "text": "اللَّهُمَّ ارْزُقْهُمَا الجَنَّةَ وَبَاعِدْ بَيْنَهُمَا وَبَيْنَ النَّارِ، وَشَفِّعْ فِيهِمَا نَبِيَّنَا وَمُصْطَفَاكَ، وَاحْشُرْهُمَا تَحْتَ لِوَائِهِ، وَاسْقِهِمَا مِنْ يَدِهِ الشَّرِيفَةِ شَرْبَةً هَنِيئَةً لَا يَظْمَئَانِ بَعْدَهَا أَبَدًا.",
     "latin": "Allāhummar-zuq-humāl-jannata wa bāʿid baynahumā wa baynan-nār, wa shaffiʿ fīhimā Nabiyyanā wa Muṣṭafāk, waḥ-shur-humā taḥta liwāʾih, was-qihimā min yadihish-sharīfati sharbatan hanīʾatan lā yaẓmaʾāni baʿdahā abadā.",
     "explanationEs": "¡Oh Allah! Concédeles el Paraíso y aléjalos del Fuego. Haz que nuestro Profeta, Tu elegido, interceda por ellos; reúnelos bajo su estandarte y dales de beber de su noble mano un sorbo delicioso tras el cual nunca volverán a sentir sed.",
+    "explanationFr": "Ô Allah ! Accorde-leur le Paradis et éloigne-les du Feu. Fais que notre Prophète, Ton élu, intercède pour eux ; réunis-les sous son étendard et donne-leur à boire, de sa noble main, une gorgée délicieuse après laquelle ils n'auront plus jamais soif.",
+    "explanationEn": "O Allah! Grant them Paradise and keep them away from the Fire. Let our Prophet, Your chosen one, intercede for them; gather them under his banner and give them to drink, from his noble hand, a delicious sip after which they will never thirst again.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20242.opus"
     ]
@@ -2981,8 +3841,12 @@ const adyaData = [
     "text": "اللَّهُمَّ مُدَّ لَهُمَا فِي قَبْرَيْهِمَا مَدَّ بَصَرِهِمَا، وَأَنْزِلْ عَلَى قَبْرَيْهِمَا الضِّيَاءَ وَالنُّورَ وَالْفُسْحَةَ وَالسُّرُورَ، وَافْسَحْ لَهُمَا فِيهِ، وَنَوِّرْ لَهُمَا فِيهِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Allāhumma mudda lahumā fī qabrayhimā madda baṣarihimā, wa anzil ʿalā qabrayhimāḍ-ḍiyāʾa wan-nūra wal-fusḥata was-surūr, waf-saḥ lahumā fīhi wa nawwir lahumā fīhi bi-raḥmatika yā Arḥamar-rāḥimīn.",
     "explanationEs": "¡Oh Allah! Amplía las tumbas de ambos hasta donde alcance su vista. Haz descender sobre ellas claridad, luz, amplitud y alegría; dales espacio e ilumínalas para ellos con Tu misericordia, ¡oh, el Más Misericordioso de quienes tienen misericordia!",
+    "explanationFr": "Ô Allah ! Élargis leurs deux tombes aussi loin que porte leur vue. Fais descendre sur elles clarté, lumière, ampleur et joie ; donne-leur de l'espace et illumine-les pour eux par Ta miséricorde, ô le Plus Miséricordieux de ceux qui font miséricorde !",
+    "explanationEn": "O Allah! Widen both their graves as far as their sight reaches. Send down upon them clarity, light, spaciousness and joy; give them room and illuminate them for them with Your mercy, O Most Merciful of those who show mercy!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20243.opus"
     ]
@@ -2992,8 +3856,12 @@ const adyaData = [
     "text": "اللَّهُمَّ أَنْزِلْهُمْ مَنَازِلَ الصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ وَحَسُنَ أُولَئِكَ رَفِيقًا، اللَّهُمَّ أَنْزِلْ أَبِي مَنْزِلًا مُبَارَكًا وَأَنْتَ خَيْرُ المُنْزِلِينَ.",
     "latin": "Allāhumma anzil-hum manāzilaṣ-ṣiddīqīna wash-shuhadāʾi waṣ-ṣāliḥīna wa ḥasuna ulāʾika rafīqā, Allāhumma anzil abī manzilan mubārakan wa Anta khayrul-munzilīn.",
     "explanationEs": "¡Oh Allah! Haz que ocupen las moradas de los veraces, los mártires y los virtuosos; ¡qué excelentes compañeros son estos! ¡Oh Allah! Concede a mi padre una morada bendita; Tú eres el mejor de quienes dan alojamiento.",
+    "explanationFr": "Ô Allah ! Fais qu'ils occupent les demeures des véridiques, des martyrs et des vertueux ; quels excellents compagnons que ceux-là ! Ô Allah ! Accorde à mon père une demeure bénie ; Tu es le meilleur de ceux qui hébergent.",
+    "explanationEn": "O Allah! Let them occupy the abodes of the truthful, the martyrs and the righteous; what excellent companions they are! O Allah! Grant my father a blessed abode; You are the best of those who give lodging.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20244.opus"
     ]
@@ -3003,8 +3871,12 @@ const adyaData = [
     "text": "يَا رَبِّ تَمِّمْ لَنَا فَرْحَتَنَا فِي هَذَا اليَوْمِ الفَضِيلِ بِالمَغْفِرَةِ وَالرِّضْوَانِ لِوَالِدَيْنَا يَا رَبَّ العَالَمِينَ.",
     "latin": "Yā Rabbi tammim lanā farḥatanā fī hādhāl-yawmil-faḍīli bil-maghfirati war-riḍwāni li-wālidaynā yā Rabbal-ʿālamīn.",
     "explanationEs": "¡Señor mío! Completa nuestra alegría en este día virtuoso concediendo perdón y beneplácito a nuestros padres, ¡Señor de los mundos!",
+    "explanationFr": "Mon Seigneur ! Complète notre joie en ce jour vertueux en accordant pardon et agrément à nos parents, Seigneur des mondes !",
+    "explanationEn": "My Lord! Complete our joy on this virtuous day by granting forgiveness and approval to our parents, Lord of the worlds!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20245.opus"
     ]
@@ -3014,8 +3886,12 @@ const adyaData = [
     "text": "اللَّهُمَّ قَدْ جَاءَنَا العِيدُ وَنَحْنُ فَاقِدُونَ لِوَالِدَيْنَا، فَعَوِّضْنَا وَاجْبُرْ كَسْرَنَا وَاغْفِرْ لَهُمَا، وَارْزُقْنَا رُؤْيَتَهُمَا فِي المَنَامِ فِي أَحْسَنِ حُلَّةٍ وَعَلَى أَحْسَنِ هَيْئَةٍ.",
     "latin": "Allāhumma qad jāʾanāl-ʿīdu wa naḥnu fāqidūna li-wālidaynā, fa-ʿawwiḍnā waj-bur kasranā wagh-fir lahumā, war-zuqnā ruʾyatahumā fil-manāmi fī aḥsani ḥullatin wa ʿalā aḥsani hayʾah.",
     "explanationEs": "¡Oh Allah! Ha llegado la festividad y sentimos la ausencia de nuestros padres. Compénsanos por su pérdida, reconforta nuestro dolor, perdónalos y concédenos verlos en sueños con el aspecto más hermoso y en la mejor apariencia.",
+    "explanationFr": "Ô Allah ! La fête est arrivée et nous ressentons l'absence de nos parents. Dédommage-nous de leur perte, réconforte notre peine, pardonne-leur et accorde-nous de les voir en rêve sous l'aspect le plus beau et dans la meilleure apparence.",
+    "explanationEn": "O Allah! The festival has come and we feel the absence of our parents. Compensate us for their loss, comfort our grief, forgive them and grant us to see them in dreams in the most beautiful form and the best appearance.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20246.opus"
     ]
@@ -3025,8 +3901,12 @@ const adyaData = [
     "text": "اللَّهُمَّ أَدْخِلْ وَالِدَيْنَا جَنَّاتِ الفِرْدَوْسِ الأَعْلَى وَاجْعَلْ عِيدَهُمَا هُنَاكَ يَا أَكْرَمَ الأَكْرَمِينَ.",
     "latin": "Allāhumma adkhil wālidaynā jannātil-firdawsil-aʿlā waj-ʿal ʿīdahumā hunāka yā Akramal-akramīn.",
     "explanationEs": "¡Oh Allah! Haz entrar a nuestros padres en los Jardines del Firdaws más elevado y haz que celebren allí su festividad, ¡oh, el Más Generoso de los generosos!",
+    "explanationFr": "Ô Allah ! Fais entrer nos parents dans les Jardins du Firdaws le plus élevé et fais qu'ils y célèbrent leur fête, ô le Plus Généreux des généreux !",
+    "explanationEn": "O Allah! Admit our parents to the Gardens of the highest Firdaws and let them celebrate their festival there, O Most Generous of the generous!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20247.opus"
     ]
@@ -3036,8 +3916,12 @@ const adyaData = [
     "text": "اللَّهُمَّ آنِسْ أُمِّي فِي وَحْدَتِهَا، وَفِي وَحْشَتِهَا، وَفِي غُرْبَتِهَا، وَانْقُلْ أَبِي مِنْ مَوَاطِنِ الدُّودِ وَضِيقِ اللُّحُودِ إِلَى جَنَّاتِ الخُلُودِ.",
     "latin": "Allāhumma ānis ummī fī waḥdatihā, wa fī waḥshatihā, wa fī ghurbatihā, wan-qul abī min mawāṭinid-dūdi wa ḍīqil-luḥūdi ilā jannātil-khulūd.",
     "explanationEs": "¡Oh Allah! Acompaña a mi madre en su soledad, en su desamparo y en su lejanía; y traslada a mi padre de la morada de los gusanos y la estrechez de la tumba a los Jardines de la Eternidad.",
+    "explanationFr": "Ô Allah ! Tiens compagnie à ma mère dans sa solitude, son abandon et son éloignement ; et transfère mon père de la demeure des vers et de l'étroitesse de la tombe vers les Jardins de l'Éternité.",
+    "explanationEn": "O Allah! Keep my mother company in her loneliness, her desolation and her distance; and move my father from the abode of worms and the narrowness of the grave to the Gardens of Eternity.",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20248.opus"
     ]
@@ -3047,8 +3931,12 @@ const adyaData = [
     "text": "اللَّهُمَّ اجْعَلْ قَبْرَيْهِمَا رَوْضَةً مِنْ رِيَاضِ الجَنَّةِ وَلَا تَجْعَلْهُمَا حُفْرَتَيْنِ مِنْ حُفَرِ النَّارِ، وَعَامِلْهُمَا بِمَا أَنْتَ أَهْلُهُ وَلَا تُعَامِلْهُمَا بِمَا هُمَا أَهْلُهُ يَا كَرِيمُ يَا رَحِيمُ.",
     "latin": "Allāhummaj-ʿal qabrayhimā rawḍatan min riyāḍil-jannati wa lā tajʿalhumā ḥufratayni min ḥufarin-nār, wa ʿāmil-humā bimā Anta ahluh wa lā tuʿāmil-humā bimā humā ahluh yā Karīmu yā Raḥīm.",
     "explanationEs": "¡Oh Allah! Haz que las dos tumbas sean jardines de los jardines del Paraíso y no dos fosas de las fosas del Fuego. Trata a mis padres conforme a lo que corresponde a Tu generosidad y misericordia, y no conforme a lo que ellos merecerían por sus obras. ¡Oh, Generoso, oh, Misericordioso!",
+    "explanationFr": "Ô Allah ! Fais que les deux tombes soient des jardins parmi les jardins du Paradis et non deux fosses parmi les fosses du Feu. Traite mes parents selon ce qui convient à Ta générosité et à Ta miséricorde, et non selon ce qu'ils mériteraient par leurs œuvres. Ô Généreux, ô Miséricordieux !",
+    "explanationEn": "O Allah! Make the two graves gardens from the gardens of Paradise and not two pits from the pits of the Fire. Treat my parents according to what befits Your generosity and mercy, and not according to what they would deserve by their deeds. O Generous One, O Merciful One!",
     "note": "دعاء عام",
     "noteEs": "Súplica general",
+    "noteFr": "Invocation générale",
+    "noteEn": "General supplication",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20249.opus"
     ]
@@ -3065,8 +3953,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنَّكَ تَعْلَمُ وَهُمْ لَا يَعْلَمُونَ، اللَّهُمَّ أَرِحْ قَلْبِي وَهَوِّنْ عَلَيَّ وَاسْقِنِي صَبْرًا، وَأَعُوذُ بِكَ مِنْ غَصَّةِ القَلْبِ وَضِيقِ النَّفَسِ، اللَّهُمَّ امْسَحْ عَلَى قَلْبِي بِرَحْمَةٍ مِنْكَ وَلَا تَجْعَلْ لِي حُزْنًا يُقْلِقُنِي.",
       "latin": "Allāhumma innaka taʿlamu wa hum lā yaʿlamūn, Allāhumma ariḥ qalbī wa hawwin ʿalayya wasqinī ṣabrā, wa aʿūdhu bika min ghaṣṣatil-qalbi wa ḍīqin-nafas, Allāhummam-saḥ ʿalā qalbī bi-raḥmatin minka wa lā tajʿal lī ḥuznan yuqliqunī.",
       "explanationEs": "Oh Allah, Tú sabes y ellos no saben. Oh Allah, da descanso a mi corazón, facilítame las cosas y dame paciencia. Me refugio en Ti de la angustia del corazón y la falta de aire. Oh Allah, acaricia mi corazón con una misericordia de Tu parte y no dejes en mí una tristeza que me perturbe.",
+      "explanationFr": "Ô Allah, Tu sais et ils ne savent pas. Ô Allah, apaise mon cœur, facilite-moi les choses et accorde-moi la patience. Je cherche refuge auprès de Toi contre l'angoisse du cœur et le manque d'air. Ô Allah, caresse mon cœur d'une miséricorde de Ta part et ne laisse en moi aucune tristesse qui me trouble.",
+      "explanationEn": "O Allah, You know and they do not know. O Allah, give rest to my heart, make things easy for me and grant me patience. I seek refuge in You from the anguish of the heart and shortness of breath. O Allah, caress my heart with a mercy from You and leave in me no sadness that disturbs me.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20250.opus"
       ]
@@ -3076,8 +3968,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجِلَاءَ حُزْنِي، وَذَهَابَ هَمِّي.\n",
       "latin": "Allāhumma innī ʿabduka, ibnu ʿabdika, ibnu amatika. Nāṣiyatī biyadika, māḍin fiyya ḥukmuka, ʿadlun fiyya qaḍāʾuka. Asʾaluka bikulli ismin huwa laka, sammayta bihi nafsaka, aw anzaltahu fī kitābika, aw ʿallamtahu aḥadan min khalqika, aw istaʾtharta bihi fī ʿilmi al-ghaybi ʿindaka, an tajʿala al-Qurʾāna al-ʿaẓīma rabīʿa qalbī, wa nūra ṣadrī, wa jalāʾa ḥuznī, wa dhahāba hammī.",
       "explanationEs": "¡Oh, Allah! Ciertamente, soy Tu siervo, hijo de Tu siervo y de Tu sierva. Mi frente está en Tu mano; Tu decreto se cumple sobre mí y Tu juicio sobre mí es justo. Te suplico por cada uno de los nombres que Te pertenecen, con los que Te has nombrado a Ti mismo, que has revelado en Tu Libro, que has enseñado a alguna de Tus criaturas o que has reservado en el conocimiento de lo oculto que solo Tú posees, que hagas del Noble Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la desaparición de mis preocupaciones.",
+      "explanationFr": "Ô Allah ! Certes, je suis Ton serviteur, fils de Ton serviteur et de Ta servante. Mon toupet est dans Ta main ; Ton décret s'accomplit sur moi et Ton jugement à mon égard est juste. Je Te supplie par chacun des noms qui T'appartiennent, par lesquels Tu T'es nommé Toi-même, que Tu as révélés dans Ton Livre, que Tu as enseignés à l'une de Tes créatures ou que Tu as gardés dans la science de l'invisible que Toi seul possèdes, de faire du Noble Coran le printemps de mon cœur, la lumière de ma poitrine, le soulagement de ma tristesse et la disparition de mes soucis.",
+      "explanationEn": "O Allah! Indeed, I am Your servant, son of Your servant and of Your maidservant. My forelock is in Your hand; Your decree is executed upon me and Your judgement concerning me is just. I implore You by every name that belongs to You, by which You have named Yourself, which You have revealed in Your Book, taught to any of Your creation or kept to Yourself in the knowledge of the unseen, to make the Noble Quran the spring of my heart, the light of my chest, the relief of my sadness and the removal of my worries.",
       "note": "دعاء تفريج الهم والحزن من السنة",
       "noteEs": "Súplica para aliviar la preocupación y la tristeza (de la Sunna)",
+      "noteFr": "Invocation pour dissiper le souci et la tristesse (de la Sunna)",
+      "noteEn": "Supplication to relieve worry and grief (from the Sunnah)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
       ]
@@ -3087,8 +3983,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْجُبْنِ وَالْبُخْلِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ.",
       "latin": "Allāhumma innī aʿūdhu bika minal-hammi wal-ḥazani wal-ʿajzi wal-kasali wal-jubni wal-bukhli wa ḍalaʿid-dayni wa ghalabatir-rijāl.",
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la pereza, de la cobardía y la avaricia, del peso de las deudas y de que los hombres me dominen.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre le souci et la tristesse, l'incapacité et la paresse, la lâcheté et l'avarice, le poids des dettes et la domination des hommes.",
+      "explanationEn": "O Allah! I seek refuge in You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from the burden of debts and from being overpowered by men.",
       "note": "صحيح البخاري",
       "noteEs": "Sahih al-Bujari",
+      "noteFr": "Sahih al-Boukhari",
+      "noteEn": "Sahih al-Bukhari",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2036.opus"
       ]
@@ -3098,8 +3998,12 @@ const adyaData = [
       "text": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ، وَرَبُّ الْأَرْضِ، وَرَبُّ الْعَرْشِ الْكَرِيمِ.",
       "latin": "Lā ilāha illallāhul-ʿAẓīmul-Ḥalīm, lā ilāha illallāhu Rabbul-ʿArshil-ʿAẓīm, lā ilāha illallāhu Rabbus-samāwāti wa Rabbul-arḍi wa Rabbul-ʿArshil-Karīm.",
       "explanationEs": "No hay divinidad digna de adoración excepto Allah, el Grandioso, el Indulgente. No hay divinidad digna de adoración excepto Allah, Señor del Grandioso Trono. No hay divinidad digna de adoración excepto Allah, Señor de los cielos, Señor de la tierra y Señor del Noble Trono.",
+      "explanationFr": "Il n'y a de divinité digne d'adoration qu'Allah, l'Immense, le Clément. Il n'y a de divinité digne d'adoration qu'Allah, Seigneur du Trône immense. Il n'y a de divinité digne d'adoration qu'Allah, Seigneur des cieux, Seigneur de la terre et Seigneur du Noble Trône.",
+      "explanationEn": "There is no deity worthy of worship except Allah, the Magnificent, the Forbearing. There is no deity worthy of worship except Allah, Lord of the Mighty Throne. There is no deity worthy of worship except Allah, Lord of the heavens, Lord of the earth and Lord of the Noble Throne.",
       "note": "صحيح البخاري وصحيح مسلم",
       "noteEs": "Sahih al-Bujari y Sahih Muslim",
+      "noteFr": "Sahih al-Boukhari et Sahih Muslim",
+      "noteEn": "Sahih al-Bukhari and Sahih Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20253.opus"
       ]
@@ -3113,6 +4017,8 @@ const adyaData = [
       "explanationFr": "Il n’est point d’autre divinité que Toi, gloire Te soit rendue, j’étais certes du nombre des injustes ! (21:87) — Traduction de Fondation Montada",
       "note": "دعوة ذي النون (يونس عليه السلام)",
       "noteEs": "Súplica de Dhun-Nun (Yunus, la paz sea con él)",
+      "noteFr": "Invocation de Dhoun-Noun (Yunus, paix sur lui)",
+      "noteEn": "The supplication of Dhun-Nun (Yunus, peace be upon him)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"
       ]
@@ -3122,8 +4028,12 @@ const adyaData = [
       "text": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ.",
       "latin": "Allāhumma raḥmataka arjū, falā takilnī ilā nafsī ṭarfata ʿayn, aṣliḥ lī shaʾnī kullah, lā ilāha illā Ant.",
       "explanationEs": "Oh Allah, Tu misericordia espero, así que no me encomiendes a mí mismo ni por un parpadeo, y rectifica todos mis asuntos. No hay más divinidad que Tú.",
+      "explanationFr": "Ô Allah, c'est Ta miséricorde que j'espère, ne me confie donc pas à moi-même, ne serait-ce que le temps d'un clin d'œil, et rectifie toutes mes affaires. Il n'y a de divinité que Toi.",
+      "explanationEn": "O Allah, it is Your mercy I hope for, so do not entrust me to myself even for the blink of an eye, and set right all my affairs. There is no deity but You.",
       "note": "من دعوات المكروب",
       "noteEs": "De las súplicas del afligido",
+      "noteFr": "Parmi les invocations de l’affligé",
+      "noteEn": "Among the supplications of the distressed",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20255.opus"
       ]
@@ -3133,8 +4043,12 @@ const adyaData = [
       "text": "اللَّهُ، اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
       "latin": "Allāhu Allāhu rabbī lā ushriku bihi shayʾā.",
       "explanationEs": "Allah, Allah es mi Señor, no le asocio absolutamente nada.",
+      "explanationFr": "Allah, Allah est mon Seigneur, je ne Lui associe absolument rien.",
+      "explanationEn": "Allah, Allah is my Lord; I associate nothing whatsoever with Him.",
       "note": "دعاء لتفريج الضيق",
       "noteEs": "Súplica para aliviar la angustia",
+      "noteFr": "Invocation pour dissiper la détresse",
+      "noteEn": "Supplication to relieve distress",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
                     ]
@@ -3144,8 +4058,12 @@ const adyaData = [
       "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
       "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
       "explanationEs": "¡Oh Allah! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Allah! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
+      "explanationFr": "Ô Allah ! Seigneur des sept cieux, Seigneur de la terre et Seigneur du Trône immense, notre Seigneur et Seigneur de toute chose, Toi qui fais germer le grain et le noyau, qui as révélé la Torah, l'Évangile et le Discernement (le Coran). Je cherche refuge auprès de Toi contre le mal de toute chose qui est sous Ta domination. Ô Allah ! Tu es le Premier et rien n'est avant Toi ; Tu es le Dernier et rien n'est après Toi ; Tu es l'Apparent et rien n'est au-dessus de Toi ; Tu es le Caché et rien n'est plus proche que Toi. Acquitte nos dettes et enrichis-nous de la pauvreté.",
+      "explanationEn": "O Allah! Lord of the seven heavens, Lord of the earth and Lord of the Mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, who revealed the Torah, the Gospel and the Criterion (the Quran). I seek refuge in You from the evil of everything that is under Your control. O Allah! You are the First and there is nothing before You; You are the Last and there is nothing after You; You are the Manifest and there is nothing above You; You are the Hidden and there is nothing beyond You. Settle our debts and free us from poverty.",
       "note": "صحيح مسلم",
       "noteEs": "Sahih Muslim",
+      "noteFr": "Sahih Muslim",
+      "noteEn": "Sahih Muslim",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
                     ]
@@ -3155,8 +4073,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنَّ لَكَ الحَمْدَ لَا إِلَهَ إِلَّا أَنْتَ المَنَّانُ بَدِيعُ السَّمَاوَاتِ وَالأَرْضِ، ذَا الجَلَالِ وَالإِكْرَامِ، يَا حَيُّ يَا قَيُّومُ، إِنِّي أَسْأَلُكَ...\n\n(ثُمَّ تَطْلُبُ مَا تُرِيدُ.)",
       "latin": "Allāhumma innī asʾaluka bi-anna lakal-ḥamda lā ilāha illā Antal-Mannānu Badīʿus-samāwāti wal-arḍ, Dhāl-Jalāli wal-Ikrām, yā Ḥayyu yā Qayyūmu innī asʾaluk...\n\n(Thumma taṭlubu mā turīd.)",
       "explanationEs": "¡Oh Allah! Te pido porque a Ti pertenece toda alabanza; no hay divinidad digna de adoración excepto Tú, el Dadivoso, Originador de los cielos y de la tierra, Dueño de la Majestad y el Honor. ¡Oh Viviente, oh Sustentador! En verdad, Te suplico...\n\n(Después, pide lo que desees.)",
+      "explanationFr": "Ô Allah ! Je Te demande parce qu'à Toi appartient toute la louange ; il n'y a de divinité digne d'adoration que Toi, le Prodigue, Créateur des cieux et de la terre, Maître de la Majesté et de l'Honneur. Ô Vivant, ô Subsistant par Lui-même ! En vérité, je T'implore...\n\n(Puis demande ce que tu désires.)",
+      "explanationEn": "O Allah! I ask You because all praise belongs to You; there is no deity worthy of worship except You, the Bestower, Originator of the heavens and the earth, Owner of Majesty and Honour. O Ever-Living, O Self-Sustaining! Truly, I implore You...\n\n(Then ask for whatever you wish.)",
       "note": "الدعاء باسم الله الأعظم",
       "noteEs": "Súplica por el Nombre Supremo de Allah",
+      "noteFr": "Invocation par le Nom Suprême d’Allah",
+      "noteEn": "Supplication by Allah’s Greatest Name",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20258.opus"
       ]
@@ -3166,8 +4088,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
       "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk.",
       "explanationEs": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
+      "explanationFr": "Ô Allah ! Fais que Ta subsistance licite me suffise face à l'illicite, et enrichis-moi par Ta grâce de façon à me passer de tout autre que Toi.",
+      "explanationEn": "O Allah! Make Your lawful provision sufficient for me against the unlawful, and enrich me by Your favour so that I need no one besides You.",
       "note": "سنن الترمذي",
       "noteEs": "Sunan at-Tirmidhi",
+      "noteFr": "Sunan at-Tirmidhi",
+      "noteEn": "Sunan at-Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
       ]
@@ -3177,8 +4103,12 @@ const adyaData = [
       "text": "اللَّهُمَّ مَالِكَ المُلْكِ تُؤْتِي المُلْكَ مَنْ تَشَاءُ، وَتَنْزِعُ المُلْكَ مِمَّنْ تَشَاءُ، وَتُعِزُّ مَنْ تَشَاءُ، وَتُذِلُّ مَنْ تَشَاءُ، بِيَدِكَ الخَيْرُ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. رَحْمَنُ الدُّنْيَا وَالآخِرَةِ وَرَحِيمُهُمَا، تُعْطِيهِمَا مَنْ تَشَاءُ، وَتَمْنَعُ مِنْهُمَا مَنْ تَشَاءُ، ارْحَمْنِي رَحْمَةً تُغْنِينِي بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.",
       "latin": "Allāhumma Mālikal-mulki tuʾtil-mulka man tashāʾ, wa tanziʿul-mulka mimman tashāʾ, wa tuʿizzu man tashāʾ, wa tudhillu man tashāʾ, biyadikal-khayru innaka ʿalā kulli shayʾin qadīr. Raḥmānud-dunyā wal-ākhirati wa raḥīmahumā, tuʿṭīhimā man tashāʾ, wa tamnaʿu minhumā man tashāʾ, irḥamnī raḥmatan tughnīnī bihā ʿan raḥmati man siwāk.",
       "explanationEs": "¡Oh Allah, Dueño de todo el dominio! Concedes el dominio a quien quieres y se lo retiras a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien. Ciertamente, Tú tienes poder sobre todas las cosas.\n\n¡Oh Misericordioso de este mundo y del Más Allá, y Compasivo con ambos! Concedes sus bienes a quien quieres y se los niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga prescindir de la misericordia de cualquiera fuera de Ti.",
+      "explanationFr": "Ô Allah, Maître de toute la royauté ! Tu donnes la royauté à qui Tu veux et Tu la retires à qui Tu veux ; Tu honores qui Tu veux et Tu humilies qui Tu veux. Dans Ta main est tout bien. Certes, Tu as pouvoir sur toute chose.\n\nÔ Miséricordieux de ce monde et de l'au-delà, et Compatissant envers les deux ! Tu donnes leurs biens à qui Tu veux et Tu les refuses à qui Tu veux. Fais-moi miséricorde d'une miséricorde qui me dispense de la miséricorde de quiconque en dehors de Toi.",
+      "explanationEn": "O Allah, Owner of all sovereignty! You give sovereignty to whom You will and You take it from whom You will; You honour whom You will and You humble whom You will. In Your hand is all good. Indeed, You have power over all things.\n\nO Merciful of this world and the Hereafter, and Compassionate to both! You give their goods to whom You will and withhold them from whom You will. Have mercy on me with a mercy that spares me the mercy of anyone besides You.",
       "note": "دعاء قضاء الدين والهم",
       "noteEs": "Súplica para saldar la deuda y aliviar la preocupación",
+      "noteFr": "Invocation pour s’acquitter de la dette et dissiper le souci",
+      "noteEn": "Supplication to settle debt and relieve worry",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20111.opus"
       ]
@@ -3188,8 +4118,12 @@ const adyaData = [
       "text": "أَغِثْنِي، أَغِثْنِي، يَا عَزِيزُ يَا حَمِيدُ، يَا ذَا العَرْشِ المَجِيدِ، اصْرِفْ عَنِّي شَرَّ كُلِّ جَبَّارٍ عَنِيدٍ، اللَّهُمَّ إِنَّكَ تَعْلَمُ أَنَّنِي عَلَى إِسَاءَتِي وَظُلْمِي وَإِسْرَافِي لَمْ أَجْعَلْ لَكَ وَلَدًا وَلَا نِدًا، وَلَا صَاحِبَةً وَلَا كُفُوًا أَحَدٌ، فَإِنْ تُعَذِّبْ فَأَنَا عَبْدُكَ، وَإِنْ تَغْفِرْ فَإِنَّكَ العَزِيزُ الحَكِيمُ.",
       "latin": "Aghithnī, aghithnī, yā ʿAzīzu yā Ḥamīd, yā Dhāl-ʿarshil-majīd, iṣrif ʿannī sharra kulli jabbārin ʿanīd, Allāhumma innaka taʿlamu annanī ʿalā isāʾatī wa ẓulmī wa isrāfī lam ajʿal laka waladan wa lā nidan, wa lā ṣāḥibatan wa lā kufuwān aḥad, fa-in tuʿadhhib fa-anā ʿabduk, wa in taghfir fa-Innaka al-ʿAzīzul-Ḥakīm.",
       "explanationEs": "¡Socórreme, socórreme, oh Poderoso, oh Digno de alabanza, oh Dueño del Trono glorioso! Aparta de mí el mal de todo tirano obstinado. ¡Oh Allah! Tú sabes que, pese a mis malas acciones, mi injusticia y mis excesos, no Te he atribuido hijo, asociado, compañera ni semejante alguno. Si me castigas, soy Tu siervo; y si me perdonas, Tú eres el Poderoso, el Sabio.",
+      "explanationFr": "Secours-moi, secours-moi, ô Puissant, ô Digne de louange, ô Maître du Trône glorieux ! Écarte de moi le mal de tout tyran obstiné. Ô Allah ! Tu sais que, malgré mes mauvaises actions, mon injustice et mes excès, je ne T'ai attribué ni fils, ni associé, ni compagne, ni semblable. Si Tu me châties, je suis Ton serviteur ; et si Tu me pardonnes, Tu es le Puissant, le Sage.",
+      "explanationEn": "Help me, help me, O Almighty, O Worthy of praise, O Owner of the glorious Throne! Keep from me the evil of every obstinate tyrant. O Allah! You know that, despite my bad deeds, my injustice and my excesses, I have not attributed to You any son, partner, companion or equal. If You punish me, I am Your servant; and if You forgive me, You are the Almighty, the Wise.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20261.opus"
       ]
@@ -3199,8 +4133,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنَّ ضَرُورَتَنَا قَدْ حَفَّتْ، وَلَيْسَ لَهَا إِلَّا أَنْتَ، فَاكْشِفْهَا، يَا مُفَرِّجَ الهُمُومِ، لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ، إِنِّي كُنْتُ مِنَ الظَّالِمِينَ، اللَّهُمَّ اكْفِنِي مَا أَهَمَّنِي، اللَّهُمَّ يَا حَابِسَ يَدِ إِبْرَاهِيمَ عَنْ ذَبْحِ ابْنِهِ، يَا رَافِعَ شَأْنِ يُوسُفَ عَلَى إِخْوَتِهِ وَأَهْلِهِ.",
       "latin": "Allāhumma inna ḍarūratanā qad ḥaffat, wa laysa lahā illā Anta, fakshifhā, yā Mufarrijal-humūm. Lā ilāha illā Anta, subḥānaka, innī kuntu minaẓ-ẓālimīn. Allāhummakfinī mā ahammanī. Allāhumma yā ḥābisa yada Ibrāhīma ʿan dhabḥi ibnih, yā rāfiʿa shaʾni Yūsufa ʿalā ikhwatihi wa ahlih.",
       "explanationEs": "¡Oh Allah! Nuestra necesidad nos ha acuciado y nadie salvo Tú puede remediarla; ¡alíviala, oh Quien disipa las preocupaciones! No hay divinidad digna de adoración excepto Tú. ¡Glorificado seas! En verdad, he sido de los injustos. ¡Oh Allah, sé suficiente para mí en aquello que me preocupa! ¡Oh Allah, que detuviste la mano de Ibrahim para que no sacrificara a su hijo y elevaste la posición de Yusuf por encima de sus hermanos y de su familia!",
+      "explanationFr": "Ô Allah ! Notre besoin nous a pressés et nul autre que Toi ne peut y remédier ; soulage-le, ô Toi qui dissipes les soucis ! Il n'y a de divinité digne d'adoration que Toi. Gloire à Toi ! En vérité, j'ai été du nombre des injustes. Ô Allah, suffis-moi pour ce qui me préoccupe ! Ô Allah, qui as retenu la main d'Ibrahim pour qu'il ne sacrifie pas son fils et qui as élevé le rang de Yusuf au-dessus de ses frères et de sa famille !",
+      "explanationEn": "O Allah! Our need has pressed upon us and none but You can remedy it; relieve it, O Dispeller of worries! There is no deity worthy of worship except You. Glory be to You! Truly, I have been among the wrongdoers. O Allah, suffice me in what concerns me! O Allah, who held back the hand of Ibrahim from sacrificing his son and raised the rank of Yusuf above his brothers and his family!",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20262.opus"
       ]
@@ -3210,8 +4148,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي ضَعِيفٌ فَقَوِّنِي، وَإِنِّي ذَلِيلٌ فَأَعِزِّنِي، وَإِنِّي فَقِيرٌ فَارْزُقْنِي، وَأَسْأَلُكَ خَيْرَ الأُمُورِ كُلِّهَا وَخَوَاتِمَ الخَيْرِ وَجَوَامِعَهُ.",
       "latin": "Allāhumma innī ḍaʿīfun fa-qawwinī, wa innī dhalīlun fa-aʿizzinī, wa innī faqīrun farzuqnī, wa asʾaluka khayral-umūri kullihā wa khawātimal-khayri wa jawāmiʿah.",
       "explanationEs": "¡Oh Allah! Soy débil, fortaléceme; estoy abatido, dame dignidad; soy pobre, provéeme. Te pido lo mejor de todos los asuntos, sus mejores desenlaces y todo bien que estos puedan reunir.",
+      "explanationFr": "Ô Allah ! Je suis faible, fortifie-moi ; je suis abattu, donne-moi de la dignité ; je suis pauvre, pourvois-moi. Je Te demande le meilleur de toutes les affaires, leurs meilleurs dénouements et tout le bien qu'elles peuvent réunir.",
+      "explanationEn": "O Allah! I am weak, strengthen me; I am downcast, give me dignity; I am poor, provide for me. I ask You for the best of all affairs, their best outcomes and every good they may contain.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20263.opus"
       ]
@@ -3221,8 +4163,12 @@ const adyaData = [
       "text": "حَسْبِيَ اللَّهُ لِمَا أَهَمَّنِي.\nحَسْبِيَ اللَّهُ لِمَنْ بَغَى عَلَيَّ.\nحَسْبِيَ اللَّهُ لِمَنْ حَسَدَنِي.\nحَسْبِيَ اللَّهُ لِمَنْ كَادَنِي بِسُوءٍ.\nحَسْبِيَ اللَّهُ عِنْدَ المَوْتِ.\nحَسْبِيَ اللَّهُ عِنْدَ الصِّرَاطِ.\nحَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ العَرْشِ العَظِيمِ.",
       "latin": "Ḥasbiyal-lāhu limā ahammanī.\nḤasbiyal-lāhu liman baghā ʿalayy.\nḤasbiyal-lāhu liman ḥasadanī.\nḤasbiyal-lāhu liman kādanī bisūʾ.\nḤasbiyal-lāhu ʿindal-mawt.\nḤasbiyal-lāhu ʿindaṣ-ṣirāṭ.\nḤasbiyal-lāhu lā ilāha illā huwa ʿalayhi tawakkaltu wahuwa rabbul-ʿarshil-ʿaẓīm.",
       "explanationEs": "Allah me basta para aquello que me preocupa; Allah me basta contra quien me oprime, contra quien me envidia y contra quien trama el mal contra mí. Allah me bastará en el momento de la muerte y en el paso por el Puente. No hay divinidad digna de adoración excepto Él; en Él deposito mi confianza y Él es el Señor del Trono grandioso.",
+      "explanationFr": "Allah me suffit pour ce qui me préoccupe ; Allah me suffit contre celui qui m'opprime, contre celui qui m'envie et contre celui qui trame du mal contre moi. Allah me suffira à l'heure de la mort et lors du passage du Pont. Il n'y a de divinité digne d'adoration que Lui ; en Lui je place ma confiance et Il est le Seigneur du Trône immense.",
+      "explanationEn": "Allah is sufficient for me in what concerns me; Allah is sufficient for me against whoever oppresses me, whoever envies me and whoever plots evil against me. Allah will suffice me at the moment of death and on crossing the Bridge. There is no deity worthy of worship except Him; in Him I place my trust and He is the Lord of the Mighty Throne.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20264.opus"
       ]
@@ -3232,8 +4178,12 @@ const adyaData = [
       "text": "اللَّهُمَّ اكْفِنِي مَا أَهَمَّنِي، وَمَا لَا أَهْتَمُّ لَهُ. اللَّهُمَّ زَوِّدْنِي بِالتَّقْوَى، وَاغْفِرْ لِي ذَنْبِي، وَوَجِّهْنِي لِلْخَيْرِ أَيْنَمَا تَوَجَّهْتُ. اللَّهُمَّ يَسِّرْنِي لِلْيُسْرَى، وَجَنِّبْنِي الْعُسْرَى. اللَّهُمَّ اجْعَلْ لِي مِنْ كُلِّ مَا أَهَمَّنِي وَكَرَبَنِي فِي أُمُورِ دُنْيَايَ وَآخِرَتِي فَرَجًا وَمَخْرَجًا، وَارْزُقْنِي مِنْ حَيْثُ لَا أَحْتَسِبُ، وَاغْفِرْ لِي ذُنُوبِي، وَثَبِّتْ رَجَائِي فِيكَ فِي قَلْبِي، وَاجْعَلْ رَجَائِي فِيكَ وَحْدَكَ، حَتَّى لَا أَرْجُوَ أَحَدًا غَيْرَكَ. يَا مَنْ يَسْتَغْنِي عَنْ جَمِيعِ خَلْقِهِ، وَلَا يَسْتَغْنِي عَنْهُ أَحَدٌ مِنْ خَلْقِهِ. يَا أَحَدُ، يَا صَمَدُ، إِلَيْكَ يَنْتَهِي الرَّجَاءُ، وَلَا يُرْجَى سِوَاكَ.",
       "latin": "Allāhumma-kfinī mā ahammanī, wa-mā lā ahtammu lahu. Allāhumma zawwidnī bit-taqwā, waghfir lī dhanbī, wa-wajjihnī lil-khayri aynamā tawajjahtu. Allāhumma yassirnī lil-yusrā, wa-jannibnī al-ʿusrā. Allāhumma-jʿal lī min kulli mā ahammanī wa-karabanī fī umūri dunyāya wa-ākhiratī farajan wa-makhrajan, warzuqnī min ḥaythu lā aḥtasib, waghfir lī dhunūbī, wa-thabbit rajāʾī fīka fī qalbī, wajʿal rajāʾī fīka waḥdaka, ḥattā lā arjū aḥadan ghayraka. Yā man yastaghnī ʿan jamīʿi khalqihi, wa-lā yastaghnī ʿanhu aḥadun min khalqihi. Yā Aḥadu, yā Ṣamadu, ilayka yantahī ar-rajāʾu, wa-lā yurjā siwāka.",
       "explanationEs": "¡Oh Allah! Protégeme de aquello que me preocupa y también de aquello a lo que no presto atención. ¡Oh Allah! Provéeme de temor reverencial hacia Ti, perdona mis pecados y guíame hacia el bien allí donde me dirija.\n\n¡Oh Allah! Facilítame el camino de la facilidad y apártame del camino de la dificultad.\n\n¡Oh Allah! Concédeme, ante todo aquello que me preocupa y me angustia, tanto en los asuntos de mi vida terrenal como en los de mi vida futura, un alivio y una salida. Provéeme de donde no espero, perdona mis pecados, fortalece en mi corazón mi esperanza en Ti y haz que mi esperanza esté depositada únicamente en Ti, para que no espere de nadie más que de Ti.\n\n¡Oh Tú, que no necesitas a ninguna de Tus criaturas, mientras que ninguna de Tus criaturas puede prescindir de Ti! ¡Oh Único! ¡Oh Absoluto! A Ti llega toda esperanza y nadie más que Tú merece ser esperado.",
+      "explanationFr": "Ô Allah ! Protège-moi de ce qui me préoccupe et aussi de ce à quoi je ne prête pas attention. Ô Allah ! Pourvois-moi de crainte révérencielle envers Toi, pardonne mes péchés et guide-moi vers le bien là où je me dirige.\n\nÔ Allah ! Facilite-moi le chemin de la facilité et écarte-moi du chemin de la difficulté.\n\nÔ Allah ! Accorde-moi, face à tout ce qui me préoccupe et m'angoisse, dans les affaires de ma vie terrestre comme dans celles de ma vie future, un soulagement et une issue. Pourvois-moi d'où je ne m'y attends pas, pardonne mes péchés, fortifie dans mon cœur mon espoir en Toi et fais que mon espoir ne soit placé qu'en Toi, afin que je n'attende rien de personne d'autre que Toi.\n\nÔ Toi qui n'as besoin d'aucune de Tes créatures, alors qu'aucune de Tes créatures ne peut se passer de Toi ! Ô Unique ! Ô Absolu ! Vers Toi parvient toute espérance et nul autre que Toi ne mérite d'être espéré.",
+      "explanationEn": "O Allah! Protect me from what concerns me and also from what I pay no attention to. O Allah! Provide me with reverential fear of You, forgive my sins and guide me to good wherever I head.\n\nO Allah! Make easy for me the path of ease and keep me away from the path of hardship.\n\nO Allah! Grant me, in everything that concerns and distresses me, in the affairs of my earthly life as in those of my future life, relief and a way out. Provide for me from where I do not expect, forgive my sins, strengthen in my heart my hope in You and let my hope be placed in You alone, so that I expect nothing from anyone but You.\n\nO You who need none of Your creatures, while none of Your creatures can do without You! O One! O Absolute! To You every hope arrives and none but You deserves to be hoped for.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20265.opus"
       ]
@@ -3243,8 +4193,12 @@ const adyaData = [
       "text": "يَا عَزِيزُ، أَعِزَّنِي، وَيَا كَافِي، اكْفِنِي، وَيَا قَوِيُّ، قَوِّنِي، وَيَا لَطِيفُ، اُلْطُفْ بِي فِي أُمُورِي كُلِّهَا، وَاُلْطُفْ بِي فِيمَا نَزَلَ بِي.",
       "latin": "Yā ʿAzīzu, aʿizzanī, wa-yā Kāfī, ikfinī, wa-yā Qawiyyu, qawwinī, wa-yā Laṭīfu, ulṭuf bī fī umūrī kullihā, wa-ulṭuf bī fīmā nazala bī.",
       "explanationEs": "¡Oh Poderoso! ¡Concédeme poder y honor! ¡Oh Quien me basta! ¡Sé suficiente para mí! ¡Oh Fuerte! ¡Dame fuerza! ¡Oh Sutil y Benevolente! Sé bondadoso conmigo en todos mis asuntos y trátame con benevolencia ante todo aquello que me ha sucedido.",
+      "explanationFr": "Ô Puissant ! Accorde-moi puissance et honneur ! Ô Toi qui me suffis ! Suffis-moi ! Ô Fort ! Donne-moi de la force ! Ô Subtil et Bienveillant ! Sois bon envers moi dans toutes mes affaires et traite-moi avec bienveillance face à tout ce qui m'est arrivé.",
+      "explanationEn": "O Almighty! Grant me power and honour! O You who suffice me! Suffice me! O Strong One! Give me strength! O Subtle and Kind! Be gentle with me in all my affairs and treat me with kindness in everything that has happened to me.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20266.opus"
       ]
@@ -3254,8 +4208,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ سَلَامًا لَا كَدَرَ بَعْدَهُ، وَرِضًى لَا سَخَطَ بَعْدَهُ، وَفَرَحًا لَا حُزْنَ بَعْدَهُ. اللَّهُمَّ امْلَأْ قَلْبِي بِكُلِّ مَا فِيهِ الْخَيْرُ لِي. اللَّهُمَّ اجْعَلْ طَرِيقِي مُيَسَّرًا، وَأَيَّامِي الْقَادِمَةَ أَفْضَلَ مِنْ سَابِقَاتِهَا.",
       "latin": "Allāhumma innī asʾaluka salāman lā kadar baʿdahu, wa-riḍan lā sakhaṭa baʿdahu, wa-faraḥan lā ḥuzna baʿdahu. Allāhumma-imlaʾ qalbī bi-kulli mā fīhi al-khayru lī. Allāhumma-jʿal ṭarīqī muyassaran, wa-ayyāmī al-qādimata afḍala min sābiqātihā.",
       "explanationEs": "¡Oh Allah! Te pido una paz sin turbación después de ella, una satisfacción sin descontento después de ella y una alegría sin tristeza después de ella.\n\n¡Oh Allah! Llena mi corazón de todo aquello que sea bueno para mí.\n\n¡Oh Allah! Haz que mi camino sea fácil y que mis próximos días sean mejores que los anteriores.",
+      "explanationFr": "Ô Allah ! Je Te demande une paix sans trouble après elle, une satisfaction sans mécontentement après elle et une joie sans tristesse après elle.\n\nÔ Allah ! Remplis mon cœur de tout ce qui est bon pour moi.\n\nÔ Allah ! Fais que mon chemin soit facile et que mes prochains jours soient meilleurs que les précédents.",
+      "explanationEn": "O Allah! I ask You for a peace without disturbance after it, a contentment without discontent after it and a joy without sadness after it.\n\nO Allah! Fill my heart with everything that is good for me.\n\nO Allah! Make my path easy and my coming days better than the previous ones.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20267.opus"
       ]
@@ -3265,8 +4223,12 @@ const adyaData = [
       "text": "اللَّهُمَّ بِكَ أَسْتَعِينُ، وَعَلَيْكَ أَتَوَكَّلُ. اللَّهُمَّ ذَلِّلْ لِي صُعُوبَةَ أَمْرِي، وَهَوِّنْ عَلَيَّ مَشَقَّتَهُ، وَارْزُقْنِي الْخَيْرَ كُلَّهُ أَكْثَرَ مِمَّا أَطْلُبُ، وَاصْرِفْ عَنِّي كُلَّ شَرٍّ. رَبِّ اشْرَحْ لِي صَدْرِي، وَيَسِّرْ لِي أَمْرِي، يَا كَرِيمُ.",
       "latin": "Allāhumma bika astaʿīnu, wa-ʿalayka atawakkalu. Allāhumma dhallil lī ṣuʿūbata amrī, wa-hawwin ʿalayya mashaqqatahu, warzuqnī al-khayra kullahu akthara mimmā aṭlubu, waṣrif ʿannī kulla sharrin. Rabbi-shraḥ lī ṣadrī, wa-yassir lī amrī, yā Karīm.",
       "explanationEs": "¡Oh Allah! De Ti busco ayuda y en Ti deposito mi confianza. ¡Oh Allah! Haz que las dificultades de mis asuntos se sometan a mí, alivia su dificultad y concédeme todo el bien, incluso más de lo que pido. Aparta de mí todo mal. Señor mío, ensancha mi pecho, facilita mis asuntos. ¡Oh Generoso!",
+      "explanationFr": "Ô Allah ! De Toi je cherche l'aide et en Toi je place ma confiance. Ô Allah ! Fais que les difficultés de mes affaires me soient soumises, allège leur difficulté et accorde-moi tout le bien, même plus que ce que je demande. Éloigne de moi tout mal. Mon Seigneur, ouvre-moi la poitrine, facilite-moi mes affaires. Ô Généreux !",
+      "explanationEn": "O Allah! From You I seek help and in You I place my trust. O Allah! Make the difficulties of my affairs submit to me, ease their hardship and grant me all good, even more than I ask. Keep every evil away from me. My Lord, expand my chest and ease my affairs. O Generous One!",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20268.opus"
       ]
@@ -3276,8 +4238,12 @@ const adyaData = [
       "text": "يَا كَاشِفَ ضُرِّ أَيُّوبَ، يَا مُجِيبَ دَعْوَةِ المُضْطَرِّينَ، وَكَاشِفَ غَمِّ المَغْمُومِينَ، أَسْأَلُكَ أَنْ تُفَرِّجَ هَمِّي، يَا فَارِجَ الغَمِّ، اجْعَلْ لِي مِنْ أَمْرِي فَرَجًا وَمَخْرَجًا، يَا سَامِعَ كُلِّ شَكْوَى، وَكَاشِفَ كُلِّ كَرْبٍ.",
       "latin": "Yā kāshifa ḍurri Ayyūb, yā Mujība daʿwatil-muḍṭarrīn, wa kāshifa ghammil-maghmūmīn, asʾaluka an tufarrija hammī, yā Fārijal-ghamm, ajʿal lī min amrī farajan wa makhrajā, yā Sāmiʿa kulli shakwā, wa kāshifa kulli karb.",
       "explanationEs": "¡Oh Allah, Tú que apartaste la aflicción de Ayyub! ¡Oh Tú, que respondes a la súplica de quienes se encuentran en apuros y disipas la angustia de los afligidos! Te pido que alivies mi preocupación. ¡Oh Quien disipa la angustia, concédeme en mis asuntos alivio y una salida! ¡Oh Tú, que escuchas toda queja y apartas toda aflicción!",
+      "explanationFr": "Ô Allah, Toi qui as écarté l'affliction d'Ayyub ! Ô Toi qui exauces l'invocation de ceux qui sont en détresse et dissipes l'angoisse des affligés ! Je Te demande de soulager mon souci. Ô Toi qui dissipes l'angoisse, accorde-moi dans mes affaires soulagement et issue ! Ô Toi qui entends toute plainte et écartes toute affliction !",
+      "explanationEn": "O Allah, You who removed the affliction of Ayyub! O You who answer the supplication of those in distress and dispel the anguish of the afflicted! I ask You to relieve my worry. O Dispeller of anguish, grant me in my affairs relief and a way out! O You who hear every complaint and remove every affliction!",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20269.opus"
       ]
@@ -3287,8 +4253,12 @@ const adyaData = [
       "text": "اللَّهُمَّ ارْزُقْنِي حَظَّ الدُّنْيَا وَنَعِيمَ الْآخِرَةِ، وَيَسِّرْ لِي كُلَّ أَمْرٍ عَسِيرٍ. يَا رَبِّ، ارْزُقْنِي أَيَّامًا جَمِيلَةً، وَأَخْبَارًا مُفْرِحَةً، وَرَاحَةَ بَالٍ، وَتَوْفِيقًا مِنْ عِنْدِكَ. إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
       "latin": "Allāhumma-rzuqnī ḥaẓẓad-dunyā wa naʿīmal-ākhirah, wa yassir lī kulla amrin ʿasīr. Yā Rabbi-rzuqnī ayyāman jamīlah, wa akhbāran mufriḥah, wa rāḥata bāl, wa tawfīqan min ʿindik. Innaka ʿalā kulli shayʾin qadīr.",
       "explanationEs": "¡Oh Allah! Concédeme una buena porción de esta vida y las delicias de la otra, y facilítame todo asunto difícil. ¡Señor mío! Concédeme días hermosos, noticias alegres, tranquilidad de corazón y éxito procedente de Ti. Ciertamente, Tú tienes poder sobre todas las cosas.",
+      "explanationFr": "Ô Allah ! Accorde-moi une belle part de cette vie et les délices de l'autre, et facilite-moi toute affaire difficile. Mon Seigneur ! Accorde-moi de beaux jours, de bonnes nouvelles, la sérénité du cœur et la réussite venant de Toi. Certes, Tu as pouvoir sur toute chose.",
+      "explanationEn": "O Allah! Grant me a good share of this life and the delights of the next, and make easy for me every difficult matter. My Lord! Grant me beautiful days, glad tidings, tranquillity of heart and success from You. Indeed, You have power over all things.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20270.opus"
       ]
@@ -3298,8 +4268,12 @@ const adyaData = [
       "text": "اللَّهُمَّ أَنْتَ رَبِّي، لَا يَخْفَى عَلَيْكَ مَا فِي قَلْبِي، فَاللَّهُمَّ ارْزُقْنِي طُمَأْنِينَةً مِنْكَ، وَغِنًى بِكَ. يَا رَبِّ، أَعُوذُ بِكَ مِنْ ضِيقِ الصَّدْرِ، وَمِنْ شُعُورٍ لَا أَسْتَطِيعُ الشَّكْوَى مِنْهُ، وَلَا يَفْهَمُهُ أَحَدٌ إِلَّا أَنْتَ. اللَّهُمَّ أَرِحْ قَلْبِي بِمَا أَنْتَ بِهِ أَعْلَمُ، وَلَا تَجْعَلْنِي أَشْكُو لِمَنْ لَا يَخْشَى عَلَيَّ مِنْ حُزْنِي. اللَّهُمَّ إِنِّي أُفَوِّضُ دُنْيَايَ كُلَّهَا إِلَيْكَ.",
       "latin": "Allāhumma anta rabbī, lā yakhfā ʿalayka mā fī qalbī, fa-Allāhumma-rzuqnī ṭumaʾnīnatan minka, wa-ghinan bika. Yā Rabbi, aʿūdhu bika min ḍīqi aṣ-ṣadri, wa-min shuʿūrin lā astaṭīʿu ash-shakwā minhu, wa-lā yafhamuhu aḥadun illā anta. Allāhumma ariḥ qalbī bimā anta bihi aʿlam, wa-lā tajʿalnī ashkū liman lā yakhshā ʿalayya min ḥuznī. Allāhumma innī ufawwiḍu dunyāya kullahā ilayka.",
       "explanationEs": "¡Oh Allah! Tú eres mi Señor; nada de lo que hay en mi corazón está oculto para Ti. ¡Oh Allah! Concédeme tranquilidad procedente de Ti y haz que encuentre en Ti toda suficiencia.\n\nSeñor mío, me refugio en Ti del estrechamiento del pecho y de ese sentimiento del que no consigo hablar y que nadie comprende, excepto Tú.\n\n¡Oh Allah! Da descanso a mi corazón de una manera que solo Tú conoces. No permitas que tenga que expresar mi tristeza ante quien no se preocupa por mí ni siente temor por mi dolor.\n\n¡Oh Allah! Te confío todos los asuntos de mi vida terrenal.",
+      "explanationFr": "Ô Allah ! Tu es mon Seigneur ; rien de ce qu'il y a dans mon cœur ne T'est caché. Ô Allah ! Accorde-moi la sérénité venant de Toi et fais que je trouve en Toi toute suffisance.\n\nMon Seigneur, je cherche refuge auprès de Toi contre l'oppression de la poitrine et ce sentiment dont je n'arrive pas à parler et que nul ne comprend, hormis Toi.\n\nÔ Allah ! Apaise mon cœur d'une manière que Toi seul connais. Ne permets pas que j'aie à exprimer ma tristesse devant celui qui ne se soucie pas de moi ni ne s'émeut de ma douleur.\n\nÔ Allah ! Je Te confie toutes les affaires de ma vie terrestre.",
+      "explanationEn": "O Allah! You are my Lord; nothing in my heart is hidden from You. O Allah! Grant me tranquillity from You and let me find in You all sufficiency.\n\nMy Lord, I seek refuge in You from the tightness of the chest and from that feeling I cannot speak of and which no one understands, except You.\n\nO Allah! Give rest to my heart in a way that only You know. Do not make me express my sadness to someone who does not care for me or feel concern for my pain.\n\nO Allah! I entrust to You all the affairs of my earthly life.",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20271.opus"
       ]
@@ -3309,8 +4283,12 @@ const adyaData = [
       "text": "اُجْبُرْنِي يَا اللَّهُ، فَإِنَّ بِي كُسُورًا لَا يَرَاهَا أَحَدٌ إِلَّا أَنْتَ، مُتَعَمِّقَةٌ فِي رُوحِي، تَسْلُبُ مِنِّي ضَحَكَاتِي وَهَنَاءَ أَيَّامِي. لَا أَحَدَ يَصِلُ إِلَيْهَا سِوَاكَ، يَا اللَّهُ.",
       "latin": "Ujburnī yā Allāh, fa-inna bī kusūran lā yarāhā aḥadun illā anta, mutaʿammiqatun fī rūḥī, taslubu minnī ḍaḥakātī wa-hanāʾa ayyāmī. Lā aḥada yaṣilu ilayhā siwāka, yā Allāh.",
       "explanationEs": "¡Oh Allah! Repara lo que está roto en mí, pues llevo dentro heridas que nadie puede ver, excepto Tú; heridas profundamente arraigadas en mi alma, que me arrebatan las sonrisas y la serenidad de mis días. Nadie puede llegar hasta ellas excepto Tú, ¡oh Allah!",
+      "explanationFr": "Ô Allah ! Répare ce qui est brisé en moi, car je porte en moi des blessures que nul ne peut voir, hormis Toi ; des blessures profondément enracinées dans mon âme, qui m'arrachent les sourires et la sérénité de mes jours. Nul ne peut les atteindre hormis Toi, ô Allah !",
+      "explanationEn": "O Allah! Mend what is broken in me, for I carry within me wounds that no one can see except You; wounds deeply rooted in my soul, which take from me the smiles and serenity of my days. None can reach them except You, O Allah!",
       "note": "دعاء عام",
       "noteEs": "Súplica general",
+      "noteFr": "Invocation générale",
+      "noteEn": "General supplication",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20272.opus"
       ]
@@ -3327,8 +4305,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجِلَاءَ حُزْنِي، وَذَهَابَ هَمِّي.\n",
       "latin": "Allāhumma innī ʿabduka, ibnu ʿabdika, ibnu amatika. Nāṣiyatī biyadika, māḍin fiyya ḥukmuka, ʿadlun fiyya qaḍāʾuka. Asʾaluka bikulli ismin huwa laka, sammayta bihi nafsaka, aw anzaltahu fī kitābika, aw ʿallamtahu aḥadan min khalqika, aw istaʾtharta bihi fī ʿilmi al-ghaybi ʿindaka, an tajʿala al-Qurʾāna al-ʿaẓīma rabīʿa qalbī, wa nūra ṣadrī, wa jalāʾa ḥuznī, wa dhahāba hammī.",
       "explanationEs": "¡Oh, Allah! Ciertamente, soy Tu siervo, hijo de Tu siervo y de Tu sierva. Mi frente está en Tu mano; Tu decreto se cumple sobre mí y Tu juicio sobre mí es justo. Te suplico por cada uno de los nombres que Te pertenecen, con los que Te has nombrado a Ti mismo, que has revelado en Tu Libro, que has enseñado a alguna de Tus criaturas o que has reservado en el conocimiento de lo oculto que solo Tú posees, que hagas del Noble Corán la primavera de mi corazón, la luz de mi pecho, el alivio de mi tristeza y la desaparición de mis preocupaciones.",
+      "explanationFr": "Ô Allah ! Certes, je suis Ton serviteur, fils de Ton serviteur et de Ta servante. Mon toupet est dans Ta main ; Ton décret s'accomplit sur moi et Ton jugement à mon égard est juste. Je Te supplie par chacun des noms qui T'appartiennent, par lesquels Tu T'es nommé Toi-même, que Tu as révélés dans Ton Livre, que Tu as enseignés à l'une de Tes créatures ou que Tu as gardés dans la science de l'invisible que Toi seul possèdes, de faire du Noble Coran le printemps de mon cœur, la lumière de ma poitrine, le soulagement de ma tristesse et la disparition de mes soucis.",
+      "explanationEn": "O Allah! Indeed, I am Your servant, son of Your servant and of Your maidservant. My forelock is in Your hand; Your decree is executed upon me and Your judgement concerning me is just. I implore You by every name that belongs to You, by which You have named Yourself, which You have revealed in Your Book, taught to any of Your creation or kept to Yourself in the knowledge of the unseen, to make the Noble Quran the spring of my heart, the light of my chest, the relief of my sadness and the removal of my worries.",
       "note": "رواه أحمد وصححه الألباني",
       "noteEs": "Ahmad; lo declara sahih al-Albani",
+      "noteFr": "Ahmad ; jugé authentique par al-Albani",
+      "noteEn": "Ahmad; declared sahih by al-Albani",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
       ]
@@ -3338,8 +4320,12 @@ const adyaData = [
       "text": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو، فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ.",
       "latin": "Allāhumma raḥmataka arjū, falā takilnī ilā nafsī ṭarfata ʿayn, wa aṣliḥ lī shaʾnī kullah, lā ilāha illā Ant.",
       "explanationEs": "Oh Allah, Tu misericordia espero, así que no me encomiendes a mí mismo ni por un parpadeo, y rectifica todos mis asuntos. No hay más divinidad que Tú.",
+      "explanationFr": "Ô Allah, c'est Ta miséricorde que j'espère, ne me confie donc pas à moi-même, ne serait-ce que le temps d'un clin d'œil, et rectifie toutes mes affaires. Il n'y a de divinité que Toi.",
+      "explanationEn": "O Allah, it is Your mercy I hope for, so do not entrust me to myself even for the blink of an eye, and set right all my affairs. There is no deity but You.",
       "note": "دعوات المكروب (رواه أحمد وأبو داود)",
       "noteEs": "Súplicas del afligido (Ahmad y Abu Dawud)",
+      "noteFr": "Invocations de l’affligé (Ahmad et Abou Dawoud)",
+      "noteEn": "Supplications of the distressed (Ahmad and Abu Dawud)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20255.opus"
       ]
@@ -3349,8 +4335,12 @@ const adyaData = [
       "text": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ، وَرَبُّ الْأَرْضِ، وَرَبُّ الْعَرْشِ الْكَرِيمِ.",
       "latin": "Lā ilāha illallāhul-ʿAẓīmul-Ḥalīm, lā ilāha illallāhu Rabbul-ʿArshil-ʿAẓīm, lā ilāha illallāhu Rabbus-samāwāti wa Rabbul-arḍi wa Rabbul-ʿArshil-Karīm.",
       "explanationEs": "No hay divinidad digna de adoración excepto Allah, el Grandioso, el Indulgente. No hay divinidad digna de adoración excepto Allah, Señor del Grandioso Trono. No hay divinidad digna de adoración excepto Allah, Señor de los cielos, Señor de la tierra y Señor del Noble Trono.",
+      "explanationFr": "Il n'y a de divinité digne d'adoration qu'Allah, l'Immense, le Clément. Il n'y a de divinité digne d'adoration qu'Allah, Seigneur du Trône immense. Il n'y a de divinité digne d'adoration qu'Allah, Seigneur des cieux, Seigneur de la terre et Seigneur du Noble Trône.",
+      "explanationEn": "There is no deity worthy of worship except Allah, the Magnificent, the Forbearing. There is no deity worthy of worship except Allah, Lord of the Mighty Throne. There is no deity worthy of worship except Allah, Lord of the heavens, Lord of the earth and Lord of the Noble Throne.",
       "note": "صحيح البخاري وصحيح مسلم",
       "noteEs": "Sahih al-Bujari y Sahih Muslim",
+      "noteFr": "Sahih al-Boukhari et Sahih Muslim",
+      "noteEn": "Sahih al-Bukhari and Sahih Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20253.opus"
       ]
@@ -3360,8 +4350,12 @@ const adyaData = [
       "text": "اللَّهُ، اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
       "latin": "Allāhu Allāhu rabbī lā ushriku bihi shayʾā.",
       "explanationEs": "Allah, Allah es mi Señor, no le asocio absolutamente nada.",
+      "explanationFr": "Allah, Allah est mon Seigneur, je ne Lui associe absolument rien.",
+      "explanationEn": "Allah, Allah is my Lord; I associate nothing whatsoever with Him.",
       "note": "أحمد وأبو داود وابن ماجه",
       "noteEs": "Ahmad, Abu Dawud e Ibn Maya",
+      "noteFr": "Ahmad, Abou Dawoud et Ibn Majah",
+      "noteEn": "Ahmad, Abu Dawud and Ibn Majah",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
                     ]
@@ -3371,8 +4365,12 @@ const adyaData = [
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْجُبْنِ وَالْبُخْلِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ.",
       "latin": "Allāhumma innī aʿūdhu bika minal-hammi wal-ḥazani wal-ʿajzi wal-kasali wal-jubni wal-bukhli wa ḍalaʿid-dayni wa ghalabatir-rijāl.",
       "explanationEs": "¡Oh Allah! Me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la pereza, de la cobardía y la avaricia, del peso de las deudas y de que los hombres me dominen.",
+      "explanationFr": "Ô Allah ! Je cherche refuge auprès de Toi contre le souci et la tristesse, l'incapacité et la paresse, la lâcheté et l'avarice, le poids des dettes et la domination des hommes.",
+      "explanationEn": "O Allah! I seek refuge in You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from the burden of debts and from being overpowered by men.",
       "note": "صحيح البخاري",
       "noteEs": "Sahih al-Bujari",
+      "noteFr": "Sahih al-Boukhari",
+      "noteEn": "Sahih al-Bukhari",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2036.opus"
       ]
@@ -3386,6 +4384,8 @@ const adyaData = [
       "explanationFr": "Il n’est point d’autre divinité que Toi, gloire Te soit rendue, j’étais certes du nombre des injustes ! (21:87) — Traduction de Fondation Montada",
       "note": "الترمذي",
       "noteEs": "Tirmidhi",
+      "noteFr": "At-Tirmidhi",
+      "noteEn": "Tirmidhi",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q021-087.opus"
       ]
@@ -3395,8 +4395,12 @@ const adyaData = [
       "text": "لَا إِلَهَ إِلَّا اللَّهُ الكَرِيمُ الحَلِيمُ، سُبْحَانَهُ وَتَبَارَكَ اللَّهُ رَبُّ العَرْشِ العَظِيمِ، وَالحَمْدُ للَّهِ رَبِّ العَالَمِينَ.",
       "latin": "Lā ilāha illallāhul-Karīmul-Ḥalīm, subḥānahū wa tabārakallāhu Rabbul-ʿarshil-ʿaẓīm, wal-ḥamdu lillāhi Rabbil-ʿālamīn.",
       "explanationEs": "No hay divinidad digna de adoración excepto Allah, el Generoso, el Clemente. ¡Glorificado y bendito sea Allah, Señor del Trono grandioso! Y toda alabanza pertenece a Allah, Señor de los mundos.",
+      "explanationFr": "Il n'y a de divinité digne d'adoration qu'Allah, le Généreux, le Clément. Gloire et bénédiction à Allah, Seigneur du Trône immense ! Et toute la louange appartient à Allah, Seigneur des mondes.",
+      "explanationEn": "There is no deity worthy of worship except Allah, the Generous, the Forbearing. Glorified and blessed be Allah, Lord of the Mighty Throne! And all praise belongs to Allah, Lord of the worlds.",
       "note": "أحمد والنسائي",
       "noteEs": "Ahmad y Nasai",
+      "noteFr": "Ahmad et An-Nasa’i",
+      "noteEn": "Ahmad and Nasa’i",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20279.opus"
       ]
@@ -3406,6 +4410,8 @@ const adyaData = [
     "text": "يَا رَبِّ، أَنَا تَعِبْتُ وَمَا لِي غَيْرُكَ، فَرِّجْ هَمِّي، وَيَسِّرْ أَمْرِي، وَافْتَحْ لِي بَابًا مِنْ عِنْدِكَ مَا كُنْتُ أَتَوَقَّعُهُ.",
     "latin": "Yā Rabbī, anā taʿibtu wa mā lī ghayruk, farrij hammī, wa yassir amrī, waftaḥ lī bāban min ʿindika mā kuntu atawaqqaʿuh.",
     "explanationEs": "¡Señor mío! Estoy cansado y no tengo a nadie más que a Ti. Alivia mis preocupaciones, facilita mis asuntos y ábreme una puerta de Tu parte que jamás habría imaginado.",
+    "explanationFr": "Mon Seigneur ! Je suis épuisé et je n'ai personne d'autre que Toi. Soulage mes soucis, facilite mes affaires et ouvre-moi une porte de Ta part que jamais je n'aurais imaginée.",
+    "explanationEn": "My Lord! I am exhausted and I have no one but You. Relieve my worries, ease my affairs and open for me a door from You that I would never have imagined.",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20280.opus"
     ]
@@ -3415,6 +4421,8 @@ const adyaData = [
     "text": "يَا رَبِّ، إِذَا انْسَدَّتْ كُلُّ الْأَبْوَابِ فِي وَجْهِي، افْتَحْ لِي بَابَ رَحْمَتِكَ، وَإِذَا عَجَزْتُ عَنْ إِيجَادِ الْحَلِّ، فَدَبِّرْ لِي أَمْرِي فَأَنْتَ خَيْرُ الْمُدَبِّرِينَ.",
     "latin": "Yā Rabbī, idhā insaddat kullul-abwābi fī wajhī, iftaḥ lī bāba raḥmatik, wa idhā ʿajaztu ʿan ījādil-ḥall, fadabbir lī amrī fa-anta khayrul-mudabbirīn.",
     "explanationEs": "¡Señor mío! Cuando todas las puertas se cierren ante mí, ábreme la puerta de Tu misericordia. Y cuando sea incapaz de encontrar una solución, ocúpate de mis asuntos, pues Tú eres el mejor de los que disponen y organizan.",
+    "explanationFr": "Mon Seigneur ! Lorsque toutes les portes se ferment devant moi, ouvre-moi la porte de Ta miséricorde. Et lorsque je suis incapable de trouver une solution, charge-Toi de mes affaires, car Tu es le meilleur de ceux qui disposent et organisent.",
+    "explanationEn": "My Lord! When all doors close before me, open for me the door of Your mercy. And when I am unable to find a solution, take charge of my affairs, for You are the best of those who dispose and arrange.",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20281.opus"
     ]
@@ -3424,6 +4432,8 @@ const adyaData = [
     "text": "يَا رَبِّ، إِنِّي أَسْتَوْدِعُكَ مُسْتَقْبَلِي وَأَيَّامِي وَأَحْلَامِي، فَلَا تَجْعَلْ خَوْفِي أَكْبَرَ مِنْ يَقِينِي بِكَ، وَاكْتُبْ لِي الْخَيْرَ حَيْثُ كَانَ.",
     "latin": "Yā Rabbī, innī astawdiʿuka mustaqbalī wa ayyāmī wa aḥlāmī, falā tajʿal khawfī akbara min yaqīnī bik, waktub lī al-khayra ḥaythu kān.",
     "explanationEs": "¡Señor mío! Te encomiendo mi futuro, mis días y mis sueños. No permitas que mi miedo sea más grande que mi certeza en Ti, y decrétame el bien dondequiera que se encuentre.",
+    "explanationFr": "Mon Seigneur ! Je Te confie mon avenir, mes jours et mes rêves. Ne permets pas que ma peur soit plus grande que ma certitude en Toi, et décrète-moi le bien où qu'il se trouve.",
+    "explanationEn": "My Lord! I entrust to You my future, my days and my dreams. Do not let my fear be greater than my certainty in You, and decree for me good wherever it may be.",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20282.opus"
     ]
@@ -3433,6 +4443,8 @@ const adyaData = [
     "text": "يَا رَبِّ، أَنْتَ تَعْلَمُ مَا فِي قَلْبِي، وَتَعْلَمُ مَا وَقَعَ عَلَيَّ، فَأَنْصِفْنِي، وَرُدَّ لِي حَقِّي، وَاجْبُرْ خَاطِرِي، وَلَا تَجْعَلِ الظُّلْمَ يَكْسِرُ قَلْبِي.",
     "latin": "Yā Rabbī, anta taʿlamu mā fī qalbī, wa taʿlamu mā waqaʿa ʿalayya, fa-anṣifnī, wa rudda lī ḥaqqī, wajbur khāṭirī, wa lā tajʿaliẓ-ẓulma yaksiru qalbī.",
     "explanationEs": "¡Señor mío! Tú conoces lo que hay en mi corazón y sabes lo que me ha sucedido. Haz justicia conmigo, devuélveme mis derechos, consuela mi corazón y no permitas que la injusticia lo rompa.",
+    "explanationFr": "Mon Seigneur ! Tu connais ce qu'il y a dans mon cœur et Tu sais ce qui m'est arrivé. Rends-moi justice, rends-moi mes droits, console mon cœur et ne permets pas que l'injustice le brise.",
+    "explanationEn": "My Lord! You know what is in my heart and You know what has happened to me. Do me justice, return my rights to me, comfort my heart and do not let injustice break it.",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20283.opus"
     ]
@@ -3442,6 +4454,8 @@ const adyaData = [
     "text": "يَا رَبِّ، لَا أُرِيدُ إِلَّا فَرَجًا يُطَمْئِنُ قَلْبِي، وَخَيْرًا يُنْسِينِي مَرَارَةَ مَا مَضَى، وَعِوَضًا جَمِيلًا مِنْكَ.",
     "latin": "Yā Rabbī, lā urīdu illā farajan yuṭamʾinu qalbī, wa khayran yunsīnī marārata mā maḍā, wa ʿiwaḍan jamīlan mink.",
     "explanationEs": "¡Señor mío! No deseo más que un alivio que tranquilice mi corazón, un bien que me haga olvidar la amargura del pasado y una hermosa compensación procedente de Ti.",
+    "explanationFr": "Mon Seigneur ! Je ne désire rien d'autre qu'un soulagement qui apaise mon cœur, un bien qui me fasse oublier l'amertume du passé et une belle compensation venant de Toi.",
+    "explanationEn": "My Lord! I desire nothing but a relief that calms my heart, a good that makes me forget the bitterness of the past and a beautiful compensation from You.",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20284.opus"
     ]
@@ -3451,6 +4465,8 @@ const adyaData = [
     "text": "يَا رَبِّ، قَوِّنِي حِينَ أَضْعَفُ، وَطَمْئِنْ قَلْبِي حِينَ أَخَافُ، وَلَا تُحَمِّلْنِي مَا لَا طَاقَةَ لِي بِهِ، وَكُنْ مَعِي فِي كُلِّ لَحْظَةٍ.",
     "latin": "Yā Rabbī, qawwinī ḥīna aḍʿafu, wa ṭamʾin qalbī ḥīna akhāfu, wa lā tuḥammilnī mā lā ṭāqata lī bih, wa kun maʿī fī kulli laḥẓah.",
     "explanationEs": "¡Señor mío! Dame fuerzas cuando me debilite, tranquiliza mi corazón cuando tenga miedo, no me impongas aquello que no puedo soportar y acompáñame en cada instante.",
+    "explanationFr": "Mon Seigneur ! Donne-moi des forces quand je faiblis, apaise mon cœur quand j'ai peur, ne m'impose pas ce que je ne puis supporter et accompagne-moi à chaque instant.",
+    "explanationEn": "My Lord! Give me strength when I grow weak, calm my heart when I am afraid, do not burden me with what I cannot bear and accompany me at every moment.",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20285.opus"
     ]
@@ -3466,21 +4482,33 @@ const adyaData = [
           "itemNumber": 359,
           "subtitleAr": "تَلْقِينُ الْمُحْتَضَرِ",
           "subtitleEs": "Recordar la shahada al moribundo",
+          "subtitleFr": "Rappeler la shahada au mourant",
+          "subtitleEn": "Reminding the dying person of the shahada",
           "text": "لَقِّنُوا مَوْتَاكُمْ: لَا إِلَهَ إِلَّا اللَّهُ.",
           "latin": "Laqqinū mawtākum: lā ilāha illā-llāh.",
           "explanationEs": "El Profeta ﷺ dijo: «Inculcad a vuestros moribundos: “No hay divinidad digna de adoración salvo Allah”». Se le recuerda con suavidad, sin agobiarlo ni insistir; el Profeta ﷺ dijo también: «Quien tenga como últimas palabras “lā ilāha illā-llāh” entrará al Paraíso» (Abu Dawud).",
+          "explanationFr": "Le Prophète ﷺ a dit : « Suggérez à vos mourants : “Il n'y a de divinité digne d'adoration qu'Allah”. » On la lui rappelle avec douceur, sans le presser ni insister ; le Prophète ﷺ a dit aussi : « Celui dont les dernières paroles seront “lā ilāha illā-llāh” entrera au Paradis » (Abu Dawud).",
+          "explanationEn": "The Prophet ﷺ said: “Prompt your dying ones with: ‘There is no deity worthy of worship except Allah’.” It is recalled to him gently, without pressing or insisting; the Prophet ﷺ also said: “Whoever's last words are ‘lā ilāha illā-llāh’ will enter Paradise” (Abu Dawud).",
           "note": "رواه مسلم",
-          "noteEs": "Muslim"
+          "noteEs": "Muslim",
+          "noteFr": "Muslim",
+          "noteEn": "Muslim"
         },
         {
           "itemNumber": 360,
           "subtitleAr": "دُعَاءُ الْمُحْتَضَرِ",
           "subtitleEs": "Súplica del propio moribundo",
+          "subtitleFr": "Invocation du mourant lui-même",
+          "subtitleEn": "The dying person's own supplication",
           "text": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَأَلْحِقْنِي بِالرَّفِيقِ الْأَعْلَى.",
           "latin": "Allāhumma-ghfir lī war-ḥamnī wa-alḥiqnī bir-rafīqil-aʿlā.",
           "explanationEs": "¡Oh Allah! Perdóname, ten misericordia de mí y reúneme con la compañía más elevada. Lo dijo el Profeta ﷺ al final de su vida, apoyado en Aisha. La compañía más elevada son los profetas, los veraces, los mártires y los justos (Corán 4:69). Se dice cuando se sabe que es la enfermedad final, no por desear la muerte.",
+          "explanationFr": "Ô Allah ! Pardonne-moi, fais-moi miséricorde et réunis-moi avec la compagnie la plus élevée. Le Prophète ﷺ l'a dit à la fin de sa vie, appuyé sur Aïcha. La compagnie la plus élevée, ce sont les prophètes, les véridiques, les martyrs et les justes (Coran 4:69). On la dit lorsqu'on sait que c'est la maladie finale, non par désir de la mort.",
+          "explanationEn": "O Allah! Forgive me, have mercy on me and join me with the highest company. The Prophet ﷺ said it at the end of his life, leaning on Aisha. The highest company are the prophets, the truthful, the martyrs and the righteous (Quran 4:69). It is said when one knows it is the final illness, not out of a wish for death.",
           "note": "متفق عليه",
           "noteEs": "Acordado (Bujari y Muslim)",
+          "noteFr": "Unanimement reconnu (Boukhari et Muslim)",
+          "noteEn": "Agreed upon (Bukhari and Muslim)",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20360.opus"
           ]
@@ -3489,35 +4517,49 @@ const adyaData = [
           "itemNumber": 361,
           "subtitleAr": "مِنَ الْقُرْآنِ: حُسْنُ الْخَاتِمَةِ",
           "subtitleEs": "Del Corán: un buen final",
+          "subtitleFr": "Du Coran : une belle fin",
+          "subtitleEn": "From the Quran: a good end",
           "text": "﴿أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ١٠١﴾",
           "latin": "❝Anta waliyyī fid-dunyā wal-ākhirah, tawaffanī musliman wa-alḥiqnī biṣ-ṣāliḥīn.❞",
           "explanationEs": "Tú eres mi protector en esta vida y en la otra. Hazme morir como musulmán y reúneme con los justos. Súplica del profeta Yusuf (que la paz sea con él). (12:101) — Traducción de Isa García",
           "explanationEn": "You are my Protector in this world and in the Hereafter. Cause me to die as a Muslim [submitting to You], and join me with the righteous. (12:101) — Translation by Rowwad Translation Center",
           "explanationFr": "Tu es mon protecteur en ce bas monde et dans l’autre, rappelle-moi à Toi en être Soumis et fais que je rejoigne la communauté des vertueux ! (12:101) — Traduction de Fondation Montada",
           "note": "سورة يوسف من الآية 101",
-          "noteEs": "Corán 12:101 (fragmento)"
+          "noteEs": "Corán 12:101 (fragmento)",
+          "noteFr": "Coran 12:101 (extrait)",
+          "noteEn": "Quran 12:101 (excerpt)"
         },
         {
           "itemNumber": 362,
           "subtitleAr": "مِنَ الْقُرْآنِ: الثَّبَاتُ عِنْدَ الْمَوْتِ",
           "subtitleEs": "Del Corán: firmeza al morir",
+          "subtitleFr": "Du Coran : la fermeté face à la mort",
+          "subtitleEn": "From the Quran: steadfastness in the face of death",
           "text": "﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَتَوَفَّنَا مُسۡلِمِينَ ١٢٦﴾",
           "latin": "❝Rabbanā afrigh ʿalaynā ṣabran wa-tawaffanā muslimīn.❞",
           "explanationEs": "¡Señor nuestro! Derrama sobre nosotros paciencia y haznos morir como musulmanes. Súplica de los magos de Faraón cuando los amenazó de muerte y se mantuvieron firmes en la fe. (7:126) — Traducción de Isa García",
           "explanationEn": "Our Lord, shower upon us patience and let us die as Muslims, submitting to You. (7:126) — Translation by Rowwad Translation Center",
           "explanationFr": "Seigneur ! Emplis-nous de patience et fais-nous mourir en parfaits Soumis. (7:126) — Traduction de Fondation Montada",
           "note": "سورة الأعراف من الآية 126",
-          "noteEs": "Corán 7:126 (fragmento)"
+          "noteEs": "Corán 7:126 (fragmento)",
+          "noteFr": "Coran 7:126 (extrait)",
+          "noteEn": "Quran 7:126 (excerpt)"
         },
         {
           "itemNumber": 363,
           "subtitleAr": "سَكَرَاتُ الْمَوْتِ",
           "subtitleEs": "Las agonías de la muerte",
+          "subtitleFr": "Les affres de la mort",
+          "subtitleEn": "The agonies of death",
           "text": "لَا إِلَهَ إِلَّا اللَّهُ، إِنَّ لِلْمَوْتِ سَكَرَاتٍ.",
           "latin": "Lā ilāha illā-llāh, inna lil-mawti sakarāt.",
           "explanationEs": "No hay divinidad digna de adoración salvo Allah. Ciertamente la muerte tiene agonías. Lo decía el Profeta ﷺ en su última enfermedad mientras se pasaba las manos mojadas por el rostro.",
+          "explanationFr": "Il n'y a de divinité digne d'adoration qu'Allah. Certes, la mort a ses affres. Le Prophète ﷺ le disait durant sa dernière maladie, tout en se passant les mains mouillées sur le visage.",
+          "explanationEn": "There is no deity worthy of worship except Allah. Indeed, death has its agonies. The Prophet ﷺ used to say it during his last illness while passing his wet hands over his face.",
           "note": "رواه البخاري",
           "noteEs": "Bujari",
+          "noteFr": "Boukhari",
+          "noteEn": "Bukhari",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20363.opus"
           ]
@@ -3526,11 +4568,17 @@ const adyaData = [
           "itemNumber": 364,
           "subtitleAr": "بَعْدَ وَفَاتِهِ وَإِغْمَاضِ عَيْنَيْهِ",
           "subtitleEs": "Al fallecer y cerrarle los ojos",
+          "subtitleFr": "Au décès et en lui fermant les yeux",
+          "subtitleEn": "At death and when closing the eyes",
           "text": "اللَّهُمَّ اغْفِرْ لِفُلاَنٍ\n\n(ثُمَّ يَذْكُرُ اسْمَ الْمَيِّتِ.)\n\nوَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ، وَنَوِّرْ لَهُ فِيهِ.",
           "latin": "Allāhummaghfir lifulan\n\nThumma yadhkurusmal-mayyit.\n\nWarfaʿ darajatahu fil-mahdiyyīn, wakhlufhu fī ʿaqibihi fil-ghābirīn, waghfir lanā walahu yā rabbal-ʿālamīn, wafsaḥ lahu fī qabrih, wanawwir lahu fīh.",
           "explanationEs": "¡Oh Allah! Perdona a (nombre), eleva su rango entre los guiados, sé su sucesor entre los que quedan de su descendencia, perdónanos a nosotros y a él, Señor de los mundos, amplíale su tumba e ilumínasela. El Profeta ﷺ dijo esto al cerrar los ojos de Abu Salama, y añadió: «No supliquéis por vosotros mismos sino el bien, pues los ángeles dicen “amén” a lo que decís».",
+          "explanationFr": "Ô Allah ! Pardonne à (nom), élève son rang parmi les bien guidés, sois son successeur auprès de ceux qui restent de sa descendance, pardonne-nous, à nous et à lui, Seigneur des mondes, élargis sa tombe et illumine-la-lui. Le Prophète ﷺ dit cela en fermant les yeux d'Abu Salama, et ajouta : « N'invoquez pour vous-mêmes que le bien, car les anges disent “amîn” à ce que vous dites. »",
+          "explanationEn": "O Allah! Forgive (name), raise his rank among the guided, be his successor among those of his descendants who remain, forgive us and him, Lord of the worlds, widen his grave and illuminate it for him. The Prophet ﷺ said this when closing the eyes of Abu Salama, and added: “Do not supplicate for yourselves except for good, for the angels say ‘Amen’ to what you say.”",
           "note": "رواه مسلم",
           "noteEs": "Muslim",
+          "noteFr": "Muslim",
+          "noteEn": "Muslim",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20364.opus"
           ]
@@ -3539,11 +4587,17 @@ const adyaData = [
           "itemNumber": 378,
           "subtitleAr": "دُعَاءُ المَرِيضِ الَّذِي يَئِسَ مِنْ حَيَاتِهِ",
           "subtitleEs": "Súplica del enfermo terminal o que pierde la esperanza de vida",
+          "subtitleFr": "Invocation du malade en phase terminale ou qui perd l'espoir de vivre",
+          "subtitleEn": "Supplication of the terminally ill or of one who loses hope of life",
           "text": "لاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لاَ إِلَهَ إِلاَّ اللَّهُ لَهُ المُلْكُ وَلَهُ الْحَمْدُ، لاَ إِلَهَ إِلاَّ اللَّهُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ.",
           "latin": "Lā ilāha illā Allāhu wallāhu akbar, lā ilāha illā Allāhu waḥdah, lā ilāha illā Allāhu waḥdahu lā sharīka lah, lā ilāha illā Allāhu lahu al-mulku wa lahu al-ḥamd, lā ilāha illā Allāhu wa lā ḥawla wa lā quwwata illā billāh.",
           "explanationEs": "No hay más divinidad que Allah y Allah es el más Grande. No hay más divinidad que Allah, Único. No hay más divinidad que Allah, Único, sin asociados. No hay más divinidad que Allah, Suyo es el reino y Suya es la alabanza. No hay más divinidad que Allah y no hay fuerza ni poder sino en Allah. Quien lo diga durante su enfermedad y muera, el Fuego no lo devorará.",
+          "explanationFr": "Il n'y a de divinité qu'Allah et Allah est le Plus Grand. Il n'y a de divinité qu'Allah, l'Unique. Il n'y a de divinité qu'Allah, l'Unique, sans associé. Il n'y a de divinité qu'Allah, à Lui la royauté et à Lui la louange. Il n'y a de divinité qu'Allah et il n'y a de force ni de puissance qu'en Allah. Celui qui le dit durant sa maladie puis meurt, le Feu ne le dévorera pas.",
+          "explanationEn": "There is no deity but Allah and Allah is the Greatest. There is no deity but Allah, the One. There is no deity but Allah, the One, without partner. There is no deity but Allah, His is the dominion and His is the praise. There is no deity but Allah and there is no power or might except with Allah. Whoever says it during his illness and dies, the Fire will not consume him.",
           "note": "رواه الترمذي وابن ماجه، وصححه الألباني",
           "noteEs": "Tirmidhi e Ibn Maya; lo declara sahih al-Albani",
+          "noteFr": "At-Tirmidhi et Ibn Majah ; jugé authentique par al-Albani",
+          "noteEn": "Tirmidhi and Ibn Majah; declared sahih by al-Albani",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20378.opus"
           ]
@@ -3559,11 +4613,17 @@ const adyaData = [
           "itemNumber": 365,
           "subtitleAr": "عِنْدَ إِدْخَالِ الْمَيِّتِ الْقَبْرَ",
           "subtitleEs": "Al introducir al difunto en la tumba",
+          "subtitleFr": "Lorsqu'on met le défunt dans la tombe",
+          "subtitleEn": "When placing the deceased in the grave",
           "text": "بِسْمِ اللَّهِ وَعَلَى سُنَّةِ رَسُولِ اللَّهِ.",
           "latin": "Bismillāhi wa ʿalā sunnati rasūlillāh.",
           "explanationEs": "En el nombre de Allah y siguiendo la Sunna del Mensajero de Allah.",
+          "explanationFr": "Au nom d'Allah et selon la Sunna du Messager d'Allah.",
+          "explanationEn": "In the name of Allah and according to the Sunnah of the Messenger of Allah.",
           "note": "رواه أبو داود والترمذي وابن ماجه",
           "noteEs": "Abu Dawud, Tirmidhi e Ibn Maya",
+          "noteFr": "Abou Dawoud, At-Tirmidhi et Ibn Majah",
+          "noteEn": "Abu Dawud, Tirmidhi and Ibn Majah",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20365.opus"
           ]
@@ -3572,21 +4632,33 @@ const adyaData = [
           "itemNumber": 366,
           "subtitleAr": "بَعْدَ الِانْتِهَاءِ مِنَ الدَّفْنِ",
           "subtitleEs": "Al terminar el entierro",
+          "subtitleFr": "À la fin de l'enterrement",
+          "subtitleEn": "At the end of the burial",
           "text": "اسْتَغْفِرُوا لِأَخِيكُمْ، وَسَلُوا لَهُ بِالتَّثْبِيتِ، فَإِنَّهُ الْآنَ يُسْأَلُ.",
           "latin": "Istaghfirū li-akhīkum, wa-salū lahu bit-tathbīt, fa-innahu l-āna yusʾal.",
           "explanationEs": "Cuando el Profeta ﷺ terminaba de enterrar a un difunto, se detenía junto a su tumba y decía: «Pedid perdón para vuestro hermano y pedid para él firmeza, pues ahora está siendo interrogado». Ibn Baz y al-Albani lo consideran válido.",
+          "explanationFr": "Lorsque le Prophète ﷺ finissait d'enterrer un défunt, il s'arrêtait près de sa tombe et disait : « Demandez pardon pour votre frère et demandez pour lui la fermeté, car il est maintenant interrogé. » Ibn Baz et al-Albani le jugent authentique.",
+          "explanationEn": "When the Prophet ﷺ finished burying a deceased person, he would stand by the grave and say: “Ask forgiveness for your brother and ask steadfastness for him, for he is now being questioned.” Ibn Baz and al-Albani consider it authentic.",
           "note": "رواه أبو داود (3221) وصححه الألباني",
-          "noteEs": "Abu Dawud 3221; lo declara sahih al-Albani"
+          "noteEs": "Abu Dawud 3221; lo declara sahih al-Albani",
+          "noteFr": "Abou Dawoud 3221 ; jugé authentique par al-Albani",
+          "noteEn": "Abu Dawud 3221; declared sahih by al-Albani"
         },
         {
           "itemNumber": 367,
           "subtitleAr": "صِيغَةُ الدُّعَاءِ بِالتَّثْبِيتِ",
           "subtitleEs": "Fórmula para pedir firmeza para el difunto",
+          "subtitleFr": "Formule pour demander la fermeté pour le défunt",
+          "subtitleEn": "Formula to ask steadfastness for the deceased",
           "text": "اللَّهُمَّ اغْفِرْ لَهُ، اللَّهُمَّ ثَبِّتْهُ.",
           "latin": "Allāhumma-ghfir lah, Allāhumma thabbith.",
           "explanationEs": "¡Oh Allah! Perdónalo. ¡Oh Allah! Hazlo firme. Es una fórmula que concreta lo que ordena el hadiz anterior; los sabios explican que se puede decir con estas u otras palabras parecidas. No es un texto transmitido literalmente.",
+          "explanationFr": "Ô Allah ! Pardonne-lui. Ô Allah ! Affermis-le. C'est une formule qui concrétise ce qu'ordonne le hadith précédent ; les savants expliquent qu'on peut la dire avec ces mots ou d'autres semblables. Ce n'est pas un texte rapporté littéralement.",
+          "explanationEn": "O Allah! Forgive him. O Allah! Make him firm. It is a formula that puts into words what the previous hadith commands; the scholars explain that it can be said with these or similar words. It is not a text transmitted literally.",
           "note": "صيغة مأخوذة من شرح الحديث السابق",
           "noteEs": "Fórmula tomada de la explicación del hadiz anterior",
+          "noteFr": "Formule tirée de l’explication du hadith précédent",
+          "noteEn": "Formula taken from the explanation of the previous hadith",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20367.opus"
           ]
@@ -3595,11 +4667,17 @@ const adyaData = [
           "itemNumber": 368,
           "subtitleAr": "عِنْدَ زِيَارَةِ الْقُبُورِ",
           "subtitleEs": "Al visitar los cementerios",
+          "subtitleFr": "En visitant les cimetières",
+          "subtitleEn": "When visiting cemeteries",
           "text": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ. أَنْتُمْ لَنَا فَرَطٌ، وَنَحْنُ لَكُمْ تَبَعٌ. أَسْأَلُ اللَّهَ الْعَافِيَةَ لَنَا وَلَكُمْ.",
           "latin": "As-salāmu ʿalaykum ahla ad-diyāri mina al-muʾminīna wa-l-muslimīn, wa-innā in shāʾa Allāhu bikum lāḥiqūn. Antum lanā faraṭun wa-naḥnu lakum tabaʿun. Asʾalu Allāha al-ʿāfiyata lanā wa-lakum.",
           "explanationEs": "La paz sea con vosotros, habitantes de estas moradas, creyentes y musulmanes. Si Allah quiere, nos reuniremos con vosotros. Vosotros nos habéis precedido y nosotros os seguiremos. Pido a Allah bienestar para nosotros y para vosotros.",
+          "explanationFr": "Paix sur vous, habitants de ces demeures, croyants et musulmans. Si Allah le veut, nous vous rejoindrons. Vous nous avez précédés et nous vous suivrons. Je demande à Allah le bien-être pour nous et pour vous.",
+          "explanationEn": "Peace be upon you, inhabitants of these abodes, believers and Muslims. If Allah wills, we will join you. You have preceded us and we will follow you. I ask Allah for well-being for us and for you.",
           "note": "رواه مسلم",
           "noteEs": "Muslim",
+          "noteFr": "Muslim",
+          "noteEn": "Muslim",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20368.opus"
           ]
@@ -3615,6 +4693,8 @@ const adyaData = [
           "itemNumber": 369,
           "subtitleAr": "مِنَ الْقُرْآنِ: لِلسَّابِقِينَ بِالْإِيمَانِ",
           "subtitleEs": "Del Corán: por los creyentes que nos precedieron",
+          "subtitleFr": "Du Coran : pour les croyants qui nous ont précédés",
+          "subtitleEn": "From the Quran: for the believers who preceded us",
           "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ ١٠﴾",
           "latin": "❝Rabbanā-ghfir lanā wa-li-ikhwāninā-lladhīna sabaqūnā bil-īmān, wa lā tajʿal fī qulūbinā ghillan lilladhīna āmanū, Rabbanā innaka Raʾūfun Raḥīm.❞",
           "explanationEs": "¡Señor nuestro! Perdónanos a nosotros y a nuestros hermanos que nos precedieron en la fe, y no pongas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro! Tú eres Compasivo, Misericordioso. (59:10) — Traducción de Isa García",
@@ -3622,6 +4702,8 @@ const adyaData = [
           "explanationFr": "Seigneur, veuille nous pardonner, ainsi qu’à nos frères qui nous ont précédés dans la foi ! Ne mets point de rancune dans nos cœurs envers ceux qui ont cru ! Seigneur, Tu es si Compatissant et Tout Miséricordieux ! (59:10) — Traduction de Fondation Montada",
           "note": "سورة الحشر الآية 10",
           "noteEs": "Corán 59:10",
+          "noteFr": "Coran 59:10",
+          "noteEn": "Quran 59:10",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q059-010.opus"
           ]
@@ -3630,6 +4712,8 @@ const adyaData = [
           "itemNumber": 370,
           "subtitleAr": "مِنَ الْقُرْآنِ: لِلْوَالِدَيْنِ وَالْمُؤْمِنِينَ",
           "subtitleEs": "Del Corán: por los padres y los creyentes",
+          "subtitleFr": "Du Coran : pour les parents et les croyants",
+          "subtitleEn": "From the Quran: for parents and believers",
           "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
           "latin": "❝Rabbanā-ghfir lī wa-liwālidayya wa-lil-muʾminīna yawma yaqūmul-ḥisāb.❞",
           "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”. (14:41) — Traducción de Isa García",
@@ -3637,6 +4721,8 @@ const adyaData = [
           "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. » (14:41) — Traduction de Rashid Maash",
           "note": "سورة إبراهيم الآية 41",
           "noteEs": "Corán 14:41",
+          "noteFr": "Coran 14:41",
+          "noteEn": "Quran 14:41",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"
           ]
@@ -3645,6 +4731,8 @@ const adyaData = [
           "itemNumber": 371,
           "subtitleAr": "مِنَ الْقُرْآنِ: لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
           "subtitleEs": "Del Corán: por los creyentes y las creyentes",
+          "subtitleFr": "Du Coran : pour les croyants et les croyantes",
+          "subtitleEn": "From the Quran: for believing men and women",
           "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ﴾",
           "latin": "❝Rabbi-ghfir lī wa-liwālidayya wa-liman dakhala baytiya muʾminan wa-lil-muʾminīna wal-muʾmināt.❞",
           "explanationEs": "¡Señor mío! Perdóname a mí, a mis padres, a quien entre en mi casa siendo creyente, y a los creyentes y las creyentes. Súplica del profeta Nuh (que la paz sea con él). (71:28) — Traducción de Isa García",
@@ -3652,6 +4740,8 @@ const adyaData = [
           "explanationFr": "Seigneur ! Pardonne-moi, à mes deux parents, à tous ceux qui entrent dans ma maison en ayant la foi, ainsi qu’à tous les croyants et à toutes les croyantes. Et ajoute (Seigneur) à la ruine des injustes ! (71:28) — Traduction de Fondation Montada",
           "note": "سورة نوح من الآية 28",
           "noteEs": "Corán 71:28 (fragmento)",
+          "noteFr": "Coran 71:28 (extrait)",
+          "noteEn": "Quran 71:28 (excerpt)",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q071-028.opus"
           ]
@@ -3660,11 +4750,17 @@ const adyaData = [
           "itemNumber": 372,
           "subtitleAr": "الدُّعَاءُ الْعَامُّ لِلْمَيِّتِ فِي صَلَاةِ الْجَنَازَةِ",
           "subtitleEs": "Súplica general en la oración fúnebre",
+          "subtitleFr": "Invocation générale dans la prière funéraire",
+          "subtitleEn": "General supplication in the funeral prayer",
           "text": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلاَمِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ، اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ، وَلاَ تُضِلَّنَا بَعْدَهُ.",
           "latin": "Allāhumma ighfir li-ḥayyinā wa mayyitinā, wa shāhidinā wa ghāʾibinā, wa ṣaghīrinā wa kabīrinā, wa dhakarinā wa unthānā. Allāhumma man aḥyaytahu minnā fa-aḥyihi ʿalal-islām, wa man tawaffaytahu minnā fa-tawaffahu ʿalal-īmān. Allāhumma lā taḥrimnā ajrah, wa lā tuḍillanā baʿdah.",
           "explanationEs": "¡Oh Allah! Perdona a nuestros vivos y a nuestros muertos, a los presentes y a los ausentes, a nuestros pequeños y a nuestros grandes, a nuestros hombres y a nuestras mujeres. ¡Oh Allah! A quien de nosotros mantengas con vida, hazlo vivir en el Islam, y a quien hagas morir, hazlo morir en la fe. ¡Oh Allah! No nos prives de su recompensa ni nos extravíes después de él.",
+          "explanationFr": "Ô Allah ! Pardonne à nos vivants et à nos morts, à nos présents et à nos absents, à nos petits et à nos grands, à nos hommes et à nos femmes. Ô Allah ! Celui d'entre nous que Tu maintiens en vie, fais-le vivre dans l'Islam, et celui que Tu fais mourir, fais-le mourir dans la foi. Ô Allah ! Ne nous prive pas de sa récompense et ne nous égare pas après lui.",
+          "explanationEn": "O Allah! Forgive our living and our dead, those present and those absent, our young and our old, our men and our women. O Allah! Whoever of us You keep alive, let him live in Islam, and whoever You cause to die, let him die in faith. O Allah! Do not deprive us of his reward and do not let us go astray after him.",
           "note": "أبو داود والترمذي وابن ماجه",
           "noteEs": "Abu Dawud, Tirmidhi e Ibn Maya",
+          "noteFr": "Abou Dawoud, At-Tirmidhi et Ibn Majah",
+          "noteEn": "Abu Dawud, Tirmidhi and Ibn Majah",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20372.opus"
           ]
@@ -3673,11 +4769,17 @@ const adyaData = [
           "itemNumber": 373,
           "subtitleAr": "دُعَاءُ النَّبِيِّ ﷺ لِلْمَيِّتِ",
           "subtitleEs": "Súplica del Profeta ﷺ por el difunto",
+          "subtitleFr": "Invocation du Prophète ﷺ pour le défunt",
+          "subtitleEn": "The Prophet's ﷺ supplication for the deceased",
           "text": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ.",
           "latin": "Allāhumma-ghfir lahu war-ḥamhu, wa-ʿāfihi waʿfu ʿanhu, wa-akrim nuzulahu, wa-wassiʿ mudkhalahu, waghsilhu bil-māʾi wath-thalji wal-barad, wa-naqqihi mina-l-khaṭāyā kamā naqqayta-th-thawba-l-abyaḍa mina-d-danas, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih, wa-zawjan khayran min zawjih, wa-adkhilhu-l-jannah, wa-aʿidhhu min ʿadhābi-l-qabr.",
           "explanationEs": "¡Oh Allah! Perdónalo, ten misericordia de él, dale bienestar y discúlpalo; honra su llegada, amplía su entrada, lávalo con agua, nieve y granizo, límpialo de sus faltas como se limpia el vestido blanco de la suciedad, dale una morada mejor que la suya, una familia mejor que la suya y una pareja mejor que la suya, hazle entrar en el Paraíso y presérvalo del castigo de la tumba.",
+          "explanationFr": "Ô Allah ! Pardonne-lui, fais-lui miséricorde, accorde-lui le bien-être et excuse-le ; honore son arrivée, élargis son entrée, lave-le avec de l'eau, de la neige et de la grêle, nettoie-le de ses fautes comme on nettoie le vêtement blanc de la saleté, donne-lui une demeure meilleure que la sienne, une famille meilleure que la sienne et un conjoint meilleur que le sien, fais-le entrer au Paradis et préserve-le du châtiment de la tombe.",
+          "explanationEn": "O Allah! Forgive him, have mercy on him, grant him well-being and pardon him; honour his arrival, widen his entrance, wash him with water, snow and hail, cleanse him of his faults as a white garment is cleansed of dirt, give him a home better than his home, a family better than his family and a spouse better than his spouse, admit him to Paradise and protect him from the punishment of the grave.",
           "note": "رواه مسلم",
           "noteEs": "Muslim",
+          "noteFr": "Muslim",
+          "noteEn": "Muslim",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20373.opus"
           ]
@@ -3686,11 +4788,17 @@ const adyaData = [
           "itemNumber": 374,
           "subtitleAr": "طَلَبُ الْحِفْظِ مِنْ فِتْنَةِ الْقَبْرِ",
           "subtitleEs": "Pedir protección de la prueba de la tumba",
+          "subtitleFr": "Demander protection contre l'épreuve de la tombe",
+          "subtitleEn": "Asking protection from the trial of the grave",
           "text": "اللَّهُمَّ إِنَّ فُلاَنَ بْنَ فُلاَنٍ فِي ذِمَّتِكَ، وَحَبْلِ جِوَارِكَ، فَقِهِ مِنْ فِتْنَةِ الْقَبْرِ، وَعَذَابِ النَّارِ، وَأَنْتَ أَهْلُ الْوَفَاءِ وَالْحَقِّ، فَاغْفِرْ لَهُ وَارْحَمْهُ إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
           "latin": "Allāhumma inna fulāna ibna fulān fī dhimmatika, wa ḥabli jiwārik, fa-qihi min fitnati al-qabr, wa ʿadhābi an-nār, wa anta ahlu al-wafāʾi wal-ḥaqq, faghfir lahu warḥamhu innaka anta al-ghafūru ar-raḥīm.",
           "explanationEs": "¡Oh Allah! Ciertamente (Fulano hijo de Fulano) está bajo Tu protección y Tu amparo; protégelo de la prueba de la tumba y del castigo del Fuego. Tú eres el Dueño del cumplimiento y de la Verdad, perdónalo y ten misericordia de él, ciertamente Tú eres el Absolvedor, el Misericordioso.",
+          "explanationFr": "Ô Allah ! Certes, (un tel fils d'un tel) est sous Ta protection et Ton abri ; protège-le de l'épreuve de la tombe et du châtiment du Feu. Tu es le Maître de la fidélité et de la Vérité, pardonne-lui et fais-lui miséricorde, certes Tu es le Pardonneur, le Miséricordieux.",
+          "explanationEn": "O Allah! Indeed, (so-and-so son of so-and-so) is under Your protection and Your shelter; protect him from the trial of the grave and the punishment of the Fire. You are the Possessor of fulfilment and of Truth, so forgive him and have mercy on him, indeed You are the Forgiving, the Merciful.",
           "note": "رواه أبو داود وابن ماجه، وصححه الألباني",
           "noteEs": "Abu Dawud e Ibn Maya; lo declara sahih al-Albani",
+          "noteFr": "Abou Dawoud et Ibn Majah ; jugé authentique par al-Albani",
+          "noteEn": "Abu Dawud and Ibn Majah; declared sahih by al-Albani",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20374.opus"
           ]
@@ -3699,9 +4807,13 @@ const adyaData = [
           "itemNumber": 379,
           "subtitleAr": "الدُّعَاءُ لِلْمَيِّتِ فِي الصَّلاَةِ عَلَيْهِ",
           "subtitleEs": "Súplica por el difunto en la oración fúnebre (Janazah)",
+          "subtitleFr": "Invocation pour le défunt dans la prière funéraire (Janazah)",
+          "subtitleEn": "Supplication for the deceased in the funeral prayer (Janazah)",
           "text": "اللَّهُمَّ عَبْدُكَ وَابْنُ أَمَتِكَ احْتَاجَ إِلَى رَحْمَتِكَ، وَأَنْتَ غَنِيٌّ عَنْ عَذَابِهِ، إِنْ كَانَ مُحْسِناً فَزِدْ فِي حَسَنَاتِهِ، وَإِنْ كَانَ مُسِيئاً فَتَجَاوَزْ عَنْهُ.",
           "latin": "Allāhumma ʿabduka wabnu amatika iḥtāja ilā raḥmatik, wa anta ghaniyyun ʿan ʿadhābih, in kāna muḥsinan fa-zid fī ḥasanātih, wa in kāna musīʾan fa-tajāwaz ʿanh.",
           "explanationEs": "¡Oh Allah! Tu siervo e hijo de Tu sierva está necesitado de Tu misericordia, y Tú no necesitas de su castigo. Si fue benefactor, aumenta sus buenas obras; y si fue pecador, pasa por alto sus faltas.",
+          "explanationFr": "Ô Allah ! Ton serviteur, fils de Ta servante, a besoin de Ta miséricorde, et Tu n'as pas besoin de son châtiment. S'il était bienfaisant, accrois ses bonnes œuvres ; et s'il était pécheur, passe sur ses fautes.",
+          "explanationEn": "O Allah! Your servant, the son of Your maidservant, is in need of Your mercy, and You have no need of his punishment. If he was a doer of good, increase his good deeds; and if he was a sinner, overlook his faults.",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20379.opus"
           ]
@@ -3717,11 +4829,17 @@ const adyaData = [
           "itemNumber": 375,
           "subtitleAr": "دُعَاءُ الْحَسَنِ الْبَصْرِيِّ",
           "subtitleEs": "Súplica transmitida de al-Hasan al-Basri",
+          "subtitleFr": "Invocation rapportée d'al-Hasan al-Basri",
+          "subtitleEn": "Supplication transmitted from al-Hasan al-Basri",
           "text": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا وَسَلَفًا وَأَجْرًا.",
           "latin": "Allāhummaj-ʿalhu lanā faraṭan wa-salafan wa-ajrā.",
           "explanationEs": "¡Oh Allah! Hazlo para nosotros un adelantado, un precursor y una recompensa. Al-Hasan al-Basri recitaba la Fátiha en la oración fúnebre por un niño y decía esto. Como el niño no tiene pecados, no se pide perdón por él: se pide misericordia y se suplica por sus padres.",
+          "explanationFr": "Ô Allah ! Fais-en pour nous un devancier, un précurseur et une récompense. Al-Hasan al-Basri récitait la Fatiha dans la prière funéraire pour un enfant et disait cela. Comme l'enfant n'a pas de péchés, on ne demande pas de pardon pour lui : on demande la miséricorde et l'on invoque pour ses parents.",
+          "explanationEn": "O Allah! Make him for us a forerunner, a predecessor and a reward. Al-Hasan al-Basri used to recite the Fatiha in the funeral prayer for a child and say this. Since the child has no sins, forgiveness is not asked for him: mercy is asked and supplication is made for his parents.",
           "note": "أثر عن الحسن البصري",
           "noteEs": "Relato de al-Hasan al-Basri",
+          "noteFr": "Rapport d’al-Hasan al-Basri",
+          "noteEn": "Narration from al-Hasan al-Basri",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20375.opus"
           ]
@@ -3730,11 +4848,17 @@ const adyaData = [
           "itemNumber": 376,
           "subtitleAr": "دُعَاءٌ لِلطِّفْلِ وَلِوَالِدَيْهِ",
           "subtitleEs": "Súplica por el niño y por sus padres",
+          "subtitleFr": "Invocation pour l'enfant et pour ses parents",
+          "subtitleEn": "Supplication for the child and for his parents",
           "text": "اللَّهُمَّ أَعِذْهُ مِنْ عَذَابِ الْقَبْرِ. اللَّهُمَّ اجْعَلْهُ فَرَطًا وَذُخْرًا لِوَالِدَيْهِ، وَشَفِيعًا مُجَابًا. اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَعْظِمْ بِهِ أُجُورَهُمَا، وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ، وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ، وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ. اللَّهُمَّ اغْفِرْ لِأَسْلَافِنَا وَأَفْرَاطِنَا وَمَنْ سَبَقَنَا بِالْإِيمَانِ.",
           "latin": "Allāhumma aʿidhhu min ʿadhābi-l-qabr. Allāhummaj-ʿalhu faraṭan wa-dhukhran liwālidayh, wa-shafīʿan mujābā. Allāhumma thaqqil bihi mawāzīnahumā, wa-aʿẓim bihi ujūrahumā, wa-alḥiqhu biṣāliḥi-l-muʾminīn, waj-ʿalhu fī kafālati Ibrāhīm, wa-qihi biraḥmatika ʿadhāba-l-jaḥīm, wa-abdilhu dāran khayran min dārih, wa-ahlan khayran min ahlih. Allāhumma-ghfir li-aslāfinā wa-afrāṭinā wa-man sabaqanā bil-īmān.",
           "explanationEs": "¡Oh Allah! Presérvalo del castigo de la tumba. ¡Oh Allah! Hazlo un adelantado y un tesoro para sus padres, y un intercesor aceptado. ¡Oh Allah! Haz pesar con él sus balanzas, engrandece con él su recompensa, reúnelo con los justos de los creyentes, ponlo bajo el cuidado de Ibrahim, protégelo con Tu misericordia del castigo del Infierno, dale una morada mejor que la suya y una familia mejor que la suya. ¡Oh Allah! Perdona a nuestros antepasados, a los que se nos adelantaron y a quienes nos precedieron en la fe. Es la fórmula que citan los juristas (Ibn Qudama); Ibn Uzaymin dijo que no toda ella es transmitida, pero que es una buena súplica.",
+          "explanationFr": "Ô Allah ! Préserve-le du châtiment de la tombe. Ô Allah ! Fais-en un devancier et un trésor pour ses parents, et un intercesseur dont l'intercession est acceptée. Ô Allah ! Fais peser par lui leurs balances, rends grande par lui leur récompense, réunis-le avec les justes parmi les croyants, place-le sous la garde d'Ibrahim, protège-le par Ta miséricorde du châtiment de l'Enfer, donne-lui une demeure meilleure que la sienne et une famille meilleure que la sienne. Ô Allah ! Pardonne à nos ancêtres, à ceux qui nous ont devancés et à ceux qui nous ont précédés dans la foi. C'est la formule que citent les juristes (Ibn Qudama) ; Ibn Uthaymin a dit qu'elle n'est pas toute rapportée, mais que c'est une belle invocation.",
+          "explanationEn": "O Allah! Protect him from the punishment of the grave. O Allah! Make him a forerunner and a treasure for his parents, and an intercessor whose intercession is accepted. O Allah! Make their scales heavy through him, make their reward great through him, join him with the righteous among the believers, place him in the care of Ibrahim, protect him by Your mercy from the punishment of Hell, give him a home better than his home and a family better than his family. O Allah! Forgive our ancestors, those who preceded us and those who went before us in faith. This is the formula cited by the jurists (Ibn Qudama); Ibn Uthaymin said that not all of it is transmitted, but that it is a good supplication.",
           "note": "حصن المسلم",
           "noteEs": "Hisn al-Muslim (Fortaleza del musulmán)",
+          "noteFr": "Hisn al-Muslim (Forteresse du musulman)",
+          "noteEn": "Hisn al-Muslim (Fortress of the Muslim)",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20376.opus"
           ]
@@ -3743,11 +4867,17 @@ const adyaData = [
           "itemNumber": 377,
           "subtitleAr": "دُعَاءٌ مَرْوِيٌّ عَنْ أَبِي حَنِيفَةَ",
           "subtitleEs": "Súplica transmitida de Abu Hanifa",
+          "subtitleFr": "Invocation rapportée d'Abu Hanifa",
+          "subtitleEn": "Supplication transmitted from Abu Hanifa",
           "text": "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطًا، اللَّهُمَّ اجْعَلْهُ لَنَا ذُخْرًا، اللَّهُمَّ اجْعَلْهُ لَنَا شَافِعًا مُشَفَّعًا.",
           "latin": "Allāhummaj-ʿalhu lanā faraṭan, Allāhummaj-ʿalhu lanā dhukhran, Allāhummaj-ʿalhu lanā shāfiʿan mushaffaʿā.",
           "explanationEs": "¡Oh Allah! Hazlo para nosotros un adelantado. ¡Oh Allah! Hazlo para nosotros un tesoro. ¡Oh Allah! Hazlo para nosotros un intercesor cuya intercesión sea aceptada. Se transmite de Abu Hanifa (al-Muhit al-Burhani).",
+          "explanationFr": "Ô Allah ! Fais-en pour nous un devancier. Ô Allah ! Fais-en pour nous un trésor. Ô Allah ! Fais-en pour nous un intercesseur dont l'intercession soit acceptée. Rapporté d'Abu Hanifa (al-Muhit al-Burhani).",
+          "explanationEn": "O Allah! Make him for us a forerunner. O Allah! Make him for us a treasure. O Allah! Make him for us an intercessor whose intercession is accepted. Transmitted from Abu Hanifa (al-Muhit al-Burhani).",
           "note": "رُوي عن أبي حنيفة في المحيط البرهاني",
-          "noteEs": "Se relata de Abu Hanifa en Al-Muhit al-Burhani"
+          "noteEs": "Se relata de Abu Hanifa en Al-Muhit al-Burhani",
+          "noteFr": "Rapporté d’Abou Hanifa dans Al-Muhit al-Burhani",
+          "noteEn": "Reported from Abu Hanifa in Al-Muhit al-Burhani"
         }
       ]
     },
@@ -3760,11 +4890,17 @@ const adyaData = [
           "itemNumber": 380,
           "subtitleAr": "دُعَاءُ مَنْ أَصَابَهُ مُصِيبَةٌ",
           "subtitleEs": "Súplica de quien sufre una desgracia o calamidad",
+          "subtitleFr": "Invocation de celui qui subit un malheur ou une calamité",
+          "subtitleEn": "Supplication of one who suffers a misfortune or calamity",
           "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْراً مِنْهَا.",
           "latin": "Innā lillāhi wa innā ilayhi rājiʿūn, Allāhummaʾ-jurnī fī muṣībatī, wa akhlif lī khayran minhā.",
           "explanationEs": "Ciertamente pertenecemos a Allah y a Él hemos de retornar. ¡Oh Allah! Recompénsame en mi desgracia y reemplázamela por algo mejor.",
+          "explanationFr": "Certes, nous appartenons à Allah et c'est à Lui que nous retournerons. Ô Allah ! Récompense-moi dans mon malheur et remplace-le-moi par quelque chose de meilleur.",
+          "explanationEn": "Indeed, we belong to Allah and to Him we shall return. O Allah! Reward me in my affliction and replace it for me with something better.",
           "note": "رواه مسلم",
           "noteEs": "Muslim",
+          "noteFr": "Muslim",
+          "noteEn": "Muslim",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20380.opus"
           ]
@@ -3773,11 +4909,17 @@ const adyaData = [
           "itemNumber": 381,
           "subtitleAr": "دُعَاءُ التَّعْزِيَةِ",
           "subtitleEs": "Súplica de pésame o condolencia",
+          "subtitleFr": "Invocation de condoléances",
+          "subtitleEn": "Supplication of condolence",
           "text": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى... فَلْتَصْبِرْ وَلْتَحْتَسِبْ. \n\nأَعْظَمَ اللَّهُ أَجْرَكَ، وَأَحْسَنَ عَزَاءَكَ، وَغَفَرَ لِمَيِّتِكَ.",
           "latin": "Inna lillāhi mā akhadha, wa lahu mā aʿṭā, wa kullu shayʾin ʿindahu bi-ajalin musammā... fal-taṣbir wal-taḥtasib.\n\nAʿẓama Allāhu ajrak, wa aḥsana ʿazāʾak, wa ghafara li-mayyitik.",
           "explanationEs": "Ciertamente a Allah pertenece lo que toma y lo que da, y todo para Él tiene un plazo fijado... Ten paciencia y busca la recompensa divina.\n\nQue Allah engrandezca tu recompensa, te conceda un buen consuelo y perdone a tu difunto.",
+          "explanationFr": "Certes, à Allah appartient ce qu'Il prend et ce qu'Il donne, et toute chose a auprès de Lui un terme fixé... Sois patient et recherche la récompense divine.\n\nQu'Allah agrandisse ta récompense, t'accorde une belle consolation et pardonne à ton défunt.",
+          "explanationEn": "Indeed, to Allah belongs what He takes and what He gives, and everything with Him has an appointed term... Be patient and seek the divine reward.\n\nMay Allah magnify your reward, grant you a good consolation and forgive your deceased.",
           "note": "متفق عليه، والنووي",
           "noteEs": "Acordado (Bujari y Muslim); An-Nawawi",
+          "noteFr": "Unanimement reconnu (Boukhari et Muslim) ; An-Nawawi",
+          "noteEn": "Agreed upon (Bukhari and Muslim); An-Nawawi",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20381.opus"
           ]
@@ -3794,6 +4936,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ ارْحَمْنَا بِالْقُرْآنِ، وَاجْعَلْهُ لَنَا إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً.\nاللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لَنَا حُجَّةً، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ خَيْرَ الْمَسْأَلَةِ، وَخَيْرَ الدُّعَاءِ، وَخَيْرَ النَّجَاحِ، وَخَيْرَ الْعِلْمِ، وَخَيْرَ الْعَمَلِ، وَخَيْرَ الثَّوَابِ، وَخَيْرَ الْحَيَاةِ، وَخَيْرَ الْمَمَاتِ.\nوَثَبِّتْنَا وَثَقِّلْ مَوَازِينَنَا، وَثَبِّتْنَا وَثَقِّلْ مَوَازِينَنَا، وَحَقِّقْ إِيمَانَنَا، وَارْفَعْ دَرَجَتَنَا، وَتَقَبَّلْ صِيَامَنَا وَقِيَامَنَا وَصَلَاتَنَا وَسُجُودَنَا وَرُكُوعَنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَنَسْأَلُكَ الْعُلَا مِنَ الْجَنَّةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ، وَالنَّجَاةَ مِنَ النَّارِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، إِلَهَنَا فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، كَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، اللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَأَوْلَادِنَا وَإِخْوَانِنَا وَأَحْبَابَنَا مِنَ النَّارِ.\nاللَّهُمَّ أَحْسِنْ عَاقِبَتَنَا فِي الْأُمُورِ كُلِّهَا، اللَّهُمَّ أَحْسِنْ عَاقِبَتَنَا فِي الْأُمُورِ كُلِّهَا، وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ، وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا مَرِيضًا إِلَّا شَفَيْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ إِلَّا قَضَيْتَهَا، يَا أَرْحَمَ الرَّاحِمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20286.opus"
         ]
@@ -3803,6 +4947,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ.\nاللَّهُمَّ يَا مُثَبِّتَ الْقُلُوبِ، ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ.\nاللَّهُمَّ يَا مُصَرِّفَ الْقُلُوبِ، صَرِّفْ قُلُوبَنَا إِلَى طَاعَتِكَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا.\nاللَّهُمَّ اجْعَلْنَا مِمَّنْ يَقْرَأُ الْقُرْآنَ فَيَرْقَى وَلَا تَجْعَلْنَا مِمَّنْ يَقْرَأُ الْقُرْآنَ فَيَزِلَّ وَيَشْقَى.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ.\nاللَّهُمَّ لَا تُخْرِجْنَا مِنْ هَذَا الشَّهْرِ الْكَرِيمِ إِلَّا بِذَنْبٍ مَغْفُورٍ وَعَيْبٍ مَسْتُورٍ.\nاللَّهُمَّ اشْفِ كُلَّ مَرِيضٍ، وَعَافِ كُلَّ مُبْتَلًى. اللَّهُمَّ أَلْبِسْهُمْ لِبَاسَ عَافِيَةٍ.\nاللَّهُمَّ إِنَّ لَنَا إِخْوَانًا وَأَحْبَابًا رَحَلُوا إِلَيْكَ وَحَلُّوا ضُيُوفًا بَيْنَ يَدَيْكَ.\nاللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ.\nاللَّهُمَّ اجْعَلْهُمْ فِي قُبُورِهِمْ مُطْمَئِنِّينَ، وَيَوْمَ قِيَامِ الْأَشْهَادِ آمِنِينَ، وَبِجُودِكَ وَرِضْوَانِكَ.\nاللَّهُمَّ يَمِّنْ كِتَابَنَا وَكِتَابَهُمْ، وَيَسِّرْ حِسَابَنَا وَحِسَابَهُمْ، وَثَبِّتْ أَقْدَامَنَا وَأَقْدَامَهُمْ يَوْمَ تَزِلُّ الْأَقْدَامُ، يَوْمَ تَزِلُّ الْأَقْدَامُ، وَاجْعَلْنَا وَإِيَّاهُمْ بِجِوَارِ حَبِيبِكَ، عَلَيْهِ أَفْضَلُ الصَّلَاةِ وَالسَّلَامِ.\nرَبَّنَا، إِنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ وَنَخَافُ عِقَابَكَ، رَبَّنَا، إِنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ وَنَخَافُ عِقَابَكَ يَا رَبَّنَا، فِي هَذِهِ اللَّيْلَةِ الْمُبَارَكَةِ فِي هَذَا الشَّهْرِ الْمُبَارَكِ جِئْنَا بِبَابِكَ مُذْنِبِينَ فَاغْفِرْ لَنَا، يَا اللَّهُ، وَجِئْنَا بِبَابِكَ تَائِبِينَ فَاقْبَلْ تَوْبَتَنَا يَا اللَّهُ، يَا رَبَّنَا، اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ مِنْ عُتَقَائِكَ مِنَ النَّارِ، مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَأَوْلَادِنَا وَمَنْ أَحَبَّنَا مِنَ النَّارِ.\nإِلَهَنَا، مَنْ حَضَرَ جَمْعَنَا هَذَا أَوْ أَمَّنَ عَلَى دُعَائِنَا، يَرْجُو مِنْكَ وَلَدًا صَالِحًا، يَشْكُو إِلَيْكَ عُقْمَ نَفْسِهِ أَوْ عُقْمَ أَهْلِهِ، يَا اللَّهُ، يَا مَنْ وَهَبْتَ لِعَبْدِكَ زَكَرِيَّا وَلَدًا صَالِحًا بَعْدَ كِبَرٍ فِي سِنِّهِ وَيَأْسٍ فِي أَهْلِهِ.\nاللَّهُمَّ ارْزُقْهُ ذُرِّيَّةً صَالِحَةً، اللَّهُمَّ أَسْعِدْهُ، وَأَسْعِدْ زَوْجَهُ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلْهَا سَاعَةَ إِجَابَةٍ، اللَّهُمَّ اجْعَلْهَا سَاعَةَ إِجَابَةٍ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ لَا تُفَرِّقْ جَمْعَنَا هَذَا إِلَّا بِذَنْبٍ مَغْفُورٍ، وَسَعْيٍ مَشْكُورٍ، وَعَمَلٍ صَالِحٍ مُتَقَبَّلٍ مَبْرُورٍ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ آتِ نُفُوسَنَا تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ وَمِنْ قَلْبٍ لَا يَخْشَعُ وَمِنْ نَفْسٍ لَا تَشْبَعُ وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ اغْفِرْ لِلْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا.\nاللَّهُمَّ تَقَبَّلْ دُعَاءَنَا، اللَّهُمَّ تَقَبَّلْ دُعَاءَنَا وَسُجُودَنَا وَقِيَامَنَا وَتَرَاوِيحَنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ لَا تُسَلِّطْ عَلَيْنَا بِذُنُوبِنَا مَنْ لَا يَخَافُكَ وَلَا يَرْحَمُنَا. رَبَّنَا تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.\nاللَّهُمَّ احْفَظْ بَلَدَنَا هَذَا آمِنًا سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20287.opus"
         ]
@@ -3812,6 +4958,8 @@ const adyaData = [
         "text": "سُبْحَانَ الَّذِي تَعَطَّفَ بِالْعِزِّ وَقَالَ بِهِ. سُبْحَانَ الَّذِي لَا يَنْبَغِي التَّسْبِيحُ إِلَّا لَهُ. سُبْحَانَ ذِي الْفَضْلِ وَالنِّعَمِ، سُبْحَانَ ذِي الْمَجْدِ وَالْكَرَمِ، سُبْحَانَ ذِي الْجَلَالِ وَالْإِكْرَامِ، سُبْحَانَ ذِي الْجَبَرُوتِ، سُبْحَانَ ذِي الْمَلَكُوتِ، سُبْحَانَ الْحَيِّ الَّذِي لَا يَمُوتُ، سُبْحَانَ الْحَيِّ الَّذِي لَا يَمُوتُ. سُبْحَانَ مَنْ عَزَّ فَارْتَفَعَ، وَذَلَّ كُلُّ شَيْءٍ لِعَظَمَتِهِ وَخَضَعَ. سُبْحَانَ مَنْ دَبَّرَ الْأُمُورَ وَعَلِمَ هَوَاجِسَ الصُّدُورِ. سُبْحَانَ مَنْ نَوَّرَ النُّورَ فَشَعَّ شُعَاعُهُ. سُبْحَانَ مَنْ أَجْرَى الْمَاءَ فَأَنْبَعَهُ. سُبْحَانَ مَنْ قَدَّرَ الرِّزْقَ وَوَسَّعَهُ. سُبْحَانَ مَنْ سَنَّ الدِّينَ وَشَرَعَهُ. سُبْحَانَ مَنْ لَا شَرِيكَ لَهُ وَلَا إِلَهَ مَعَهُ. سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ، سُبْحَانَ اللَّهِ مِدَادَ كَلِمَاتِهِ، سُبْحَانَ اللَّهِ زِنَةَ عَرْشِهِ، سُبْحَانَ اللَّهِ رِضَا نَفْسِهِ، سُبْحَانَ اللَّهِ عَدَدَ خَلْقِهِ. سُبْحَانَ الْعَزِيزِ الَّذِي لَا يُرَامُ، الْجَبَّارِ الَّذِي لَا يُضَامُ، ذِي الْجَلَالِ وَالْإِكْرَامِ، الْمَلِكِ الْقُدُّوسِ السَّلَامِ. سُبْحَانَ مَنْ جَعَلَ فِي السَّمَاءِ بُرُوجًا، وَفِي الْأَرْضِ رَوَاسِيَ وَأَنْهَارًا، وَمِنْ كُلِّ الثَّمَرَاتِ جَعَلَ فِيهَا زَوْجَيْنِ اثْنَيْنِ، يُغْشِي اللَّيْلَ النَّهَارَ. سُبْحَانَ مَنْ خَلَقَ فَسَوَّى، وَقَدَّرَ فَهَدَى، وَأَعْطَى كُلَّ شَيْءٍ خَلْقَهُ ثُمَّ هَدَى. سُبْحَانَ مَنْ بَنَى السَّمَاءَ، وَطَحَا الْأَرْضَ، وَسَوَّى النَّفْسَ، فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا. سُبْحَانَ مَنْ صَبَّ الْمَاءَ صَبًّا، ثُمَّ شَقَّ الْأَرْضَ شَقًّا، فَأَنْبَتَ فِيهَا حَبًّا وَعِنَبًا وَقَضْبًا وَزَيْتُونًا وَنَخْلًا وَحَدَائِقَ غُلْبًا وَفَاكِهَةً وَأَبًّا.\nسُبْحَانَكَ يَا رَبَّنَا، مَا أَكْرَمَكَ وَمَا أَعْظَمَكَ وَمَا أَحْلَمَكَ وَمَا أَعْدَلَ جُودَكَ وَمَا أَكْثَرَ عَطَاءَكَ! كَمْ مِنْ نِعْمَةٍ أَنْعَمْتَ بِهَا عَلَيْنَا قَلَّ لَكَ عِنْدَهَا شُكْرُنَا، وَكَمْ مِنْ بَلِيَّةٍ ابْتَلَيْتَنَا بِهَا قَلَّ لَكَ عِنْدَهَا صَبْرُنَا. فَيَا مَنْ قَلَّ عِنْدَ نِعْمَتِهِ شُكْرُنَا فَلَمْ يَحْرِمْنَا، وَيَا مَنْ قَلَّ عِنْدَ بَلِيَّتِهِ صَبْرُنَا فَلَمْ يَخْذُلْنَا، يَا مَنْ رَآنَا عَلَى الْمَعَاصِي فَلَمْ يَفْضَحْنَا. تَتَوَدَّدُ إِلَيْنَا بِالنِّعَمِ وَنَتَبَغَّضُ إِلَيْكَ بِالْمَعَاصِي، وَلَكِنَّ الثِّقَةَ بِكَ حَمَلَتْنَا عَلَى الْجُرْأَةِ عَلَيْكَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا مَضَى مِنْ ذُنُوبِنَا، وَاعْصِمْنَا فِيمَا بَقِيَ مِنْ أَعْمَارِنَا، وَارْزُقْنَا عَمَلًا صَالِحًا زَكِيًّا تَرْضَى بِهِ عَنَّا.\nاللَّهُمَّ عَامِلْنَا بِإِحْسَانِكَ، وَتَوَلَّنَا بِرَحْمَتِكَ، وَلَا تَحْرِمْنَا بِذُنُوبِنَا عَفْوَكَ.\nاللَّهُمَّ اهْدِنَا سُبُلَ السَّلَامِ، وَنَجِّنَا مِنَ الظُّلُمَاتِ إِلَى النُّورِ.\nاللَّهُمَّ لَا تُفَرِّقْ جَمْعَنَا هَذَا إِلَّا بِذَنْبٍ مَغْفُورٍ، وَسَعْيٍ مَشْكُورٍ، وَعَمَلٍ صَالِحٍ مَبْرُورٍ، يَا عَزِيزُ يَا غَفُورُ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ، وَنَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ بِوَجْهِكَ الْكَرِيمِ الْفِرْدَوْسَ الْأَعْلَى مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ، وَحَسُنَ أُولَئِكَ رَفِيقًا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ، وَشَوْقًا إِلَى لِقَائِكَ، فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ وَلَا فِتْنَةٍ مُضِلَّةٍ.\nاللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ اغْسِلْنَا مِنْ خَطَايَانَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّنَا مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ.\nاللَّهُمَّ بَاعِدْ بَيْنَنَا وَبَيْنَ خَطَايَانَا كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ.\nاللَّهُمَّ آتِ نُفُوسَنَا تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا.\nاللَّهُمَّ أَعِنَّا وَلَا تُعِنْ عَلَيْنَا، وَانْصُرْنَا وَلَا تَنْصُرْ عَلَيْنَا، وَامْكُرْ لَنَا وَلَا تَمْكُرْ عَلَيْنَا.\nاللَّهُمَّ اجْعَلْنَا لَكَ ذَاكِرِينَ، لَكَ شَاكِرِينَ، لَكَ مِطْوَاعِينَ، لَكَ مُخْبِتِينَ، إِلَيْكَ أَوَّاهِينَ مُنِيبِينَ.\nاللَّهُمَّ تَقَبَّلْ تَوْبَتَنَا، وَاغْسِلْ حَوْبَتَنَا، وَأَجِبْ دَعْوَتَنَا، وَثَبِّتْ حُجَّتَنَا، وَاهْدِ قُلُوبَنَا، وَاسْلُلْ سَخِيمَةَ قُلُوبِنَا. وَطَهِّرْ قُلُوبَنَا مِنَ النِّفَاقِ، وَأَعْمَالَنَا مِنَ الرِّيَاءِ، وَأَلْسِنَتَنَا مِنَ الْكَذِبِ، وَأَعْيُنَنَا مِنَ الْخِيَانَةِ، فَأَنْتَ تَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ فِعْلَ الْخَيْرَاتِ، وَتَرْكَ الْمُنْكَرَاتِ، وَحُبَّ الْمَسَاكِينِ، وَأَنْ تَغْفِرَ لَنَا وَتَرْحَمَنَا، وَإِذَا أَرَدْتَ بِعِبَادِكَ فِتْنَةً فَتَوَفَّنَا غَيْرَ مَفْتُونِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ حُبَّكَ، وَحُبَّ مَنْ يُحِبُّكَ، وَحُبَّ عَمَلٍ صَالِحٍ يُقَرِّبُنَا إِلَى حُبِّكَ.\nاللَّهُمَّ حَبِّبْنَا إِلَيْكَ وَإِلَى مَلَائِكَتِكَ وَجَمِيعِ خَلْقِكَ، وَاجْعَلْ حُبَّكَ أَحَبَّ إِلَيْنَا مِنْ أَنْفُسِنَا وَأَهْلِينَا وَأَمْوَالِنَا وَأَوْلَادِنَا وَمِنَ الْمَاءِ الْبَارِدِ عَلَى الظَّمَأِ.\nاللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ، وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَدَمِّرْ أَعْدَاءَهُمْ، وَانْصُرْ عِبَادَكَ الْمُجَاهِدِينَ فِي سَبِيلِكَ فِي كُلِّ مَكَانٍ، وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ اكْشِفِ الْغُمَّةَ عَنْ هَذِهِ الْأُمَّةِ، وَاجْمَعْ قُلُوبَهَا عَلَى الْكِتَابِ وَالسُّنَّةِ.\nاللَّهُمَّ فَرِّجْ هَمَّ الْمَهْمُومِينَ، وَنَفِّسْ كَرْبَ الْمَكْرُوبِينَ، وَاقْضِ الدَّيْنَ عَنِ الْمَدِينِينَ، وَاشْفِ مَرْضَانَا وَمَرْضَى الْمُسْلِمِينَ.\nاللَّهُمَّ أَزِلْ عَنَّا الْغَلَاءَ وَالْوَبَاءَ وَالرِّبَا وَالزَّلَازِلَ وَالْمِحَنَ، مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ.\nاللَّهُمَّ أَصْلِحْ نِسَاءَ وَبَنَاتِ الْمُسْلِمِينَ، وَحَبِّبْ إِلَيْهِنَّ الْإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِهِنَّ، وَرُدَّهُنَّ إِلَيْكَ رَدًّا جَمِيلًا، وَزَيِّنْهُنَّ بِالْعَفَافِ وَالْحِشْمَةِ وَالْحَيَاءِ، وَاحْفَظْهُنَّ مِنْ أَنْ يُفْتَنَّ أَوْ يَفْتِنَّ.\nاللَّهُمَّ احْفَظْ شَبَابَنَا الْمُبْتَعَثِينَ وَالْمُبْتَعَثَاتِ بِحِفْظِكَ، وَاكْلَأْهُمْ بِرِعَايَتِكَ، وَقِهِمْ شَرَّ الْفِتَنِ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ، وَاحْفَظْ عَلَيْهِمْ دِينَهُمْ وَدُنْيَاهُمْ وَأَعْرَاضَهُمْ.\nاللَّهُمَّ لَكَ الْحَمْدُ بِالْإِسْلَامِ، وَلَكَ الْحَمْدُ بِالْإِيمَانِ، وَلَكَ الْحَمْدُ بِالْقُرْآنِ، وَلَكَ الْحَمْدُ بِالْأَمْنِ وَالْأَمَانِ، وَلَكَ الْحَمْدُ بِالْمَالِ وَالْأَهْلِ وَالْعَافِيَةِ.\nاللَّهُمَّ مَنْ أَرَادَنَا وَأَرَادَ إِسْلَامَنَا وَبِلَادَنَا وَوُلَاتَنَا وَعُلَمَاءَنَا وَأَنْفُسَنَا بِسُوءٍ فَاكْفِنَاهُ بِمَا شِئْتَ، إِنَّا نَعُوذُ بِكَ مِنْ شَرِّهِ، وَنَدْرَأُ بِكَ فِي نَحْرِهِ.\nاللَّهُمَّ احْفَظْ عَلَيْنَا أَمْنَنَا وَإِيمَانَنَا. اللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا، وَاحْفَظْهُمْ مِنْ كُلِّ مَا يُكَادُ لَهُمْ، وَاجْزِهِمْ عَنَّا وَعَنِ الْمُسْلِمِينَ خَيْرَ الْجَزَاءِ.\nاللَّهُمَّ مَا سَأَلْنَاكَ مِنْ خَيْرٍ فَأَعْطِنَا، وَمَا لَمْ نَسْأَلْكَ فَابْتَدِئْنَا.\nاللَّهُمَّ مَا قَصُرَ عَنْهُ عِلْمُنَا وَلَمْ تَبْلُغْهُ مَسْأَلَتُنَا مِنْ خَيْرَيِ الدُّنْيَا وَالْآخِرَةِ فَإِنَّا نَرْغَبُ إِلَيْكَ فِيهِ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20288.opus"
         ]
@@ -3821,6 +4969,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا آتَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ ارْحَمْنَا بِالْقُرْآنِ، وَاجْعَلْهُ لَنَا إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً.\nاللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لَنَا حُجَّةً، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ عِيشَةً هَنِيَّةً وَمِيتَةً سَوِيَّةً، وَمَرَدًّا غَيْرَ مُخْزٍ وَلَا فَاضِحٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ خَيْرَ الْمَسْأَلَةِ، وَخَيْرَ الدُّعَاءِ، وَخَيْرَ النَّجَاحِ، وَخَيْرَ الْعِلْمِ، وَخَيْرَ الْعَمَلِ، وَخَيْرَ الثَّوَابِ، وَخَيْرَ الْحَيَاةِ، وَخَيْرَ الْمَمَاتِ.\nوَثَبِّتْنَا وَثَقِّلْ مَوَازِينَنَا، وَحَقِّقْ إِيمَانَنَا، وَارْفَعْ دَرَجَتَنَا، وَتَقَبَّلْ صَلَاتَنَا، وَتَقَبَّلْ صِيَامَنَا، وَاغْفِرْ خَطِيئَتَنَا، وَنَسْأَلُكَ الْعُلَا مِنَ الْجَنَّةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنَ النَّارِ.\nاللَّهُمَّ حَرِّمْ وُجُوهَنَا عَلَى النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا مِنَ النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَنَعُوذُ بِكَ مِنَ النَّارِ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ بَلَّغْنَا قِيَامَ لَيْلَةِ الْقَدْرِ. اللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا فِي مَقَامِنَا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا مَرِيضًا إِلَّا شَفَيْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ إِلَّا قَضَيْتَهَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا، وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20289.opus"
         ]
@@ -3830,6 +4980,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا، اللَّهُمَّ تَقَبَّلْ صِيَامَنَا وَقِيَامَنَا وَسُجُودَنَا وَتَرَاوِيحَنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nإِلَهَنَا وَخَالِقَنَا، اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، مِنَّا الشَّبَابُ، وَمِنَّا الْأَطْفَالُ، وَمِنَّا الشُّيُوخُ، وَمِنَّا النِّسَاءُ.\nدَعَوْنَاكَ دُعَاءً وَاحِدًا، وَرَجَاءً وَاحِدًا، وَسُؤَالًا وَاحِدًا: اللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا، وَمَنْ كَانَ لَهُ حَقٌّ عَلَيْنَا، وَجَمِيعَ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ.\nإِنَّكَ يَا رَبَّنَا سَمِيعٌ قَرِيبٌ مُجِيبُ الدَّعَوَاتِ.\nاللَّهُمَّ أَحْيِنَا مُسْلِمِينَ، وَأَمِتْنَا مُسْلِمِينَ، وَاحْشُرْنَا مَعَ الْقَوْمِ الصَّالِحِينَ.\nيَا هَادِيَ الضَّالِّينَ، اهْدِ شَبَابَ الْمُسْلِمِينَ وَبَنَاتِ الْمُسْلِمِينَ، وَاحْفَظْ نِسَاءَ الْمُسْلِمِينَ مِنْ شَرِّ خَلْقِكَ أَجْمَعِينَ.\nاللَّهُمَّ احْفَظْنَا مِنْ بَيْنِ أَيْدِينَا، وَمِنْ خَلْفِنَا، وَعَنْ أَيْمَانِنَا، وَعَنْ شَمَائِلِنَا، وَمِنْ فَوْقِنَا، وَنَعُوذُ بِعَظَمَتِكَ أَنْ نُغْتَالَ مِنْ تَحْتِنَا.\nيَا مُنْزِلَ الْبَرَكَاتِ، بَارِكْ لَنَا فِي آبَائِنَا وَأُمَّهَاتِنَا وَجَمِيعِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ. إِلَهَنَا، اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ إِنَّا قَدْ رَفَعْنَا إِلَيْكَ أَكُفَّ الضَّرَاعَةِ، فَاجْعَلْنَا مِنْ أَهْلِ الْحَوْضِ وَالشَّفَاعَةِ، وَأَجِرْنَا يَوْمَ تَقُومُ السَّاعَةُ، يَوْمَ الْحَسْرَةِ وَالنَّدَامَةِ، يَوْمَ تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّا أَرْضَعَتْ، وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا، وَتَرَى النَّاسَ سُكَارَى وَمَا هُمْ بِسُكَارَى، وَلَكِنَّ عَذَابَ اللَّهِ شَدِيدٌ.\nاللَّهُمَّ انْصُرْ إِخْوَانَنَا الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ. اللَّهُمَّ تَقَبَّلْ شُهَدَاءَهُمْ، وَارْحَمْ مَوْتَاهُمْ.\nاللَّهُمَّ عَلَيْكَ بِالظَّالِمِينَ. اللَّهُمَّ مَنْ عَمِلَ عَلَى عِزَّةِ الْإِسْلَامِ وَالْمُسْلِمِينَ فَأَعِزَّهُ، اللَّهُمَّ مَنْ عَمِلَ عَلَى عِزَّةِ الْإِسْلَامِ وَالْمُسْلِمِينَ فَأَعِزَّهُ، وَمَنْ عَمِلَ عَلَى ذِلَّةِ الْإِسْلَامِ وَالْمُسْلِمِينَ فَأَذِلَّهُ، بِقُوَّتِكَ يَا قَوِيُّ يَا مَتِينُ.\nاللَّهُمَّ اخْتِمْ لَنَا شَهْرَ رَمَضَانَ بِرِضْوَانِكَ، وَالْعِتْقِ مِنْ نِيرَانِكَ، وَاجْعَلْنَا مِنَ الْفَائِزِينَ.\nاللَّهُمَّ أَعِدْ عَلَيْنَا رَمَضَانَ أَعْوَامًا عَدِيدَةً وَأَزْمِنَةً مَدِيدَةً وَنَحْنُ فِي صِحَّةٍ وَعَافِيَةٍ يَا أَرْحَمَ الرَّاحِمِينَ.\nيَا أَكْرَمَ الْأَكْرَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ احْفَظْ بَلَدَنَا هَذَا آمِنًا سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20290.opus"
         ]
@@ -3839,6 +4991,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لِوَالِدَيْنَا، اللَّهُمَّ اغْفِرْ لِوَالِدَيْنَا وَارْحَمْهُمَا كَمَا رَبَّيَانِي صِغَارًا، فَاجْعَلْهُمْ فِي أَعْلَى عِلِّيِّينَ مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ وَحَسُنَ أُولَئِكَ رَفِيقًا.\nاللَّهُمَّ اغْفِرْ لِجَمِيعِ مَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ.\nاللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْكَرِيمِ لَنَا فِي الدُّنْيَا قَرِينًا، وَفِي الْقَبْرِ مُؤْنِسًا، وَعَلَى الصِّرَاطِ نُورًا، وَفِي الْقِيَامَةِ شَفِيعًا وَإِلَى الْجَنَّةِ رَفِيقًا، وَمِنَ النَّارِ سِتْرًا وَحِجَابًا، وَمِنَ النَّارِ سِتْرًا وَحِجَابًا، وَإِلَى الْخَيْرَاتِ كُلِّهَا دَلِيلًا وَإِمَامًا، بِفَضْلِكَ وَجُودِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ حَلِيمٌ عَظِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ عَافِنَا وَاعْفُ عَنَّا، وَتَقَبَّلْ مِنَّا وَأَقْبِلْنَا، وَتُبْ عَلَيْنَا وَسَامِحْنَا بِفَضْلِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ مَتِّعْنَا بِالنَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ.\nاللَّهُمَّ اجْعَلْنَا مِنَ الَّذِينَ تَجْرِي مِنْ تَحْتِهِمُ الْأَنْهَارُ فِي جَنَّاتِ النَّعِيمِ؛ دَعْوَاهُمْ فِيهَا سُبْحَانَكَ اللَّهُمَّ، وَتَحِيَّتُهُمْ فِيهَا سَلَامٌ، وَآخِرُ دَعْوَاهُمْ أَنِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا.\nفَاغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنَا وَنَحْنُ عَبِيدُكَ فَاغْفِرْ لَنَا، يَا رَبَّنَا، إِلَهَنَا وَخَالِقَنَا اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، وَمِنَّا الشَّبَابُ وَمِنَّا الْأَطْفَالُ وَمِنَّا الشُّيُوخُ وَمِنَّا النِّسَاءُ.\nدَعَوْنَاكَ دُعَاءً وَاحِدًا وَرَجَاءً وَاحِدًا وَسُؤَالًا وَاحِدًا.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَأَوْلَادِنَا مِنَ النَّارِ، وَأَوْلَادِنَا مِنَ النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، كَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20291.opus"
         ]
@@ -3848,6 +5002,8 @@ const adyaData = [
         "text": "اللَّهُمَّ لَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَلِعَظِيمِ سُلْطَانِكَ.\nلَكَ الْحَمْدُ يَا رَبَّنَا بِالْإِسْلَامِ، وَلَكَ الْحَمْدُ بِالْإِيمَانِ، وَلَكَ الْحَمْدُ بِالْقُرْآنِ، وَلَكَ الْحَمْدُ بِالْأَهْلِ وَالْمَالِ وَالْمُعَافَاةِ.\nاللَّهُمَّ لَكَ الْحَمْدُ كَمَا أَنْعَمْتَ عَلَيْنَا مِنْ نِعَمِكَ الْعَظِيمَةِ وَآلَائِكَ الْجَسِيمَةِ.\nاللَّهُمَّ لَكَ الْحَمْدُ كَمَا هَدَيْتَنَا لِلْإِسْلَامِ، وَعَلَّمْتَنَا الْحِكْمَةَ وَالْقُرْآنَ، وَوَفَّقْتَنَا لِلصَّلَاةِ وَالصِّيَامِ وَالْقِيَامِ، وَلَكَ الْحَمْدُ كَمَا بَلَّغْتَنَا رَمَضَانَ.\nالْحَمْدُ لِلَّهِ الَّذِي هَدَانَا لِهَذَا وَمَا كُنَّا لِنَهْتَدِيَ لَوْلَا أَنْ هَدَانَا اللَّهُ، الْحَمْدُ لِلَّهِ الَّذِي لَا إِلَهَ إِلَّا هُوَ الرَّحْمَٰنُ الرَّحِيمُ.\nاللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ الْبَشِيرِ النَّذِيرِ، السِّرَاجِ الْمُنِيرِ، السَّمِيحِ الرَّحِيمِ، بِالْمُؤْمِنِينَ رَؤُوفٌ رَحِيمٌ، أَيْنَمَا ذُكِرَ اسْمُهُ حَلَّتِ الْبَرَكَاتُ، وَعَمَّتِ الْبُشْرَى بِالْخَيْرَاتِ، دِينُهُ خَيْرُ دِينٍ، دَعَا لِلْبَاقِيَاتِ الصَّالِحَاتِ، بِهِ نَعِيشُ مَعَايِشَ رَاضِيَاتٍ، وَتَنْحَلُّ بِهِ جَمِيعُ الْأَزَمَاتِ، هُوَ لِلدِّينِ عِصْمَةٌ فِي الْحَيَاةِ وَبَعْدَ الْمَمَاتِ.\nاللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ الَّذِي أَنْقَذْتَ بِهِ الْعِبَادَ مِنَ الضَّلَالَةِ وَالرَّدَى، وَأَيَّدْتَهُ بِالْمُعْجِزَاتِ، فَآمَنَ بِهِ مَنْ آمَنَ وَاهْتَدَى. صَلَّى اللَّهُ عَلَيْهِ وَعَلَى آلِهِ وَأَصْحَابِهِ أَعْلَامِ الِاقْتِدَاءِ.\nاللَّهُمَّ اجْزِهِ عَنَّا خَيْرَ مَا جَزَيْتَ بِهِ نَبِيًّا عَنْ أُمَّتِهِ، وَرَسُولًا عَنْ رِسَالَتِهِ، وَاسْقِنَا مِنْ يَدِهِ الشَّرِيفَةِ شَرْبَةً هَنِيئَةً مَرِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي بِالْحَقِّ وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ يَا رَبَّنَا وَتَعَالَيْتَ.\nنَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ، وَنُؤْمِنُ بِكَ، وَنَتَوَكَّلُ عَلَيْكَ.\nأَنْتَ الْغَنِيُّ وَنَحْنُ الْفُقَرَاءُ إِلَيْكَ، أَنْتَ الْغَنِيُّ وَنَحْنُ الْفُقَرَاءُ إِلَيْكَ، أَنْتَ الْقَوِيُّ وَنَحْنُ الضُّعَفَاءُ إِلَيْكَ.\nاللَّهُمَّ يَا وَاصِلَ الْمُنْقَطِعِينَ، أَوْصِلْنَا إِلَيْكَ.\nاللَّهُمَّ هَبْ لَنَا مِنْكَ عَمَلًا صَالِحًا يُقَرِّبُنَا إِلَيْكَ.\nاللَّهُمَّ اسْتُرْنَا فَوْقَ الْأَرْضِ، وَتَحْتَ الْأَرْضِ، وَيَوْمَ الْعَرْضِ عَلَيْكَ.\nاللَّهُمَّ أَحْسِنْ وُقُوفَنَا بَيْنَ يَدَيْكَ، اللَّهُمَّ لَا تُخْزِنَا يَوْمَ الْعَرْضِ عَلَيْكَ.\nاللَّهُمَّ تَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا وَتَرَاوِيحَنَا.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَجِرْنَا مِنَ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنْ خِزْيِ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنْ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى النَّارِ.\nاللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ اجْعَلْنَا يَا مَوْلَانَا فِي شَهْرِنَا هَذَا، وَفِي يَوْمِنَا هَذَا، وَفِي لَيْلَتِنَا هَذِهِ، مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ زَيِّنَّا بِزِينَةِ الْقُرْآنِ.\nاللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ بِشَفَاعَةِ الْقُرْآنِ.\nاللَّهُمَّ أَكْرِمْنَا بِكَرَامَةِ الْقُرْآنِ.\nاللَّهُمَّ أَلْبِسْنَا بِخِلْعَةِ الْقُرْآنِ.\nاللَّهُمَّ شَرِّفْنَا بِشَرَفِ الْقُرْآنِ.\nاللَّهُمَّ ارْحَمْ جَمِيعَ أُمَّةِ مُحَمَّدٍ بِحُرْمَةِ الْقُرْآنِ.\nاللَّهُمَّ اهْدِنَا وَوَفِّقْنَا إِلَى الْحَقِّ وَإِلَى الطَّرِيقِ الْمُسْتَقِيمَ بِبَرَكَةِ الْقُرْآنِ الْعَظِيمِ. وَاعْفُ عَنَّا يَا كَرِيمُ، وَعَافِنَا يَا رَحِيمُ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ حُجَّةً لَنَا.\nاللَّهُمَّ اجْعَلْنَا مِمَّنْ يَقْرَأُ فَيَرْقَى، اللَّهُمَّ اجْعَلْنَا مِمَّنْ يَقْرَأُ فَيَرْقَى وَلَا تَجْعَلْنَا مِمَّنْ يَقْرَأُ فَيَزِلَّ وَيَشْقَى.\nاللَّهُمَّ ارْزُقْنَا الْقَنَاعَةَ.\nاللَّهُمَّ حَبِّبْنَا فِي صَلَاةِ الْجَمَاعَةِ.\nاللَّهُمَّ ذَكِّرْنَا بِالْمَوْتِ كُلَّ سَاعَةٍ، اللَّهُمَّ ذَكِّرْنَا بِالْمَوْتِ كُلَّ سَاعَةٍ.\nاللَّهُمَّ احْشُرْنَا مَعَ النَّبِيِّ الْمُصْطَفَى صَاحِبَ الشَّفَاعَةِ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْمَوْتِ وَكَرْبَتِهِ، وَالْقَبْرِ وَغُمَّتِهِ، وَالصِّرَاطِ وَزَلَّتِهِ، وَيَوْمِ الْقِيَامَةِ وَرَوْعَتِهِ.\nاللَّهُمَّ اجْعَلْنَا نَخْشَاكَ كَأَنَّنَا نَرَاكَ، وَأَسْعِدْنَا بِتَقْوَاكَ، وَمَتِّعْنَا بِرُؤْيَاكَ، وَاجْمَعْنَا مَعَ نَبِيِّكَ وَمُصْطَفَاكَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ وَسَلَّمَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20292.opus"
         ]
@@ -3857,6 +5013,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اجْعَلْنَا نَخْشَاكَ كَأَنَّا نَرَاكَ، وَأَسْعِدْنَا بِتَقْوَاكَ، وَمَتِّعْنَا بِرُؤْيَاكَ، وَاجْمَعْنَا مَعَ نَبِيِّكَ وَمُصْطَفَاكَ.\nاللَّهُمَّ اجْعَلْنَا نَخْشَاكَ كَأَنَّا نَرَاكَ، وَأَسْعِدْنَا بِتَقْوَاكَ، وَمَتِّعْنَا بِرُؤْيَاكَ.\nاللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nرَبَّنَا ظَلَمْنَا أَنْفُسَنَا، وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا، لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nرَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ، وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا، رَبَّنَا إِنَّكَ رَؤُوفٌ رَحِيمٌ.\nرَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا، وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.\nاللَّهُمَّ يَا عَفُوُّ، يَا غَفُورُ، ارْحَمْ أَمْوَاتَ الْمُسْلِمِينَ، وَاغْفِرْ لَهُمْ أَجْمَعِينَ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ.\nاللَّهُمَّ أَحْسِنْ وُقُوفَنَا بَيْنَ يَدَيْكَ، وَلَا تُخْزِنَا يَوْمَ الْعَرْضِ عَلَيْكَ. اللَّهُمَّ تَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ. اللَّهُمَّ أَجِرْنَا مِنَ النَّارِ، وَأَجِرْنَا مِنْ خِزْيِ النَّارِ، وَأَجِرْنَا مِنْ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى النَّارِ. اللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ اجْعَلْنَا يَا مَوْلَانَا فِي شَهْرِنَا هَذَا، وَفِي يَوْمِنَا هَذَا، وَفِي لَيْلَتِنَا هَذِهِ، مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْمَوْتِ وَكَرْبَتِهِ، وَالْقَبْرِ وَغُمَّتِهِ، وَالصِّرَاطِ وَزَلَّتِهِ، وَيَوْمِ الْقِيَامَةِ وَرَوْعَتِهِ.\nاللَّهُمَّ اجْعَلْنَا نَخْشَاكَ كَأَنَّا نَرَاكَ، وَأَسْعِدْنَا بِتَقْوَاكَ، وَمَتِّعْنَا بِرُؤْيَاكَ، وَاجْمَعْنَا مَعَ نَبِيِّكَ وَمُصْطَفَاكَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ. اللَّهُمَّ مَتِّعْنَا بِالنَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ، اللَّهُمَّ مَتِّعْنَا بِالنَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ، بِرَحْمَتِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا، فَاغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا. أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، بِرَحْمَتِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ. اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20293.opus"
         ]
@@ -3866,6 +5024,8 @@ const adyaData = [
         "text": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَهْدِيكَ وَنَسْتَغْفِرُكَ وَنُؤْمِنُ بِكَ، وَنَتَوَكَّلُ عَلَيْكَ وَنُثْنِي عَلَيْكَ الْخَيْرَ كُلَّهُ، نَشْكُرُكَ وَلَا نَكْفُرُكَ، وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ.\nاللَّهُمَّ إِيَّاكَ نَعْبُدُ، وَلَكَ نُصَلِّي وَنَسْجُدُ، وَإِلَيْكَ نَسْعَى وَنَحْفِدُ، نَرْجُو رَحْمَتَكَ وَنَخْشَى عَذَابَكَ، إِنَّ عَذَابَكَ الْجِدَّ بِالْكُفَّارِ مُلْحِقٌ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا، وَإِلَيْكَ حَاكَمْنَا فَاغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا.\nاللَّهُمَّ آتِ نُفُوسَنَا تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا.\nاللَّهُمَّ أَصْلِحْ لَنَا دِينَنَا الَّذِي هُوَ عِصْمَةُ أَمْرِنَا، وَأَصْلِحْ لَنَا دُنْيَانَا الَّتِي فِيهَا مَعَاشُنَا، وَأَصْلِحْ لَنَا آخِرَتَنَا الَّتِي إِلَيْهَا مَعَادُنَا، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لَنَا فِي كُلِّ خَيْرٍ، وَالْمَوْتَ رَاحَةً لَنَا مِنْ كُلِّ شَرٍّ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا.\nاللَّهُمَّ لَا تَجْعَلِ بَيْنَنَا وَبَيْنَكَ فِي رِزْقِنَا أَحَدًا سِوَاكَ، وَاجْعَلْنَا أَغْنَى خَلْقِكَ بِكَ وَأَفْقَرَ عِبَادِكَ إِلَيْكَ، وَهَبْ لَنَا غِنًى لَا يُطْغِينَا، وَصِحَّةً لَا تُلْهِينَا، وَأَغْنِنَا عَمَّنْ أَغْنَيْتَهُ عَنَّا، وَاجْعَلْ آخِرَ كَلَامِنَا مِنَ الدُّنْيَا شَهَادَةَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.\nاللَّهُمَّ يَا مُثَبِّتَ الْقُلُوبِ، ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا مُبْتَلًى إِلَّا عَافَيْتَهُ، وَلَا عَسِيرًا إِلَّا يَسَّرْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ هِيَ لَكَ رِضًا وَلَنَا فِيهَا صَلَاحٌ إِلَّا أَعَنْتَنَا عَلَى قَضَائِهَا.\nاللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ، وَاحْمِ حَوْزَةَ الدِّينِ، وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا خَادِمَ الْحَرَمَيْنِ الشَّرِيفَيْنِ بِتَوْفِيقِكَ، وَأَيِّدْهُ بِتَأْيِيدِكَ، وَانْصُرْ بِهِ دِينَكَ، وَانْصُرْ بِهِ دِينَكَ، وَكُنْ لَهُ عَوْنًا فِي كُلِّ مَا أَهَمَّهُ، وَانْصُرْ بِهِ الْكِتَابَ وَالسُّنَّةَ، وَاجْمَعْ بِهِ كَلِمَةَ الْأُمَّةِ، وَوَفِّقْهُ وَنَائِبَهُ وَأَعْوَانَهُمْ لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَلِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ، وَلِكُلِّ مَا فِيهِ عِزٌّ وَنَصْرٌ وَتَمْكِينٌ لِلْإِسْلَامِ وَالْمُسْلِمِينَ.\nاللَّهُمَّ وَفِّقِ الْمُسْلِمِينَ وَحُكَّامَهُمْ لِلتَّمَسُّكِ بِكِتَابِكَ وَاتِّبَاعِ سُنَّةِ نَبِيِّكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى الْوَجْهِ الَّذِي يُرْضِيكَ.\nاللَّهُمَّ احْفَظْ جُنُودَنَا عَلَى ثُغُورِنَا، اللَّهُمَّ احْفَظْ جُنُودَنَا عَلَى ثُغُورِنَا، وَاحْفَظْ رِجَالَ أَمْنِنَا، وَاجْزِهِمْ عَنَّا وَعَنِ الْمُسْلِمِينَ وَعَنِ الْبِلَادِ خَيْرَ الْجَزَاءِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ احْفَظْ شَبَابَنَا وَشَبَابِ الْمُسْلِمِينَ وَنِسَاءَنَا وَنِسَاءَ الْمُسْلِمِينَ.\nاللَّهُمَّ أَرِنَا وَإِيَّاهُمُ الْحَقَّ حَقًّا وَارْزُقْنَا اتِّبَاعَهُ، وَأَرِنَا وَإِيَّاهُمُ الْبَاطِلَ بَاطِلًا وَارْزُقْنَا اجْتِنَابَهُ.\nاللَّهُمَّ ارْزُقْنَا وَإِيَّاهُمُ الْوَسَطِيَّةَ وَالِاعْتِدَالَ فِي الْأَقْوَالِ وَالْأَفْعَالِ، وَاكْفِنَا وَإِيَّاهُمْ شَرَّ الْفِتَنِ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَنَعُوذُ بِكَ مِنَ النَّارِ.\nاللَّهُمَّ اكْتُبْنَا فِي هَذَا الشَّهْرِ الْكَرِيمِ مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَوَالِدِينَا وَأَزْوَاجَنَا وَذُرِّيَّاتِنَا وَإِخْوَانَنَا وَأَحْبَابَنَا وَعُلَمَاءَنَا وَوُلَاةَ أَمْرِنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nإِلَهَنَا وَرَبَّنَا، رَفَعْنَا إِلَيْكَ أَكُفَّ الضَّرَاعَةِ، فَاجْعَلْنَا مِنْ أَهْلِ الْحَوْضِ وَالشَّفَاعَةِ وَلَا تُخْزِنَا يَوْمَ تَقُومُ السَّاعَةُ.\nسُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nوَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20294.opus"
         ]
@@ -3875,6 +5035,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ثَبِّتْنَا، يَا مُثَبِّتَ الْقُلُوبِ ثَبِّتْ قُلُوبَ الْمُؤْمِنِينَ، وَانْصُرْنَا فَإِنَّكَ خَيْرُ النَّاصِرِينَ، وَافْتَحْ لَنَا فَإِنَّكَ خَيْرُ الْفَاتِحِينَ، وَاغْفِرْ لَنَا فَإِنَّكَ خَيْرُ الْغَافِرِينَ، وَاغْفِرْ لَنَا فَإِنَّكَ خَيْرُ الْغَافِرِينَ، وَارْحَمْنَا فَإِنَّكَ خَيْرُ الرَّاحِمِينَ، وَارْزُقْنَا فَإِنَّكَ خَيْرُ الرَّازِقِينَ، وَاهْدِنَا وَنَجِّنَا مِنَ الْقَوْمِ الظَّالِمِينَ، وَهَبْ لَنَا رِيحًا طَيِّبَةً وَانْشُرْهَا عَلَيْنَا مِنْ خَزَائِنِ رَحْمَتِكَ، وَاحْمِلْنَا بِهَا حَمْلَ الْكَرَامَةِ مَعَ السَّلَامَةِ وَالْعَافِيَةِ فِي الدُّنْيَا وَالْآخِرَةِ، إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا وَلِوَالِدَيْنَا، اللَّهُمَّ اغْفِرْ لَنَا وَلِوَالِدَيْنَا وَلِأَوْلَادِنَا وَإِخْوَانِنَا فِي الدِّينِ وَأَصْحَابَنَا، وَلِمَنْ أَحَبَّنَا فِيكَ، وَلِمَنْ أَحْسَنَ إِلَيْنَا، وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ارْزُقْنَا كَمَالَ مُتَابَعَةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ظَاهِرًا وَبَاطِنًا فِي عَافِيَةٍ وَسَلَامٍ.\nاللَّهُمَّ لَا تَحْرِمْنَا لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ.\nاللَّهُمَّ اكْتُبْنَا فِي عِلِّيِّينَ، وَآتِنَا كِتَابَنَا بِالْيَمِينِ، وَأَظِلَّنَا تَحْتَ ظِلِّ عَرْشِكَ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّكَ، وَلَا بَاقِيَ إِلَّا وَجْهُكَ، وَاسْقِنَا مِنْ حَوْضِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَرْبَةً هَنِيئَةً مَرِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا، شَرْبَةً هَنِيئَةً مَرِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اسْتُرْ بَنَاتِنَا، وَاحْفَظْ أَوْلَادَنَا، وَاهْدِ نِسَاءَنَا، وَارْضَ عَنْ أَبْنَائِنَا، وَأَكْرِمْ أُمَّهَاتِنَا، وَاشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ تَقَبَّلْ هَذِهِ الدَّعَوَاتِ، وَعَجِّلْ بِالْإِجَابَاتِ، وَوَفِّقْنَا لِلْعَمَلِ بِالْبَاقِيَاتِ الصَّالِحَاتِ، وَاخْتِمْ لَنَا بِالْخَاتِمَةِ الْحَسَنَةِ عِنْدَ الْمَمَاتِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا ظَلَمْنَا أَنْفُسَنَا، وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا، لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nرَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ، وَلَا تَجْعَلِ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا، رَبَّنَا إِنَّكَ رَؤُوفٌ رَحِيمٌ.\nرَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا، رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا، وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.\nاللَّهُمَّ يَا عَفُوُّ، يَا غَفُورُ، ارْحَمْ أَمْوَاتَ الْمُسْلِمِينَ، وَاغْفِرْ لَهُمْ أَجْمَعِينَ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تُنْجِينَا بِهَا مِنْ جَمِيعِ الْأَهْوَالِ وَالْآفَاتِ، وَتَقْضِي لَنَا بِهَا جَمِيعَ الْحَاجَاتِ، وَتَرْفَعُنَا بِهَا عِنْدَكَ أَعْلَى الدَّرَجَاتِ، وَعَلَى آلِهِ وَأَصْحَابِهِ، وَسَلِّمْ تَسْلِيمًا كَثِيرًا.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20295.opus"
         ]
@@ -3884,6 +5046,8 @@ const adyaData = [
         "text": "اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ فَاطِرُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ الْحَقُّ، وَوَعْدُكَ حَقٌّ، وَقَوْلُكَ حَقٌّ، وَلِقَاؤُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالسَّاعَةُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَقٌّ. أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ. أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ. تَمَّ نُورُكَ فَهَدَيْتَ فَلَكَ الْحَمْدُ، وَعَظُمَ حِلْمُكَ فَعَفَوْتَ فَلَكَ الْحَمْدُ، وَبَسَطْتَ يَدَكَ فَأَعْطَيْتَ فَلَكَ الْحَمْدُ. رَبَّنَا، وَجْهُكَ أَكْرَمُ الْوُجُوهِ، وَجَاهُكَ أَعْظَمُ الْجَاهِ، وَعَطِيَّتُكَ أَفْضَلُ الْعَطِيَّةِ وَأَهْنَؤُهَا. تُطَاعُ فَتَشْكُرُ، وَتُعْصَى فَتَغْفِرُ، وَتُجِيبُ الْمُضْطَرَّ، وَتَكْشِفُ الضُّرَّ، وَتَشْفِي السَّقِيمَ، وَتَغْفِرُ الذَّنْبَ الْعَظِيمَ، وَتَقْبَلُ التَّوْبَةَ، وَأَنْتَ الرَّؤُوفُ الرَّحِيمُ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا، وَإِلَيْكَ حَاكَمْنَا، فَاغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا.\nاللَّهُمَّ يَا فَارِجَ الْهَمِّ، يَا كَاشِفَ الْغَمِّ، يَا رَحْمَنَ الدُّنْيَا وَالْآخِرَةِ وَرَحِيمَهُمَا، نَسْأَلُكَ رَحْمَةً مِنْ عِنْدِكَ تُغْنِينَا عَنْ رَحْمَةِ مَنْ سِوَاكَ. يَا حَيُّ يَا قَيُّومُ، بِرَحْمَتِكَ نَسْتَغِيثُ، أَصْلِحْ لَنَا شَأْنَنَا كُلَّهُ، وَلَا تَكِلْنَا إِلَى أَنْفُسِنَا طَرْفَةَ عَيْنٍ.\nاللَّهُمَّ فَرِّجْ هُمُومَنَا، وَنَفِّسْ كُرُوبَنَا، وَاقْضِ دُيُونَنَا، وَاشْفِ مَرْضَانَا، وَيَسِّرْ عَسِيرَنَا، وَارْحَمْ مَوْتَانَا.\nاللَّهُمَّ ارْحَمْ مَوْتَانَا وَمَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ.\nاللَّهُمَّ ارْحَمْهُمْ وَاغْفِرْ لَهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ. اللَّهُمَّ خُصَّ مِنْهُمُ الْآبَاءَ وَالْأُمَّهَاتِ.\nاللَّهُمَّ ارْحَمْنَا إِذَا صِرْنَا إِلَى مَا صَارُوا إِلَيْهِ، تَحْتَ الْجَنَادِلِ وَالتُّرَابِ، وَحْدَنَا.\nاللَّهُمَّ اجْعَلْ قُبُورَنَا بَعْدَ فِرَاقِنَا لِلدُّنْيَا مِنْ خَيْرِ مَنَازِلِنَا، وَافْسَحْ لَنَا فِي ضِيقِ مَلَاحِدِنَا، وَارْحَمْ فِي مَوْقِفِ الْعَرْضِ عَلَيْكَ ذُلَّ مَقَامِنَا. لَا إِلَهَ إِلَّا اللَّهُ عَدَدَ مَا مَشَى فَوْقَ السَّمَاوَاتِ وَالْأَرَضِينَ وَدَرَجَ، وَالْحَمْدُ لِلَّهِ الَّذِي بِيَدِهِ مَفَاتِيحُ الْفَرَجِ. يَا فَرَجَنَا إِذَا أُغْلِقَتِ الْأَبْوَابُ، وَيَا رَجَاءَنَا إِذَا انْقَطَعَتِ الْأَسْبَابُ، وَحِينَ يُحَالُ بَيْنَنَا وَبَيْنَ الْأَهْلِ وَالْأَصْحَابِ.\nاللَّهُمَّ إِنَّكَ تَسْمَعُ كَلَامَنَا، وَتَرَى مَكَانَنَا، وَتَعْلَمُ سِرَّنَا وَعَلَانِيَتَنَا، لَا يَخْفَى عَلَيْكَ شَيْءٌ مِنْ أَمْرِنَا. نَحْنُ الْفُقَرَاءُ بَيْنَ يَدَيْكَ، نَحْنُ الْمُقِرُّونَ الْمُعْتَرِفُونَ بِذُنُوبِنَا. مَا عَصَيْنَاكَ إِذْ عَصَيْنَاكَ وَنَحْنُ بِعَذَابِكَ جَاهِلُونَ، وَلَا بِعَذَابِكَ مُسْتَخِفُّونَ، وَلَكِنْ سَوَّلَتْ لَنَا أَنْفُسُنَا، وَغَرَّنَا سِتْرُكَ الْمُرْخَى عَلَيْنَا، فَعَصَيْنَاكَ بِجَهْلٍ، وَخَالَفْنَاكَ بِجَهْلٍ. يَا مَنْ أَظْهَرَ الْجَمِيلَ وَسَتَرَ الْقَبِيحَ، يَا مَنْ لَا يَأْخُذُ بِالْجَرِيرَةِ وَلَا يَهْتِكُ السِّتْرَ، يَا حَسَنَ التَّجَاوُزِ، يَا وَاسِعَ الْمَغْفِرَةِ. نَسْأَلُكَ يَا رَبَّنَا، فِي هَذِهِ اللَّيْلَةِ الشَّرِيفَةِ الْمُبَارَكَةِ، وَفِي هَذَا الْمَسْجِدِ الْمُبَارَكِ، أَنْ تُعْتِقَ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ وَالِدَيْنَا وَأَزْوَاجِنَا وَذُرِّيَّاتِنَا وَإِخْوَانِنَا وَأَحْبَابِنَا وَعُلَمَائِنَا وَوُلَاةِ أَمْرِنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ لَا تُفَرِّقْ جَمْعَنَا إِلَّا بِذَنْبٍ مَغْفُورٍ، وَسَعْيٍ مَشْكُورٍ، وَعَمَلٍ صَالِحٍ مَبْرُورٍ يَا عَزِيزُ يَا غَفُورُ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا الصِّيَامَ وَالْقِيَامَ، وَتَجَاوَزْ عَمَّا تَعْلَمُ مِنَ الْمَعَاصِي وَالْآثَامِ، وَاكْتُبْنَا فِيمَنْ يَصُومُ رَمَضَانَ وَيَقُومُ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا. إِلَهَنَا، عَزَّ جَارُكَ وَجَلَّ ثَنَاؤُكَ، وَتَقَدَّسَتْ أَسْمَاؤُكَ، وَلَا إِلَهَ غَيْرُكَ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ، وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَاحْمِ حَوْزَةَ الدِّينِ، وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ احْفَظْ عَلَى هَذِهِ الْبِلَادِ عَقِيدَتَهَا وَأَمْنَهَا وَرَخَاءَهَا وَاسْتِقْرَارَهَا وَعُلَمَاءَهَا وَوُلَاةَ أَمْرِهَا.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا خَادِمَ الْحَرَمَيْنِ الشَّرِيفَيْنِ بِتَوْفِيقِكَ، وَأَيِّدْهُ بِتَأْيِيدِكَ، وَانْصُرْ بِهِ دِينَكَ، وَوَفِّقْهُ وَوَلِيَّ عَهْدِهِ لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَلِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ، وَلِكُلِّ مَا فِيهِ عِزٌّ وَنَصْرٌ وَتَمْكِينٌ لِلْإِسْلَامِ وَالْمُسْلِمِينَ.\nاللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا وَجُنُودَنَا عَلَى ثُغُورِنَا بِحِفْظِكَ، وَاكْلَأْهُمْ بِرِعَايَتِكَ.\nاللَّهُمَّ مَنْ أَرَادَنَا وَأَرَادَ بِلَادَنَا فَأَشْغِلْهُ فِي نَفْسِهِ.\nاللَّهُمَّ إِنَّا نَدْرَأُ بِكَ فِي نَحْرِهِ، وَنَعُوذُ بِكَ مِنْ شَرِّهِ.\nاللَّهُمَّ اكْفِنَاهُ بِمَا شِئْتَ، يَا قَوِيُّ يَا عَزِيزُ. إِلَهَنَا، رَفَعْنَا إِلَيْكَ أَكُفَّ الضَّرَاعَةِ، فَاجْعَلْنَا مِنْ أَهْلِ الْحَوْضِ وَالشَّفَاعَةِ، وَلَا تُخْزِنَا يَوْمَ تَقُومُ السَّاعَةُ.\nاللَّهُمَّ مَا سَأَلْنَاكَ مِنْ خَيْرٍ فَأَعْطِنَا، وَمَا لَمْ نَسْأَلْكَ فَابْتَدِئْنَا، وَمَا قَصُرَتْ عَنْهُ آمَالُنَا وَأَعْمَالُنَا فَبَلِّغْنَاهُ. سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ. وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.\nوَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20296.opus"
         ]
@@ -3893,6 +5057,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ثَبِّتْنَا، يَا مُثَبِّتَ الْقُلُوبِ ثَبِّتْ قُلُوبَ الْمُؤْمِنِينَ، وَانْصُرْنَا فَإِنَّكَ خَيْرُ النَّاصِرِينَ، وَافْتَحْ لَنَا فَإِنَّكَ خَيْرُ الْفَاتِحِينَ، وَاغْفِرْ لَنَا فَإِنَّكَ خَيْرُ الْغَافِرِينَ، وَاغْفِرْ لَنَا فَإِنَّكَ خَيْرُ الْغَافِرِينَ، وَارْحَمْنَا فَإِنَّكَ خَيْرُ الرَّاحِمِينَ، وَارْزُقْنَا فَإِنَّكَ خَيْرُ الرَّازِقِينَ، وَاهْدِنَا وَنَجِّنَا مِنَ الْقَوْمِ الظَّالِمِينَ، وَهَبْ لَنَا رِيحًا طَيِّبَةً وَانْشُرْهَا عَلَيْنَا مِنْ خَزَائِنِ رَحْمَتِكَ، وَاحْمِلْنَا بِهَا حَمْلَ الْكَرَامَةِ مَعَ السَّلَامَةِ وَالْعَافِيَةِ فِي الدُّنْيَا وَالْآخِرَةِ، إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا وَلِوَالِدَيْنَا، اللَّهُمَّ اغْفِرْ لَنَا وَلِوَالِدَيْنَا وَلِأَوْلَادِنَا وَإِخْوَانِنَا فِي الدِّينِ وَأَصْحَابَنَا، وَلِمَنْ أَحَبَّنَا فِيكَ، وَلِمَنْ أَحْسَنَ إِلَيْنَا، وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ارْزُقْنَا كَمَالَ مُتَابَعَةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ظَاهِرًا وَبَاطِنًا فِي عَافِيَةٍ وَسَلَامٍ.\nاللَّهُمَّ لَا تَحْرِمْنَا لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ.\nاللَّهُمَّ اكْتُبْنَا فِي عِلِّيِّينَ، وَآتِنَا كِتَابَنَا بِالْيَمِينِ، وَأَظِلَّنَا تَحْتَ ظِلِّ عَرْشِكَ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّكَ، وَلَا بَاقِيَ إِلَّا وَجْهُكَ، وَاسْقِنَا مِنْ حَوْضِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَرْبَةً هَنِيئَةً مَرِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا، شَرْبَةً هَنِيئَةً مَرِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اسْتُرْ بَنَاتِنَا، وَاحْفَظْ أَوْلَادَنَا، وَاهْدِ نِسَاءَنَا، وَارْضَ عَنْ أَبْنَائِنَا، وَأَكْرِمْ أُمَّهَاتِنَا، وَاشْفِ مَرْضَانَا، وَاشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ تَقَبَّلْ هَذِهِ الدَّعَوَاتِ، وَعَجِّلْ بِالْإِجَابَاتِ، وَوَفِّقْنَا لِلْعَمَلِ بِالْبَاقِيَاتِ الصَّالِحَاتِ، وَاخْتِمْ لَنَا بِالْخَاتِمَةِ الْحَسَنَةِ عِنْدَ الْمَمَاتِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا ظَلَمْنَا أَنْفُسَنَا، وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا، لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nرَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ، وَلَا تَجْعَلِ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا، رَبَّنَا إِنَّكَ رَؤُوفٌ رَحِيمٌ.\nرَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا، وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.\nاللَّهُمَّ يَا عَفُوُّ، يَا غَفُورُ، ارْحَمْ أَمْوَاتَ الْمُسْلِمِينَ، وَاغْفِرْ لَهُمْ أَجْمَعِينَ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تُنْجِينَا بِهَا مِنْ جَمِيعِ الْأَهْوَالِ وَالْآفَاتِ، وَتَقْضِي لَنَا بِهَا جَمِيعَ الْحَاجَاتِ، وَتَرْفَعُنَا بِهَا عِنْدَكَ أَعْلَى الدَّرَجَاتِ، وَعَلَى آلِهِ وَأَصْحَابِهِ، وَسَلِّمْ تَسْلِيمًا كَثِيرًا.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20297.opus"
         ]
@@ -3902,6 +5068,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِرَحْمَتِكَ، وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تُسَلِّطْ عَلَيْنَا بِذُنُوبِنَا مَنْ لَا يَخَافُكَ فِينَا وَلَا يَرْحَمُنَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ الْجَنَّةَ هِيَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ وَنَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ.\nاللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ يَا مُثَبِّتَ الْقُلُوبِ، ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ.\nاللَّهُمَّ يَا مُصَرِّفَ الْقُلُوبِ، اصْرِفْ قُلُوبَنَا إِلَى طَاعَتِكَ.\nاللَّهُمَّ لَا تَجْعَلِ بَيْنَنَا وَبَيْنَكَ فِي رِزْقِنَا أَحَدًا سِوَاكَ، وَاجْعَلْنَا أَغْنَى خَلْقِكَ بِكَ وَأَفْقَرَ عِبَادِكَ إِلَيْكَ، وَهَبْ لَنَا غِنًى لَا يُطْغِينَا، وَصِحَّةً لَا تُلْهِينَا، وَأَغْنِنَا عَمَّنْ أَغْنَيْتَهُ عَنَّا، وَاجْعَلْ آخِرَ كَلَامِنَا مِنَ الدُّنْيَا شَهَادَةَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ.\nاللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ.\nاللَّهُمَّ اغْفِرْ لِمَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ. وَاخْصُصْ مِنْهُمُ الْآبَاءَ وَالْأُمَّهَاتِ. وَمَنْ كَانَ مِنْهُمْ حَيًّا فَمَتِّعْهُ بِالصِّحَّةِ وَالْعَافِيَةِ، وَمَتِّعْهُ مَتَاعَ الصَّالِحِينَ، وَمَنْ كَانَ مِنْهُمْ مَيِّتًا فَتَجَاوَزْ عَنْهُ، وَأَنْزِلْ عَلَى قَبْرِهِ شَآبِيبَ الرَّحْمَةِ، وَاجْعَلْ قَبْرَهُ رَوْضَةً مِنْ رِيَاضِ الْجِنَانِ، وَلَا تَجْعَلْ قَبْرَهُ حُفْرَةً مِنْ حُفَرِ النِّيرَانِ. وَارْحَمْنَا إِذَا صِرْنَا إِلَى مَا صَارُوا إِلَيْهِ، تَحْتَ الْجَنَادِلِ وَالتُّرَابِ، وَحْدَنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّكَ تَسْمَعُ كَلَامَنَا، وَتَرَى مَكَانَنَا، وَتَعْلَمُ سِرَّنَا وَعَلَانِيَتَنَا. نَحْنُ الْفُقَرَاءُ بَيْنَ يَدَيْكَ، نَحْنُ الضُّعَفَاءُ بَيْنَ يَدَيْكَ، نَحْنُ الْمُقِرُّونَ الْمُعْتَرِفُونَ بِذُنُوبِنَا. لِمَعْرُوفِكَ تَعَرَّضْنَا، وَلِبَابِكَ طَرَقْنَا، وَمِنْ فَضْلِكَ سَأَلْنَا. زَلَّتْ بِنَا عَنْ سَبِيلِكَ الْأَقْدَامُ، وَغَرِقْنَا فِي لُجَجِ الْمَعَاصِي وَالْآثَامِ. هَذِهِ أَيْدِينَا لَمْ تُرْفَعْ لِغَيْرِكَ، وَهَذِهِ جِبَاهُنَا لَمْ تَسْجُدْ لِسِوَاكَ. نَسْأَلُكَ يَا رَبَّنَا، فِي هَذِهِ اللَّيْلَةِ الشَّرِيفَةِ، أَنْ تَكْتُبَنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ لَا تُفَرِّقْ جَمْعَنَا إِلَّا بِذَنْبٍ مَغْفُورٍ، وَسَعْيٍ مَشْكُورٍ، وَعَمَلٍ صَالِحٍ مَبْرُورٍ.\nاللَّهُمَّ أَهِلَّ رَمَضَانَ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ وَالسَّلَامَةِ وَالْإِسْلَامِ، وَأَعِنَّا فِيهِ عَلَى الصِّيَامِ وَالْقِيَامِ وَقِرَاءَةِ الْقُرْآنِ، وَاجْعَلْنَا فِيهِ مِنْ عِبَادِكَ الْمَقْبُولِينَ، وَلَا تَجْعَلْنَا مِنْ عِبَادِكَ الْمَحْرُومِينَ الْخَاسِرِينَ.\nاللَّهُمَّ وَفِّقْنَا فِيهِ لِقِيَامِ لَيْلَةِ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا وَلَا تَجْعَلْ حَظَّنَا فِيهِ مِنَ الصِّيَامِ الْجُوعَ وَالْعَطَشَ، وَلَا حَظَّنَا مِنَ الْقِيَامِ التَّعَبَ وَالسَّهَرَ، وَأَعِنَّا فِيهِ عَلَى أَنْفُسِنَا وَعَلَى شَيَاطِينِنَا.\nاللَّهُمَّ اغْفِرْ لَنَا ذُنُوبَنَا كُلَّهَا، دِقَّهَا وَجِلَّهَا، ظَاهِرَهَا وَبَاطِنَهَا، سِرَّهَا وَعَلَانِيَتَهَا، وَاغْسِلْنَا مِنْ خَطَايَانَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّنَا مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَنَسْأَلُكَ بِوَجْهِكَ الْكَرِيمِ الْفِرْدَوْسَ الْأَعْلَى مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ، وَحَسُنَ أُولَئِكَ رَفِيقًا، وَنَسْتَجِيرُ بِكَ مِنَ النَّارِ.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا مُبْتَلًى إِلَّا عَافَيْتَهُ، وَلَا عَسِيرًا إِلَّا يَسَّرْتَهُ، وَلَا كَرْبًا إِلَّا نَفَّسْتَهُ، وَلَا وَلَدًا إِلَّا أَصْلَحْتَهُ، وَلَا أَيِّمًا إِلَّا زَوَّجْتَهُ، وَلَا مَيِّتًا إِلَّا رَحِمْتَهُ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ أَنْ تُعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ، وَأَنْ تُذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَاحْمِ حَوْزَةَ الدِّينِ، وَأَبْرِمْ لِهَذِهِ الْأُمَّةِ أَمْرَ رُشْدٍ، يُعَزُّ فِيهِ أَهْلُ الطَّاعَةِ، وَيُذَلُّ فِيهِ أَهْلُ الْمَعْصِيَةِ.\nاللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُسْتَضْعَفِينَ وَالْمُشَرَّدِينَ وَاللَّاجِئِينَ فِي بِلَادِ الشَّامِ.\nاللَّهُمَّ إِنَّكَ تَرَى مِنْ حَالِهِمْ مَا لَا نَرَى وَتَسْمَعُ مِنْ أَنِينِهِمْ مَا لَا نَسْمَعُ.\nوَتَسْمَعُ مِنْ شَكْوَاهُمْ مَا لَا نَسْمَعُ.\nاللَّهُمَّ أَنْزِلْ عَلَيْهِمْ مِنَ النَّصْرِ وَالتَّمْكِينِ أَضْعَافَ أَضْعَافِ مَا نَزَلَ عَلَيْهِمْ مِنَ الْبَلَاءِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ لَهُمْ فَرَجًا عَاجِلًا وَنَصْرًا قَرِيبًا.\nاللَّهُمَّ انْصُرْهُمْ نَصْرًا عَزِيزًا مُؤَزَّرًا.\nاللَّهُمَّ عَلَيْكَ بِالظَّالِمِينَ الْمُعْتَدِينَ.\nاللَّهُمَّ اقْتُلْهُمْ بَدَدًا وَأَحْصِهِمْ عَدَدًا وَلَا تُغَادِرْ مِنْهُمْ أَحَدًا.\nاللَّهُمَّ فَرِّقْهُمْ شَذَرَ مَذَرَ، وَمَزِّقْهُمْ تَمْزِيقًا، وَفَرِّقْهُمْ تَفْرِيقًا، وَاجْعَلْهُمْ لِمَنْ بَعْدَهُمْ آيَةً.\nاللَّهُمَّ أَظْهِرْ عَلَيْهِمْ جَبَرُوتَكَ وَكِبْرِيَاءَكَ.\nاللَّهُمَّ اضْرِبِ الظَّالِمِينَ بِالظَّالِمِينَ، وَأَخْرِجِ الْمُسْلِمِينَ مِنْ بَيْنِهِمْ سَالِمِينَ.\nاللَّهُمَّ احْفَظْ جُنُودَنَا عَلَى ثُغُورِنَا بِحِفْظِكَ، وَاكْلَأْهُمْ بِرِعَايَتِكَ، وَارْدُدْهُمْ إِلَى أَهْلِيهِمْ سَالِمِينَ غَانِمِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ آمِنَّا فِي أَوْطَانِنَا، وَأَصْلِحْ أَئِمَّتَنَا وَوُلَاةَ أُمُورِنَا وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا بِتَوْفِيقِكَ وَأَيِّدْهُ بِتَأْيِيدِكَ، وَانْصُرْ بِهِ دِينَكَ، وَهَيِّئْ لَهُ الْبِطَانَةَ الصَّالِحَةَ النَّاصِحَةَ الَّتِي تَدُلُّهُ عَلَى الْخَيْرِ وَتُعِينُهُ عَلَيْهِ، وَخُذْ بِيَدِهِ فِي الْمَضَائِقِ، وَاكْشِفْ لَهُ وُجُوهَ الْحَقَائِقِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ أَنْ تَرْحَمَنَا وَتَغْفِرَ لَنَا.\nهَذَا الدُّعَاءُ وَمِنْكَ الْإِجَابَةُ، وَهَذَا الْجُهْدُ وَعَلَيْكَ التُّكْلَانُ.\nنَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَبِكَ مِنْكَ، لَا نُحْصِي ثَنَاءً عَلَيْكَ.\nأَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ.\nوَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20298.opus"
         ]
@@ -3911,6 +5079,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ يَا مُقَلِّبَ الْقُلُوبِ، ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ، وَلَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا، وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا.\nاللَّهُمَّ ثَبِّتْنَا وَاجْعَلْنَا هَادِينَ مَهْدِيِّينَ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nرَبَّنَا، إِنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ وَنَخَافُ عِقَابَكَ، رَبَّنَا، إِنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ وَنَخَافُ عِقَابَكَ وَنَرْجُو رَحْمَتَكَ، يَا رَبَّنَا. فِي هَذِهِ اللَّيْلَةِ الْمُبَارَكَةِ، فِي هَذَا الْمَسْجِدِ الْمُبَارَكِ، جِئْنَا بِبَابِكَ مُذْنِبِينَ فَاغْفِرْ لَنَا يَا اللَّهُ، وَجِئْنَا بِبَابِكَ تَائِبِينَ فَاقْبَلْ تَوْبَتَنَا يَا اللَّهُ، جِئْنَا بِبَابِكَ مُذْنِبِينَ فَاغْفِرْ لَنَا يَا اللَّهُ، وَجِئْنَا بِبَابِكَ تَائِبِينَ فَاقْبَلْ تَوْبَتَنَا يَا اللَّهُ.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ وَالِدَيْنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا مِنَ النَّارِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا وَلِوَالِدَيْنَا وَأَوْلَادِنَا وَمَشَايِخَنَا وَإِخْوَانِنَا فِي الدِّينِ وَأَصْحَابَنَا، وَلِمَنْ أَحَبَّنَا فِيكَ، وَلِمَنْ أَحْسَنَ إِلَيْنَا، وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ارْزُقْنَا كَمَالَ مُتَابَعَةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ظَاهِرًا وَبَاطِنًا، ظَاهِرًا وَبَاطِنًا فِي عَافِيَةٍ وَسَلَامَةٍ.\nاللَّهُمَّ كَمَا سَتَرْتَ ذُنُوبَنَا وَعُيُوبَنَا فِي الدُّنْيَا، فَاسْتُرْهَا يَوْمَ الْقِيَامَةِ، اللَّهُمَّ كَمَا سَتَرْتَ ذُنُوبَنَا وَعُيُوبَنَا فِي الدُّنْيَا، فَاسْتُرْهَا يَوْمَ الْقِيَامَةِ، يَوْمَ الْحَسْرَةِ وَالنَّدَامَةِ، يَوْمَ يَرَى كُلُّ إِنْسَانٍ، يَوْمَ يَرَى كُلُّ إِنْسَانٍ مِنَّا عَمَلَهُ أَمَامَهُ، يَوْمَ يَفِرُّ الْمَرْءُ مِنْ أَخِيهِ وَأُمِّهِ وَأَبِيهِ وَصَاحِبَتِهِ وَبَنِيهِ، لِكُلِّ امْرِئٍ مِنْهُمْ يَوْمَئِذٍ شَأْنٌ يُغْنِيهِ.\nاللَّهُمَّ اكْتُبْنَا فِي عِلِّيِّينَ، وَآتِنَا كِتَابَنَا بِالْيَمِينِ، وَأَظِلَّنَا تَحْتَ ظِلِّ عَرْشِكَ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّكَ، وَلَا بَاقِيَ إِلَّا وَجْهُكَ، وَاسْقِنَا مِنْ حَوْضِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَرْبَةً هَنِيئَةً مَرِيئَةً بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اسْتُرْ بَنَاتِنَا، وَاحْفَظْ أَوْلَادَنَا، وَاهْدِ نِسَاءَنَا، وَارْضَ عَنْ أَبْنَائِنَا كَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَحْسِنْ وُقُوفَنَا بَيْنَ يَدَيْكَ، اللَّهُمَّ لَا تُخْزِنَا يَوْمَ الْعَرْضِ عَلَيْكَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا وَصَلَاتَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الشَّكِّ وَالشِّرْكِ وَالشِّقَاقِ، وَسُوءِ الْأَخْلَاقِ.\nاللَّهُمَّ قَنِّعْنَا بِمَا رَزَقْتَنَا، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ، وَلَا تَجْعَلِ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا، رَبَّنَا إِنَّكَ رَؤُوفٌ رَحِيمٌ.\nاللَّهُمَّ ارْحَمْنَا يَوْمَ تَقُولُ لِجَهَنَّمَ هَلِ امْتَلَأْتِ وَتَقُولُ هَلْ مِنْ مَزِيدٍ، وَارْحَمْنَا يَوْمَ تُبَدَّلُ الْأَرْضُ غَيْرَ الْأَرْضِ وَالسَّمَاوَاتُ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ إِيمَانًا لَا يَرْتَدُّ، وَنَعِيمًا لَا يَنْفَدُ، وَقُرَّةَ عَيْنٍ لَا تَنْقَطِعُ، وَقُرَّةَ عَيْنٍ لَا تَنْقَطِعُ، وَمُرَافَقَةَ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي أَعْلَى جِنَانِ الْخُلْدِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اهْدِ شَبَابَ الْمُسْلِمِينَ، وَرُدَّهُمْ إِلَى دِينِكَ رَدًّا جَمِيلًا، وَاجْعَلْهُمْ هُدَاةً مُهْتَدِينَ، لَا ضَالِّينَ وَلَا مُضِلِّينَ.\nاللَّهُمَّ اهْدِ نِسَاءَ الْمُسْلِمِينَ، وَوَفِّقْهُنَّ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَهْلِكِ الْكُفَّارَ وَمَنْ وَالَاهُمْ، اللَّهُمَّ خُذْهُمْ أَخْذَ عَزِيزٍ مُقْتَدِرٍ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ افْتَحْ عَلَيْنَا فُتُوحَ الْعَارِفِينَ بِكَ، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ثَقِّلْ مَوَازِينَنَا، وَارْفَعْ دَرَجَاتِنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَحَقِّقْ إِيمَانَنَا، وَتَقَبَّلْ صِيَامَنَا، وَتَقَبَّلْ دُعَاءَنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَنْزِلِ الصَّبْرَ عَلَى أُمَّهَاتِ الشُّهَدَاءِ، وَارْحَمِ النِّسَاءَ الثَّكَالَى، وَالْأَطْفَالَ الْيَتَامَى، وَالْبَنَاتِ الْعَذَارَى، وَالشَّبَابَ الْحَيَارَى بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ نَشْكُو إِلَيْكَ بَثَّنَا وَحُزْنَنَا وَمَا أَهَمَّنَا؛ فَلَا تَكِلْنَا يَا رَبَّنَا إِلَى مَنْ لَا يَخَافُكَ وَلَا يَرْحَمُنَا بِذُنُوبِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِنَا بِشِفَائِكَ، وَدَاوِنَا بِدَوَائِكَ، وَأَغْنِنَا بِفَضْلِكَ عَمَّنْ سِوَاكَ.\nاللَّهُمَّ ارْزُقْنَا شَفَاعَتَهُ، وَأَوْرِدْنَا حَوْضَهُ، وَاسْقِنَا مِنْ يَدِهِ الشَّرِيفَةِ شَرْبَةً هَنِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا.\nاللَّهُمَّ كَمَا آمَنَّا بِهِ وَلَمْ نَرَهُ، فَلَا تُفَرِّقْ بَيْنَنَا وَبَيْنَهُ حَتَّى تُدْخِلَنَا مُدْخَلَهُ. مَا لَنَا سِوَاكَ نَرْجُوهُ، مَا لَنَا سِوَاكَ نَدْعُوهُ، فَاسْتَجِبْ لَنَا دُعَاءَنَا كَمَا وَعَدْتَنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20299.opus"
         ]
@@ -3920,6 +5090,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ.\nنَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ رُدَّ الْمُسْلِمِينَ إِلَى دِينِكَ رَدًّا جَمِيلًا.\nاللَّهُمَّ انْصُرْنَا عَلَى أَنْفُسِنَا.\nاللَّهُمَّ اسْتَجِبْ دُعَاءَنَا وَاشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَأَهْلِكْ أَعْدَاءَنَا وَلَا تُخَيِّبْ رَجَاءَنَا، وَاخْتِمْ بِالْبَاقِيَاتِ الصَّالِحَاتِ أَعْمَالَنَا.\nاللَّهُمَّ بَلَّغْنَا مِمَّا يُرْضِيكَ آمَالُنَا اللَّهُمَّ وَلِّ أُمُورَنَا خِيَارَنَا وَلَا تُوَلِّ أُمُورَنَا شِرَارَنَا.\nاللَّهُمَّ أَصْلِحْ أَحْوَالَنَا وَأَلِّفْ بَيْنَ قُلُوبِنَا، وَاخْتِمْ بِالْبَاقِيَاتِ الصَّالِحَاتِ أَعْمَالَنَا، اللَّهُمَّ أَصْلِحْ أَحْوَالَنَا وَأَلِّفْ بَيْنَ قُلُوبِنَا، وَاخْتِمْ بِالْبَاقِيَاتِ الصَّالِحَاتِ أَعْمَالَنَا وَبِرَحْمَتِكَ الْوَاسِعَةِ عُمَّنَا وَاكْفِنَا شَرَّ مَا أَهَمَّنَا وَغَمَّنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، اللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ خَيْرَ الْمَسْأَلَةِ، وَخَيْرَ الدُّعَاءِ، وَخَيْرَ النَّجَاحِ، وَخَيْرَ الْعِلْمِ، وَخَيْرَ الْعَمَلِ، وَخَيْرَ الثَّوَابِ، وَخَيْرَ الْحَيَاةِ وَثَبِّتْنَا، وَثَقِّلْ مَوَازِينَنَا، وَحَقِّقْ إِيمَانَنَا، وَارْفَعْ دَرَجَتَنَا، وَتَقَبَّلْ صِيَامَنَا وَقِيَامَنَا وَسُجُودَنَا وَرُكُوعَنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَنَسْأَلُكَ الْعُلَا مِنَ الْجَنَّةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنَ النَّارِ وَمِنْ خِزْيِ النَّارِ.\nاللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، اللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20300.opus"
         ]
@@ -3929,6 +5101,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا آتَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنَ النَّارِ.\nاللَّهُمَّ خَلِّصْنَا مِنَ النَّارِ.\nاللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ.\nإِلَهَنَا وَخَالِقَنَا، اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، مِنَّا الشَّبَابُ، وَمِنَّا الْأَطْفَالُ، وَمِنَّا الشُّيُوخُ، وَمِنَّا النِّسَاءُ.\nدَعَوْنَاكَ دُعَاءً وَاحِدًا، وَرَجَاءً وَاحِدًا.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ، اللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اجْعَلِ بَلَدَنَا هَذَا آمِنًا، اللَّهُمَّ اجْعَلِ بَلَدَنَا هَذَا آمِنًا سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20301.opus"
         ]
@@ -3938,6 +5112,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِرَحْمَتِكَ، وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nاللَّهُمَّ لَكَ الْحَمْدُ بِمَا خَلَقْتَنَا، وَلَكَ الْحَمْدُ بِمَا هَدَيْتَنَا، وَلَكَ الْحَمْدُ بِمَا عَلَّمْتَنَا، وَلَكَ الْحَمْدُ بِمَا رَزَقْتَنَا. لَكَ الْحَمْدُ بِالْإِسْلَامِ، لَكَ الْحَمْدُ بِالْإِيمَانِ، لَكَ الْحَمْدُ بِالْقُرْآنِ، لَكَ الْحَمْدُ بِأَنْ بَلَّغْتَنَا رَمَضَانَ.\nاللَّهُمَّ وَأَعِنَّا فِيهِ عَلَى الصِّيَامِ وَالْقِيَامِ وَتِلَاوَةِ الْقُرْآنِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ يَا فَارِجَ الْهَمِّ يَا كَاشِفَ الْغَمِّ يَا رَحْمَنَ الدُّنْيَا وَالْآخِرَةِ وَرَحِيمَهُمَا نَسْأَلُكَ رَحْمَةً مِنْ عِنْدِكَ تُغْنِينَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.\nلَا إِلَهَ إِلَّا اللَّهُ، عَدَدَ مَا مَشَى فَوْقَ السَّمَاوَاتِ وَالْأَرَضِينَ وَدَرَجَ.\nوَالْحَمْدُ لِلَّهِ الَّذِي بِيَدِهِ مَفَاتِيحُ الْفَرَجِ.\nيَا مُفَرِّجَ الْكُرُبَاتِ إِذَا أُغْلِقَتِ الْأَبْوَابُ، وَيَا رَجَاءَنَا إِذَا انْقَطَعَتِ الْأَسْبَابُ، وَحِيلَ بَيْنَنَا وَبَيْنَ الْأَهْلِ وَالْأَصْحَابِ.\nاللَّهُمَّ إِنَّكَ تَسْمَعُ كَلَامَنَا وَتَرَى مَكَانَنَا، وَتَعْلَمُ سِرَّنَا وَعَلَانِيَتَنَا، لَا يَخْفَى عَلَيْكَ شَيْءٌ مِنْ أَمْرِنَا. عِلْمُكَ فِينَا سَابِقٌ، وَقَضَاؤُكَ بِنَا مُحِيطٌ. أَطَعْنَاكَ فَشَكَرْتَنَا، وَعَصَيْنَاكَ فَأَمْهَلْتَنَا، وَإِنْ رَجَعْنَا إِلَيْكَ قَبِلْتَنَا. لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ، وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ اكْشِفِ الْغُمَّةَ عَنْ هَذِهِ الْأُمَّةِ.\nاللَّهُمَّ ادْفَعْ عَنَّا الْغَلَاءَ وَالْوَبَاءَ وَالرِّبَا وَالزِّنَا وَالزَّلَازِلَ وَالْمِحَنَ، وَسُوءَ الْفِتَنِ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْبَرَصِ وَالْجُنُونِ وَالْجُذَامِ وَمِنْ سَيِّئِ الْأَسْقَامِ.\nإِلَهَنَا وَرَبَّنَا وَخَالِقَنَا، إِنَّ بِنَا وَبِعِبَادِكَ فِي كُلِّ مَكَانٍ مِنَ الضِّيقِ وَالشِّدَّةِ وَاللَّأْوَاءِ مَا لَا يُشْكَى إِلَّا إِلَيْكَ، وَمَا لَا يَعْلَمُهُ إِلَّا أَنْتَ. إِلَهَنَا ضَاقَتْ عَلَيْنَا الْأَرْضُ بِمَا رَحُبَتْ، وَلَا مَلْجَأَ مِنْكَ إِلَّا إِلَيْكَ، يَا صَارِفَ كُلِّ بَلِيَّةٍ، وَيَا عَالِمًا بِكُلِّ خَفِيَّةٍ.\nاللَّهُمَّ اصْرِفْ عَنَّا الْوَبَاءَ، وَجَنِّبْنَا الْبَلَاءَ، وَقِنَا مِنَ الشَّقَاءِ، يَا سَامِعَ الدُّعَاءِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nيَا ذَا الْجَلَالِ وَالْإِكْرَامِ.\nاللَّهُمَّ اجْعَلْ لَنَا مِنْ كُلِّ هَمٍّ فَرَجًا، وَمِنْ كُلِّ ضِيقٍ مَخْرَجًا، وَمِنْ كُلِّ بَلَاءٍ عَافِيَةً، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nيَا مَنْ لَا تَضِيعُ عِنْدَهُ الْوَدَائِعُ، نَسْتَوْدِعُكَ دِينَنَا وَإِيمَانَنَا، وَصِحَّتَنَا وَعَافِيَتَنَا، وَذُرِّيَّاتِنَا وَوَالِدَيْنَا، وَأَزْوَاجَنَا وَأَحْبَابَنَا، وَقَادَتَنَا وَوُلَاةَ أُمُورِنَا، وَأَمْنَنَا وَبِلَادَنَا وَبِلَادَ الْمُسْلِمِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ أَنْزِلْ عَلَيْنَا السَّكِينَةَ وَالطُّمَأْنِينَةَ وَالرِّضَا وَالثَّبَاتَ، وَرُدَّنَا إِلَيْكَ رَدًّا جَمِيلًا.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا وَإِمَامَنَا بِتَوْفِيقِكَ، وَأَيِّدْهُ بِتَأْيِيدِكَ، وَانْصُرْ بِهِ دِينَكَ، وَكُنْ لَهُ عَوْنًا فِي كُلِّ مَا أَهَمَّهُ، وَاجْمَعْ بِهِ كَلِمَةَ الْأُمَّةِ، وَانْصُرْ بِهِ الْكِتَابَ وَالسُّنَّةَ. وَفِّقْهُ وَوَلِيَّ عَهْدِهِ وَأَعْوَانَهُمَا لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَلِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ، وَخُذْ بِأَيْدِيهِمْ فِي الْمَضَائِقِ، يَا رَبَّ السَّمَاوَاتِ وَالْأَرْضِ وَالْخَلَائِقِ.\nاللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا وَجُنُودَنَا عَلَى ثُغُورِنَا، وَالْقَائِمِينَ عَلَى شُؤُونِ صِحَّتِنَا.\nاللَّهُمَّ كُنْ لَهُمْ عَوْنًا وَنَصِيرًا وَمُؤَيِّدًا وَظَهِيرًا. اللَّهُمَّ سَدِّدْ رَأْيَهُمْ، وَقَوِّ عَزَائِمَهُمْ، وَاحْفَظْنَا وَإِيَّاهُمْ بِحِفْظِكَ، وَاكْلَأْنَا بِرِعَايَتِكَ، وَاحْرُسْنَا وَإِيَّاهُمْ بِعَيْنِكَ الَّتِي لَا تَنَامُ، وَبِرُكْنِكَ الَّذِي لَا يُرَامُ، يَا قُدُّوسُ يَا سَلَامُ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ وَمُعَافَاتِكَ مِنْ عُقُوبَتِكَ وَبِكَ مِنْكَ لَا نُحْصِي ثَنَاءً عَلَيْكَ.\nأَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ.\nوَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20302.opus"
         ]
@@ -3947,6 +5123,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ ارْحَمْنَا بِالْقُرْآنِ، وَاجْعَلْهُ لَنَا إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً.\nاللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لَنَا حُجَّةً، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا وَتَرَاوِيحَنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20303.opus"
         ]
@@ -3956,6 +5134,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِرَحْمَتِكَ، وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلْ مُصِيبَتَنَا فِي دِينِنَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ الْجَنَّةَ هِيَ دَارَنَا وَقَرَارَنَا، وَلَا تُسَلِّطْ عَلَيْنَا بِذُنُوبِنَا مَنْ لَا يَخَافُكَ فِينَا وَلَا يَرْحَمُنَا.\nاللَّهُمَّ لَكَ الْحَمْدُ بِمَا هَدَيْتَنَا، وَلَكَ الْحَمْدُ بِمَا عَلَّمْتَنَا، وَلَكَ الْحَمْدُ بِمَا رَزَقْتَنَا. لَكَ الْحَمْدُ بِالْإِيمَانِ، لَكَ الْحَمْدُ بِالْإِسْلَامِ، لَكَ الْحَمْدُ بِالْقُرْآنِ، لَكَ الْحَمْدُ بِأَنْ بَلَّغْتَنَا رَمَضَانَ. لَكَ الْحَمْدُ كُلُّهُ، وَبِيَدِكَ الْخَيْرُ كُلُّهُ، وَإِلَيْكَ يُرْجَعُ الْأَمْرُ كُلُّهُ، عَلَانِيَتُهُ وَسِرُّهُ. نَحْمَدُكَ بِمَحَامِدِكَ كُلِّهَا، لَا نُحْصِي ثَنَاءً عَلَيْكَ.\nأَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ اللَّهُمَّ أَهِلَّ رَمَضَانَ عَلَيْنَا بِالْأَمْنِ وَالْإِيمَانَ وَبِالسَّلَامَةِ وَالْإِسْلَامِ وَأَعِنَّا فِيهِ عَلَى الصِّيَامِ وَالْقِيَامِ وَتِلَاوَةِ الْقُرْآنِ وَاجْعَلْنَا مِمَّنْ وُفِّقَ لِقِيَامِهِ وَصِيَامِهِ إِيمَانًا وَاحْتِسَابًا، وَمِمَّنْ يُوَفَّقُ لِقِيَامِ لَيْلَةِ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا وَاكْتُبْنَا فِيهِ مِنْ عِبَادِكَ الْمَقْبُولِينَ وَلَا تَجْعَلْنَا فِيهِ مِنْ عِبَادِكَ الْمَحْرُومِينَ.\nاللَّهُمَّ آتِ نُفُوسَنَا تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا.\nاللَّهُمَّ أَصْلِحْ لَنَا دِينَنَا الَّذِي هُوَ عِصْمَةُ أَمْرِنَا، وَأَصْلِحْ لَنَا دُنْيَانَا الَّتِي فِيهَا مَعَاشُنَا، وَأَصْلِحْ لَنَا آخِرَتَنَا الَّتِي إِلَيْهَا مَعَادُنَا، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لَنَا فِي كُلِّ خَيْرٍ، وَالْمَوْتَ رَاحَةً لَنَا مِنْ كُلِّ شَرٍّ.\nاللَّهُمَّ يَا مُثَبِّتَ الْقُلُوبِ، ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ.\nاللَّهُمَّ يَا مُصَرِّفَ الْقُلُوبِ، اصْرِفْ قُلُوبَنَا إِلَى طَاعَتِكَ.\nاللَّهُمَّ فَرِّجْ هَمَّ الْمَهْمُومِينَ، وَنَفِّسْ كَرْبَ الْمَكْرُوبِينَ وَاقْضِ الدَّيْنَ عَنِ الْمَدِينِينَ وَاشْفِ مَرْضَانَا وَمَرْضَى الْمُسْلِمِينَ.\nاللَّهُمَّ اغْفِرْ لِمَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ.\nاللَّهُمَّ ارْحَمْ أُنَاسًا صَامُوا وَقَامُوا مَعَنَا فِي الْأَعْوَامِ الْمَاضِيَةِ.\nاللَّهُمَّ خُصَّ مِنْهُمُ الْآبَاءَ وَالْأُمَّهَاتِ. اللَّهُمَّ ارْحَمْهُمْ كَمَا رَبَّيَانِي صَغِيرًا.\nاللَّهُمَّ كَمَا أَكْرَمُونَا فَأَكْرِمْهُمْ، وَكَمَا أَحْسَنُوا إِلَيْنَا فَأَحْسِنْ إِلَيْهِمْ.\nاللَّهُمَّ أَنْزِلْ عَلَى قُبُورِهِمْ شَآبِيبَ رَحَمَاتِكَ، وَارْحَمْنَا إِذَا صِرْنَا إِلَى مَا صَارُوا إِلَيْهِ، تَحْتَ الْجَنَادِلِ وَالتُّرَابِ، وَحْدَنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّكَ تَسْمَعُ كَلَامَنَا وَتَرَى مَكَانَنَا، وَتَعْلَمُ سِرَّنَا وَعَلَانِيَتَنَا، لَا يَخْفَى عَلَيْكَ شَيْءٌ مِنْ أَمْرِنَا. نَحْنُ الْفُقَرَاءُ بَيْنَ يَدَيْكَ، نَحْنُ الْمُقِرُّونَ الْمُعْتَرِفُونَ بِذُنُوبِنَا. لِمَعْرُوفِكَ تَعَرَّضْنَا، وَلِبَابِكَ طَرَقْنَا. أَطَعْنَاكَ فَشَكَرْتَنَا، وَعَصَيْنَاكَ فَأَمْهَلْتَنَا، وَإِنْ رَجَعْنَا إِلَيْكَ قَبِلْتَنَا. هَذِهِ نَوَاصِينَا الْخَاطِئَةُ بَيْنَ يَدَيْكَ، وَهَذِهِ أَيْدِينَا لَمْ تُرْفَعْ لِغَيْرِكَ، وَهَذِهِ جِبَاهُنَا لَمْ تَسْجُدْ لِسِوَاكَ. جِئْنَا بِبَابِكَ مُذْنِبِينَ فَارْحَمْ ضَعْفَنَا، وَجِئْنَا بِبَابِكَ مُسْتَغْفِرِينَ فَاغْفِرْ لَنَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ، وَنَسْتَجِيرُ بِكَ مِنَ النَّارِ، وَنَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ، وَالشَّوْقَ إِلَى لِقَائِكَ، فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ وَلَا فِتْنَةٍ مُضِلَّةٍ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ، وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَاجْعَلْ هَذَا الشَّهْرَ شَهْرَ نَصْرٍ وَتَمْكِينٍ وَعِزٍّ لِلْإِسْلَامِ وَالْمُسْلِمِينَ.\nاللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ.\nاللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُسْتَضْعَفِينَ فِي بِلَادِ الشَّامِ.\nاللَّهُمَّ أَنْزِلْ عَلَيْهِمْ مِنَ النَّصْرِ وَالتَّمْكِينِ أَضْعَافَ أَضْعَافِ مَا نَزَلَ عَلَيْهِمْ مِنَ الْبَلَاءِ.\nاللَّهُمَّ عَلَيْكَ بِكُلِّ مَنْ طَغَى وَبَغَى وَتَجَبَّرَ وَاعْتَدَى.\nاللَّهُمَّ أَلْبِسْ بِلَادَنَا وَبِلَادَ الْمُسْلِمِينَ لِبَاسَ الْأَمْنِ وَالْإِيمَانِ.\nاللَّهُمَّ مَنْ أَرَادَ بِلَادَنَا وَبِلَادَ الْمُسْلِمِينَ بِسُوءٍ فَأَشْغِلْهُ فِي نَفْسِهِ، وَاجْعَلْ كَيْدَهُ فِي نَحْرِهِ، وَاجْعَلْ تَدْبِيرَهُ تَدْمِيرَهُ، وَأَرِنَا فِيهِ عَجَائِبَ قُدْرَتِكَ.\nاللَّهُمَّ احْفَظْ عَلَى هَذِهِ الْبِلَادِ عَقِيدَتَهَا وَأَمْنَهَا وَرَخَاءَهَا وَطُمَأْنِينَتَهَا وَعُلَمَاءَهَا وَقِيَادَتَهَا وَوُلَاةَ أَمْرِهَا.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا بِتَوْفِيقِكَ وَأَيِّدْهُ بِتَأْيِيدِكَ، وَانْصُرْ بِهِ دِينَكَ، وَهَيِّئْ لَهُ الْبِطَانَةَ الصَّالِحَةَ النَّاصِحَةَ الَّتِي تَدُلُّهُ عَلَى الْخَيْرِ وَتُعِينُهُ عَلَيْهِ.\nاللَّهُمَّ أَبْرِمْ لِهَذِهِ الْأُمَّةِ أَمْرَ رُشْدٍ، يُعَزُّ فِيهِ أَهْلُ الطَّاعَةِ، وَيُذَلُّ فِيهِ أَهْلُ الْمَعْصِيَةِ.\nاللَّهُمَّ وَفِّقِ الْمُسْلِمِينَ لِلتَّمَسُّكِ بِكِتَابِكَ وَسُنَّةِ نَبِيِّكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى الْوَجْهِ الَّذِي يُرْضِيكَ، وَاجْمَعْ كَلِمَةَ الْمُسْلِمِينَ عَلَى الْحَقِّ، وَاكْفِهِمْ شَرَّ الشِّقَاقِ وَالنِّفَاقِ وَالنِّزَاعِ.\nاللَّهُمَّ اهْدِ شَبَابَنَا وَشَبَابَ الْمُسْلِمِينَ، وَاجْعَلْهُمْ عُدَّةً لِأُمَّتِهِمْ وَمُجْتَمَعِهِمْ، وَاكْفِنَا وَإِيَّاهُمْ شَرَّ الشَّهَوَاتِ وَالشُّبُهَاتِ، وَارْزُقْنَا وَإِيَّاهُمُ الْوَسَطِيَّةَ وَالِاعْتِدَالَ فِي الْقَوْلِ وَالْعَمَلِ.\nاللَّهُمَّ أَصْلِحْ نِسَاءَنَا وَنِسَاءَ الْمُسْلِمِينَ وَرُدَّهُنَّ إِلَيْكَ رَدًّا جَمِيلًا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ، وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.\nسُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nوَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20304.opus"
         ]
@@ -3965,6 +5145,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا، اللَّهُمَّ تَقَبَّلْ صِيَامَنَا.\nاللَّهُمَّ تَقَبَّلْ تَرَاوِيحَنَا وَسُجُودَنَا وَرُكُوعَنَا يَا اللَّهُ، يَا صَمَدُ، يَا مَنْ لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ.\nاللَّهُمَّ ارْفَعْ عَنَّا الْبَلَاءَ وَالْوَبَاءَ، اللَّهُمَّ ارْفَعْ عَنَّا الْبَلَاءَ وَالْوَبَاءَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اصْرِفْ عَنَّا هَذَا الْوَبَاءَ، لَا فَاقِدِينَ وَلَا مَفْقُودِينَ، اللَّهُمَّ اصْرِفْ عَنَّا هَذَا الْوَبَاءَ، لَا فَاقِدِينَ وَلَا مَفْقُودِينَ.\nاللَّهُمَّ احْفَظْ عَائِلَتَنَا وَأَحْبَابَنَا وَأَصْدِقَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَبَنَاتِنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، وَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20305.opus"
         ]
@@ -3974,6 +5156,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِرَحْمَتِكَ، وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تُسَلِّطْ عَلَيْنَا بِذُنُوبِنَا مَنْ لَا يَخَافُكَ فِينَا وَلَا يَرْحَمُنَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ الْجَنَّةَ هِيَ دَارَنَا وَقَرَارَنَا.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ اغْفِرْ لَنَا ذُنُوبَنَا كُلَّهَا، دِقَّهَا وَجِلَّهَا، ظَاهِرَهَا وَبَاطِنَهَا، عَلَانِيَتَهَا وَسِرَّهَا.\nاللَّهُمَّ اغْسِلْنَا مِنَ الذُّنُوبِ وَالْخَطَايَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّنَا مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ.\nاللَّهُمَّ كَمَا جَمَعْتَنَا فِي هَذَا الْمَسْجِدِ الْمُبَارَكِ وَفِي هَذِهِ اللَّيْلَةِ الْمُبَارَكَةِ نَسْأَلُكَ أَنْ تَجْمَعَنَا سَوِيًّا إِخْوَانًا عَلَى سُرُرٍ مُتَقَابِلِينَ، فِي جَنَّاتٍ وَنَهَرٍ، فِي مَقْعَدِ صِدْقٍ عِنْدَ مَلِيكٍ مُقْتَدِرٍ.\nاللَّهُمَّ اجْعَلِ اجْتِمَاعَنَا اجْتِمَاعًا مَرْحُومًا، وَاجْعَلْ تَفَرُّقَنَا مِنْ بَعْدِهِ تَفَرُّقًا مَعْصُومًا، وَلَا تَجْعَلْ مِنَّا وَلَا بَيْنَنَا شَقِيًّا وَلَا مَحْرُومًا.\nاللَّهُمَّ مَا قَسَمْتَ فِي هَذِهِ اللَّيْلَةِ الشَّرِيفَةِ الْمُبَارَكَةِ مِنْ صِحَّةٍ وَخَيْرٍ وَسَعَةٍ رِزْقٍ وَقَبُولًا فَاكْتُبْ لَنَا مِنْهُ أَوْفَرَ الْحَظِّ وَالنَّصِيبِ وَلِسَائِرِ الْمُسْلِمِينَ وَمَا قَسَمْتَ فِيهَا مِنْ شَرٍّ وَبَلَاءٍ وَفِتْنَةٍ وَحِرْمَانٍ فَاصْرِفْهُ عَنَّا وَعَنِ الْمُسْلِمِينَ.\nاللَّهُمَّ اجْعَلْنَا مُبَارَكِينَ حَيْثُ مَا كُنَّا.\nاللَّهُمَّ اجْعَلْنَا مَفَاتِيحَ لِلْخَيْرِ، مَغَالِيقَ لِلشَّرِّ فِي كُلِّ مَكَانٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ يَا مُعَلِّمَ إِبْرَاهِيمَ عِلْمِنَا وَيَا مُفَهِّمَ سُلَيْمَانَ فَهِّمْنَا، وَأَلْزِمْ قُلُوبَنَا حِفْظَ كِتَابِكَ عَلَى الْوَجْهِ الَّذِي يُرْضِيكَ عَنَّا.\nاللَّهُمَّ ارْفَعْ مَا حَلَّ بِإِخْوَانِنَا الْمُسْتَضْعَفِينَ فِي غَزَّةَ، اللَّهُمَّ ارْفَعْ مَا حَلَّ بِإِخْوَانِنَا الْمُسْتَضْعَفِينَ فِي غَزَّةَ وَفِي سُورِيَّا وَفِي بُورْمَا وَفِي كُلِّ مَكَانٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ لَهُمْ فَرَجًا عَاجِلًا وَنَصْرًا قَرِيبًا، وَأَمْدِدْهُمْ بِمَلَائِكَةٍ مِنْ عِنْدِكَ، مَلَائِكَةً مُرْدِفِينَ، وَمَلَائِكَةً مُسَوِّمِينَ، وَمَلَائِكَةً مُنْزَلِينَ.\nاللَّهُمَّ أَمْدِدْهُمْ بِجُنْدٍ مِنْ عِنْدِكَ. اللَّهُمَّ انْصُرْهُمْ نَصْرًا عَزِيزًا مُؤَزَّرًا، يَا إِلَهَ الْأَوَّلِينَ وَالْآخِرِينَ.\nاللَّهُمَّ عَلَيْكَ بِعَدُوِّكَ وَعَدُوِّهِمْ.\nاللَّهُمَّ عَلَيْكَ بِالْيَهُودِ.\nاللَّهُمَّ أَنْزِلْ عَلَيْهِمْ نِقْمَتَكَ، وَارْفَعْ عَنْهُمْ عَافِيَتَكَ وَأَرِنَا فِيهِمْ يَوْمًا أَسْوَدَ كَيَوْمِ فِرْعَوْنَ وَهَامَانَ وَأُمَيَّةَ بْنِ خَلَفٍ.\nاللَّهُمَّ احْفَظْنَا وَاحْفَظْ بِلَادَ الْمُسْلِمِينَ وَآمِنَّا فِي أَرْضِنَا، وَأَصْلِحْ أَئِمَّتَنَا وَوُلَاةَ أُمُورِنَا، وَوَفِّقْ وُلَاةَ أَمْرِنَا لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَهَيِّئْ لَهُمُ الْبِطَانَةَ الصَّالِحَةَ النَّاصِحَةَ الَّتِي تَدُلُّهُمْ عَلَى الْخَيْرِ وَتُعِينُهُمْ عَلَيْهِ.\nاللَّهُمَّ اغْفِرْ لِمَوْتَانَا وَأَنْزِلْ عَلَيْهِمْ مِنْ بَرَكَاتِ هَذَا الشَّهْرِ فِي قُبُورِهِمْ، وَافْسَحْ لَهُمْ فِي ضِيقِ لُحُودِهِمْ، وَاجْعَلْ قُبُورَهُمْ رَوْضَاتٍ مِنْ رِيَاضِ الْجَنَّةِ، وَلَا تَجْعَلْهَا حُفَرًا مِنْ حُفَرِ النِّيرَانِ.\nاللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ.\nاللَّهُمَّ مَا سَأَلْنَاكَ مِنْ خَيْرٍ فَأَعْطِنَاهُ وَمَا لَمْ نَسْأَلُكَ فَابْتَدِئْنَا.\nاللَّهُمَّ هَذَا الدُّعَاءُ وَمِنْكَ الْإِجَابَةُ، وَهَذَا الْجُهْدُ وَعَلَيْكَ التُّكْلَانُ.\nسُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20306.opus"
         ]
@@ -3983,6 +5167,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا. وَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا، وَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا. اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا. فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ زَكِّ نُفُوسَنَا مِنَ الْأَمْرَاضِ وَالشَّهَوَاتِ، وَطَهِّرْ قُلُوبَنَا مِنَ النِّفَاقِ وَالشَّكِّ وَالِارْتِيَابِ. تُبْنَا إِلَيْكَ يَا رَبَّنَا، تُبْنَا إِلَيْكَ يَا رَبَّنَا، فَسُبْحَانَكَ إِلَيْكَ الْمَآبُ.\nاللَّهُمَّ اغْفِرْ لَنَا، يَا غَفُورُ، يَا تَوَّابُ، وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ، وَمِنْ سُوءِ الْحِسَابِ وَالْعِقَابِ، وَثَبِّتْنَا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْمَمَاتِ، مَعَ الْفَوْزِ بِالْجَنَّةِ وَحُسْنِ الثَّوَابِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ارْزُقْنَا نِعْمَتَكَ وَمَحَبَّتَكَ وَجَنَّتَكَ، يَا مَنْ تَرْزُقُ مَنْ تَشَاءُ بِغَيْرِ حِسَابٍ. وَاغْفِرْ لَنَا وَلِآبَائِنَا وَأُمَّهَاتِنَا، وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ. سُبْحَانَكَ، سَمِيعٌ قَرِيبٌ مُجِيبُ الدَّعَوَاتِ.\nيَا مَنْ يَقْبَلُ التَّوْبَةَ عَنْ عِبَادِهِ وَيَعْفُو عَنِ السَّيِّئَاتِ، يَا مَنْ يَقْبَلُ التَّوْبَةَ عَنْ عِبَادِهِ وَيَعْفُو عَنِ السَّيِّئَاتِ، يَقْبَلُ التَّوْبَةَ عَنْ عِبَادِهِ وَيَعْفُو عَنِ السَّيِّئَاتِ، يَا مَنْ وَسِعَتْ رَحْمَتُهُ الْأَحْيَاءَ وَالْأَمْوَاتَ، يَا رَبَّ الْأَرْبَابِ، يَا مُعْتِقَ الرِّقَابِ، وَيَا مُسَبِّبَ الْأَسْبَابِ، وَيَا كَاشِفَ الْعَذَابِ، اكْشِفْ عَنَّا الْعَذَابَ، إِنَّا مُؤْمِنُونَ. يَا رَحْمَنَ الدُّنْيَا وَالْآخِرَةِ وَرَحِيمَهُمَا، ارْحَمْنَا رَحْمَةً تُغْنِينَا بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، بِرَحْمَتِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ أَحْيِنَا مُسْلِمِينَ، وَأَمِتْنَا مُسْلِمِينَ، وَاحْشُرْنَا مَعَ الْقَوْمِ الصَّالِحِينَ. يَا هَادِيَ الضَّالِّينَ، اهْدِ شَبَابَ الْمُسْلِمِينَ وَبَنَاتِ الْمُسْلِمِينَ، وَاحْفَظْ نِسَاءَنَا.\nاللَّهُمَّ احْفَظْنَا مِنْ بَيْنِ أَيْدِينَا، وَمِنْ خَلْفِنَا، وَعَنْ أَيْمَانِنَا، وَعَنْ شَمَائِلِنَا، وَمِنْ فَوْقِنَا، وَنَعُوذُ بِعَظَمَتِكَ أَنْ نُغْتَالَ مِنْ تَحْتِنَا.\nيَا مُنْزِلَ الْبَرَكَاتِ، بَارِكْ لَنَا فِي آبَائِنَا وَأُمَّهَاتِنَا، وَفِي جَمِيعِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ.\nاللَّهُمَّ يَا مُعْتِقَ الرِّقَابِ، أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا، وَمَنْ كَانَ لَهُ حَقٌّ عَلَيْنَا، وَجَمِيعَ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ. إِنَّكَ يَا رَبَّنَا سَمِيعٌ قَرِيبٌ مُجِيبُ الدَّعَوَاتِ.\nاللَّهُمَّ مَنْ عَمِلَ عَلَى عِزَّةِ الْإِسْلَامِ وَالْمُسْلِمِينَ، اللَّهُمَّ مَنْ عَمِلَ عَلَى عِزَّةِ الْإِسْلَامِ وَالْمُسْلِمِينَ فَأَعِزَّهُ، وَمَنْ عَمِلَ عَلَى ذِلَّةِ الْإِسْلَامِ وَالْمُسْلِمِينَ فَأَذِلَّهُ، بِقُوَّتِكَ يَا قَوِيُّ يَا مَتِينُ.\nاللَّهُمَّ إِنَّا قَدْ رَفَعْنَا إِلَيْكَ أَكُفَّ الضَّرَاعَةِ، فَاجْعَلْنَا مِنْ أَهْلِ الْحَوْضِ وَالشَّفَاعَةِ، وَأَجِرْنَا يَوْمَ تَقُومُ السَّاعَةُ، يَوْمَ الْحَسْرَةِ وَالنَّدَامَةِ، يَوْمَ تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّا أَرْضَعَتْ، وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا، وَتَرَى النَّاسَ سُكَارَى وَمَا هُمْ بِسُكَارَى، وَلَكِنَّ عَذَابَ اللَّهِ شَدِيدٌ.\nاللَّهُمَّ الْطُفْ بِنَا فِي قَضَائِكَ وَقَدَرِكَ لُطْفًا يَلِيقُ بِكَرَمِكَ، يَا أَكْرَمَ الْأَكْرَمِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَعِدْ عَلَيْنَا رَمَضَانَ أَعْوَامًا عَدِيدَةً، اللَّهُمَّ أَعِدْ عَلَيْنَا رَمَضَانَ أَعْوَامًا عَدِيدَةً وَأَزْمِنَةً مَدِيدَةً، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، بِرَحْمَتِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، اللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا. كَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، كَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ، وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20307.opus"
         ]
@@ -3992,6 +5178,8 @@ const adyaData = [
         "text": "اللَّهُمَّ لَكَ الْحَمْدُ كَمَا خَلَقْتَنَا وَلَكَ الْحَمْدُ بِمَا أَرْسَلْتَنَا وَلَكَ الْحَمْدُ بِمَا هَدَيْتَنَا وَلَكَ الْحَمْدُ بِمَا عَافَيْتَنَا لَكَ الْحَمْدُ بِالْإِسْلَامِ لَكَ الْحَمْدُ بِالْقُرْآنِ لَكَ الْحَمْدُ بِالْمَالِ وَالْأَهْلِ وَالْعَافِيَةِ فَدَيْتَ عَدُوَّنَا وَنَصَرْتَ رِزْقِنَا وَطَرَدْتَ أَمْنِنَا وَأَظْهَرْتَ أَمْنِنَا، وَأَحْسِنْ مُعَامَلَاتِنَا وَبِكُلِّ مَا سَأَلْنَا فَأَعْطَيْتَنَا.\nاللَّهُمَّ لَكَ الْحَمْدُ كُلُّهُ وَبِيَدِكَ الْخَيْرُ كُلُّهُ وَإِلَيْكَ يُرْجَعُ الْأَمْرُ كُلُّهُ عَلَانِيَتُهُ وَسِرُّهُ وَلَا مَقْبِضَ لِمَا بَسَطْتَ وَلَا مُعْطِيَ لِمَا مَنَعْتَ وَلَا مَانِعَ لِمَا أَعْطَيْتَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ النَّعِيمَ الْمُقِيمِ الَّذِي لَا يَحُولُ وَلَا يَزُولُ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ شَرِّ مَا أَعْطَيْتَنَا وَشَرَّ مَا مَنَعْتَنَا.\nاللَّهُمَّ احْفَظْ لَنَا الْإِيمَانَ، وَزَيِّنْهُ فِي قُلُوبِنَا، وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ.\nاللَّهُمَّ أَحْيِنَا مُسْلِمِينَ، وَأَمِتْنَا مُسْلِمِينَ، وَاحْشُرْنَا مَعَ الصَّالِحِينَ غَيْرِ خَزَايَا وَلَا مَفْتُونِينَ.\nاللَّهُمَّ قَاتِلِ الْكَفَرَةَ الَّذِينَ يَصُدُّونَ عَنْ سَبِيلِهِ وَيَتَوَلَّوْنَ عَلَى كُفْرِهِمْ يَا رَبَّ الْعَالَمِينَ.\nيَا قَوِيُّ يَا عَزِيزُ يَا مَنْ لَا يُعْجِزُهُ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ.\nاللَّهُمَّ بِعِلْمِكَ الْغَيْبِ وَقُدْرَتِكَ عَلَى الْخَلْقِ فَأَحْيِنَا مَا عَلِمْتَ الْحَيَاةَ خَيْرًا لَنَا وَتَوَفَّنَا إِذَا عَلِمْتَ الْوَفَاةَ خَيْرًا لَنَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ خَشْيَتَكَ فِي الْغَيْبِ وَالشَّهَادَةِ وَنَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ وَنَسْأَلُكَ الْقَصْدَ فِي الْغِنَى وَالْفَقْرِ وَنَسْأَلُكَ نَعِيمًا لَا يَنْفَدُ، وَقُرَّةَ عَيْنٍ لَا تَنْقَطِعُ وَنَسْأَلُكَ الرِّضَا بَعْدَ الْقَضَاءِ وَنَسْأَلُكَ بَرْدَ الْعَيْشِ بَعْدَ الْمَوْتِ وَنَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ وَشَوْقًا إِلَى لِقَائِكَ فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ وَلَا فِتْنَةٍ مُضِلَّةٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ لِقَاءَكَ وَالْجَنَّةَ وَنَعُوذُ بِكَ مِنْ سَخَطِكَ وَمِنَ النَّارِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ رَفِيقَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ يَا رَبَّ الْعَالَمِينَ.\nيَا ذَا الْجَلَالِ وَالْإِكْرَامِ.\nاللَّهُمَّ لَا تُفَرِّقْ جَمْعَنَا إِلَّا بِذَنْبٍ مَغْفُورٍ، وَسَعْيٍ مَشْكُورٍ، وَعَمَلٍ صَالِحٍ مَبْرُورٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ إِيمَانًا لَا يَرْتَدُّ، وَنَعِيمًا لَا يَنْفَدُ وَمُرَافَقَةَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي أَعْلَى جَنَّةِ الْخُلْدِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ عِيشَةً هَنِيَّةً وَمِيتَةً سَوِيَّةً وَمَرَدًّا غَيْرَ مُخْزٍ وَلَا فَاضِحٍ.\nاللَّهُمَّ ارْزُقْنَا حُبًّا وَحَبِّبْ إِلَيْنَا مَنْ يُحِبُّنَا عِنْدَكَ.\nاللَّهُمَّ مَا رَزَقْتَنَا مِمَّا نُحِبُّ فَاجْعَلْهُ قُوَّةً لَنَا فِيمَا تُحِبُّ وَمَا زَوَيْتَ عَنَّا مِمَّا نُحِبُّ فَاجْعَلْهُ فَرَاغًا لَنَا فِيمَا تُحِبُّ.\nاللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِنَا، وَأَصْلِحْ ذَاتَ بَيْنِنَا وَاهْدِنَا سُبُلَ السَّلَامِ وَأَخْرِجْنَا مِنَ الظُّلُمَاتِ إِلَى النُّورِ وَجَنِّبْنَا الْفَوَاحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ.\nاللَّهُمَّ اغْفِرْ لِذُنُوبِنَا وَذُنُوبِ آبَائِنَا وَأُمَّهَاتِنَا، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.\nاللَّهُمَّ اجْعَلْنَا شَاكِرِينَ لِنِعْمَتِكَ مُثْنِينَ بِهَا عَلَيْكَ قَابِلِينَ لَهَا وَأَتِمَّهَا عَلَيْنَا وَنَسْأَلُكَ خَيْرَ الْمَسْأَلَةِ، وَخَيْرَ الدُّعَاءِ، وَخَيْرَ النَّجَاحِ، وَخَيْرَ الْعَمَلِ، وَخَيْرَ الثَّوَابِ، وَتَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا، وَاغْفِرْ لَنَا خَطِيئَاتِنَا، وَنَسْأَلُكَ الدَّرَجَاتِ الْعُلَا مِنَ الْجَنَّةِ يَا حَيُّ يَا قَيُّومُ.\nاللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ وَالْأَمْوَاتِ، وَاغْفِرْ لِمَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَهَيِّئْ لَهُ الْبِطَانَةَ الصَّالِحَةَ الَّتِي تَدُلُّهُ عَلَى الْخَيْرِ وَتُعِينُهُ عَلَيْهِ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ وَارْحَمْنَا إِنَّكَ أَنْتَ أَرْحَمَ الرَّاحِمِينَ وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20308.opus"
         ]
@@ -4001,6 +5189,8 @@ const adyaData = [
         "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ سُبْحَانَ اللَّهِ الْعَظِيمِ سُبْحَانَكَ لَا نُحْصِي ثَنَاءً عَلَيْكَ.\nأَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ جَلَّ وَجْهُكَ وَعَزَّ جَاهُكَ تَفْعَلُ مَا تَشَاءُ بِقُدْرَتِكَ وَتَحْكُمُ مَا تُرِيدُ بِعِزَّتِكَ يَا حَيُّ يَا قَيُّومُ، يَا بَدِيعَ السَّمَاوَاتِ وَالْأَرْضِ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ سُبْحَانَ مَنْ أَضْحَكَ وَأَبْكَى سُبْحَانَ مَنْ أَمَاتَ وَأَحْيَا سُبْحَانَ مَنْ خَلَقَ الزَّوْجَيْنِ الذَّكَرَ وَالْأُنْثَى مِنْ نُطْفَةٍ إِذَا تَمَنَّى سُبْحَانَ مَنْ عَلَيْهِ النَّشْأَةُ الْأُخْرَى سُبْحَانَ مَنْ أَغْنَى وَأَقْنَى سُبْحَانَ رَبِّ الشِّعْرَى سُبْحَانَ اللَّهِ لَكَ الْحَمْدُ كُلُّهُ وَلَكَ الشُّكْرُ كُلُّهُ وَلَكَ الْمَلِكُ كُلُّهُ وَلَكَ الْخَلْقُ كُلُّهُ بِيَدِكَ الْخَيْرُ كُلُّهُ وَإِلَيْكَ يُرْجَعُ الْأَمْرُ كُلُّهُ إِنَّكَ عَلَى مَا تَشَاءُ قَدِيرٌ، إِنَّكَ عَلَى مَا تَشَاءُ قَدِيرٌ الْحَمْدُ لِلَّهِ الَّذِي هَدَانَا لِهَذَا وَمَا كُنَّا لِنَهْتَدِيَ لَوْلَا أَنْ هَدَانَا اللَّهُ وَصَلَاةً وَسَلَامًا عَلَى سَيِّدِنَا مُحَمَّدٍ خَيْرِ خَلْقِ اللَّهِ وَعَلَى آلِهِ وَأَصْحَابِهِ وَمَنِ اهْتَدَى بِهُدَاهُ الْحَمْدُ لِلَّهِ الَّذِي أَعَدَّ لِلْمُؤْمِنِينَ مَغْفِرَةً وَأَجْرًا عَظِيمًا الْحَمْدُ لِلَّهِ الَّذِي بَشَّرَ الْمُؤْمِنِينَ بِأَنَّ لَهُمْ مِنَ اللَّهِ فَضْلًا كَبِيرًا الْحَمْدُ لِلَّهِ الَّذِي أَرْسَلَ مُحَمَّدًا لِلنَّاسِ شَاهِدًا وَمُبَشِّرًا وَنَذِيرًا وَدَاعِيًا إِلَى اللَّهِ بِإِذْنِهِ وَسِرَاجًا مُنِيرًا الْحَمْدُ لِلَّهِ الَّذِي أَمَرَنَا أَنْ نَذْكُرَهُ كَثِيرًا وَأَنْ نُسَبِّحَهُ بُكْرَةً وَأَصِيلًا.\nاللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ إِلَهَنَا وَإِلَهَ الْعَالَمِينَ اجْتَمَعْنَا فِي لَيْلَتِنَا هَذِهِ فَمِنَّا الصَّالِحُونَ وَأَكْثَرُنَا مُذْنِبُونَ وَمِنَّا الشَّبَابُ، وَمِنَّا الشُّيُوخُ اجْتَمَعْنَا لِنَرْجُوكَ رَجَاءً وَاحِدًا وَنَسْأَلُكَ سُؤَالًا وَاحِدًا سُؤَالًا مِنْ كَثُرَتْ ذُنُوبُهُ، وَقَلَّتْ حِيلَتُهُ، وَضَعُفَتْ قُوَّتُهُ، وَتَقَطَّعَتْ أَسْبَابُهُ فَأَتَيْنَاكَ يَا رَبَّنَا، مُقْبِلِينَ تَائِبِينَ بَاكِينَ أَذِلَّةً نَادِمِينَ بِذُنُوبِنَا مُعْتَرِفِينَ تَغْسِلُنَا دُمُوعُ النَّدَمِ وَالْحَسْرَةِ وَتَدْفَعُنَا آيَاتُ التَّوْبَةِ وَالْإِنَابَةِ وَنَتَضَاءَلُ أَمَامَ سَاحَةِ مَغْفِرَتِكَ فَاعْفُ عَنَّا وَارْحَمْنَا فَإِنْ لَمْ تَعْفُ عَنَّا فَمَنْ لَنَا إِنْ طَرَدْتَنَا وَأَيَّ بَابٍ دُونَ بَابِكَ، وَأَيَّ بَابٍ دُونَ بَابِكَ فَافْتَحْ.\nاللَّهُمَّ يَا رَبَّنَا، أَبْوَابَ رَحْمَتِكَ وَهُوَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ لَهُ الْحَمْدُ فِي الْأُولَى وَالْآخِرَةِ وَلَهُ الْحُكْمُ وَإِلَيْهِ تُرْجَعُونَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ إِيمَانًا دَائِمًا وَقَلْبًا خَاشِعًا وَعِلْمًا نَافِعًا وَيَقِينًا صَادِقًا وَدِينًا قَيِّمًا وَنَسْأَلُكَ الْعَافِيَةَ مِنْ كُلِّ بَلِيَّةٍ وَنَسْأَلُكَ تَمَامَ الْعَافِيَةِ وَدَوَامَ الْعَافِيَةِ وَالشُّكْرِ عَلَى الْعَافِيَةِ وَالْغِنَى عَنِ النَّاسِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ التَّوْبَةَ الْكَامِلَةَ وَالْمَغْفِرَةَ الشَّامِلَةَ وَالْمَحَبَّةَ الْجَامِعَةَ وَالْخُلَّةَ الصَّافِيَةَ وَالْمَغْفِرَةَ الْوَاسِعَةَ وَالْأَنْوَارَ السَّاطِعَةَ، وَالْأَنْوَارَ السَّاطِعَةَ وَالشَّفَاعَةَ الْقَائِمَةَ وَالْحُجَّةَ الْبَالِغَةَ وَالدَّرَجَةَ الْعَالِيَةَ وَفُكَّ وِثَاقِنَا مِنَ الْمَعْصِيَةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ بِأَسْمَائِكَ الْحُسْنَى وَصِفَاتِكَ الْعُلَا يَا مَنْ بِيَدِهِ الِابْتِلَاءُ وَالْمُعَافَاةُ وَالشِّفَاءُ وَالدَّوَاءُ أَنْ تَشْفِيَنَا وَتُعَافِيَنَا.\nاللَّهُمَّ احْشُرْنَا فِي زُمْرَةِ سَيِّدِنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَجِرْنَا مِنْ عَذَابِ الْقَبْرِ وَأَهْوَالِ يَوْمِ الْقِيَامَةِ وَأَدْخِلْنَا وَوَالِدِينَا الْجَنَّةَ بِشَفَاعَةِ سَيِّدِنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَارْزُقْنَا النَّظَرَ إِلَى وَجْهِكَ الْكَرِيمِ.\nاللَّهُمَّ صَلِّ وَسَلِّمْ عَلَيْهِ وَعَلَى آلِهِ وَأَصْحَابِهِ وَأَزْوَاجِهِ وَأَنْصَارِهِ وَأَشْيَاعِهِ وَعَلَيْنَا مَعَهُمْ يَا رَبَّ الْعَالَمِينَ.\nإِلَهَنَا، قَطْرَةٌ مِنْ بِحَارِ جُودِكَ تُغْنِينَا، وَذَرَّةٌ مِنْ تَيَّارِ عَفْوِكَ تَكْفِينَا؛ فَارْزُقْنَا، وَعَافِنَا وَاعْفُ عَنَّا، وَاغْفِرْ لَنَا، وَاقْضِ حَاجَاتِنَا، وَنَفِّسْ كَرْبَنَا، وَفَرِّجْ هَمَّنَا، وَاكْشِفْ غَمَّنَا بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nيَا شَفِيقُ، يَا رَفِيقُ، يَا شَفِيقُ، يَا رَفِيقُ، فَرِّجْ عَنَّا كُلَّ ضِيقٍ، وَلَا تُحَمِّلْنَا مَا لَا نُطِيقُ؛ إِنَّكَ أَنْتَ الْمَلِكُ الْحَقِيقُ.\nاللَّهُمَّ عَافِنَا فِي أَبْدَانِنَا وَأَسْمَاعِنَا وَأَبْصَارِنَا اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ وَنَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ الرَّحْمَٰنُ الرَّحِيمُ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَنَعُوذُ بِكَ مِنَ النَّارِ وَمِنْ عَذَابِ النَّارِ وَمِنْ خِزْيِ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنَ النَّارِ، وَأَدْخِلْنَا الْجَنَّةَ بِشَفَاعَةِ الْقُرْآنِ.\nاللَّهُمَّ اكْفِنَا بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنَا بِفَضْلِكَ عَمَّنْ سِوَاكَ.\nاللَّهُمَّ أَعِنَّا عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ وَنُفَوِّضُ أَمْرَنَا إِلَى اللَّهِ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْنَا وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.\nاللَّهُمَّ اسْتُرْ بَنَاتِنَا، وَاحْفَظْ أَوْلَادَنَا، وَاهْدِ نِسَاءَنَا، وَارْضَ عَنْ أَبْنَائِنَا، وَأَكْرِمْ أُمَّهَاتِنَا، وَاشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nنَسْأَلُكَ الْعَدْلَ عِنْدَ الْغَضَبِ وَالرِّضَى وَالْقَصْدَ عِنْدَ الْفَقْرِ وَالْغِنَى.\nنَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ، وَتَحِيَّةَ الْمَلَائِكَةِ الْمُقَرَّبِينَ، وَأَنْ نَكُونَ مِنْ أَصْحَابِ عِلِّيِّينَ فِي رَوْحٍ وَرَيْحَانٍ عِنْدَ رَبٍّ رَاضٍ غَيْرِ غَضْبَانَ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ.\nاللَّهُمَّ ارْزُقْنَا هِجْرَةً مِنَ الْمَعْصِيَةِ إِلَى الطَّاعَةِ، وَمِنَ الْفُرْقَةِ إِلَى الْجَمَاعَةِ، وَمِنَ الضَّعْفِ إِلَى الْقُوَّةِ، وَمِنَ الْفِتْنَةِ إِلَى الْعِصْمَةِ، وَمِنَ الْفَقْرِ إِلَى الْغِنَى، وَمِنَ الْهَزِيمَةِ إِلَى النَّصْرِ، وَمِنَ الذِّلَّةِ إِلَى الْعِزَّةِ، وَمِنَ الْجَهْلِ إِلَى الْعِلْمِ، وَمِنَ الظُّلْمَةِ إِلَى النُّورِ، بِرَحْمَتِكَ يَا مَنْ إِلَيْهِ تَصِيرُ الْأُمُورُ.\nاللَّهُمَّ حَبِّبْ إِلَيْنَا الْإِيمَانَ، وَزَيِّنْهُ فِي قُلُوبِنَا، وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ وَاجْعَلْنَا مِنَ الرَّاشِدِينَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ شُرُورِ عِبَادِكَ الْحَاسِدِينَ وَالْحَاقِدِينَ وَالْكَائِدِينَ وَالْمُتَرَبِّصِينَ وَالْمَدْسُوسِينَ وَالْمُفْسِدِينَ وَالْمُتَهَكِّمِينَ وَالْمُسْتَهْزِئِينَ وَالْمُنَافِقِينَ وَالْجَاهِلِينَ وَالظَّالِمِينَ وَالْفَاسِقِينَ وَالْمُشْرِكِينَ وَالْكَافِرِينَ نَعُوذُ بِكَ مِنْ شُرُورِ عِبَادِكَ أَجْمَعِينَ وَمِنْ سَيِّئَاتِ أَعْمَالِنَا يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ.\nاللَّهُمَّ ارْحَمْنَا إِذَا حَمَلْنَا عَلَى الْأَعْنَاقِ وَبَلَغَتِ التَّرَاقِيَ وَقِيلَ مِنْ رَاقٍ وَظَنَّ أَنَّهُ الْفِرَاقُ وَالْتَفَّتِ السَّاقُ بِالسَّاقِ إِلَى رَبِّكَ يَوْمَئِذٍ الْمَسَاقُ.\nاللَّهُمَّ ارْحَمْنَا إِذَا أُورِي فِي التُّرَابِ، وَغُلِّقَتْ عَلَيْنَا الْأَبْوَابُ، وَانْفَضَّ عَنَّا الْأَهْلُ وَالْأَحْبَابُ.\nاللَّهُمَّ كُنْ مَعَنَا إِذَا نُفِخَ فِي الصُّورِ وَبُعْثِرَ مَا فِي الْقُبُورِ وَحُصِّلَ مَا فِي الصُّدُورِ إِلَيْكَ يَا رَبَّنَا، يَوْمَئِذٍ النُّشُورِ ثَبِّتْنَا عَلَى الصِّرَاطِ، ثَبِّتْنَا عَلَى الصِّرَاطِ يَوْمَ تَزِلُّ الْأَقْدَامُ.\nاللَّهُمَّ نَوِّرْ قُبُورَنَا إِذَا أَظْلَمَتْ عَلَيْنَا الْقُبُورُ، وَفَارَقْنَا مَنَازِلَنَا وَالْقُصُورَ.\nاللَّهُمَّ كَمَا سَتَرْتَ ذُنُوبَنَا وَعُيُوبَنَا فِي الدُّنْيَا، فَاسْتُرْهَا يَوْمَ الْقِيَامَةِ، يَوْمَ الْحَسْرَةِ وَالنَّدَامَةِ، يَوْمَ يَرَى كُلُّ إِنْسَانٍ مِنْ عَمَلِهِ أَمَامَهُ.\nاللَّهُمَّ اكْتُبْنَا فِي عِلِّيِّينَ، وَآتِنَا كِتَابَنَا بِالْيَمِينِ، وَأَظِلَّنَا تَحْتَ ظِلِّ عَرْشِكَ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّكَ، وَلَا بَاقِيَ إِلَّا وَجْهُكَ، وَاسْقِنَا مِنْ حَوْضِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَرْبَةً هَنِيئَةً مَرِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا يَا رَبَّ الْعَالَمِينَ.\nيَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ بَلَدَنَا هَذَا آمِنًا سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20309.opus"
         ]
@@ -4010,6 +5200,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَنْتَ رَبُّنَا لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنَا وَنَحْنُ عَبِيدُكَ وَنَحْنُ عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْنَا نَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْنَا وَنَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيْنَا وَنَبُوءُ بِذُنُوبِنَا فَاغْفِرْ لَنَا فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ تَوْبَةَ عَبْدٍ ظَالِمٍ لِنَفْسِهِ، لَا يَمْلِكُ لِنَفْسِهِ ضَرًّا وَلَا نَفْعًا، وَلَا مَوْتًا وَلَا حَيَاةً وَلَا نُشُورًا تُبْنَا إِلَيْكَ يَا اللَّهُ، وَنَدِمْنَا عَلَى مَا فَعَلْنَا وَعَزَمْنَا عَزْمًا أَكِيدًا عَلَى أَنَّنَا لَا نَعْصِيكَ أَبَدًا وَبَرِّئْنَا مِنْ كُلِّ دِينٍ يُخَالِفُ دِينَ الْإِسْلَامِ وَنَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ وَأَنْ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ.\nاللَّهُمَّ يَا مُجِيبَ السَّائِلِينَ، يَا خَيْرَ الْمَسْؤُولِينَ، يَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ نَسْأَلُكَ يَا رَبَّنَا، التَّوْبَةَ الْكَامِلَةَ وَالْمَغْفِرَةَ الشَّامِلَةَ وَالْأَرْزَاقَ الْوَاسِعَةَ وَالْمَحَبَّةَ الْجَامِعَةَ وَالشَّفَاعَةَ الْقَائِمَةَ وَالدَّعْوَةَ الْمُسْتَجَابَةَ وَالْخُلَّةَ الصَّافِيَةَ وَفُكَّ وِثَاقِنَا مِنَ الْمَعْصِيَةِ نَسْأَلُكَ التَّوْبَةَ وَدَوَامَهَا وَنَعُوذُ بِكَ مِنَ الْمَعْصِيَةِ وَأَسْبَابِهَا، نَسْأَلُكَ التَّوْبَةَ وَدَوَامَهَا وَنَعُوذُ بِكَ مِنَ الْمَعْصِيَةِ وَأَسْبَابِهَا نَسْأَلُكَ يَا رَبَّنَا، أَنْ تَجْعَلَ آخِرَ كَلَامِنَا مِنَ الدُّنْيَا لَا إِلَهَ إِلَّا اللَّهُ مُوقِنِينَ بِهَا وَلُطْفًا بِنَا يَا رَبَّنَا، لُطْفِ الْحَبِيبِ فِي الشَّدَائِدِ وَنُزُولِهَا وَنَسْأَلُكَ يَا رَبَّنَا، مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ وَلَا خَطَرَ عَلَى قَلْبِ بَشَرٍ يَا مَنْ، يُجِيرُ وَلَا يُجَارُ عَلَيْهِ، يَا مَنْ، يُجِيرُ وَلَا يُجَارُ عَلَيْهِ أَجِرْنَا مِنَ النَّارِ وَمِنْ خِزْيِ النَّارِ وَمِنْ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى النَّارِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ ارْفَعْ عَنَّا مِنَ الْبَلَاءِ مَا نَعْلَمُ وَمَا لَا نَعْلَمُ وَمَا أَنْتَ بِهِ أَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ يَا صَاحِبَ كُلِّ نَجْوَى يَا مُنْتَهَى كُلِّ شَكْوَى نَشْكُو إِلَيْكَ يَا رَبَّنَا، ضَعْفَ قُوَّتِنَا وَقِلَّةَ حِيلَتِنَا وَهَوَانَنَا عَلَى النَّاسِ يَا رَبَّ الْمُسْتَضْعَفِينَ يَا رَاحِمَ الضُّعَفَاءِ وَالْمَسَاكِينِ إِلَى مَنْ تَكِلُنَا إِلَى أَنْفُسِنَا لِنَهْلِكَ أَمْ إِلَى النَّاسِ فَنَكُونَ مِنَ الْمُعْدَمِينَ إِنْ كَانَتْ رَحْمَتُكَ وَقْفًا عَلَى الْمُحْسِنِينَ، فَمَنْ يَكُونُ لِلْمُسِيئِينَ إِلَّا أَنْتَ يَا رَبَّ الْعَالَمِينَ، وَإِنْ كُنْتَ لَا تَتَقَبَّلُ إِلَّا مِنْ عِبَادِكَ الْمُتَّقِينَ، فَمَنْ يَكُونُ لِلتَّائِبِينَ إِلَّا أَنْتَ يَا رَبَّ الْعَالَمِينَ، إِلَّا أَنْتَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا فَاعْفُ عَنَّا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، بِرَحْمَتِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20310.opus"
         ]
@@ -4019,6 +5211,8 @@ const adyaData = [
         "text": "سُبْحَانَ الَّذِي تَعَطَّفَ بِالْعِزِّ وَقَالَ بِهِ سُبْحَانَ الَّذِي لَا يَنْبَغِي التَّسْبِيحُ إِلَّا لَهُ سُبْحَانَ ذِي الْفَضْلِ وَالنِّعَمِ سُبْحَانَ ذِي الْمَجْدِ وَالْكَرَمِ سُبْحَانَ ذِي الْجَلَالِ وَالْإِكْرَامِ سُبْحَانَ ذِي الْجَبَرُوتِ سُبْحَانَ ذِي الْمَلَكُوتِ سُبْحَانَ الْحَيِّ الَّذِي لَا يَمُوتُ سُبْحَانَ مَنْ عَزَّ فَارْتَفَعَ وَذَلَّ كُلُّ شَيْءٍ لِعَظَمَتِهِ وَخَضَعَ سُبْحَانَكَ مَا عَبَدْنَاكَ حَقَّ عِبَادَتِكَ وَلَا قَدَرْنَاكَ حَقَّ قَدْرِكَ وَلَا شَكَرْنَاكَ حَقَّ شُكْرِكَ لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا، لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا، وَإِلَيْكَ حَاكَمْنَا فَاغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا.\nاللَّهُمَّ إِنَّكَ تَسْمَعُ كَلَامَنَا وَتَرَى مَكَانَنَا وَتَعْلَمُ سِرَّنَا وَعَلَانِيَتَنَا لَا يَخْفَى عَلَيْكَ شَيْءٌ مِنْ أَمْرِنَا نَحْنُ الْفُقَرَاءُ بَيْنَ يَدَيْكَ نَحْنُ الْمُقِرُّونَ الْمُعْتَرِفُونَ بِذُنُوبِنَا أَطَعْنَاكَ بِإِذْنِكَ وَالْمِنَّةَ لَكَ وَعَصَيْنَاكَ بِعِلْمِكَ وَالْحُجَّةِ لَكَ مَا عَصَيْنَاكَ إِذْ عَصَيْنَاكَ وَنَحْنُ بِعَذَابِكَ جَاهِلُونَ وَلَا بِعَذَابِكَ مُسْتَخِفُّونَ وَلَكِنْ سَوَّلَتْ لَنَا أَنْفُسُنَا وَغَرَّنَا سِتْرُكَ الْمُرْخَى عَلَيْنَا.\nرَبَّنَا هَذِهِ نَوَاصِينَا الْخَاطِئَةُ بَيْنَ يَدَيْكَ وَهَذِهِ أَيْدِينَا لَمْ تُرْفَعْ لِغَيْرِكَ وَهَذِهِ جِبَاهُنَا لَمْ تَسْجُدْ لِسِوَاكَ هَا نَحْنُ بِبَابِكَ وَاقِفُونَ وَلِعَفْوِكَ مُؤَمِّلُونَ وَلِجَنَّاتِكَ رَاجُونَ وَمِنْ عَذَابِكَ مُشْفِقُونَ نَسْأَلُكَ يَا رَبَّنَا، وَيَا سَيِّدِنَا وَيَا مَوْلَانَا أَنْ تُعْتِقَ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ وَالِدَيْنَا وَذُرِّيَّاتِنَا وَأَزْوَاجِنَا وَأَقَارِبِنَا وَمَشَايِخَنَا وَوُلَاةَ أَمْرِنَا وَالْمُؤَمِّنِينَ عَلَى دُعَائِنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ وَنَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا وَقِيَامَنَا وَاكْتُبْنَا فِيمَنْ يُوَفَّقُ لِقِيَامِ رَمَضَانَ وَصِيَامِهِ وَقِيَامِ لَيْلَةِ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا.\nاللَّهُمَّ أَلْزِمْ قُلُوبَنَا حِفْظَ كِتَابِكَ وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ إِلَهَنَا، عَزَّ جَارُكَ وَجَلَّ ثَنَاؤُكَ، وَتَقَدَّسَتْ أَسْمَاؤُكَ وَلَا إِلَهَ غَيْرُكَ يَا فَرَجَنَا، إِذَا أُغْلِقَتِ الْأَبْوَابُ وَيَا رَجَاءَنَا إِذَا انْقَطَعَتِ الْأَسْبَابُ وَحِيلَ بَيْنَنَا وَبَيْنَ الْأَهْلِ وَالْأَصْحَابِ نَسْأَلُكَ يَا وَلِيَّ، نِعْمَتَنَا وَيَا مَلَاذَنَا عِنْدَ كُرْبَتِنَا.\nاللَّهُمَّ اجْعَلْ خَوْفَنَا وَحَذَرَنَا سَلَامًا وَبَرْدًا عَلَيْنَا، وَافْتَحْ لَنَا مِنْ خَزَائِنِ رَحْمَتِكَ مَا يَرْفَعُ بِهِ الْوَبَاءَ عَنَّا وَعَنِ الْعَالَمِينَ، وَأَنْزِلْ عَلَيْنَا مِنَ الْبَرَكَاتِ وَالْخَيْرَاتِ وَالْأَرْزَاقِ أَضْعَافَ أَضْعَافِ مَا نَزَلَ عَلَيْنَا مِنَ الْبَلَاءِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ فَرِّجْ هَمَّ الْمَهْمُومِينَ، وَنَفِّسْ كَرْبَ الْمَكْرُوبِينَ وَاقْضِ الدَّيْنَ عَنِ الْمَدِينِينَ وَاشْفِ مَرْضَانَا وَمَرْضَى الْمُسْلِمِينَ، وَارْحَمْ مَوْتَانَا وَمَوْتَى الْمُسْلِمِينَ.\nاللَّهُمَّ اغْفِرْ لِآبَائِنَا وَأُمَّهَاتِنَا مَنْ كَانَ مِنْهُمْ حَيًّا فَمَتِّعْهُ بِالصِّحَّةِ وَالْعَافِيَةِ وَمَنْ كَانَ مِنْهُمْ مَيِّتًا فَتَجَاوَزْ عَنْهُ يَا كَرِيمُ، وَاجْزِهِ خَيْرَ مَا جَزَيْتَ وَالِدًا عَنْ وَلَدِهِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَاحْمِ حَوْزَةَ الدِّينِ وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا خَادِمَ الْحَرَمَيْنِ الشَّرِيفَيْنِ وَوَلِيَّ عَهْدِهِ، وَأَعْوَانَهُمْ لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَاجْزِهِمْ عَنَّا وَعَنِ الْإِسْلَامِ وَالْمُسْلِمِينَ خَيْرَ الْجَزَاءِ.\nاللَّهُمَّ إِنَّا نَسْتَوْدِعُكَ رِجَالَ أَمْنِنَا وَجُنُودَنَا عَلَى ثُغُورِنَا وَالْقَائِمِينَ عَلَى شُؤُونِ صِحَّتِنَا وَالْعَامِلِينَ الْمُخْلِصِينَ عَلَى أَرْضِ بِلَادِنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20311.opus"
         ]
@@ -4028,6 +5222,8 @@ const adyaData = [
         "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ الْحَمْدُ لِلَّهِ الَّذِي نَزَّلَ الْفُرْقَانَ عَلَى عَبْدِهِ لِيَكُونَ لِلْعَالَمِينَ نَذِيرًا الْحَمْدُ لِلَّهِ الَّذِي لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَلَمْ يَتَّخِذْ وَلَدًا وَلَمْ يَكُنْ لَهُ شَرِيكٌ فِي الْمُلْكِ وَخَلَقَ كُلَّ شَيْءٍ فَقَدَّرَهُ تَقْدِيرًا خَلَقَ الْإِنْسَانَ مِنْ نُطْفَةٍ أَمْشَاجٍ يَبْتَلِيهِ فَجَعَلَهُ سَمِيعًا بَصِيرًا ثُمَّ هَدَاهُ السَّبِيلَ إِمَّا شَاكِرًا وَإِمَّا كَفُورًا فَمَنْ شَكَرَ كَانَ جَزَاؤُهُ جَنَّةً وَحَرِيرًا وَنَعِيمًا وَمُلْكًا كَبِيرًا وَمَنْ كَفَرَ لَمْ يَجِدْ لَهُ مِنْ دُونِ اللَّهِ وَلِيًّا وَلَا نَصِيرًا الْحَمْدُ لِلَّهِ الَّذِي أَعَدَّ لِلْمُؤْمِنِينَ مَغْفِرَةً وَأَجْرًا عَظِيمًا الْحَمْدُ لِلَّهِ الَّذِي بَشَّرَ الْمُؤْمِنِينَ بِأَنَّ لَهُمْ مِنَ اللَّهِ فَضْلًا كَبِيرًا الْحَمْدُ لِلَّهِ الَّذِي أَرْسَلَ مُحَمَّدًا لِلنَّاسِ شَاهِدًا وَمُبَشِّرًا وَنَذِيرًا وَدَاعِيًا إِلَى اللَّهِ بِإِذْنِهِ وَسِرَاجًا مُنِيرًا الْحَمْدُ لِلَّهِ الَّذِي أَمَرَنَا أَنْ نَذْكُرَهُ كَثِيرًا وَأَنْ نُسَبِّحَهُ بُكْرَةً وَأَصِيلًا لَكَ الْحَمْدُ يَا اللَّهُ، حَمْدًا دَائِمًا طَاهِرًا طَيِّبًا مُبَارَكًا فِيهِ مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ وَمِلْءَ مَا بَيْنَهُمَا وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ.\nاللَّهُمَّ اهْدِنَا إِلَى الصِّرَاطِ الْمُسْتَقِيمِ، صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ.\nرَبَّنَا تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ رَبَّنَا وَاجْعَلْنَا مُسْلِمِينَ لَكَ وَمِنْ ذُرِّيَّتِنَا أُمَّةً مُسْلِمَةً لَكَ وَأَرِنَا مَنَاسِكَنَا، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nرَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا، وَثَبِّتْ أَقْدَامَنَا، وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ.\nرَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قِبَلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا، وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ.\nرَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا، وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.\nرَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ.\nرَبَّنَا آمَنَّا بِمَا أَنْزَلْتَ وَاتَّبَعْنَا الرَّسُولَ فَاكْتُبْنَا مَعَ الشَّاهِدِينَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ.\nاللَّهُمَّ انْصُرْ إِخْوَانَنَا الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ. اللَّهُمَّ ارْحَمْ ضَعْفَهُمْ، وَاجْبُرْ كَسْرَهُمْ، وَوَحِّدْ صُفَّهُمْ، وَاجْمَعْ كَلِمَتَهُمْ وَاشْفِ مَرْضَاهُمْ، وَتَقَبَّلْ شُهَدَاءَهُمْ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ حَرِّرْ الْمَسْجِدَ الْأَقْصَى عَلَى رَايَاتِ الْإِسْلَامِ وَصَيْحَةِ التَّكْبِيرِ وَتَوْحِيدِ الِاعْتِقَادِ.\nاللَّهُمَّ طَهِّرْهُ مِنْ أَيْدِي الْمَلَاعِينِ وَالْمُغْتَصِبِينَ اللَّهُمَّ خُذْهُمْ أَخْذَ عَزِيزٍ مُقْتَدِرٍ، اللَّهُمَّ خُذْهُمْ أَخْذَ عَزِيزٍ مُقْتَدِرٍ.\nاللَّهُمَّ انْصُرْنَا عَلَى أَنْفُسِنَا وَعَلَى عَدُوِّكَ وَعَدُوَّنَا يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ كُلِّ ذَنْبٍ وَخَطِيئَةٍ، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ أَنْتَ رَبُّنَا لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنَا وَنَحْنُ عَبِيدُكَ وَنَحْنُ عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْنَا نَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْنَا وَنَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيْنَا وَنَبُوءُ بِذُنُوبِنَا فَاغْفِرْ لَنَا فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ تَوْبَةَ عَبْدٍ ظَالِمٍ لِنَفْسِهِ، لَا يَمْلِكُ لِنَفْسِهِ ضَرًّا وَلَا نَفْعًا، وَلَا مَوْتًا وَلَا حَيَاةً وَلَا نُشُورًا تُبْنَا إِلَيْكَ يَا اللَّهُ، وَنَدِمْنَا عَلَى مَا فَعَلْنَا وَعَزَمْنَا عَزْمًا أَكِيدًا عَلَى أَنَّنَا لَا نَعْصِيكَ أَبَدًا وَبَرِّئْنَا مِنْ كُلِّ دِينٍ يُخَالِفُ دِينَ الْإِسْلَامِ وَنَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ وَأَنْ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ.\nاللَّهُمَّ يَا مُجِيبَ السَّائِلِينَ يَا خَيْرَ الْمَسْؤُولِينَ يَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ نَسْأَلُكَ يَا رَبَّنَا، التَّوْبَةَ الْكَامِلَةَ وَالْمَغْفِرَةَ الشَّامِلَةَ وَالْأَرْزَاقَ الْوَاسِعَةَ وَالْمَحَبَّةَ الْجَامِعَةَ وَالشَّفَاعَةَ الْقَائِمَةَ وَالدَّعْوَةَ الْمُسْتَجَابَةَ وَالْخُلَّةَ الصَّافِيَةَ وَفُكَّ وِثَاقِنَا مِنَ الْمَعْصِيَةِ نَسْأَلُكَ التَّوْبَةَ وَدَوَامَهَا وَنَعُوذُ بِكَ مِنَ الْمَعْصِيَةِ وَأَسْبَابِهَا نَسْأَلُكَ يَا رَبَّنَا، أَنْ تَجْعَلَ آخِرَ كَلَامِنَا مِنَ الدُّنْيَا لَا إِلَهَ إِلَّا اللَّهُ مُوقِنِينَ بِهَا وَلُطْفًا بِنَا يَا رَبَّنَا، لُطْفِ الْحَبِيبِ فِي الشِّدَّةِ وَنُزُولِهَا وَنَسْأَلُكَ يَا رَبَّنَا، مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ وَلَا خَطَرَ عَلَى قَلْبِ بَشَرٍ يَا مَنْ، يُجِيرُ وَلَا يُجَارُ عَلَيْهِ أَجِرْنَا مِنَ النَّارِ وَمِنْ خِزْيِ النَّارِ وَمِنْ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى النَّارِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، اللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَأَوْلَادِنَا مِنَ النَّارِ.\nاللَّهُمَّ ارْفَعْ عَنَّا مِنَ الْبَلَاءِ مَا نَعْلَمُ وَمَا لَا نَعْلَمُ وَمَا أَنْتَ بِهِ أَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ يَا صَاحِبَ كُلِّ نَجْوَى يَا مُنْتَهَى كُلِّ شَكْوَى نَشْكُو إِلَيْكَ يَا رَبَّنَا، ضَعْفَ قُوَّتِنَا وَقِلَّةَ حِيلَتِنَا وَهَوَانَنَا عَلَى النَّاسِ يَا رَبَّ الْمُسْتَضْعَفِينَ، يَا رَبَّ الْمُسْتَضْعَفِينَ يَا رَاحِمَ الضُّعَفَاءِ وَالْمَسَاكِينِ إِلَى مَنْ تَكِلُنَا إِلَى أَنْفُسِنَا لِنَهْلِكَ أَمْ إِلَى النَّاسِ فَنَكُونَ مِنَ الْمُعْدَمِينَ إِنْ كَانَتْ رَحْمَتُكَ وَقْفًا عَلَى الْمُحْسِنِينَ، فَمَنْ يَكُونُ لِلْمُسِيئِينَ إِلَّا أَنْتَ يَا رَبَّ الْعَالَمِينَ، وَإِنْ كُنْتَ لَا تَتَقَبَّلُ إِلَّا مِنْ عِبَادِكَ الْمُتَّقِينَ، فَمَنْ يَكُونُ لِلتَّائِبِينَ إِلَّا أَنْتَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا ذُنُوبَنَا فَإِنَّا مُقَصِّرُونَ وَارْحَمْنَا فَإِنَّا مُذْنِبُونَ.\nاللَّهُمَّ اجْعَلِ الْإِسْلَامَ مُنْتَهَى رَجَائِنَا، وَحَبِّبْ إِلَيْنَا الْإِيمَانَ، وَزَيِّنْهُ فِي قُلُوبِنَا، وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ وَاجْعَلْنَا مِنَ الرَّاشِدِينَ.\nاللَّهُمَّ أَحْيِنَا مُسْلِمِينَ، وَأَمِتْنَا مُسْلِمِينَ اللَّهُمَّ اهْدِ شَبَابَنَا وَبَنَاتِنَا، وَأَصْلِحْ نِسَاءَنَا، وَوَفِّقْ شَبَابَنَا وَفَتَيَاتِنَا لِلتَّمَسُّكِ بِالدِّينِ، وَاشْرَحْ صُدُورَهُمْ لِلدِّينِ، وَكَرِّهْ إِلَيْهِمْ تَتَبُّعَ الشَّهَوَاتِ وَالْخَلْوَةِ بِالْخَطِيئَاتِ وَالْوُقُوعِ فِي الْمُحَرَّمَاتِ.\nاللَّهُمَّ أَحْيِنَا مُسْلِمِينَ، وَأَمِتْنَا مُسْلِمِينَ، وَاحْشُرْنَا مَعَ الْقَوْمِ الصَّالِحِينَ.\nيَا هَادِيَ الضَّالِّينَ، اهْدِ شَبَابَ الْمُسْلِمِينَ وَبَنَاتِ الْمُسْلِمِينَ، وَاحْفَظْ نِسَاءَ الْمُسْلِمِينَ مِنْ شَرِّ خَلْقِكَ أَجْمَعِينَ.\nاللَّهُمَّ يَا مُعْتِقَ الرِّقَابِ، أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا، وَمَنْ كَانَ لَهُ حَقٌّ عَلَيْنَا، وَجَمِيعَ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ.\nإِنَّكَ يَا رَبَّنَا سَمِيعٌ قَرِيبٌ مُجِيبُ الدَّعَوَاتِ.\nاللَّهُمَّ مَنْ عَمِلَ عَلَى عِزَّةِ الْإِسْلَامِ وَالْمُسْلِمِينَ فَأَعِزَّهُ، اللَّهُمَّ مَنْ عَمِلَ عَلَى عِزَّةِ الْإِسْلَامِ وَالْمُسْلِمِينَ فَأَعِزَّهُ، وَمَنْ عَمِلَ عَلَى ذِلَّةِ الْإِسْلَامِ وَالْمُسْلِمِينَ فَأَذِلَّهُ، بِقُوَّتِكَ يَا قَوِيُّ يَا مَتِينُ، بِقُوَّتِكَ يَا قَوِيُّ يَا مَتِينُ.\nاللَّهُمَّ إِنَّا قَدْ رَفَعْنَا إِلَيْكَ أَكُفَّ الضَّرَاعَةِ، فَاجْعَلْنَا مِنْ أَهْلِ الْحَوْضِ وَالشَّفَاعَةِ، وَأَجِرْنَا يَوْمَ تَقُومُ السَّاعَةُ، يَوْمَ الْحَسْرَةِ وَالنَّدَامَةِ، يَوْمَ تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّا أَرْضَعَتْ، وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا، وَتَرَى النَّاسَ سُكَارَى وَمَا هُمْ بِسُكَارَى، وَلَكِنَّ عَذَابَ اللَّهِ شَدِيدٌ.\nاللَّهُمَّ أَلْطِفْ بِنَا فِي قَضَائِكَ وَقَدَرِكَ لُطْفًا يَلِيقُ بِكَرَمِكَ، يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، كَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20312.opus"
         ]
@@ -4037,6 +5233,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْأَوَّلِينَ، وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْآخِرِينَ، وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي كُلِّ وَقْتٍ وَحِينٍ، وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْمَلَإِ الْأَعْلَى إِلَى يَوْمِ الدِّينِ، وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ حَتَّى تَرِثَ الْأَرْضَ وَمَنْ عَلَيْهَا، وَأَنْتَ خَيْرُ الْوَارِثِينَ. اللَّهُمَّ صَلِّ بِجَلَالِكَ وَجَمَالِكَ عَلَى سَيِّدِنَا مُحَمَّدٍ، وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ، وَارْزُقْنَا كَمَالَ الْمُتَابَعَةِ لَهُ ظَاهِرًا وَبَاطِنًا، يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ أَحْسِنْ وُقُوفَنَا بَيْنَ يَدَيْكَ، وَلَا تُخْزِنَا يَوْمَ الْعَرْضِ عَلَيْكَ. اللَّهُمَّ تَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا. اللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ. اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا. فَاعْفُ عَنَّا يَا كَرِيمُ، وَاعْفُ عَنَّا يَا رَحِيمُ.\nاللَّهُمَّ أَجِرْنَا مِنْ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى النَّارِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ. اللَّهُمَّ اجْعَلْنَا يَا مَوْلَانَا فِي شَهْرِنَا هَذَا، وَفِي يَوْمِنَا هَذَا، وَفِي لَيْلَتِنَا هَذِهِ، مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ يَا عَفُوُّ، يَا غَفُورُ، ارْحَمْ أَمْوَاتَ الْمُسْلِمِينَ، وَاغْفِرْ لَهُمْ أَجْمَعِينَ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الذُّنُوبِ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ، وَنُؤْمِنُ بِكَ وَنَتَوَكَّلُ عَلَيْكَ. أَنْتَ الْغَنِيُّ وَنَحْنُ الْفُقَرَاءُ إِلَيْكَ، وَأَنْتَ الْقَوِيُّ وَنَحْنُ الضُّعَفَاءُ إِلَيْكَ. اللَّهُمَّ خُذْ بِأَيْدِينَا إِلَيْكَ أَخْذَ الْكِرَامِ عَلَيْكَ. اللَّهُمَّ إِنَّ هَذِهِ ذُنُوبُنَا بَيْنَ يَدَيْكَ، اللَّهُمَّ إِنَّ هَذِهِ ذُنُوبُنَا بَيْنَ يَدَيْكَ، نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ إِنَّا نَسْتَغْفِرُكَ مِنْ كُلِّ ذَنْبٍ تُبْنَا مِنْهُ ثُمَّ عُدْنَا إِلَيْهِ. اللَّهُمَّ إِنَّا نَسْتَغْفِرُكَ مِنْ كُلِّ عَمَلٍ أَرَدْنَا بِهِ وَجْهَكَ فَخَالَطَهُ غَيْرُكَ. اللَّهُمَّ إِنَّا نَسْتَغْفِرُكَ مِنْ كُلِّ نِعْمَةٍ أَنْعَمْتَ بِهَا عَلَيْنَا فَاسْتَعَنَّا بِهَا عَلَى مَعْصِيَتِكَ، اللَّهُمَّ إِنَّا نَسْتَغْفِرُكَ مِنْ كُلِّ نِعْمَةٍ أَنْعَمْتَ بِهَا عَلَيْنَا فَاسْتَعَنَّا بِهَا عَلَى مَعْصِيَتِكَ؛ تَوْبَةَ عَبْدٍ ظَالِمٍ لِنَفْسِهِ، لَا يَمْلِكُ لِنَفْسِهِ ضَرًّا وَلَا نَفْعًا، وَلَا مَوْتًا وَلَا حَيَاةً وَلَا نُشُورًا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ لَنَا فِي الدُّنْيَا قَرِينًا، وَفِي الْقَبْرِ مُؤْنِسًا، وَعَلَى الصِّرَاطِ نُورًا، وَفِي الْقِيَامَةِ شَفِيعًا، وَفِي الْجَنَّةِ رَفِيقًا، وَمِنَ النَّارِ سِتْرًا وَحِجَابًا، وَإِلَى الْخَيْرَاتِ كُلِّهَا دَلِيلًا وَإِمَامًا، بِفَضْلِكَ وَكَرَمِكَ يَا أَكْرَمَ الْأَكْرَمِينَ. اللَّهُمَّ اجْعَلْهُ حُجَّةً لَنَا لَا عَلَيْنَا. اللَّهُمَّ نَوِّرْ بِالْقُرْآنِ الْعَظِيمِ بَصَائِرَنَا وَأَبْصَارَنَا، وَاسْتَعْمِلْنَا بِهِ سِرًّا وَعَلَانِيَةً. اللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَفَهِّمْنَا مِنْهُ مَا قَرَأْنَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا.\nاللَّهُمَّ عَافِ مُبْتَلَانَا، وَارْحَمْ بِهِ مَوْتَانَا، وَاجْعَلْهُ حُجَّةً لَنَا لَا عَلَيْنَا، وَشَاهِدًا لَنَا لَا عَلَيْنَا. وَانْظُرْ إِلَيْنَا بِرَحْمَتِكَ، وَأَقْبِلْ عَلَيْنَا بِوَجْهِكَ الْكَرِيمِ. اللَّهُمَّ اجْعَلْنَا مِمَّنْ يُحِلُّ حَلَالَهُ وَيُحَرِّمُ حَرَامَهُ، وَيُحَرِّمُ حَرَامَهُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nإِلَهَنَا، قَطْرَةٌ مِنْ بِحَارِ جُودِكَ تُغْنِينَا، وَذَرَّةٌ مِنْ تَيَّارِ عَفْوِكَ تَكْفِينَا؛ فَارْزُقْنَا، وَعَافِنَا، وَاعْفُ عَنَّا، وَاغْفِرْ لَنَا، وَاقْضِ حَاجَاتِنَا، وَنَفِّسْ كُرُوبَنَا، وَفَرِّجْ هُمُومَنَا، وَاكْشِفْ غُمُومَنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nيَا شَفِيقُ، يَا رَفِيقُ، فَرِّجْ عَنَّا كُلَّ ضِيقٍ، وَلَا تُحَمِّلْنَا مَا لَا نُطِيقُ؛ إِنَّكَ أَنْتَ الْمَلِكُ الْحَقُّ. اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الشِّرْكِ وَالشِّقَاقِ، وَسُوءِ الْأَخْلَاقِ، وَسُوءِ الْمَنْظَرِ وَالْمَخْبَرِ فِي الْمَالِ وَالْأَهْلِ وَالْوَلَدِ. اللَّهُمَّ قَنِّعْنَا بِمَا رَزَقْتَنَا، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَنَا، وَأَخْلِفْ عَلَيْنَا كُلَّ غَائِبَةٍ بِخَيْرٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ بِهِ عِبَادُكَ الصَّالِحُونَ. اللَّهُمَّ إِنَّا نَسْأَلُكَ بِأَسْمَائِكَ الْحُسْنَى وَصِفَاتِكَ الْعُلَا أَنْ تُطَهِّرَ قُلُوبَنَا مِنْ كُلِّ وَصْفٍ يُبَاعِدُنَا عَنْ مَحَبَّتِكَ. اللَّهُمَّ نَوِّرْ بِالْيَقِينِ وَالْعِلْمِ قُلُوبَنَا، وَاشْغَلْ بِالِاعْتِبَارِ فِكْرَنَا، وَقِنَا شَرَّ وَسْوَاسِ الشَّيَاطِينِ.\nاللَّهُمَّ اغْفِرْ، وَارْحَمْ، وَاعْفُ، وَتَكَرَّمْ، وَتَجَاوَزْ عَمَّا تَعْلَمُ؛ إِنَّكَ تَعْلَمُ مَا لَا نَعْلَمُ، إِنَّكَ أَنْتَ الْأَعَزُّ الْأَكْرَمُ.\nاللَّهُمَّ آنِسْ وَحْشَتَنَا إِذَا صِرْنَا إِلَى مَا صَارُوا إِلَيْهِ، تَحْتَ الْجَنَادِلِ وَالتُّرَابِ، وَحْدَنَا. اللَّهُمَّ آمِنَّا يَوْمَ الْفَزَعِ وَالنُّشُورِ. اللَّهُمَّ يَمِّنْ كِتَابَنَا، وَيَسِّرْ حِسَابَنَا، وَثَبِّتْنَا عَلَى الصِّرَاطِ.\nاللَّهُمَّ احْشُرْنَا فِي زُمْرَةِ نَبِيِّكَ مُحَمَّدٍ ﷺ، وَتَحْتَ لِوَائِهِ، وَاسْقِنَا مِنْ حَوْضِهِ شَرْبَةً هَنِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ، بِرَحْمَتِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ أَصْلِحْ أَحْوَالَنَا. اللَّهُمَّ إِنَّا نَسْأَلُكَ إِيمَانًا لَا يَرْتَدُّ، وَنَعِيمًا لَا يَنْفَدُ، وَقُرَّةَ عَيْنٍ لَا تَنْقَطِعُ، وَمُرَافَقَةَ نَبِيِّكَ مُحَمَّدٍ ﷺ فِي أَعْلَى جِنَانِ الْخُلْدِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ. اللَّهُمَّ اهْدِ شَبَابَ الْمُسْلِمِينَ، اللَّهُمَّ اهْدِ شَبَابَ الْمُسْلِمِينَ، وَرُدَّهُمْ إِلَى دِينِكَ رَدًّا جَمِيلًا، وَاجْعَلْهُمْ هُدَاةً مُهْتَدِينَ، لَا ضَالِّينَ وَلَا مُضِلِّينَ، لَا ضَالِّينَ وَلَا مُضِلِّينَ. اللَّهُمَّ اهْدِ نِسَاءَ الْمُسْلِمِينَ، وَوَفِّقْهُنَّ لِمَا تُحِبُّ وَتَرْضَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ كَمَا سَتَرْتَ ذُنُوبَنَا وَعُيُوبَنَا فِي الدُّنْيَا، فَاسْتُرْهَا يَوْمَ الْقِيَامَةِ، يَوْمَ الْحَسْرَةِ وَالنَّدَامَةِ، يَوْمَ يَرَى كُلُّ إِنْسَانٍ عَمَلَهُ أَمَامَهُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْمَوْتِ وَكَرْبَتِهِ، وَالْقَبْرِ وَغُمَّتِهِ، وَالصِّرَاطِ وَزَلَّتِهِ، وَيَوْمِ الْقِيَامَةِ وَرَوْعَتِهِ. اللَّهُمَّ اجْعَلْنَا نَخْشَاكَ كَأَنَّنَا نَرَاكَ، وَأَسْعِدْنَا بِتَقْوَاكَ، وَمَتِّعْنَا بِرُؤْيَاكَ، وَاجْمَعْنَا مَعَ نَبِيِّكَ وَمُصْطَفَاكَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ، وَأَعْلِ بِفَضْلِكَ كَلِمَةَ الْحَقِّ وَالدِّينِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ. اللَّهُمَّ هَذَا الدُّعَاءُ، وَمِنْكَ الْإِجَابَةُ؛ اللَّهُمَّ اسْتَجِبْ دَعْوَتَنَا، اللَّهُمَّ اسْتَجِبْ دَعْوَتَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nإِلَهَنَا، اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، وَمِنَّا الشَّبَابُ، وَمِنَّا الْأَطْفَالُ، وَمِنَّا الشُّيُوخُ، وَمِنَّا النِّسَاءُ. دَعَوْنَاكَ دُعَاءً وَاحِدًا، وَرَجَوْنَاكَ رَجَاءً وَاحِدًا، وَسَأَلْنَاكَ سُؤَالًا وَاحِدًا. اللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ. اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20313.opus"
         ]
@@ -4046,6 +5244,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا.\nاللَّهُمَّ تَقَبَّلْ تَرَاوِيحَنَا وَسُجُودَنَا وَرُكُوعَنَا.\nاللَّهُمَّ ارْفَعْ عَنَّا الْبَلَاءَ وَالْوَبَاءَ اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْبَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ.\nاللَّهُمَّ اصْرِفْ عَنَّا هَذَا الْوَبَاءَ، لَا فَاقِدِينَ وَلَا مَفْقُودِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20314.opus"
         ]
@@ -4055,6 +5255,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِرَحْمَتِكَ، وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تُسَلِّطْ عَلَيْنَا بِذُنُوبِنَا مَنْ لَا يَخَافُكَ فِينَا وَلَا يَرْحَمُنَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ الْجَنَّةَ هِيَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ لَكَ الْحَمْدُ بِمَا هَدَيْتَنَا وَلَكَ الْحَمْدُ بِمَا رَزَقْتَنَا وَلَكَ الْحَمْدُ بِمَا عَلَّمْتَنَا لَكَ الْحَمْدُ بِالْإِيمَانِ، وَلَكَ الْحَمْدُ بِالْإِسْلَامِ، وَلَكَ الْحَمْدُ بِالْقُرْآنِ، وَلَكَ الْحَمْدُ أَنْ بَلَّغْتَنَا رَمَضَانَ لَكَ الْحَمْدُ كُلُّهُ وَبِيَدِكَ الْخَيْرُ كُلُّهُ وَإِلَيْكَ يُرْجَعُ الْأَمْرُ كُلُّهُ عَلَانِيَتُهُ وَسِرُّهُ نَحْمَدُكَ بِمَحَامِدِكَ كُلِّهَا مَا عَلِمْنَا مِنْهَا وَمَا لَمْ نَعْلَمْ لَا نُحْصِي ثَنَاءً عَلَيْكَ.\nأَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ اللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ وَنَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ عَبْدُكَ وَرَسُولُكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَنَعُوذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَكَ مِنْهُ عَبْدُكَ وَرَسُولُكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.\nاللَّهُمَّ فَرِّجْ هُمُومَنَا وَنَفِّسْ كُرُوبَنَا وَاقْضِ دُيُونَنَا وَاشْفِ مَرْضَانَا، وَيَسِّرْ عَسِيرَنَا، وَفَرِّجْ كَرْبَنَا وَلَا تَدَعْ لَنَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا هِيَ لَكَ رِضًا وَلَنَا فِيهَا صَلَاحٌ إِلَّا أَعَنْتَنَا عَلَى قَضَائِهَا.\nاللَّهُمَّ اغْفِرْ لِمَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ وَمَاتُوا عَلَى ذَلِكَ، وَاخْصُصْ مِنْهُمُ الْآبَاءَ وَالْأُمَّهَاتِ.\nاللَّهُمَّ ارْحَمْنَا إِذَا صِرْنَا إِلَى مَا صَارُوا إِلَيْهِ، تَحْتَ الْجَنَادِلِ وَالتُّرَابِ، وَحْدَنَا يَا فَرَجَنَا، إِذَا أُغْلِقَتِ الْأَبْوَابُ وَيَا رَجَاءَنَا إِذَا انْقَطَعَتِ الْأَسْبَابُ وَحِينَ يُحَالُ بَيْنَنَا وَبَيْنَ الْأَهْلِ وَالْأَصْحَابِ نَطْرُقُ بَابَكَ وَنَسْتَمْطِرُ رَحْمَتَكَ فَلَا تَرُدَّنَا خَائِبِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ جَوَادٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ أَعِنَّا فِي رَمَضَانَ عَلَى الصِّيَامِ وَالْقِيَامِ، وَتَجَاوَزْ عَمَّا تَعْلَمُ مِنَ الْمَعَاصِي وَالْآثَامِ وَاجْعَلْنَا مِمَّنْ يَقُومُهُ وَيَصُومُهُ إِيمَانًا وَاحْتِسَابًا، وَمِمَّنْ يُوَفَّقُ لِقِيَامِ لَيْلَةِ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ احْفَظْ بِلَادَنَا بِلَادَ الْحَرَمَيْنِ وَبِلَادَ الْمُسْلِمِينَ مِنْ كُلِّ سُوءٍ وَمَكْرُوهٍ وَمَنْ أَرَادَ بِلَادَنَا وَبِلَادَ الْمُسْلِمِينَ بِسُوءٍ فَأَشْغِلْهُ فِي نَفْسِهِ وَاجْعَلِ كَيْدَهُ تَدْمِيرَهُ يَا قَوِيُّ يَا عَزِيزُ يَا ذَا الْعَرْشِ الْمَجِيدِ يَا فَعَّالُ لِمَا يُرِيدُ.\nاللَّهُمَّ احْفَظْ عَلَى هَذِهِ الْبِلَادِ عَقِيدَتَهَا وَأَمْنَهَا وَرَخَاءَهَا وَاسْتِقْرَارِهَا.\nاللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا، اللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا، وَاحْفَظْ جُنُودَنَا الْبَوَاسِلِ عَلَى ثُغُورِنَا بِحِفْظِكَ، وَاكْلَأْهُمْ بِرِعَايَتِكَ، وَرُدَّهُمْ إِلَى أَهْلِيهِمْ سَالِمِينَ غَانِمِينَ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا بِتَوْفِيقِكَ وَأَيِّدْهُ بِتَأْيِيدِكَ، وَانْصُرْ بِهِ دِينَكَ، وَهَيِّئْ لَهُ الْبِطَانَةَ الصَّالِحَةَ النَّاصِحَةَ الَّتِي تَدُلُّهُ عَلَى الْخَيْرِ وَتُعِينُهُ عَلَيْهِ وَوَفِّقْهُ وَنَائِبَيْهِ وَأَعْوَانِهِ لِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ وَاحْمِ حَوْزَةَ الدِّينِ وَاجْعَلِ هَذَا الشَّهْرَ شَهْرَ نَصْرٍ وَعِزٍّ وَتَمْكِينٍ لِلْإِسْلَامِ وَالْمُسْلِمِينَ، وَوَفِّقْ الْمُسْلِمِينَ فِي كُلِّ مَكَانٍ لِلتَّمَسُّكِ بِكِتَابِكَ وَسُنَّةِ نَبِيِّكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَاجْمَعْ كَلِمَةَ الْمُسْلِمِينَ عَلَى الْحَقِّ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nوَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20315.opus"
         ]
@@ -4064,6 +5266,8 @@ const adyaData = [
         "text": "الْحَمْدُ لِلَّهِ الَّذِي أَعْطَى كُلَّ شَيْءٍ خَلْقَهُ ثُمَّ هَدَى. الْحَمْدُ لِلَّهِ الَّذِي أَنْعَمَ وَهَدَى. الْحَمْدُ لِلَّهِ الْغَفَّارِ لِمَنْ تَابَ وَآمَنَ وَعَمِلَ صَالِحًا ثُمَّ اهْتَدَى. الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ؛ لَا مَانِعَ لِمَا أَعْطَى، وَلَا مُعْطِيَ لِمَا مَنَعَ، وَلَا رَادَّ لِمَا قَضَى. أَفْضَلُ مَنْ سُئِلَ، وَخَيْرُ مَنْ أَعْطَى. الْحَمْدُ لِلَّهِ عَلَى مَا قَضَى، وَكُلُّ الَّذِي قَضَاهُ فِيهِ الرِّضَا. الْحَمْدُ لِلَّهِ، يَغْفِرُ الذُّنُوبَ كَرَمًا وَحِلْمًا. الْحَمْدُ لِلَّهِ، جَعَلَ الْحَقَّ حَقًّا بَيِّنًا. الْحَمْدُ لِلَّهِ وَحْدَهُ، نَتَوَجَّهُ إِلَيْهِ بِالدُّعَاءِ، وَهُوَ سَمِيعٌ قَرِيبٌ مُجِيبُ الدُّعَاءِ. الْحَمْدُ لِلَّهِ أَهْلِ الْإِجَابَةِ وَالرَّجَاءِ. الْحَمْدُ لِلَّهِ كَمَا يُحِبُّ رَبُّنَا وَيَرْضَى.\nالْحَمْدُ لِلَّهِ مُجِيبِ كُلِّ سَائِلٍ، لَا يَرُدُّ أَحَدًا؛ بَابُهُ مَفْتُوحٌ لِلطَّالِبِينَ، يُجِيرُ الْمُسْتَجِيرِينَ، وَيُغِيثُ الْمُسْتَغِيثِينَ. يُحِبُّ التَّوَّابِينَ، وَيُحِبُّ الْمُتَطَهِّرِينَ، وَيُحِبُّ الْمَسَاكِينَ، وَيُحِبُّ الشَّاكِرِينَ، وَيُحِبُّ الصَّابِرِينَ، وَيُحِبُّ الْعَابِدِينَ. رِزْقُهُ وَاسِعٌ، وَرَحْمَتُهُ قَرِيبَةٌ مِنَ الْمُحْسِنِينَ.\nالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، الرَّحْمَٰنِ الرَّحِيمِ، مَالِكِ يَوْمِ الدِّينِ. الْحَمْدُ لِلَّهِ حَمْدًا يُوَازِي نِعَمَهُ وَيُكَافِئُ مَزِيدَهُ. الْحَمْدُ لِلَّهِ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِهِ وَلِعَظِيمِ سُلْطَانِهِ.\nاللَّهُمَّ لَكَ الْحَمْدُ كَمَا هَدَيْتَنَا لِلْإِسْلَامِ، وَعَلَّمْتَنَا الْحِكْمَةَ وَالْقُرْآنَ، وَوَفَّقْتَنَا لِلصَّلَاةِ وَالصِّيَامِ وَالْقِيَامِ. يَا اللَّهُ، يَا اللَّهُ، الْحَمْدُ لِلَّهِ، الْحَمْدُ لِلَّهِ. اللَّهُمَّ لَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَلِعَظِيمِ سُلْطَانِكَ. لَكَ الْحَمْدُ يَا رَبَّنَا بِالْإِسْلَامِ، وَلَكَ الْحَمْدُ بِالْإِيمَانِ، وَلَكَ الْحَمْدُ بِالْقُرْآنِ، وَلَكَ الْحَمْدُ بِالْأَهْلِ وَالْمَالِ وَالْمُعَافَاةِ، وَلَكَ الْحَمْدُ أَنْ بَلَّغْتَنَا آخِرَ رَمَضَانَ. اللَّهُمَّ لَكَ الْحَمْدُ كَمَا أَنْعَمْتَ عَلَيْنَا مِنْ نِعَمِكَ الْعَظِيمَةِ وَآلَائِكَ الْجَسِيمَةِ. اللَّهُمَّ لَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَلِعَظِيمِ سُلْطَانِكَ.\nاللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي بِالْحَقِّ وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. فَلَكَ الْحَمْدُ يَا اللَّهُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَنْعَمْتَ وَأَوْلَيْتَ. نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ كُلِّ ذَنْبٍ وَخَطِيئَةٍ، وَنَتُوبُ إِلَيْكَ، وَنُؤْمِنُ بِكَ، وَنَتَوَكَّلُ عَلَيْكَ. أَنْتَ الْغَنِيُّ وَنَحْنُ الْفُقَرَاءُ إِلَيْكَ، وَأَنْتَ الْقَوِيُّ وَنَحْنُ الضُّعَفَاءُ إِلَيْكَ.\nاللَّهُمَّ يَا وَاصِلَ الْمُنْقَطِعِينَ، أَوْصِلْنَا إِلَيْكَ. اللَّهُمَّ هَبْ لَنَا مِنْ لَدُنْكَ عَمَلًا صَالِحًا يُقَرِّبُنَا إِلَيْكَ. اللَّهُمَّ اسْتُرْنَا فَوْقَ الْأَرْضِ، وَتَحْتَ الْأَرْضِ، وَيَوْمَ الْعَرْضِ عَلَيْكَ. اللَّهُمَّ أَحْسِنْ وُقُوفَنَا بَيْنَ يَدَيْكَ، وَلَا تُخْزِنَا يَوْمَ الْعَرْضِ عَلَيْكَ. اللَّهُمَّ تَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، اللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ. اللَّهُمَّ أَجِرْنَا مِنَ النَّارِ، وَأَجِرْنَا مِنْ خِزْيِ النَّارِ، وَأَجِرْنَا مِنْ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى النَّارِ. اللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ. اللَّهُمَّ اجْعَلْنَا يَا مَوْلَانَا فِي شَهْرِنَا هَذَا، وَفِي يَوْمِنَا هَذَا، وَفِي لَيْلَتِنَا هَذِهِ، مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ، وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا. اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا. فَاعْفُ عَنَّا يَا كَرِيمُ، وَاعْفُ عَنَّا يَا رَحِيمُ، وَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nإِلَهَنَا وَخَالِقَنَا وَرَازِقَنَا، اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا مِنَ الشَّبَابِ وَالْأَطْفَالِ وَالشُّيُوخِ وَالنِّسَاءِ؛ دَعَوْنَاكَ دُعَاءً وَاحِدًا، وَرَجَوْنَاكَ رَجَاءً وَاحِدًا، وَسَأَلْنَاكَ سُؤَالًا وَاحِدًا. اللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ. اللَّهُمَّ أَعْتِقْ رِقَابَنَا وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَأَوْلَادِنَا مِنَ النَّارِ.\nاللَّهُمَّ اسْتُرْ بَنَاتِنَا، وَاحْفَظْ أَوْلَادَنَا، وَاهْدِ نِسَاءَنَا، وَارْضَ عَنْ أَبْنَائِنَا، وَأَكْرِمْ أُمَّهَاتِنَا، وَاشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا. نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، وَنَسْأَلُكَ الْعَدْلَ عِنْدَ الْغَضَبِ وَالرِّضَا، وَالْقَصْدَ عِنْدَ الْفَقْرِ وَالْغِنَى. نَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ، نَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ، وَتَحِيَّةَ الْمَلَائِكَةِ الْمُقَرَّبِينَ، وَأَنْ نَكُونَ مِنْ أَصْحَابِ الْجَنَّةِ، فِي رَوْحٍ وَرَيْحَانٍ عِنْدَ رَبٍّ رَاضٍ غَيْرِ غَضْبَانَ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ.\nاللَّهُمَّ ارْزُقْنَا هِجْرَةً مِنَ الْمَعْصِيَةِ إِلَى الطَّاعَةِ، وَمِنَ الْفُرْقَةِ إِلَى الْجَمَاعَةِ، وَمِنَ الضَّعْفِ إِلَى الْقُوَّةِ، وَمِنَ الْفِتْنَةِ إِلَى الْعِصْمَةِ، وَمِنَ الْفَقْرِ إِلَى الْغِنَى، وَمِنَ الْهَزِيمَةِ إِلَى النَّصْرِ، وَمِنَ الذِّلَّةِ إِلَى الْعِزَّةِ، وَمِنَ الْجَهْلِ إِلَى الْعِلْمِ، وَمِنَ الظُّلْمَةِ إِلَى النُّورِ، بِرَحْمَتِكَ يَا مَنْ إِلَيْهِ تَصِيرُ الْأُمُورُ.\nاللَّهُمَّ حَبِّبْ إِلَيْنَا الْإِيمَانَ، وَزَيِّنْهُ فِي قُلُوبِنَا، وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ. اللَّهُمَّ يَا مُنْزِلَ الْقُرْآنِ عَلَى النَّبِيِّ خَيْرِ الْأَنَامِ، اهْدِنَا بِهِدَايَةِ الْقُرْآنِ، وَشَرِّفْنَا بِشَرَفِ الْقُرْآنِ، وَعَافِنَا بِعَافِيَةِ الْقُرْآنِ، وَاشْفِنَا بِشِفَاءِ الْقُرْآنِ، وَزَيِّنَّا بِزِينَةِ الْقُرْآنِ، وَأَسْعِدْنَا بِسَعَادَةِ الْقُرْآنِ، وَارْفَعْ دَرَجَاتِنَا بِفَضِيلَةِ الْقُرْآنِ، وَكَفِّرْ عَنَّا سَيِّئَاتِنَا بِتِلَاوَةِ الْقُرْآنِ، وَأَدْخِلْنَا الْجَنَّةَ بِفَضْلِكَ، وَنَجِّنَا مِنَ النِّيرَانِ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ لِقُلُوبِنَا ضِيَاءً، وَلِأَسْقَامِنَا دَوَاءً، وَلِأَحْزَانِنَا جَلَاءً، وَلِذُنُوبِنَا تَمْحِيصًا، وَمِنَ النَّارِ مُخَلِّصًا. وَارْزُقْنَا يَا رَبَّنَا بِكُلِّ حَرْفٍ مِنْهُ حَلَاوَةً، وَبِكُلِّ كَلِمَةٍ كَرَامَةً، وَبِكُلِّ آيَةٍ سَعَادَةً، وَبِكُلِّ سُورَةٍ سَلَامَةً، وَبِكُلِّ ثَمَنٍ ثَنَاءً، وَبِكُلِّ رُبْعٍ رِفْعَةً، وَبِكُلِّ حِزْبٍ حَسَنَةً، وَبِكُلِّ نِصْفٍ نِعْمَةً، وَبِكُلِّ جُزْءٍ جَزَاءً.\nاللَّهُمَّ انْفَعْنَا وَارْفَعْنَا بِالْقُرْآنِ الْعَظِيمِ، وَبَارِكْ لَنَا بِالْآيَاتِ وَالذِّكْرِ الْحَكِيمِ. وَتَقَبَّلْ تِلَاوَتَنَا هَذِهِ، وَاجْعَلْهَا تِلَاوَةً مُبَارَكَةً طَيِّبَةً لِمَنْ قَرَأَهَا وَسَمِعَهَا، وَأَمَّنَ عَلَى دُعَائِهَا، وَلِجَمِيعِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ. إِنَّكَ يَا مَوْلَانَا سَمِيعٌ قَرِيبٌ مُجِيبُ الدَّعَوَاتِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا ذُنُوبَنَا فِي لَيْلَتِنَا هَذِهِ أَجْمَعِينَ، وَهَبِ الْمُسِيئِينَ مِنَّا لِلْمُحْسِنِينَ، وَاغْفِرْ لِجَمِيعِ مَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ. اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاجْعَلْ قُبُورَهُمْ رَوْضَةً مِنْ رِيَاضِ الْجَنَّةِ، وَلَا تَجْعَلْهَا حُفْرَةً مِنْ حُفَرِ النَّارِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ. وَارْحَمْنَا إِذَا صِرْنَا إِلَيْهِمْ، يَا رَبَّ الْعَالَمِينَ.\nيَا حَيُّ يَا قَيُّومُ، يَا مَنْ لَا يَمُوتُ، ارْحَمْنَا. يَا رَبَّنَا، ارْحَمِ الْمُسْلِمِينَ الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ يُحَارَبُ فِيهِ الْإِسْلَامُ. مَا لَنَا سِوَاكَ نَدْعُوهُ، وَمَا لَنَا غَيْرُكَ نَرْجُوهُ، فَلَا تُخَيِّبْ رَجَاءَنَا. اللَّهُمَّ إِنَّا لَا نَمْلِكُ لَهُمْ إِلَّا الدُّعَاءَ، وَأَنْتَ حَسْبُنَا وَنِعْمَ الْوَكِيلُ. حَسْبُنَا اللَّهُ وَكَفَى، سَمِعَ اللَّهُ لِمَنْ دَعَا. لَا مَرْمَى وَلَا مُنْتَهَى إِلَّا إِلَيْكَ.\nيَا قَاضِيَ الْحَاجَاتِ، يَا مُجِيبَ الدَّعَوَاتِ، يَا غَافِرَ السَّيِّئَاتِ، وَيَا وَلِيَّ الْحَسَنَاتِ، وَيَا دَافِعَ الْبَلِيَّاتِ، يَا مَنْ قُلْتَ فِي كِتَابِكَ: «ادْعُونِي أَسْتَجِبْ لَكُمْ»، «ادْعُونِي أَسْتَجِبْ لَكُمْ»، إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ. وَهَا نَحْنُ دَعَوْنَاكَ كَمَا أَمَرْتَنَا، فَاسْتَجِبْ لِدُعَائِنَا كَمَا وَعَدْتَنَا. اللَّهُمَّ تَقَبَّلْ هَذِهِ الدَّعَوَاتِ، وَعَجِّلْ بِالْإِجَابَاتِ، وَوَفِّقْنَا لِلْعَمَلِ بِالْبَاقِيَاتِ الصَّالِحَاتِ، وَاخْتِمْ لَنَا بِالْخَاتِمَةِ الْحَسَنَةِ عِنْدَ الْمَمَاتِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ يَا اللَّهُ، يَا رَبَّاهُ، يَا مَنْ يُجِيبُ الْمُضْطَرَّ إِذَا دَعَاهُ، وَيَا مَنْ يَسْمَعُ الْعَبْدَ إِذَا نَادَاهُ، نُنَادِيكَ يَا اللَّهُ، نُنَادِيكَ يَا اللَّهُ، نُنَادِيكَ يَا رَبَّاهُ: أَنْ تَكْشِفَ عَنَّا هَمَّنَا، وَتُزِيلَ غَمَّنَا، أَنْ تَكْشِفَ عَنَّا هَمَّنَا، وَتُزِيلَ غَمَّنَا. يَا كَاشِفَ الْهَمِّ، وَيَا مُزِيلَ الْغَمِّ، يَا رَحْمَنُ يَا رَحِيمُ، يَا عَفُوُّ يَا كَرِيمُ، ارْحَمْنَا وَعَافِنَا وَاشْفِنَا وَاعْفُ عَنَّا. يَا اللَّهُ، يَا رَبَّاهُ، يَا مَنْ أَمْرُهُ بَيْنَ الْكَافِ وَالنُّونِ، وَإِذَا أَرَادَ شَيْئًا قَالَ لَهُ: كُنْ فَيَكُونُ، أَكْرِمْنَا بِالنَّجَاحِ وَالتَّوْفِيقِ وَالْعَافِيَةِ وَالشِّفَاءِ وَالْمُعَافَاةِ الدَّائِمَةِ فِي الدُّنْيَا وَالْآخِرَةِ.\nاللَّهُمَّ يَا اللَّهُ، يَا مَنْ هُوَ فِي الْأَرْضِ إِلَهٌ وَفِي السَّمَاءِ إِلَهٌ، يَا مَنْ عَنَتِ الْوُجُوهُ لَهُ، وَذَلَّتْ لِعَظَمَتِهِ الْجِبَاهُ، يَا مَنْ يُجِيبُ الْمُضْطَرَّ إِذَا دَعَاهُ، وَيَا مَنْ يَسْمَعُ الْعَبْدَ إِذَا نَاجَاهُ، يَا مَنْ لَيْسَ مَعَهُ إِلَهٌ يُدْعَى، وَلَا رَبٌّ يُرْجَى، وَلَا خَالِقٌ يُخْشَى، يَا عَالِمَ السِّرِّ وَالنَّجْوَى، يَا كَاشِفَ الضُّرِّ وَالْبَلْوَى، نَسْأَلُكَ يَا إِلَهَنَا أَنْ تُحَقِّقَ لَنَا أَمَلَنَا، وَأَنْ تُصْلِحَ لَنَا قَوْلَنَا وَعَمَلَنَا. نَسْأَلُكَ يَا اللَّهُ يَا رَحْمَنُ أَنْ تُجِيبَ بِفَضْلِكَ دُعَاءَنَا، وَأَنْ تُحَقِّقَ لَنَا رَجَاءَنَا.\nاللَّهُمَّ أَهْلِكِ الْكُفَّارَ وَمَنْ وَالَاهُمْ، وَخُذْهُمْ أَخْذَ عَزِيزٍ مُقْتَدِرٍ، بِقُوَّتِكَ وَجَبَرُوتِكَ يَا جَبَّارُ. يَا رَبَّ الْمُسْتَضْعَفِينَ، إِلَى مَنْ تَكِلُنَا؟ إِلَى أَنْفُسِنَا فَنَهْلِكَ، أَمْ إِلَى النَّاسِ فَنَكُونَ مِنَ الْمَعْدُومِينَ؟ إِنْ كَانَتْ رَحْمَتُكَ وَقْفًا عَلَى الْمُحْسِنِينَ، فَمَنْ يَكُونُ لِلْمُسِيئِينَ؟ وَإِنْ كُنْتَ لَا تَتَقَبَّلُ إِلَّا مِنْ عِبَادِكَ الْمُتَّقِينَ، وَإِنْ كُنْتَ لَا تَتَقَبَّلُ إِلَّا مِنْ عِبَادِكَ الْمُتَّقِينَ، فَمَنْ يَكُونُ لِلتَّائِبِينَ؟ اللَّهُمَّ تُبْ عَلَى التَّائِبِينَ، وَافْتَحْ عَلَيْنَا فُتُوحَ الْعَارِفِينَ بِكَ، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ثَبِّتْنَا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ. نَعُوذُ بِكَ اللَّهُمَّ مِنَ الْحُبِّ لِلسُّمْعَةِ وَالرِّيَاءِ. اللَّهُمَّ ثَبِّتْنَا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، بِرَحْمَتِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20316.opus"
         ]
@@ -4073,6 +5277,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا فَاعْفُ عَنَّا.\nإِلَهَنَا فَاعْفُ عَنَّا، إِلَهَنَا فَاعْفُ عَنَّا فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، إِلَهَنَا، اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، مِنَّا الشَّبَابُ وَمِنَّا الْأَطْفَالُ وَمِنَّا الشُّيُوخُ وَمِنَّا النِّسَاءُ.\nدَعَوْنَاكَ دُعَاءً وَاحِدًا، وَرَجَاءً وَاحِدًا.\nاللَّهُمَّ حَرِّمْ وُجُوهَنَا عَلَى النَّارِ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ.\nاللَّهُمَّ اجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ارْحَمْنَا بِالْقُرْآنِ، وَاجْعَلْهُ لَنَا إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً.\nاللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا غَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20317.opus"
         ]
@@ -4082,6 +5288,8 @@ const adyaData = [
         "text": "اللَّهُمَّ لَكَ الْحَمْدُ كَمَا خَلَقْتَنَا وَلَكَ الْحَمْدُ بِمَا أَرْسَلْتَنَا وَلَكَ الْحَمْدُ بِمَا هَدَيْتَنَا وَلَكَ الْحَمْدُ بِمَا عَافَيْتَنَا لَكَ الْحَمْدُ بِالْإِسْلَامِ لَكَ الْحَمْدُ بِالْقُرْآنِ لَكَ الْحَمْدُ بِالْمَالِ وَالْأَهْلِ وَالْعَافِيَةِ فَدَيْتَ عَدُوَّنَا وَنَصَرْتَ رِزْقِنَا وَطَرَدْتَ أَمْنِنَا وَأَظْهَرْتَ أَمْنِنَا، وَأَحْسِنْ مُعَامَلَاتِنَا وَبِكُلِّ مَا سَأَلْنَا فَأَعْطَيْتَنَا.\nاللَّهُمَّ لَكَ الْحَمْدُ كُلُّهُ وَبِيَدِكَ الْخَيْرُ كُلُّهُ وَإِلَيْكَ يُرْجَعُ الْأَمْرُ كُلُّهُ عَلَانِيَتُهُ وَسِرُّهُ وَلَا يَنْقُصُ لِمَا أَعْطَيْتَ وَلَا مَقْبِضَ لِمَا بَسَطْتَ وَلَا مُعْطِيَ لِمَا مَنَعْتَ وَلَا مَانِعَ لِمَا أَعْطَيْتَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ النَّعِيمَ الْمُقِيمَ الَّذِي لَا يَحُولُ وَلَا يَزُولُ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ شَرِّ مَا أَعْطَيْتَنَا وَشَرَّ مَا مَنَعْتَنَا.\nاللَّهُمَّ احْفَظْ لَنَا الْإِيمَانَ، وَزَيِّنْهُ فِي قُلُوبِنَا، وَكَرِّهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ.\nاللَّهُمَّ أَحْيِنَا مُسْلِمِينَ، وَأَمِتْنَا مُسْلِمِينَ، وَاحْشُرْنَا مَعَ الصَّالِحِينَ غَيْرِ خَزَايَا وَلَا مَفْتُونِينَ.\nاللَّهُمَّ قَاتِلِ الْكَفَرَةَ الَّذِينَ يَصُدُّونَ عَنْ سَبِيلِهِ، وَتَوَفَّاهُمْ عَلَى الْكُفْرِ يَا رَبَّ الْعَالَمِينَ.\nيَا قَوِيُّ يَا عَزِيزُ يَا مَنْ لَا يُعْجِزُهُ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ.\nاللَّهُمَّ بِعِلْمِكَ الْغَيْبِ وَقُدْرَتِكَ عَلَى الْخَلْقِ فَأَحْيِنَا مَا عَلِمْتَ الْحَيَاةَ خَيْرًا لَنَا وَتَوَفَّنَا إِذَا عَلِمْتَ الْوَفَاةَ خَيْرًا لَنَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ خَشْيَتَكَ فِي الْغَيْبِ وَالشَّهَادَةِ وَنَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ وَنَسْأَلُكَ الْقَصْدَ فِي الْغِنَى وَالْفَقْرِ وَنَسْأَلُكَ نَعِيمًا لَا يَنْفَدُ، وَقُرَّةَ عَيْنٍ لَا تَنْقَطِعُ وَنَسْأَلُكَ الرِّضَا بَعْدَ الْقَضَاءِ وَنَسْأَلُكَ بَرْدَ الْعَيْشِ بَعْدَ الْمَوْتِ وَنَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ وَشَوْقًا إِلَى لِقَائِكَ فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ وَلَا فِتْنَةٍ مُضِلَّةٍ.\nاللَّهُمَّ زَيِّنَّا بِزِينَةِ الْإِيمَانِ وَاجْعَلْنَا هُدَاةً مُهْتَدِينَ اللَّهُمَّ إِنَّا نَسْأَلُكَ لِقَاءَكَ وَالْجَنَّةَ وَنَعُوذُ بِكَ مِنْ سَخَطِكَ وَمِنَ النَّارِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ رَفِيقَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ يَا رَبَّ الْعَالَمِينَ.\nيَا ذَا الْجَلَالِ وَالْإِكْرَامِ.\nاللَّهُمَّ لَا تُفَرِّقْ جَمْعَنَا إِلَّا بِذَنْبٍ مَغْفُورٍ، وَسَعْيٍ مَشْكُورٍ، وَعَمَلٍ صَالِحٍ مَبْرُورٍ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ إِيمَانًا لَا يَرْتَدُّ، وَنَعِيمًا لَا يَنْفَدُ وَمُرَافَقَةَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي أَعْلَى جَنَّةِ الْخُلْدِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ عِيشَةً هَنِيَّةً وَمِيتَةً سَوِيَّةً وَمَرَدًّا غَيْرَ مُخْزٍ وَلَا فَاضِحٍ.\nاللَّهُمَّ ارْزُقْنَا حُبًّا وَحَبِّبْ إِلَيْنَا مَنْ يُحِبُّنَا عِنْدَكَ.\nاللَّهُمَّ مَا رَزَقْتَنَا مِمَّا نُحِبُّ فَاجْعَلْهُ قُوَّةً لَنَا فِيمَا تُحِبُّ وَمَا زَوَيْتَ عَنَّا مِمَّا نُحِبُّ فَاجْعَلْهُ فَرَاغًا لَنَا فِيمَا تُحِبُّ.\nاللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِنَا، وَأَصْلِحْ ذَاتَ بَيْنِنَا وَاهْدِنَا سُبُلَ السَّلَامِ وَأَخْرِجْنَا مِنَ الظُّلُمَاتِ إِلَى النُّورِ وَجَنِّبْنَا الْفَوَاحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ.\nاللَّهُمَّ اغْفِرْ لِذُنُوبِنَا وَذُنُوبِ آبَائِنَا وَأُمَّهَاتِنَا وَإِخْوَانِنَا وَأَخَوَاتِنَا، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.\nاللَّهُمَّ اجْعَلْنَا شَاكِرِينَ لِنِعْمَتِكَ مُثْنِينَ بِهَا عَلَيْكَ قَابِلِينَ لَهَا وَأَتِمَّهَا عَلَيْنَا وَنَسْأَلُكَ خَيْرَ الْمَسْأَلَةِ، وَخَيْرَ الدُّعَاءِ، وَخَيْرَ النَّجَاحِ، وَخَيْرَ الْعَمَلِ، وَخَيْرَ الثَّوَابِ، وَتَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا، وَاغْفِرْ لَنَا خَطِيئَاتِنَا، وَنَسْأَلُكَ الدَّرَجَاتِ الْعُلَا مِنَ الْجَنَّةِ يَا حَيُّ يَا قَيُّومُ.\nاللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ وَالْأَمْوَاتِ، وَاغْفِرْ لِمَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَهَيِّئْ لَهُ الْبِطَانَةَ الصَّالِحَةَ الَّتِي تَدُلُّهُ عَلَى الْخَيْرِ وَتُعِينُهُ عَلَيْهِ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ وَارْحَمْنَا إِنَّكَ أَنْتَ الْأَرْحَمُ الرَّاحِمِينَ وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20318.opus"
         ]
@@ -4091,6 +5299,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ أَصْلِحْ أَحْوَالَنَا، اللَّهُمَّ أَصْلِحْ أَحْوَالَنَا.\nاللَّهُمَّ أَظِلَّنَا تَحْتَ عَرْشِكَ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّكَ.\nاللَّهُمَّ أَصْلِحْ لَنَا دِينَنَا الَّذِي هُوَ عِصْمَةُ أَمْرِنَا، وَأَصْلِحْ لَنَا دُنْيَانَا الَّتِي فِيهَا مَعَاشُنَا، وَأَصْلِحْ لَنَا آخِرَتَنَا الَّتِي إِلَيْهَا مَعَادُنَا، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لَنَا فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لَنَا مِنْ كُلِّ شَرٍّ يَا أَمَانَ الْخَائِفِينَ وَيَا رَجَاءَ الْمُذْنِبِينَ يَا اللَّهُ، يَا رَحْمَنُ.\nاللَّهُمَّ ارْحَمْنَا يَوْمَ تُبَدَّلُ الْأَرْضُ غَيْرَ الْأَرْضِ وَالسَّمَاوَاتُ.\nاللَّهُمَّ ارْحَمْنَا إِذَا جَاءَ مُنْكَرٌ وَنَكِيرٌ وَأُلْقِيَ عَلَيْنَا السُّؤَالُ.\nاللَّهُمَّ أَلْهِمْنَا الْجَوَابَ اللَّهُمَّ ثَبِّتْنَا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ارْحَمْنَا يَوْمَ يَفِرُّ الْمَرْءُ مِنْ أَخِيهِ وَأُمِّهِ وَأَبِيهِ وَصَاحِبَتِهِ وَبَنِيهِ لِكُلِّ امْرِئٍ مِنْهُمْ يَوْمَئِذٍ شَأْنٌ يُغْنِيهِ.\nاللَّهُمَّ ارْحَمْنَا يَوْمَ تَقُولُ لِجَهَنَّمَ هَلِ امْتَلَأْتِ وَتَقُولُ هَلِ مِنْ مَزِيدٍ، وَتَقُولُ هَلِ مِنْ مَزِيدٍ.\nاللَّهُمَّ اغْفِرْ لِلْمُسْلِمِينَ وَالْمُسْلِمَاتِ اللَّهُمَّ اغْفِرْ لِجَمِيعِ مَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ.\nاللَّهُمَّ ارْحَمْهُمْ وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ.\nاللَّهُمَّ أَنْزِلْ عَلَى قُبُورِهِمْ الضِّيَاءَ وَالنُّورَ وَالْفُسْحَةَ وَالسُّرُورَ، وَجَازِهِمْ بِالْإِحْسَانِ إِحْسَانًا وَبِالسَّيِّئَاتِ عَفْوًا وَغُفْرَانًا، اللَّهُمَّ أَنْزِلْ عَلَى قُبُورِهِمْ الضِّيَاءَ وَالنُّورَ وَالْفُسْحَةَ وَالسُّرُورَ، وَجَازِهِمْ بِالْإِحْسَانِ إِحْسَانًا وَبِالسَّيِّئَاتِ عَفْوًا وَغُفْرَانًا، أَنْزِلْ عَلَى قُبُورِهِمْ الضِّيَاءَ وَالنُّورَ وَالْفُسْحَةَ وَالسُّرُورَ، وَجَازِهِمْ بِالْإِحْسَانِ إِحْسَانًا وَبِالسَّيِّئَاتِ عَفْوًا وَغُفْرَانًا.\nاللَّهُمَّ انْقُلْهُمْ مِنْ ضِيقِ اللُّحُودِ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ عَافِنَا وَاعْفُ عَنَّا، وَتَقَبَّلْ مِنَّا وَأَقْبِلْنَا، وَتُبْ عَلَيْنَا وَسَامِحْنَا بِفَضْلِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nيَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20319.opus"
         ]
@@ -4100,6 +5310,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nإِلَهَنَا وَخَالِقَنَا يَا مُجِيبَ السَّائِلِينَ يَا خَيْرَ الْمَسْؤُولِينَ يَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ نَسْأَلُكَ يَا رَبَّنَا، التَّوْبَةَ الْكَامِلَةَ وَالْمَغْفِرَةَ الشَّامِلَةَ وَالْأَرْزَاقَ الْوَاسِعَةَ وَالْمَحَبَّةَ الْجَامِعَةَ وَالشَّفَاعَةَ الْقَائِمَةَ وَالدَّعْوَةَ الْمُسْتَجَابَةَ وَالْخُلَّةَ الصَّافِيَةَ وَفُكَّ وِثَاقِنَا مِنَ الْمَعْصِيَةِ نَسْأَلُكَ يَا رَبَّنَا، التَّوْبَةَ وَدَوَامَهَا وَنَعُوذُ بِكَ مِنَ الْمَعْصِيَةِ وَأَسْبَابِهَا نَسْأَلُكَ يَا رَبَّنَا، أَنْ تَجْعَلَ آخِرَ كَلَامِنَا مِنَ الدُّنْيَا لَا إِلَهَ إِلَّا اللَّهُ مُوقِنِينَ بِهَا وَلُطْفَنَا يَا رَبَّنَا، لُطْفِ الْحَبِيبِ فِي الشَّدَائِدِ وَنُزُولِهَا وَنَسْأَلُكَ يَا رَبَّنَا، مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ وَلَا خَطَرَ عَلَى قَلْبِ بَشَرٍ يَا مَنْ، يُجِيرُ وَلَا يُجَارُ عَلَيْهِ، يَا مَنْ، يُجِيرُ وَلَا يُجَارُ عَلَيْهِ أَجِرْنَا مِنَ النَّارِ وَمِنْ خِزْيِ النَّارِ وَمِنْ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى النَّارِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nإِلَهَنَا وَخَالِقَنَا اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، مِنَّا الشَّبَابُ وَمِنَّا الْأَطْفَالُ وَمِنَّا النِّسَاءُ وَمِنَّا الشُّيُوخُ دَعَوْنَاكَ دُعَاءً وَاحِدًا وَسُؤَالًا وَاحِدًا.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَأَحْبَابَنَا مِنَ النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20320.opus"
         ]
@@ -4109,6 +5321,8 @@ const adyaData = [
         "text": "اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ وَمِلْءَ مَا بَيْنَهُمَا وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ، أَهْلَ الثَّنَاءِ وَالْمَجْدِ، أَحَقُّ مَا قَالَ الْعَبْدُ وَكُلُّنَا لَكَ عَبْدٌ.\nاللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ لَكَ الْحَمْدُ كُلُّهُ وَبِيَدِكَ الْخَيْرُ كُلُّهُ وَإِلَيْكَ يُرْجَعُ الْأَمْرُ كُلُّهُ عَلَانِيَتُهُ وَسِرُّهُ نَحْمَدُكَ بِمَحَامِدِكَ كُلِّهَا مَا عَلِمْنَا مِنْهَا وَمَا لَمْ نَعْلَمْ سُبْحَانَكَ مَا عَبَدْنَاكَ حَقَّ عِبَادَتِكَ وَلَا قَدَرْنَاكَ حَقَّ قَدْرِكَ وَلَا شَكَرْنَاكَ حَقَّ شُكْرِكَ لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا، لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nرَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قِبَلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا، وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ.\nرَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا، وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.\nرَبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي لِلْإِيمَانِ أَنْ آمِنُوا بِرَبِّكُمْ فَآمَنَّا.\nرَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا، وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ.\nرَبَّنَا وَآتِنَا مَا وَعَدْتَنَا عَلَى رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ.\nرَبَّنَا اجْعَلْنَا مُقِيمِي الصَّلَاةِ وَمِنْ ذُرِّيَّتِنَا رَبَّنَا، وَتَقَبَّلْ دُعَاءِ.\nرَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ.\nرَبَّنَا لَا تَجْعَلِ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا، رَبَّنَا إِنَّكَ رَؤُوفٌ رَحِيمٌ.\nرَبَّنَا وَآتِنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.\nرَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ فَرِّجْ هُمُومَنَا وَنَفِّسْ كُرُوبَنَا وَاقْضِ دُيُونَنَا وَاشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا وَمَوْتَى الْمُسْلِمِينَ.\nاللَّهُمَّ خُصَّ مِنْهُمُ الْآبَاءَ وَالْأُمَّهَاتِ وَاجْعَلْ قُبُورَهُمْ رِيَاضًا مِنْ رِيَاضِ الْجِنَانِ وَلَا تَجْعَلْ قُبُورَهُمْ حُفَرًا مِنْ حُفَرِ النِّيرَانِ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ وَاحْمِ حَوْزَةَ الدِّينِ وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ احْفَظْ عَلَى هَذِهِ الْبِلَادِ عَقِيدَتَهَا وَأَمْنَهَا وَرَخَاءَهَا وَاسْتِقْرَارِهَا وَعُلَمَاءَهَا وَوُلَاةَ أَمْرِهَا وَمُقَدَّرَاتِهَا وَثَرَوَاتِهَا.\nاللَّهُمَّ وَفِّقْ إِمَامَنَا بِتَوْفِيقِكَ وَأَيِّدْهُ بِتَأْيِيدِكَ وَوَفِّقْهُ وَوَلِيَّ عَهْدِهِ، وَأَعْوَانَهُمْ لِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ وَلِكُلِّ مَا فِيهِ عِزٌّ وَنَصْرٌ وَتَمْكِينٌ لِلْإِسْلَامِ وَالْمُسْلِمِينَ.\nاللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا وَجُنُودَنَا عَلَى ثُغُورِنَا بِحِفْظِكَ، وَاكْلَأْهُمْ بِرِعَايَتِكَ.\nاللَّهُمَّ مَنْ أَرَادَنَا وَأَرَادَ بِلَادَنَا وَبِلَادَ الْمُسْلِمِينَ بِسُوءٍ أَوْ فِتْنَةٍ فَأَشْغِلْهُ فِي نَفْسِهِ وَاجْعَلِ كَيْدَهُ تَدْمِيرًا عَلَيْهِ يَا قَوِيُّ يَا عَزِيزُ.\nاللَّهُمَّ عَلَيْكَ بِأَعْدَاءِ الْإِسْلَامِ وَالْمُسْلِمِينَ.\nاللَّهُمَّ اضْرِبِ الظَّالِمِينَ بِالظَّالِمِينَ، وَأَخْرِجِ الْمُسْلِمِينَ مِنْ بَيْنِهِمْ سَالِمِينَ.\nاللَّهُمَّ اقْتُلْهُمْ بَدَدًا وَأَحْصِهِمْ عَدَدًا اللَّهُمَّ إِنَّا نَسْأَلُكَ أَنْ تُرِيَنَا فِيهِمْ عَجَائِبَ قُدْرَتِكَ يَا قَوِيُّ يَا عَزِيزُ يَا ذَا الْعَرْشِ الْمَجِيدِ يَا فَعَّالُ لِمَا يُرِيدُ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nوَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20321.opus"
         ]
@@ -4118,6 +5332,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20322.opus"
         ]
@@ -4127,6 +5343,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِرَحْمَتِكَ، وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nاللَّهُمَّ آتِ نُفُوسَنَا تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ.\nاللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ.\nاللَّهُمَّ فَرِّجْ هُمُومَنَا وَنَفِّسْ كُرُوبَنَا وَاقْضِ دُيُونَنَا وَاشْفِ مَرْضَانَا وَعَافِ مُبْتَلَانَا وَعَافِ مُبْتَلَانَا، وَتَقَبَّلْ صِيَامَنَا وَقِيَامَنَا وَلَا تَدَعْ لَنَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا هِيَ لَكَ رِضًا وَلَنَا فِيهَا صَلَاحٌ إِلَّا أَعَنْتَنَا عَلَى قَضَائِهَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ يَا إِلَهَ الْأَوَّلِينَ وَالْآخِرِينَ يَا مَنْ لَا يُعْجِزُهُ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ يَا مَنْ، إِذَا أَرَادَ شَيْئًا فَإِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ يَا مَنْ هُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ يَا مَنْ هُوَ أَكْبَرُ مِمَّا نَخَافُ وَنَحْذَرُ نَسْأَلُكَ الْعَافِيَةَ مِنْ كُلِّ بَلِيَّةٍ نَسْأَلُكَ الْعَافِيَةَ مِنْ كُلِّ بَلِيَّةٍ وَالسَّلَامَةَ مِنْ كُلِّ رَزِيَّةٍ يَا رَبَّ كُلِّ الْبَرِيَّةِ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الطَّعْنِ وَالطَّاعُونِ وَالْوَبَاءِ وَعُمُومِ الْبَلَاءِ.\nاللَّهُمَّ وَفِّقْ إِمَامَنَا وَلِيَّ عَهْدِهِ، وَأَعْوَانَهُمْ لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَكُنْ لَهُمْ عَوْنًا وَنَصِيرًا وَمُؤَيِّدًا وَظَهِيرًا.\nاللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا وَجُنُودَنَا عَلَى ثُغُورِنَا وَالْقَائِمِينَ عَلَى صِحَّتِنَا.\nاللَّهُمَّ اجْزِهِمْ عَنَّا وَعَنِ الْمُسْلِمِينَ خَيْرَ الْجَزَاءِ اللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20323.opus"
         ]
@@ -4136,6 +5354,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ أَصْلِحْ لَنَا دِينَنَا الَّذِي هُوَ عِصْمَةُ أَمْرِنَا، وَأَصْلِحْ لَنَا دُنْيَانَا الَّتِي فِيهَا مَعَاشُنَا، وَأَصْلِحْ لَنَا آخِرَتَنَا الَّتِي إِلَيْهَا مَعَادُنَا، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لَنَا فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لَنَا مِنْ كُلِّ شَرٍّ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ فِعْلَ الْخَيْرَاتِ، وَتَرْكَ الْمُنْكَرَاتِ، وَحُبَّ الْمَسَاكِينِ، وَأَنْ تَغْفِرَ لَنَا وَتَرْحَمَنَا وَتَتُوبَ عَلَيْنَا. اللَّهُمَّ إِنَّا نَسْأَلُكَ حُبَّكَ، وَحُبَّ مَنْ يُحِبُّكَ، وَحُبَّ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى حُبِّكَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لِجَمِيعِ مَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ. اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ.\nاللَّهُمَّ اغْفِرْ لَنَا وَارْحَمْنَا، وَأَعْتِقْ رِقَابَنَا مِنَ النَّارِ، اللَّهُمَّ اغْفِرْ لَنَا وَارْحَمْنَا، وَأَعْتِقْ رِقَابَنَا مِنَ النَّارِ. اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا. فَاعْفُ عَنَّا يَا كَرِيمُ، وَاعْفُ عَنَّا يَا رَحِيمُ، وَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْبَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ. اللَّهُمَّ ارْفَعْ عَنَّا الْبَلَاءَ وَالْوَبَاءَ، اللَّهُمَّ ارْفَعْ عَنَّا الْبَلَاءَ وَالْوَبَاءَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا، إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ. اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْفُسُوقِ، وَالشِّقَاقِ، وَالنِّفَاقِ، وَالسُّمْعَةِ، وَالرِّيَاءِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ. اللَّهُمَّ ارْحَمْنَا بِالْقُرْآنِ، وَاجْعَلْهُ لَنَا إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً. اللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لَنَا حُجَّةً، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا، وَفُكَّ أَسْرَانَا، وَنَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ. اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20324.opus"
         ]
@@ -4145,6 +5365,8 @@ const adyaData = [
         "text": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْكَرِيمِ لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْعَظِيمِ لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ مَا عَبَدْنَاكَ حَقَّ عِبَادَتِكَ وَلَا شَكَرْنَاكَ حَقَّ شُكْرِكَ وَلَا قَدَرْنَاكَ حَقَّ قَدْرِكَ لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا.\nاللَّهُمَّ يَا فَارِجَ الْهَمِّ، يَا كَاشِفَ الْغَمِّ، يَا رَحْمَنُ الدُّنْيَا وَالْآخِرَةِ وَرَحِيمَهُمَا نَسْأَلُكَ رَحْمَةً مِنْ عِنْدِكَ تُغْنِينَا عَنْ رَحْمَةِ مَنْ سِوَاكَ يَا خَفِيَّ الْأَلْطَافِ نَجِّنَا مِمَّا نَخَافُ نَجِّنَا مِمَّا نَخَافُ إِلَهَنَا وَسَيِّدَنَا.\nاللَّهُمَّ إِنَّا نَسْتَدْفِعُ بِكَ هَذَا الْوَبَاءَ، اللَّهُمَّ إِنَّا نَسْتَدْفِعُ بِكَ هَذَا الْوَبَاءَ وَنَعُوذُ بِكَ مِنْ كُلِّ الدَّاءِ وَنَسْتَجِيرُ بِكَ مِنَ الْبَلَاءِ يَا رَبَّ الْأَرْضِ وَالسَّمَاءِ.\nاللَّهُمَّ اصْرِفْ هَذَا الْبَلَاءَ عَنْ بِلَادِنَا وَعَنْ كُلِّ بِلَادِ الْعَالَمِ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْبَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الطَّعْنِ وَالطَّاعُونِ وَالْوَبَاءِ وَمِنْ عُمُومِ الْبَلَاءِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِنَا وَدُنْيَانَا وَأَهْلِينَا وَأَمْوَالِنَا.\nاللَّهُمَّ اسْتُرْ عَوْرَاتِنَا وَآمِنْ رَوْعَاتِنَا، وَاحْفَظْنَا مِنْ بَيْنِ أَيْدِينَا، وَمِنْ خَلْفِنَا، وَعَنْ أَيْمَانِنَا وَعَنْ شَمَائِلِنَا، وَمِنْ فَوْقِنَا، وَنَعُوذُ بِكَ.\nرَبَّنَا أَنْ نُغْتَالَ مِنْ تَحْتِنَا اللَّهُمَّ فَرِّجْ هُمُومَنَا، وَنَفِّسْ كُرُوبَنَا وَاقْضِ دُيُونَنَا وَاشْفِ مَرْضَانَا وَعَافِ مُبْتَلَانَا، وَارْحَمْ مَوْتَانَا، وَاقْبَلْ صِيَامَنَا وَقِيَامَنَا، وَفِّقْ أَوْلَادَنَا وَجُنُودَنَا عَلَى ثُغُورِنَا، وَفِّقْ الْقَائِمِينَ عَلَى شُؤُونِ صِحَّتِنَا يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ وَفِّقْ خَادِمَ الْحَرَمَيْنِ الشَّرِيفَيْنِ لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَهَيِّئْ لَهُ الْبِطَانَةَ الصَّالِحَةَ الَّتِي تَدُلُّهُ عَلَى الْخَيْرِ وَتُعِينُهُ عَلَيْهِ، وَفِّقْ وَلِيَّ عَهْدِهِ لِكُلِّ مَا تُحِبُّ وَتَرْضَى وَلِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ وَلِكُلِّ مَا فِيهِ عِزٌّ وَنَصْرٌ وَتَمْكِينٌ لِلْإِسْلَامِ وَالْمُسْلِمِينَ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ مَا سَأَلْنَاكَ مِنْ خَيْرٍ فَأَعْطِنَاهُ وَمَا لَمْ نَسْأَلُكَ فَابْتَدِئْنَا وَمَا قَصُرَتْ عَنْهُ آمَالُنَا وَأَعْمَالُنَا مِنْ خَيْرِ الدُّنْيَا وَالْآخِرَةِ فَبَلِّغْنَا إِيَّاهُ وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20325.opus"
         ]
@@ -4154,6 +5376,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nإِلَهَنَا وَخَالِقَنَا وَرَازِقَنَا، اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، مِنَّا الشَّبَابُ وَمِنَّا الْأَطْفَالُ وَمِنَّا الشُّيُوخُ وَمِنَّا النِّسَاءُ.\nدَعَوْنَاكَ دُعَاءً وَاحِدًا وَرَجَاءً وَاحِدًا اللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ أَجِرْنَا مِنَ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنْ خِزْيِ النَّارِ.\nاللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْبَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ احْفَظْ بَلَدَنَا هَذَا آمِنًا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20326.opus"
         ]
@@ -4163,6 +5387,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nرَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ، وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا، رَبَّنَا إِنَّكَ رَؤُوفٌ رَحِيمٌ.\nرَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا، وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.\nرَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا، وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.\nاللَّهُمَّ يَا عَفُوُّ، يَا غَفُورُ، ارْحَمْ أَمْوَاتَ الْمُسْلِمِينَ، وَاغْفِرْ لَهُمْ أَجْمَعِينَ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ.\nاللَّهُمَّ أَحْسِنْ وُقُوفَنَا بَيْنَ يَدَيْكَ، وَلَا تُخْزِنَا يَوْمَ الْعَرْضِ عَلَيْكَ.\nاللَّهُمَّ أَحْسِنْ وُقُوفَنَا بَيْنَ يَدَيْكَ، وَلَا تُخْزِنَا يَوْمَ الْعَرْضِ عَلَيْكَ.\nاللَّهُمَّ تَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا وَقِيَامَنَا وَسُجُودَنَا وَرُكُوعَنَا.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nفَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا كَرِيمُ، يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اجْعَلْنَا يَا مَوْلَانَا فِي شَهْرِنَا هَذَا، وَفِي يَوْمِنَا هَذَا، وَفِي لَيْلَتِنَا هَذِهِ، مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ بِرَحْمَتِكَ، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْمَوْتِ وَكَرْبَتِهِ، وَالْقَبْرِ وَغُمَّتِهِ، وَالصِّرَاطِ وَزَلَّتِهِ، وَيَوْمِ الْقِيَامَةِ وَرَوْعَتِهِ.\nاللَّهُمَّ اجْعَلْنَا نَخْشَاكَ كَأَنَّا نَرَاكَ، وَأَسْعِدْنَا بِتَقْوَاكَ، وَمَتِّعْنَا بِرُؤْيَاكَ، وَاجْمَعْنَا مَعَ نَبِيِّكَ وَمُصْطَفَاكَ.\nاللَّهُمَّ اجْعَلْنَا نَخْشَاكَ كَأَنَّا نَرَاكَ، وَأَسْعِدْنَا بِتَقْوَاكَ، وَمَتِّعْنَا بِرُؤْيَاكَ، وَاجْمَعْنَا مَعَ نَبِيِّكَ وَمُصْطَفَاكَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ، اللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ، وَأَعْلِ بِفَضْلِكَ كَلِمَةَ الْحَقِّ وَالدِّينِ.\nاللَّهُمَّ أَهْلِكِ الْكُفَّارَ وَمَنْ وَالَاهُمْ، اللَّهُمَّ أَهْلِكِ الْكُفَّارَ وَمَنْ وَالَاهُمْ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا مَرِيضًا إِلَّا شَفَيْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ إِلَّا قَضَيْتَهَا، يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20327.opus"
         ]
@@ -4172,6 +5398,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nفَاعْفُ عَنَّا يَا كَرِيمُ، وَاعْفُ عَنَّا يَا رَحِيمُ، وَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nيَا اللَّهُ، يَا اللَّهُ، يَا صَمَدُ، يَا مَنْ لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ فِي شَهْرِ رَمَضَانَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nبِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nيَا مُغِيثُ، أَغِثْنَا. يَا رَحْمَنُ، يَا رَحِيمُ. يَا رَحْمَنُ، يَا رَحِيمُ. ارْحَمِ الْمُسْلِمِينَ الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ يُحَارَبُ فِيهِ الْإِسْلَامُ. مَا لَنَا سِوَاكَ نَدْعُوهُ، وَمَا لَنَا غَيْرُكَ نَرْجُوهُ، فَلَا تُخَيِّبْ رَجَاءَنَا. اللَّهُمَّ إِنَّا لَا نَمْلِكُ لَهُمْ إِلَّا الدُّعَاءَ، وَأَنْتَ حَسْبُنَا وَنِعْمَ الْوَكِيلُ. حَسْبُنَا اللَّهُ وَكَفَى، سَمِعَ اللَّهُ لِمَنْ دَعَا. لَيْسَ وَرَاءَ اللَّهِ مَرْمًى، وَلَيْسَ وَرَاءَ اللَّهِ مُنْتَهًى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nيَا رَحْمَنُ، يَا رَحِيمُ، اهْدِنَا بِهِدَايَةِ الْقُرْآنِ. اللَّهُمَّ اهْدِنَا بِهِدَايَةِ الْقُرْآنِ، وَأَلْبِسْنَا خِلْعَةَ الْقُرْآنِ، وَشَرِّفْنَا بِشَرَفِ الْقُرْآنِ، وَأَسْعِدْنَا بِسَعَادَةِ الْقُرْآنِ. اللَّهُمَّ اجْعَلْهُ حُجَّةً لَنَا لَا عَلَيْنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nيَا مُنْزِلَ الْبَرَكَاتِ، بَارِكْ لَنَا فِي آبَائِنَا وَأُمَّهَاتِنَا وَعُلَمَائِنَا وَقُرَّائِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ. وَاهْدِ شَبَابَنَا وَبَنَاتِنَا، وَأَصْلِحْ نِسَاءَنَا وَبَنَاتِنَا، وَأَصْلِحْ أَحْوَالَنَا، وَأَصْلِحْ فَسَادَ قُلُوبِنَا، وَأَصْلِحْ ذَاتَ بَيْنِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِنَا بِشِفَائِكَ، وَدَاوِنَا بِدَوَائِكَ، وَأَغْنِنَا بِفَضْلِكَ عَمَّنْ سِوَاكَ.\nلَا إِلَهَ إِلَّا اللَّهُ، مُحَمَّدٌ رَسُولُ اللَّهِ، الصَّادِقُ الْوَعْدِ الْأَمِينُ.\nاللَّهُمَّ ارْزُقْنَا شَفَاعَتَهُ، وَأَوْرِدْنَا حَوْضَهُ، وَاسْقِنَا مِنْ يَدِهِ الشَّرِيفَةِ شَرْبَةً هَنِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا. اللَّهُمَّ كَمَا آمَنَّا بِهِ وَلَمْ نَرَهُ، فَلَا تُفَرِّقْ بَيْنَنَا وَبَيْنَهُ حَتَّى تُدْخِلَنَا مُدْخَلَهُ. اللَّهُمَّ اجْزِهِ عَنَّا خَيْرَ مَا جَزَيْتَ نَبِيًّا عَنْ قَوْمِهِ، وَرَسُولًا عَنْ أُمَّتِهِ.\nمَا لَنَا سِوَاكَ نَدْعُوهُ، مَا لَنَا سِوَاكَ نَدْعُوهُ، فَاسْتَجِبْ لَنَا دُعَاءَنَا كَمَا وَعَدْتَنَا.\nاللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ، وَسَلِّمْ، مِفْتَاحَ بَابِ رَحْمَةِ اللَّهِ، عَدَدَ مَا فِي عِلْمِ اللَّهِ، صَلَاةً وَسَلَامًا دَائِمَيْنِ بِدَوَامِ مُلْكِ اللَّهِ.\nاللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْأَوَّلِينَ، وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْآخِرِينَ، وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي كُلِّ وَقْتٍ وَحِينٍ، وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ فِي الْمَلَإِ الْأَعْلَى إِلَى يَوْمِ الدِّينِ، وَصَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ حَتَّى تَرِثَ الْأَرْضَ وَمَنْ عَلَيْهَا، وَأَنْتَ خَيْرُ الْوَارِثِينَ.\nاللَّهُمَّ صَلِّ بِجَلَالِكَ وَجَمَالِكَ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ، وَارْزُقْنَا كَمَالَ الْمُتَابَعَةِ لَهُ ظَاهِرًا وَبَاطِنًا، وَارْزُقْنَا كَمَالَ الْمُتَابَعَةِ لَهُ ظَاهِرًا وَبَاطِنًا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ احْفَظْ بَلَدَنَا، اللَّهُمَّ احْفَظْ بَلَدَنَا هَذَا آمِنًا سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ، وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20328.opus"
         ]
@@ -4181,6 +5409,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nيَا اللَّهُ، يَا اللَّهُ، يَا صَمَدُ، يَا مَنْ لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ، لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ.\nرَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا، وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ.\nاللَّهُمَّ ارْفَعْ مَقْتَكَ وَغَضَبَكَ عَنَّا وَلَا تُؤَاخِذْنَا بِمَا فَعَلْنَا وَلَا بِمَا فَعَلَ السُّفَهَاءُ مِنَّا وَلَا تُسَلِّطْ عَلَيْنَا يَا رَبَّنَا، بِذُنُوبِنَا مَنْ لَا يَخَافُكَ وَلَا يَخْشَاكَ وَلَا يَرْحَمُنَا.\nاللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِنَا، وَاخْتِمْ بِالْبَاقِيَاتِ الصَّالِحَاتِ أَعْمَالَنَا وَاجْعَلِ بِلَادَنَا آمِنَةً مُطْمَئِنَّةً سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ، اللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَدَمِّرْ أَعْدَاءَ الدِّينِ، وَانْصُرْ عِبَادَكَ الْمُوَحِّدِينَ فِي كُلِّ أَرْضٍ يُذْكَرُ فِيهَا اسْمَكَ وَفِي كُلِّ مَكَانٍ.\nاللَّهُمَّ أَغْنِنَا بِحَلَالِكَ عَنْ حَرَامِكَ وَبِطَاعَتِكَ عَنْ مَعْصِيَتِكَ وَبِفَضْلِكَ وَجُودِكَ وَكَرَمِكَ عَمَّنْ سِوَاكَ وَارْحَمْنَا رَحْمَةً تُغْنِينَا بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ يَا أَكْرَمَ الْأَكْرَمِينَ، أَعْطِنَا وَلَا تَحْرِمْنَا أَكْرِمْنَا وَلَا تُهِنَّا زِدْنَا وَلَا تَنْقُصْنَا أَعِنَّا وَلَا تُعِنْ عَلَيْنَا انْصُرْنَا وَلَا تَنْصُرْ عَلَيْنَا انْصُرْنَا عَلَى أَنْفُسِنَا رُدَّنَا إِلَى دِينِكَ رَدًّا جَمِيلًا يَا أَرْحَمَ الرَّاحِمِينَ.\nيَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20329.opus"
         ]
@@ -4190,6 +5420,8 @@ const adyaData = [
         "text": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ وَلَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ وَلَكَ الْحَمْدُ أَنْتَ فَاطِرُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ وَلَكَ الْحَمْدُ أَنْتَ الْحَقُّ، وَوَعْدُكَ حَقٌّ وَلِقَاؤُكَ حَقٌّ وَالْجَنَّةُ حَقٌّ وَالنَّارُ حَقٌّ وَالسَّاعَةُ حَقٌّ وَالنَّبِيُّونَ حَقٌّ وَمُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَقٌّ أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ تَمَّ نُورُكَ فَهَدَيْتَ فَلَكَ الْحَمْدُ وَعَظُمَ حِلْمُكَ فَعَفَوْتَ فَلَكَ الْحَمْدُ بَسَطْتَ يَدَكَ فَأَعْطَيْتَ فَلَكَ الْحَمْدُ رَبَّنَا، وَجْهُكَ أَكْرَمُ الْوُجُوهِ، وَجَاهُكَ أَعْظَمُ الْجَاهِ وَعَطِيَّتُكَ أَفْضَلُ الْعَطِيَّةِ وَأَهْنَؤُهَا. تُطَاعُ فَتَشْكُرُ وَتُعْصَى فَتَغْفِرُ وَتُجِيبُ الْمُضْطَرَّ وَتَكْشِفُ الضُّرَّ وَتَشْفِي السَّقِيمَ وَتَغْفِرُ الذَّنْبَ الْعَظِيمَ وَأَنْتَ الرَّؤُوفُ الرَّحِيمُ سُبْحَانَكَ مَا عَبَدْنَاكَ حَقَّ عِبَادَتِكَ وَلَا شَكَرْنَاكَ حَقَّ شُكْرِكَ وَلَا قَدَرْنَاكَ حَقَّ قَدْرِكَ لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا، لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nاللَّهُمَّ أَنْتَ رَبُّنَا لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنَا وَنَحْنُ عَبِيدُكَ وَنَحْنُ عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْنَا نَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْنَا نَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيْنَا وَنَبُوءُ بِذُنُوبِنَا فَاغْفِرْ لَنَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ وَنَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِنَا وَدُنْيَانَا وَأَهْلِينَا وَأَمْوَالِنَا.\nاللَّهُمَّ اسْتُرْ عَوْرَاتِنَا وَآمِنْ رَوْعَاتِنَا، وَاحْفَظْنَا مِنْ بَيْنِ أَيْدِينَا، وَمِنْ خَلْفِنَا، وَعَنْ أَيْمَانِنَا، وَعَنْ شَمَائِلِنَا، وَمِنْ فَوْقِنَا، وَنَعُوذُ بِعَظَمَتِكَ أَنْ نُغْتَالَ مِنْ تَحْتِنَا.\nاللَّهُمَّ أَلْزِمْ قُلُوبَنَا حِفْظَ كِتَابِكَ وَتِلَاوَتِهِ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ عَلَى الْوَجْهِ الَّذِي يُرْضِيكَ عَنَّا.\nاللَّهُمَّ ارْزُقْنَا مِنَ الْفَهْمِ عَنْكَ وَعَنْ رَسُولِكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا يُبَلِّغُنَا دَرَجَةَ الصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ وَحَسُنَ أُولَئِكَ رَفِيقًا يَا مُعَلِّمَ إِبْرَاهِيمَ عِلْمِنَا وَيَا مُفَهِّمَ سُلَيْمَانَ فَهِّمْنَا.\nاللَّهُمَّ اجْعَلْنَا مَفَاتِيحَ لِلْخَيْرِ مَغَالِيقَ لِلشَّرِّ فِي كُلِّ مَا كَانَ يَا حَيُّ يَا قَيُّومُ، أَصْلِحْ لَنَا شَأْنَنَا كُلَّهُ وَلَا تَكِلْنَا إِلَى أَنْفُسِنَا طَرْفَةَ عَيْنٍ.\nاللَّهُمَّ فَرِّجْ هُمُومَنَا وَنَفِّسْ كُرُوبَنَا وَاقْضِ دُيُونَنَا وَاشْفِ مَرْضَانَا، وَاغْفِرْ لِمَوْتَانَا وَمَوْتَى الْمُسْلِمِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ وَاحْمِ حَوْزَةَ الدِّينِ.\nاللَّهُمَّ انْصُرْ إِخْوَانَنَا الْمُوَحِّدِينَ فِي كُلِّ مَكَانٍ اللَّهُمَّ يَا جَابِرَ السَّمَاوَاتِ وَالْأَرْضِ اجْبُرْ قُلُوبَنَا وَقُلُوبَ الْمُسْلِمِينَ جَبْرًا يَلِيقُ بِجَلَالِ وَجْهِكَ وَعَظِيمِ سُلْطَانِكَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَالْمُسْلِمِينَ فِي كُلِّ مَكَانٍ اللَّهُمَّ آمِنَّا فِي أَوْطَانِنَا، وَأَصْلِحْ أَئِمَّتَنَا وَوُلَاةَ أُمُورِنَا، وَوَفِّقْ وَلِيَّ أَمْرِنَا لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَكُنْ لَهُ عَوْنًا فِي كُلِّ مَا أَهَمَّهُ، وَاجْمَعْ بِهِ كَلِمَةَ الْأُمَّةِ، وَانْصُرْ بِهِ الْكِتَابَ وَالسُّنَّةَ وَوَفِّقْهُ وَنَائِبَهُ وَأَعْوَانِهِ لِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ وَلِكُلِّ مَا فِيهِ نَصْرٍ وَعِزٍّ وَتَمْكِينٍ لِلْإِسْلَامِ وَالْمُسْلِمِينَ.\nاللَّهُمَّ أَصْلِحْ نِسَاءَنَا وَأَوْلَادِنَا وَشَبَابَنَا وَفَتَيَاتِنَا وَأَرِنَا، وَإِيَّاهُمُ الْحَقَّ حَقًّا وَارْزُقْنَا اتِّبَاعَهُ وَأَرِنَا، وَإِيَّاهُمْ الْبَاطِلَ بَاطِلًا وَارْزُقْنَا اجْتِنَابَهُ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّهِ مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20330.opus"
         ]
@@ -4199,6 +5431,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا. وَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا. وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا. وَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا، اللَّهُمَّ تَقَبَّلْ صِيَامَنَا. اللَّهُمَّ تَقَبَّلْ سُجُودَنَا وَرُكُوعَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا. وَاعْفُ عَنَّا يَا كَرِيمُ، وَاعْفُ عَنَّا يَا رَحِيمُ، وَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا، وَنَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ، وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20331.opus"
         ]
@@ -4208,6 +5442,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nيَا رَحْمَنُ، يَا رَحِيمُ.\nاللَّهُمَّ أَحْسِنْ عَاقِبَتَنَا فِي الْأُمُورِ كُلِّهَا، وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ، وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ.\nاللَّهُمَّ حَرِّمْ وُجُوهَنَا عَلَى النَّارِ.\nاللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ.\nرَبَّنَا إِنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ وَنَخَافُ عِقَابَكَ وَنَرْجُو رَحْمَتَكَ.\nرَبَّنَا فِي هَذِهِ اللَّيْلَةِ الْمُبَارَكَةِ جِئْنَا بِبَابِكَ مُذْنِبِينَ فَاغْفِرْ لَنَا، يَا اللَّهُ، وَجِئْنَا بِبَابِكَ تَائِبِينَ فَاقْبَلْ تَوْبَتَنَا يَا اللَّهُ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا فَاعْفُ عَنَّا فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20332.opus"
         ]
@@ -4217,6 +5453,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ ارْحَمْنَا بِالْقُرْآنِ، وَاجْعَلْهُ لَنَا إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً.\nاللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لَنَا حُجَّةً، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ خَيْرَ الْمَسْأَلَةِ، وَخَيْرَ الدُّعَاءِ، وَخَيْرَ النَّجَاحِ، وَخَيْرَ الْعِلْمِ، وَخَيْرَ الْعَمَلِ، وَخَيْرَ الثَّوَابِ، وَخَيْرَ الْحَيَاةِ، وَخَيْرَ الْمَمَاتِ.\nوَثَبِّتْنَا وَثَقِّلْ مَوَازِينَنَا، وَحَقِّقْ إِيمَانَنَا، وَارْفَعْ دَرَجَتَنَا، وَتَقَبَّلْ صِيَامَنَا وَصَلَاتَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَنَسْأَلُكَ الْعُلَا مِنَ الْجَنَّةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ إِلَهَنَا وَخَالِقَنَا اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، مِنَّا الشَّبَابُ وَمِنَّا الْأَطْفَالُ وَمِنَّا الشُّيُوخُ وَمِنَّا النِّسَاءُ.\nدَعَوْنَاكَ دُعَاءً وَاحِدًا، وَرَجَاءً وَاحِدًا.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَأَحْبَابَنَا مِنَ النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا كَرِيمُ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20333.opus"
         ]
@@ -4226,6 +5464,8 @@ const adyaData = [
         "text": "اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ فَاطِرُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ الْحَقُّ، وَوَعْدُكَ حَقٌّ، وَلِقَاؤُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالسَّاعَةُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَقٌّ. أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ. أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ.\nرَبَّنَا، وَجْهُكَ أَكْرَمُ الْوُجُوهِ، وَجَاهُكَ أَعْظَمُ الْجَاهِ، وَعَطِيَّتُكَ أَفْضَلُ الْعَطِيَّةِ وَأَهْنَؤُهَا. تُطَاعُ فَتَشْكُرُ، وَتُعْصَى فَتَغْفِرُ، وَتُجِيبُ الْمُضْطَرَّ، وَتَكْشِفُ الضُّرَّ، وَتَشْفِي السَّقِيمَ، وَتَغْفِرُ الذَّنْبَ الْعَظِيمَ. لَا إِلَهَ إِلَّا أَنْتَ، سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ، وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا، وَإِلَيْكَ حَاكَمْنَا، فَاغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا مُبْتَلًى إِلَّا عَافَيْتَهُ، وَلَا مَرِيضًا إِلَّا شَفَيْتَهُ، وَلَا وَلَدًا إِلَّا أَصْلَحْتَهُ، وَلَا ضَالًّا إِلَّا هَدَيْتَهُ، وَلَا تَائِبًا إِلَّا قَبِلْتَهُ، وَلَا مُسَافِرًا إِلَّا بِالسَّلَامَةِ إِلَى أَهْلِهِ رَدَدْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ لَكَ فِيهَا رِضًا وَلَنَا فِيهَا صَلَاحٌ إِلَّا أَعَنْتَنَا عَلَى قَضَائِهَا.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ، وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَدَمِّرْ أَعْدَاءَكَ أَعْدَاءَ الدِّينِ.\nاللَّهُمَّ اكْشِفِ الْغُمَّةَ عَنْ هَذِهِ الْأُمَّةِ. اللَّهُمَّ احْفَظِ الْمُسْلِمِينَ فِي كُلِّ مَكَانٍ، وَكُنْ لَهُمْ عَوْنًا وَنَصِيرًا وَمُؤَيِّدًا وَظَهِيرًا، وَوَفِّقْهُمْ لِلتَّمَسُّكِ بِكِتَابِكَ وَسُنَّةِ نَبِيِّكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.\nاللَّهُمَّ آمِنَّا فِي أَوْطَانِنَا، وَأَصْلِحْ أَئِمَّتَنَا وَوُلَاةَ أُمُورِنَا.\nاللَّهُمَّ ارْحَمْ مُؤَسِّسَ هَذِهِ الْبِلَادِ، وَارْفَعْهُ فِي عِلِّيِّينَ مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ.\nاللَّهُمَّ وَفِّقْ إِمَامَنَا بِتَوْفِيقِكَ، وَأَيِّدْهُ بِتَأْيِيدِكَ، وَانْصُرْ بِهِ دِينَكَ، وَهَيِّئْ لَهُ الْبِطَانَةَ الصَّالِحَةَ النَّاصِحَةَ الَّتِي تَدُلُّهُ عَلَى الْخَيْرِ وَتُعِينُهُ عَلَيْهِ. وَوَفِّقْهُ وَنَائِبَهُ وَأَعْوَانَهُمْ لِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ، وَلِكُلِّ مَا فِيهِ عِزٌّ وَنَصْرٌ وَتَمْكِينٌ لِلْإِسْلَامِ وَالْمُسْلِمِينَ.\nاللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُرَابِطِينَ عَلَى ثُغُورِنَا، وَوَفِّقْهُمْ، وَسَدِّدْهُمْ، وَأَعِدْهُمْ إِلَى أَهْلِيهِمْ سَالِمِينَ غَانِمِينَ.\nاللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ، وَاخْصُصْ مِنْهُمُ الْآبَاءَ وَالْأُمَّهَاتِ، وَأَنْزِلْ عَلَى قُبُورِهِمْ شَآبِيبَ الرَّحْمَةِ، وَاجْعَلْ قُبُورَهُمْ رِيَاضًا مِنْ رِيَاضِ الْجِنَانِ، وَلَا تَجْعَلْ قُبُورَهُمْ حُفَرًا مِنْ حُفَرِ النِّيرَانِ.\nاللَّهُمَّ ارْحَمْنَا إِذَا صِرْنَا إِلَى مَا صَارُوا إِلَيْهِ، تَحْتَ الْجَنَادِلِ وَالتُّرَابِ، وَحْدَنَا.\nاللَّهُمَّ ارْحَمْ فِي مَوْقِفِ الْعَرْضِ عَلَيْكَ ذُلَّ مَقَامِنَا، وَاجْعَلْ قُبُورَنَا بَعْدَ فِرَاقِنَا لِلدُّنْيَا مِنْ خَيْرِ مَنَازِلِنَا، وَافْسَحْ لَنَا فِي ضِيقِ مَلَاحِدِنَا. يَا فَرَجَنَا إِذَا أُغْلِقَتِ الْأَبْوَابُ، وَيَا رَجَاءَنَا إِذَا انْقَطَعَتِ الْأَسْبَابُ، وَحِينَ يُحَالُ بَيْنَنَا وَبَيْنَ الْأَهْلِ وَالْأَصْحَابِ.\nاللَّهُمَّ إِنَّكَ تَسْمَعُ كَلَامَنَا، وَتَرَى مَكَانَنَا، وَتَعْلَمُ سِرَّنَا وَعَلَانِيَتَنَا، لَا يَخْفَى عَلَيْكَ شَيْءٌ مِنْ أَمْرِنَا. نَحْنُ الْفُقَرَاءُ بَيْنَ يَدَيْكَ، الْمُقِرُّونَ الْمُعْتَرِفُونَ بِذُنُوبِنَا. هَذِهِ نَوَاصِينَا الْخَاطِئَةُ بَيْنَ يَدَيْكَ، وَهَذِهِ جِبَاهُنَا لَمْ تَسْجُدْ لِغَيْرِكَ، وَهَذِهِ أَيْدِينَا لَمْ تُرْفَعْ بِسِوَاكَ. مَا عَصَيْنَاكَ إِذْ عَصَيْنَاكَ وَنَحْنُ بِعَذَابِكَ جَاهِلُونَ، وَلَا بِعَذَابِكَ مُسْتَخِفُّونَ، وَلَكِنْ سَوَّلَتْ لَنَا أَنْفُسُنَا، وَغَرَّنَا سِتْرُكَ الْمُرْخَى عَلَيْنَا، فَعَصَيْنَاكَ بِجَهْلٍ، وَخَالَفْنَاكَ بِجَهْلٍ.\nاللَّهُمَّ إِنَّكَ تَعْلَمُ أَنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ، وَنَخَافُ عِقَابَكَ، وَنَخْشَى عَذَابَكَ، وَنَرْجُو رَحْمَتَكَ. نَسْأَلُكَ فِي هَذِهِ اللَّيْلَةِ الشَّرِيفَةِ، يَا مَنْ أَظْهَرَ الْجَمِيلَ وَسَتَرَ الْقَبِيحَ، يَا مَنْ لَا يَأْخُذُ بِالْجَرِيرَةِ وَلَا يَهْتِكُ السِّتْرَ، يَا حَسَنَ التَّجَاوُزِ، يَا وَاسِعَ الْمَغْفِرَةِ.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَوَالِدِينَا وَذُرِّيَّاتِنَا وَأَزْوَاجَنَا وَإِخْوَانَنَا وَأَخَوَاتِنَا وَأَقَارِبَنَا وَأَحْبَابَنَا وَعُلَمَاءَنَا وَوُلَاةَ أَمْرِنَا.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ جَوَادٌ، تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ، وَنَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ.\nاللَّهُمَّ إِنَّا نَرْفَعُ إِلَيْكَ أَكُفَّ الضَّرَاعَةِ، فَاجْعَلْنَا مِنْ أَهْلِ الْحَوْضِ وَالشَّفَاعَةِ، وَلَا تُخْزِنَا يَوْمَ تَقُومُ السَّاعَةُ. سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ. وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.رَبَّنَا، وَجْهُكَ أَكْرَمُ الْوُجُوهِ وَجَاهُكَ أَعْظَمُ الْجَاهِ وَعَطِيَّتُكَ أَفْضَلُ الْعَطِيَّةِ وَأَهْنَؤُهَا تُطَاعُ فَتَشْكُرُ وَتُعْصَى فَتَغْفِرُ وَتُجِيبُ الْمُضْطَرَّ وَتَكْشِفُ الضُّرَّ وَتَشْفِي السَّقِيمَ وَتَغْفِرُ الذَّنْبَ الْعَظِيمَ لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا، لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20334.opus"
         ]
@@ -4235,6 +5475,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nيَا غَفُورُ، يَا شَكُورُ، اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ.\nاللَّهُمَّ اجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ اللَّهُمَّ اجْعَلِ بَلَدَنَا هَذَا آمِنًا سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنَ النَّارِ.\nاللَّهُمَّ خَلِّصْنَا مِنَ النَّارِ.\nاللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nيَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20335.opus"
         ]
@@ -4244,6 +5486,8 @@ const adyaData = [
         "text": "سُبْحَانَ الَّذِي تَعَطَّفَ بِالْعِزِّ وَقَالَ بِهِ سُبْحَانَ الَّذِي لَا يَنْبَغِي التَّسْبِيحُ إِلَّا لَهُ سُبْحَانَ ذِي الْفَضْلِ وَالْكَرَمِ سُبْحَانَ ذِي الْمَجْدِ وَالنِّعَمِ سُبْحَانَ ذِي الْجَلَالِ وَالْإِكْرَامِ سُبْحَانَ ذِي الْجَبَرُوتِ سُبْحَانَ ذِي الْمَلَكُوتِ سُبْحَانَ الْحَيِّ الَّذِي لَا يَمُوتُ سُبْحَانَ مَنْ عَزَّ فَارْتَفَعَ وَذَلَّ كُلُّ شَيْءٍ لِعَظَمَتِهِ وَخَضَعَ سُبْحَانَ مَنْ قَدَّرَ الْأُمُورَ سُبْحَانَ مَنْ عَلِمَ هَوَاجِسَ الصُّدُورِ سُبْحَانَ اللَّهِ، عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ سُبْحَانَ اللَّهِ الْعَظِيمِ سُبْحَانَكَ رَبَّنَا مَا عَبَدْنَاكَ حَقَّ عِبَادَتِكَ وَلَا شَكَرْنَاكَ حَقَّ شُكْرِكَ وَلَا قَدَرْنَاكَ حَقَّ قَدْرِكَ لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا، لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nاللَّهُمَّ إِنَّا ظَلَمْنَا أَنْفُسَنَا ظُلْمًا كَثِيرًا وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ فَاغْفِرْ لَنَا مَغْفِرَةً مِنْ عِنْدِكَ إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.\nاللَّهُمَّ طَهِّرْ أَعْمَالَنَا مِنَ الرِّيَاءِ وَقُلُوبَنَا مِنَ النِّفَاقِ وَأَلْسِنَتَنَا مِنَ الْكَذِبِ وَأَعْيُنَنَا مِنَ الْخِيَانَةِ إِنَّكَ تَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ.\nاللَّهُمَّ إِنَّا عَبِيدُكَ بَنُو عَبِيدُكَ بَنُو إِمَائِكَ، نَوَاصِينَا بِيَدِكَ عَدْلٌ فِينَا قَضَاؤُكَ مَاضٍ فِينَا حُكْمُكَ نَسْأَلُكَ.\nاللَّهُمَّ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ وَعَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا.\nاللَّهُمَّ اجْعَلْنَا مِمَّنْ يَقْرَأُ الْقُرْآنَ فَيَرْقَى وَلَا تَجْعَلْنَا مِمَّنْ يَقْرَأُ الْقُرْآنَ فَيَشْقَى، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ يَا فَارِجَ الْهَمِّ، وَيَا كَاشِفَ الْغَمِّ، يَا رَحْمَنُ الدُّنْيَا وَالْآخِرَةِ وَرَحِيمَهُمَا نَسْأَلُكَ رَحْمَةً مِنْ عِنْدِكَ تُغْنِينَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا مُبْتَلًى إِلَّا عَافَيْتَهُ وَلَا مَرِيضًا إِلَّا شَفَيْتَهُ، وَلَا تَائِبًا إِلَّا قَبِلْتَهُ وَلَا ضَالًّا إِلَّا هَدَيْتَهُ وَلَا وَلَدًا إِلَّا أَصْلَحْتَهُ وَلَا عَزَبًا إِلَّا زَوْجَتَهُ وَلَا مَحْرُومًا مِنَ الذُّرِّيَّةِ إِلَّا ذُرِّيَّةً صَالِحَةً رَزَقْتَهُ وَلَا عَدُوًّا إِلَّا خَذَلْتَهُ وَلَا مُسَافِرًا وَفَتَيَاتِنَا وَفَتَيَاتِ الْمُسْلِمِينَ وَاجْعَلْهُنَّ طَاهِرَاتٍ عَفِيفَاتٍ لِرَبِّهِنَّ طَائِعَاتٍ وَلِسُنَّةِ نَبِيِّكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُتَّبِعَاتٍ وَبِالصَّحَابِيَّاتِ مُقْتَدِيَاتٍ هَادِيَاتٍ مُهْدِيَاتٍ غَيْرِ ضَالَّاتٍ وَلَا مُضِلَّاتٍ إِلَهَنَا عَزَّ جَارُكَ وَجَلَّ ثَنَاؤُكَ، وَتَقَدَّسَتْ أَسْمَاؤُكَ وَلَا إِلَهَ غَيْرُكَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَالْمُسْلِمِينَ فِي كُلِّ مَكَانٍ اللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ.\nاللَّهُمَّ إِنَّكَ تَرَى مِنْ حَالِهِمْ مَا لَا نَرَى وَتَسْمَعُ مِنْ أَنِينِهِمْ مَا لَا نَسْمَعُ وَتَسْمَعُ مِنْ شَكْوَاهُمْ مَا لَا نَسْمَعُ.\nاللَّهُمَّ أَنْزِلْ عَلَيْهِمْ مِنَ النَّصْرِ وَالتَّمْكِينِ أَضْعَافَ أَضْعَافِ مَا نَزَلَ عَلَيْهِمْ مِنَ الْبَلَاءِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ لَهُمْ فَرَجًا عَاجِلًا وَنَصْرًا قَرِيبًا.\nاللَّهُمَّ اكْشِفِ الْغُمَّةَ عَنْ هَذِهِ الْأُمَّةِ يَا ذَا الْفَضْلِ وَالْعَطَاءِ وَالْمِنَّةَ.\nاللَّهُمَّ آمِنَّا فِي أَوْطَانِنَا، وَأَصْلِحْ أَئِمَّتَنَا وَوُلَاةَ أُمُورِنَا وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا بِتَوْفِيقِكَ وَأَيِّدْهُ بِتَأْيِيدِكَ، وَكُنْ لَهُ عَوْنًا فِي كُلِّ مَا أَهَمَّهُ، وَاجْمَعْ بِهِ كَلِمَةَ الْأُمَّةِ، وَانْصُرْ بِهِ الْكِتَابَ وَالسُّنَّةَ وَوَفِّقْهُ وَنَائِبَيْهِ وَأَعْوَانِهِ لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَاجْمَعْ بِهِ كَلِمَةَ الْمُسْلِمِينَ، وَوَفِّقْ الْمُسْلِمِينَ فِي كُلِّ مَكَانٍ لِلْحُكْمِ بِشَرِيعَتِكَ وَاتِّبَاعِ سُنَّةِ نَبِيِّكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.\nاللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا وَجُنُودَنَا عَلَى ثُغُورِنَا بِحِفْظِكَ، وَاكْلَأْهُمْ بِرِعَايَتِكَ، وَرُدَّهُمْ إِلَى أَهْلِيهِمْ سَالِمِينَ غَانِمِينَ لَا إِلَهَ إِلَّا اللَّهُ، عَدَدَ مَا مَشَى فَوْقَ السَّمَاوَاتِ وَالْأَرَضِينَ وَدَرَجَ وَالْحَمْدُ لِلَّهِ الَّذِي بِيَدِهِ مَفَاتِيحُ الْفَرَجِ يَا فَرَجَنَا، إِذَا أُغْلِقَتِ الْأَبْوَابُ وَيَا رَجَاءَنَا إِذَا انْقَطَعَتِ الْأَسْبَابُ وَحِيلَ بَيْنَنَا وَبَيْنَ الْأَهْلِ وَالْأَصْحَابِ نَطْرُقُ بَابَكَ وَنَسْتَمْطِرُ رَحْمَتَكَ وَهَذِهِ نَوَاصِينَا الْخَاطِئَةُ بَيْنَ يَدَيْكَ وَهَذِهِ أَيْدِينَا لَمْ تُرْفَعْ لِغَيْرِكَ وَهَذِهِ جِبَاهُنَا لَمْ تَسْجُدْ لِسِوَاكَ يَا مَنْ، أَظْهَرَ الْجَمِيلَ وَسَتَرَ الْقَبِيحَ يَا مَنْ لَا يَأْخُذُ بِالْجَرِيرَةِ وَلَا يَهْتِكُ السِّتْرَ يَا حَسَنَ التَّجَاوُزِ يَا وَاسِعَ الْمَغْفِرَةِ مَا عَصَيْنَاكَ إِذْ عَصَيْنَاكَ وَنَحْنُ بِعَذَابِكَ جَاهِلُونَ وَلَا بِعَذَابِكَ مُسْتَخِفُّونَ وَلَكِنْ سَوَّلَتْ لَنَا أَنْفُسُنَا وَغَرَّنَا سِتْرُكَ الْمُرْخَى عَلَيْنَا فَعَصَيْنَاكَ بِجَهْلٍ وَخَالَفْنَاكَ بِجَهْلٍ رَبَّنَا إِنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ وَنَخَافُ عِقَابَكَ وَنَرْجُو رَحْمَتَكَ، رَبَّنَا إِنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ وَنَخَافُ عِقَابَكَ وَنَرْجُو رَحْمَتَكَ نَسْأَلُكَ فِي هَذِهِ اللَّيْلَةِ الشَّرِيفَةِ الْمُبَارَكَةِ وَفِي هَذَا الْمَسْجِدِ الْمُبَارَكِ جِئْنَا بِبَابِكَ مُذْنِبِينَ فَاغْفِرْ لَنَا وَجِئْنَا بِبَابِكَ تَائِبِينَ فَاقْبَلْ تَوْبَتَنَا.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ وَالِدَيْنَا وَأَزْوَاجِنَا وَأَوْلَادِنَا وَأَحْبَابَنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا الصِّيَامَ وَالْقِيَامَ، وَتَجَاوَزْ عَمَّا تَعْلَمُ مِنَ الْمَعَاصِي وَالْآثَامِ وَاكْتُبْنَا مِمَّنْ يُوَفَّقُ لِقِيَامِ رَمَضَانَ وَصِيَامَهُ إِيمَانًا وَاحْتِسَابًا، وَمِمَّنْ يُوَفَّقُ لِقِيَامِ لَيْلَةِ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nإِلَهَنَا وَرَبُّنَا ارْفَعْنَا إِلَيْكَ فَاجْعَلْنَا مِنْ أَهْلِ الْحَوْضِ وَالشَّفَاعَةِ وَلَا تُخْزِنَا يَوْمَ تَقُومُ السَّاعَةُ.\nاللَّهُمَّ مَا سَأَلْنَاكَ مِنْ خَيْرٍ فَأَعْطِنَا وَمَا لَمْ نَسْأَلُكَ فَابْتَدِئْنَا وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20336.opus"
         ]
@@ -4253,6 +5497,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، كَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا وَقِيَامَنَا وَسُجُودَنَا وَرُكُوعَنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ارْحَمْنَا بِالْقُرْآنِ، وَاجْعَلْهُ لَنَا إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً.\nاللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لَنَا حُجَّةً، يَا رَبَّ الْعَالَمِينَ، وَاجْعَلْهُ لَنَا حُجَّةً، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ عِيشَةً هَنِيَّةً وَمِيتَةً سَوِيَّةً، وَمَرَدًّا غَيْرَ مُخْزٍ وَلَا فَاضِحٍ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ خَيْرَ الْمَسْأَلَةِ، وَخَيْرَ الدُّعَاءِ، وَخَيْرَ النَّجَاحِ، وَخَيْرَ الْعِلْمِ، وَخَيْرَ الْعَمَلِ، وَخَيْرَ الثَّوَابِ، وَخَيْرَ الْحَيَاةِ، وَخَيْرَ الْمَمَاتِ.\nاللَّهُمَّ ثَبِّتْنَا وَثَقِّلْ مَوَازِينَنَا، وَحَقِّقْ إِيمَانَنَا، وَارْفَعْ دَرَجَتَنَا، وَتَقَبَّلْ صَلَاتَنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَنَسْأَلُكَ الْعُلَا مِنَ الْجَنَّةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ إِلَّا قَضَيْتَهَا، يَا أَرْحَمَ الرَّاحِمِينَ، إِلَهَنَا وَخَالِقَنَا.\nاللَّهُمَّ انْصُرْ إِخْوَانَنَا الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ مَا لَنَا سِوَاكَ نَرْجُوهُ مَا لَنَا سِوَاكَ نَدْعُوهُ، مَا لَنَا سِوَاكَ نَدْعُوهُ اسْتَجِبْ دُعَاءَنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ احْفَظْ إِخْوَانِنَا الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ بِرَحْمَتِكَ يَا عَزِيزُ يَا جَبَّارُ.\nاللَّهُمَّ احْفَظْ بَلَدَنَا هَذَا آمِنًا سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20337.opus"
         ]
@@ -4262,6 +5508,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nإِلَهَنَا وَخَالِقَنَا يَا اللَّهُ، يَا صَمَدُ، يَا مَنْ لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ احْفَظْ بَلَدَنَا هَذَا آمِنًا سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ وَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20338.opus"
         ]
@@ -4271,6 +5519,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ فِي دِينِنَا وَدُنْيَانَا وَأَهْلِينَا.\nاللَّهُمَّ اسْتُرْ عَوْرَاتِنَا وَآمِنْ رَوْعَاتِنَا، وَاحْفَظْنَا مِنْ بَيْنِ أَيْدِينَا، وَمِنْ خَلْفِنَا، وَعَنْ أَيْمَانِنَا، وَعَنْ شَمَائِلِنَا، وَمِنْ فَوْقِنَا، وَنَعُوذُ بِعَظَمَتِكَ أَنْ نُغْتَالَ مِنْ تَحْتِنَا.\nاللَّهُمَّ يَا فَارِجَ الْهَمِّ، يَا كَاشِفَ الْغَمِّ، يَا رَحْمَنُ الدُّنْيَا وَالْآخِرَةِ وَرَحِيمَهُمَا نَسْأَلُكَ رَحْمَةً مِنْ عِنْدِكَ تُغْنِينَا عَنْ رَحْمَةِ مَنْ سِوَاكَ يَا حَيُّ يَا قَيُّومُ، بِرَحْمَتِكَ نَسْتَغِيثُ، أَصْلِحْ لَنَا شَأْنَنَا كُلَّهُ وَلَا تَكِلْنَا إِلَى أَنْفُسِنَا طَرْفَةَ عَيْنٍ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ وَاحْمِ حَوْزَةَ الدِّينِ وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ مَنْ أَرَادَنَا وَأَرَادَ بِلَادَنَا بِسُوءٍ أَوْ فِتْنَةٍ أَوْ تَفْجِيرٍ أَوْ تَكْفِيرٍ فَأَشْغِلْهُ فِي نَفْسِهِ وَاجْعَلِ تَدْبِيرَهُ تَدْمِيرًا عَلَيْهِ يَا قَوِيُّ يَا عَزِيزُ، إِنَّا نَدْرَأُ بِكَ فِي نَحْرِهِ وَنَعُوذُ بِكَ مِنْ شَرِّهِ.\nاللَّهُمَّ اكْفِنَاهُ بِمَا شِئْتَ اللَّهُمَّ، وَفِّقْ وَلِيَّ أَمْرِنَا بِتَوْفِيقِكَ وَأَيِّدْهُ بِتَأْيِيدِكَ، وَهَيِّئْ لَهُ الْبِطَانَةَ الصَّالِحَةَ النَّاصِحَةَ الَّتِي تَدُلُّهُ عَلَى الْخَيْرِ وَتُعِينُهُ عَلَيْهِ وَوَفِّقْهُ وَوَلِيَّ عَهْدِهِ، وَأَعْوَانَهُمْ لِكُلِّ مَا تُحِبُّ وَتَرْضَى وَلِكُلِّ مَا فِيهِ عِزٌّ وَنَصْرٌ وَتَمْكِينٌ لِلْإِسْلَامِ وَالْمُسْلِمِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا وَجُنُودَنَا عَلَى ثُغُورِنَا بِعَيْنِكَ الَّتِي لَا تَنَامُ وَبِرُكْنِكَ الَّذِي لَا يُضَامُ احْفَظْهُمْ مِنْ بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ وَعَنْ أَيْمَانِهِمْ وَعَنْ شَمَائِلِهِمْ وَمِنْ فَوْقِهِمْ وَنَعُوذُ بِكَ أَنْ يُغْتَالُوا مِنْ تَحْتِهِمُ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ هَذَا الدُّعَاءُ وَمِنْكَ الْإِجَابَةُ، وَهَذَا الْجُهْدُ وَعَلَيْكَ التُّكْلَانُ.\nسُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nوَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20339.opus"
         ]
@@ -4280,6 +5530,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا آتَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ رُدَّ الْمُسْلِمِينَ إِلَى دِينِكَ رَدًّا جَمِيلًا اللَّهُمَّ انْصُرِ الْمُجَاهِدِينَ فِي كُلِّ مَكَانٍ.\nاللَّهُمَّ انْصُرْنَا عَلَى أَنْفُسِنَا اللَّهُمَّ اسْتَجِبْ دُعَاءَنَا وَاشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَأَهْلِكْ أَعْدَاءَنَا وَلَا تُخَيِّبْ رَجَاءَنَا، وَاخْتِمْ بِالْبَاقِيَاتِ الصَّالِحَاتِ أَعْمَالَنَا.\nاللَّهُمَّ بَلَّغْنَا مِمَّا يُرْضِيكَ آمَالُنَا اللَّهُمَّ وَلِّ أُمُورَنَا خِيَارَنَا وَلَا تُوَلِّ أُمُورَنَا شِرَارَنَا.\nاللَّهُمَّ أَصْلِحْ أَحْوَالَنَا وَأَلِّفْ بَيْنَ قُلُوبِنَا، وَاخْتِمْ بِالْبَاقِيَاتِ الصَّالِحَاتِ أَعْمَالَنَا وَبِرَحْمَتِكَ الْوَاسِعَةِ عُمَّنَا، وَبِرَحْمَتِكَ الْوَاسِعَةِ عُمَّنَا وَاكْفِنَا شَرَّ مَا أَهَمَّنَا وَغَمَّنَا.\nاللَّهُمَّ عَلَى الْإِيمَانِ الْكَامِلِ وَالْكِتَابِ وَالسُّنَّةِ جَمِيعًا تَوَفَّنَا وَأَنْتَ رَاضٍ عَنَّا يَا كَرِيمُ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْكَرِيمِ لَنَا فِي الدُّنْيَا قَرِينًا، وَفِي الْقَبْرِ مُؤْنِسًا، وَعَلَى الصِّرَاطِ نُورًا، وَفِي الْقِيَامَةِ شَفِيعًا وَإِلَى الْجَنَّةِ رَفِيقًا، وَمِنَ النَّارِ سِتْرًا وَحِجَابًا، وَإِلَى الْخَيْرَاتِ كُلِّهَا دَلِيلًا وَإِمَامًا، بِفَضْلِكَ وَجُودِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ حَلِيمٌ عَظِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ عَافِنَا وَاعْفُ عَنَّا، وَتَقَبَّلْ مِنَّا وَأَقْبِلْنَا، وَتُبْ عَلَيْنَا وَسَامِحْنَا بِفَضْلِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ مَتِّعْنَا بِالنَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ.\nاللَّهُمَّ اجْعَلْنَا مِنَ الَّذِينَ تَجْرِي مِنْ تَحْتِهِمُ الْأَنْهَارُ فِي جَنَّاتِ النَّعِيمِ؛ دَعْوَاهُمْ فِيهَا سُبْحَانَكَ اللَّهُمَّ، وَتَحِيَّتُهُمْ فِيهَا سَلَامٌ، وَآخِرُ دَعْوَاهُمْ أَنِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا.\nفَاغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا.\nأَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ.\nاللَّهُمَّ آنِسْ وَحْشَتَنَا إِذَا صِرْنَا إِلَى مَا صَارُوا إِلَيْهِ، تَحْتَ الْجَنَادِلِ وَالتُّرَابِ، وَحْدَنَا.\nاللَّهُمَّ آمِنَّا يَوْمَ الْفَزَعِ وَالنُّشُورِ.\nاللَّهُمَّ يَمِّنْ كِتَابَنَا، وَيَسِّرْ حِسَابَنَا، وَثَبِّتْنَا عَلَى الصِّرَاطِ.\nاللَّهُمَّ احْشُرْنَا فِي زُمْرَةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَتَحْتَ لِوَائِهِ، وَاسْقِنَا مِنْ حَوْضِهِ شَرْبَةً هَنِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ أَصْلِحْ أَحْوَالَنَا.\nاللَّهُمَّ أَظِلَّنَا تَحْتَ عَرْشِكَ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّكَ.\nاللَّهُمَّ أَصْلِحْ لَنَا دِينَنَا الَّذِي هُوَ عِصْمَةُ أَمْرِنَا، وَأَصْلِحْ لَنَا دُنْيَانَا الَّتِي فِيهَا مَعَاشُنَا، وَأَصْلِحْ لَنَا آخِرَتَنَا الَّتِي إِلَيْهَا مَعَادُنَا، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لَنَا فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لَنَا مِنْ كُلِّ شَرٍّ يَا أَمَانَ الْخَائِفِينَ وَيَا رَجَاءَ الْمُذْنِبِينَ.\nاللَّهُمَّ تَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا وَاجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ إِيمَانًا لَا يَرْتَدُّ، وَنَعِيمًا لَا يَنْفَدُ، وَقُرَّةَ عَيْنٍ لَا تَنْقَطِعُ، وَمُرَافَقَةَ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي أَعْلَى جِنَانِ الْخُلْدِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ.\nاللَّهُمَّ اهْدِ شَبَابَ الْمُسْلِمِينَ، وَرُدَّهُمْ إِلَى دِينِكَ رَدًّا جَمِيلًا، وَاجْعَلْهُمْ هُدَاةً مُهْتَدِينَ، لَا ضَالِّينَ وَلَا مُضِلِّينَ.\nاللَّهُمَّ اهْدِ نِسَاءَ الْمُسْلِمِينَ، وَوَفِّقْهُنَّ لِمَا تُحِبُّ وَتَرْضَى، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20340.opus"
         ]
@@ -4289,6 +5541,8 @@ const adyaData = [
         "text": "اللَّهُمَّ لَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَعَظِيمِ سُلْطَانِكَ.\nلَكَ الْحَمْدُ بِالْإِيمَانِ، وَلَكَ الْحَمْدُ بِالْقُرْآنِ، وَلَكَ الْحَمْدُ أَنْ بَلَّغْتَنَا رَمَضَانَ.\nاللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nإِلَهَنَا وَخَالِقَنَا وَرَازِقَنَا اللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، كَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ ارْحَمْنَا بِالْقُرْآنِ، وَاجْعَلْهُ لَنَا إِمَامًا وَنُورًا وَرَحْمَةً.\nاللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لَنَا حُجَّةً، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ خَيْرَ الْمَسْأَلَةِ، وَخَيْرَ الدُّعَاءِ، وَخَيْرَ النَّجَاحِ، وَخَيْرَ الْعِلْمِ، وَخَيْرَ الْعَمَلِ، وَخَيْرَ الثَّوَابِ، وَخَيْرَ الْحَيَاةِ وَثَبِّتْنَا، وَثَقِّلْ مَوَازِينَنَا، وَحَقِّقْ إِيمَانَنَا، وَارْفَعْ دَرَجَتَنَا، وَتَقَبَّلْ صِيَامَنَا وَصَلَاتَنَا وَقِيَامَنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَنَسْأَلُكَ الْعُلَا مِنَ الْجَنَّةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ إِلَّا قَضَيْتَهَا، يَا أَرْحَمَ الرَّاحِمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20341.opus"
         ]
@@ -4298,6 +5552,8 @@ const adyaData = [
         "text": "سُبْحَانَ الَّذِي تَعَطَّفَ بِالْعِزِّ وَقَالَ بِهِ سُبْحَانَ الَّذِي لَا يَنْبَغِي التَّسْبِيحُ إِلَّا لَهُ سُبْحَانَ ذِي الْفَضْلِ وَالنِّعَمِ سُبْحَانَ ذِي الْمَجْدِ وَالْكَرَمِ سُبْحَانَ ذِي الْجَلَالِ وَالْإِكْرَامِ سُبْحَانَ ذِي الْجَبَرُوتِ سُبْحَانَ ذِي الْمَلَكُوتِ سُبْحَانَ الْحَيِّ الَّذِي لَا يَمُوتُ سُبْحَانَ مَنْ عَزَّ فَارْتَفَعَ وَذَلَّ كُلُّ شَيْءٍ لِعَظَمَتِهِ وَخَضَعَ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ سُبْحَانَ اللَّهِ الْعَظِيمِ سُبْحَانَ اللَّهِ مِدَادَ كَلِمَاتِهِ وَزِنَةَ عَرْشِهِ وَعَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ سُبْحَانَكَ رَبَّنَا مَا عَبَدْنَاكَ حَقَّ عِبَادَتِكَ وَلَا شَكَرْنَاكَ حَقَّ شُكْرِكَ وَلَا قَدَرْنَاكَ حَقَّ قَدْرِكَ لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا، لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ جَهْدِ الْبَلَاءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الْأَعْدَاءِ.\nاللَّهُمَّ يَا مُصَرِّفَ الْقُلُوبِ، اصْرِفْ قُلُوبَنَا إِلَى طَاعَتِكَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ، وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَاحْمِ حَوْزَةَ الدِّينِ، وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُسْتَضْعَفِينَ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ فِي كُلِّ مَكَانٍ، كُنْ لَهُمْ عَوْنًا وَنَصِيرًا وَمُؤَيِّدًا وَظَهِيرًا.\nاللَّهُمَّ إِنَّكَ قُلْتَ وَقَوْلُكَ الْحَقُّ: «أَلَا إِنَّ نَصْرَ اللَّهِ قَرِيبٌ».\nاللَّهُمَّ إِنَّا نَسْأَلُكَ لَهُمْ فَرَجًا عَاجِلًا وَنَصْرًا قَرِيبًا.\nاللَّهُمَّ آمِنَّا فِي أَوْطَانِنَا، وَأَصْلِحْ أَئِمَّتَنَا وَوُلَاةَ أُمُورِنَا، وَوَفِّقْ وَلِيَّ أَمْرِنَا بِتَوْفِيقِكَ، وَأَيِّدْهُ بِتَأْيِيدِكَ، وَكُنْ لَهُ عَوْنًا فِي كُلِّ مَا أَهَمَّهُ، وَاجْمَعْ بِهِ كَلِمَةَ الْأُمَّةِ، وَانْصُرْ بِهِ الْكِتَابَ وَالسُّنَّةَ. وَوَفِّقْهُ وَوَلِيَّ عَهْدِهِ وَأَعْوَانَهُمْ لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَلِكُلِّ مَا فِيهِ عِزٌّ وَنَصْرٌ وَتَمْكِينٌ لِلْإِسْلَامِ وَالْمُسْلِمِينَ.\nاللَّهُمَّ وَفِّقْ حُكَّامَ الْمُسْلِمِينَ لِتَحْكِيمِ شَرْعِكَ وَاتِّبَاعِ سُنَّةِ نَبِيِّكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى الْوَجْهِ الَّذِي يُرْضِيكَ. نَسْتَوْدِعُكَ رِجَالَ أَمْنِنَا وَجُنُودَنَا عَلَى ثُغُورِنَا.\nاللَّهُمَّ احْفَظْهُمْ بِحِفْظِكَ، وَاكْلَأْهُمْ بِرِعَايَتِكَ، وَاحْفَظْهُمْ مِنْ بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ وَعَنْ أَيْمَانِهِمْ وَعَنْ شَمَائِلِهِمْ وَمِنْ فَوْقِهِمْ، وَنَعُوذُ بِكَ أَنْ يُغْتَالُوا مِنْ تَحْتِهِمْ.\nاللَّهُمَّ فَرِّجْ هُمُومَنَا، وَنَفِّسْ كُرُوبَنَا، وَاقْضِ دُيُونَنَا، وَاشْفِ مَرْضَانَا، وَيَسِّرْ عَسِيرَنَا.\nاللَّهُمَّ اغْفِرْ لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ.\nاللَّهُمَّ ارْحَمْنَا إِذَا صِرْنَا إِلَى مَا صَارُوا إِلَيْهِ.\nاللَّهُمَّ إِنَّكَ تَسْمَعُ كَلَامَنَا، وَتَرَى مَكَانَنَا، وَتَعْلَمُ سِرَّنَا وَعَلَانِيَتَنَا، لَا يَخْفَى عَلَيْكَ شَيْءٌ مِنْ أَمْرِنَا. نَحْنُ الْفُقَرَاءُ بَيْنَ يَدَيْكَ، نَحْنُ الْمُقِرُّونَ الْمُعْتَرِفُونَ بِذُنُوبِنَا. زَلَّتْ بِنَا عَنْ سَبِيلِكَ الْأَقْدَامُ، وَغَرِقْنَا فِي لُجَجِ الْمَعَاصِي وَالْآثَامِ. لِمَعْرُوفِكَ تَعَرَّضْنَا، وَلِبَابِكَ طَرَقْنَا، وَمِنْ فَضْلِكَ سَأَلْنَا. وَهَذِهِ نَوَاصِينَا الْخَاطِئَةُ بَيْنَ يَدَيْكَ، وَهَذِهِ أَيْدِينَا لَمْ تُرْفَعْ لِغَيْرِكَ، وَهَذِهِ جِبَاهُنَا لَمْ تَسْجُدْ لِسِوَاكَ. هَا نَحْنُ بِبَابِكَ وَاقِفُونَ، وَلِجَنَّاتِكَ رَاجُونَ، وَمِنْ عَذَابِكَ مُشْفِقُونَ. جِئْنَا بِبَابِكَ مُذْنِبِينَ فَارْحَمْ ضَعْفَنَا، وَجِئْنَا بِبَابِكَ مُسْتَغْفِرِينَ فَاغْفِرْ لَنَا، وَجِئْنَا بِبَابِكَ تَائِبِينَ فَتُبْ عَلَيْنَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ أَنْ تُعْتِقَ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ وَالِدَيْنَا وَأَزْوَاجِنَا وَذُرِّيَّاتِنَا وَأَهْلِينَا وَأَحِبَّائِنَا وَعُلَمَائِنَا وَوُلَاةِ أَمْرِنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا الصِّيَامَ وَالْقِيَامَ وَتِلَاوَةَ الْقُرْآنِ، وَاكْتُبْنَا فِيمَنْ يُوَفَّقُ لِصِيَامِ رَمَضَانَ وَقِيَامِهِ إِيمَانًا وَاحْتِسَابًا، وَمِمَّنْ يُوَفَّقُ لِقِيَامِ لَيْلَةِ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا. إِلَهَنَا وَرَبَّنَا، رَفَعْنَا إِلَيْكَ أَكُفَّ الضَّرَاعَةِ، فَاجْعَلْنَا مِنْ أَهْلِ الْحَوْضِ وَالشَّفَاعَةِ، وَلَا تُخْزِنَا يَوْمَ تَقُومُ السَّاعَةُ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَبِكَ مِنْكَ، لَا نُحْصِي ثَنَاءً عَلَيْكَ.\nأَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ. صَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20342.opus"
         ]
@@ -4307,6 +5563,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ يَا رَحْمَنُ، يَا ذَا الْجَلَالِ وَالْإِكْرَامِ نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ.\nاللَّهُمَّ مَتِّعْنَا بِالنَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ.\nرَبَّنَا تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ، وَاغْفِرْ لَنَا وَارْحَمْنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ وَنَجِّنَا مِنَ الْغَمِّ وَالْهَمِّ وَالْكَرْبِ الْعَظِيمِ وَاجْعَلِ عِبَادَتَنَا خَالِصَةً لِوَجْهِكَ الْكَرِيمِ عَمَلًا بِقَوْلِكَ جَلَّ شَأْنُكَ فَمَنْ كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا.\nاللَّهُمَّ اجْعَلْنَا مِنَ الَّذِينَ إِذَا أَحْسَنُوا اسْتَبْشَرُوا وَإِذَا أَسَاءُوا اسْتَغْفَرُوا لَبَّيْكَ وَسَعْدَيْكَ وَالْخَيْرُ كُلُّهُ فِي يَدَيْكَ وَالشَّرُّ لَيْسَ إِلَيْكَ نَحْنُ مِنْكَ وَإِلَيْكَ تَبَارَكْتَ وَتَعَالَيْتَ نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ لَوْلَا أَنْتَ مَا اهْتَدَيْنَا اللَّهُمَّ يَا مُعْتِقَ الرِّقَابِ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ آبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَأَوْلَادِنَا وَبَنَاتِنَا، وَلِمَنْ كَانَ لَهُ حَقٌّ عَلَيْنَا وَرِقَابَ جَمِيعِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، الْأَحْيَاءِ مِنْهُمْ وَالْأَمْوَاتِ.\nإِنَّكَ يَا مَوْلَانَا سَمِيعٌ قَرِيبٌ مُجِيبُ الدَّعَوَاتِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ زِيَادَةً فِي الدِّينِ وَبَرَكَةً فِي الْعُمُرِ وَبَرَكَةً فِي الرِّزْقِ وَبَرَكَةً فِي الذُّرِّيَّةِ وَبَرَكَةً فِي الْوَالِدَيْنِ وَبَرَكَةً فِي الْأَعْمَالِ الصَّالِحَةِ وَنَسْأَلُكَ تَوْبَةً قَبْلَ الْمَوْتِ وَشَهَادَةً عِنْدَ الْمَوْتِ وَمَغْفِرَةً بَعْدَ الْمَوْتِ وَعَفْوًا عِنْدَ الْحِسَابِ وَأَمَانًا مِنَ الْعَذَابِ وَنَسْأَلُكَ نَصِيبًا مِنَ الْجَنَّةِ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ اشْفِ مَرْضَانَا، اللَّهُمَّ اشْفِ كُلَّ مَرِيضٍ وَعَافِ كُلَّ مُبْتَلًى، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا وَسَائِرَ أَعْمَالِنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20343.opus"
         ]
@@ -4316,6 +5574,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ الْجَنَّةَ هِيَ دَارَنَا وَقَرَارَنَا وَلَا تُسَلِّطْ عَلَيْنَا بِذُنُوبِنَا مَنْ لَا يَخَافُكَ فِينَا وَلَا يَرْحَمُنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ لَكَ الْحَمْدُ بِمَا خَلَقْتَنَا وَلَكَ الْحَمْدُ بِمَا عَلَّمْتَنَا وَلَكَ الْحَمْدُ بِمَا رَزَقْتَنَا وَلَكَ الْحَمْدُ بِمَا هَدَيْتَنَا وَلَكَ الْحَمْدُ بِمَا عَافَيْتَنَا لَكَ الْحَمْدُ بِالْإِسْلَامِ لَكَ الْحَمْدُ بِالْإِيمَانِ لَكَ الْحَمْدُ بِالْقُرْآنِ لَكَ الْحَمْدُ بِأَنْ بَلَّغْتَنَا رَمَضَانَ.\nاللَّهُمَّ وَفِّقْنَا لِصِيَامِ رَمَضَانَ وَقِيَامِهِ وَأَعِنَّا فِيهِ عَلَى الصِّيَامِ وَالْقِيَامِ وَوَفِّقْنَا لِقِيَامِ لَيْلَةِ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا.\nاللَّهُمَّ اكْتُبْنَا فِيهِ مِنْ عِبَادِكَ الْمَقْبُولِينَ وَلَا تَجْعَلْنَا فِيهِ مِنْ عِبَادِكَ الْمَرْدُودِينَ الْخَاسِرِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ عَبْدُكَ وَرَسُولُكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَنَعُوذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَكَ مِنْهُ عَبْدُكَ وَرَسُولُكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.\nاللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ فَرِّجْ هَمَّ الْمَهْمُومِينَ، وَنَفِّسْ كَرْبَ الْمَكْرُوبِينَ وَاقْضِ الدَّيْنَ عَنِ الْمَدِينِينَ وَاشْفِ مَرْضَانَا وَمَرْضَى الْمُسْلِمِينَ، وَارْحَمْ مَوْتَانَا وَمَوْتَى الْمُسْلِمِينَ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَاحْمِ حَوْزَةَ الدِّينِ، اللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَاحْمِ حَوْزَةَ الدِّينِ وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ احْفَظْ عَلَى هَذِهِ الْبِلَادِ عَقِيدَتَهَا وَأَمْنَهَا وَرَخَاءَهَا وَاسْتِقْرَارِهَا وَعُلَمَاءَهَا وَوُلَاةَ أَمْرِهَا.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا خَادِمَ الْحَرَمَيْنِ الشَّرِيفَيْنِ بِتَوْفِيقِكَ وَأَيِّدْهُ بِتَأْيِيدِكَ، وَانْصُرْ بِهِ دِينَكَ وَوَفِّقْهُ وَوَلِيَّ عَهْدِهِ، وَأَعْوَانَهُمْ لِكُلِّ مَا تُحِبُّ وَتَرْضَى وَلِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ وَلِكُلِّ مَا فِيهِ عِزٌّ وَنَصْرٌ وَتَمْكِينٌ لِلْإِسْلَامِ وَالْمُسْلِمِينَ.\nاللَّهُمَّ احْفَظْ جُنُودَنَا عَلَى ثُغُورِنَا بِعَيْنِكَ الَّتِي لَا تَنَامُ وَبِرُكْنِكَ الَّذِي لَا يُضَامُ، وَأَعِدْهُمْ إِلَى أَهْلِيهِمْ سَالِمِينَ غَانِمِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ وَمُعَافَاتِكَ مِنْ عُقُوبَتِكَ وَبِكَ مِنْكَ لَا نُحْصِي ثَنَاءً عَلَيْكَ.\nأَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20344.opus"
         ]
@@ -4325,6 +5585,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا آتَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nيَا اللَّهُ، يَا صَمَدُ، يَا مَنْ لَمْ يَلِدْ وَلَمْ يُولَدْ اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا، اللَّهُمَّ تَقَبَّلْ صِيَامَنَا.\nاللَّهُمَّ تَقَبَّلْ صَلَاتَنَا وَسُجُودَنَا وَرُكُوعَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِنَا إِلَّا قَضَيْتَهَا.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20345.opus"
         ]
@@ -4334,6 +5596,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ، نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا. فَاعْفُ عَنَّا يَا كَرِيمُ، وَاعْفُ عَنَّا يَا رَحِيمُ، وَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا، وَتَقَبَّلْ دُعَاءَنَا وَسُجُودَنَا وَرُكُوعَنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَنَسْأَلُكَ الْعُلَا مِنَ الْجَنَّةِ. اللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، وَنَعُوذُ بِكَ مِنَ النَّارِ وَمِنْ خِزْيِ النَّارِ. اللَّهُمَّ أَجِرْنَا مِنَ النَّارِ، وَأَجِرْنَا مِنْ خِزْيِ النَّارِ، بِرَحْمَتِكَ يَا رَبَّنَا، يَا غَفُورُ يَا رَحِيمُ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا. وَنَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ عِيشَةً نَقِيَّةً، وَمِيتَةً سَوِيَّةً، وَمَرَدًّا غَيْرَ مُخْزٍ وَلَا فَاضِحٍ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ يَوْمِ السُّوءِ، وَمِنْ لَيْلَةِ السُّوءِ، وَمِنْ سَاعَةِ السُّوءِ، وَمِنْ صَاحِبِ السُّوءِ، وَمِنْ جَارِ السُّوءِ فِي دَارِ الْمُقَامَةِ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ حُبِّ السُّمْعَةِ وَالرِّيَاءِ. اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَنَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَنَعُوذُ بِكَ مِنَ الْجُبْنِ وَالْبُخْلِ، وَنَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ وَقَهْرِ الرِّجَالِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا عَبِيدُكَ، أَبْنَاءُ عَبِيدِكَ، وَأَبْنَاءُ إِمَائِكَ، نَوَاصِينَا بِيَدِكَ، مَاضٍ فِينَا حُكْمُكَ، عَدْلٌ فِينَا قَضَاؤُكَ. نَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لِجَمِيعِ مَوْتَى الْمُسْلِمِينَ، الَّذِينَ شَهِدُوا لَكَ بِالْوَحْدَانِيَّةِ، وَلِنَبِيِّكَ بِالرِّسَالَةِ، وَمَاتُوا عَلَى ذَلِكَ. اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الذُّنُوبِ وَالْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ، وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20346.opus"
         ]
@@ -4343,6 +5607,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِرَحْمَتِكَ، وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ عَبْدُكَ وَرَسُولُكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَنَعُوذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَكَ مِنْهُ عَبْدُكَ وَرَسُولُكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.\nاللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ يَا مُثَبِّتَ الْقُلُوبِ، ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ وَنَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَدَمِّرْ أَعْدَاءَكَ أَعْدَاءَ الدِّينِ.\nاللَّهُمَّ أَبْرِمْ لِهَذِهِ الْأُمَّةِ أَمْرًا رَاشِدًا يَعِزُّ فِيهِ أَهْلُ الطَّاعَةِ وَيُذَلُّ فِيهِ أَهْلُ الْمَعْصِيَةِ.\nاللَّهُمَّ اكْشِفِ الْغُمَّةَ عَنْ هَذِهِ الْأُمَّةِ يَا ذَا الْفَضْلِ وَالْمِنَّةَ.\nاللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُسْتَضْعَفِينَ وَالْمُشَرَّدِينَ وَاللَّاجِئِينَ فِي كُلِّ مَكَانٍ فِي بِلَادِ الشَّامِ وَفِي بُورْمَا وَفِي كُلِّ مَكَانٍ.\nاللَّهُمَّ أَنْزِلْ عَلَيْهِمْ مِنَ النَّصْرِ وَالتَّمْكِينِ أَضْعَافَ أَضْعَافِ مَا نَزَلَ عَلَيْهِمْ مِنَ الْبَلَاءِ.\nاللَّهُمَّ كُنْ لَهُمْ عَوْنًا وَنَصِيرًا وَمُؤَيِّدًا وَظَهِيرًا اللَّهُمَّ آمِنَّا فِي أَوْطَانِنَا، وَأَصْلِحْ أَئِمَّتَنَا وَوُلَاةَ أُمُورِنَا وَاجْعَلْ هَذَا الْبَلَدَ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ مَنْ أَرَادَنَا وَأَرَادَ بِلَادَنَا بِلَادَ الْحَرَمَيْنِ وَبِلَادَ الْمُسْلِمِينَ بِسُوءٍ أَوْ فِتْنَةٍ أَوْ تَفْجِيرٍ أَوْ تَكْفِيرٍ أَوْ تَشْوِيهٍ فَرُدَّ كَيْدَهُ فِي نَحْرِهِ وَاجْعَلِ كَيْدَهُ تَدْمِيرَهُ يَا قَوِيُّ يَا عَزِيزُ، وَأَرِنَا فِيهِ عَجَائِبَ قُدْرَتِكَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا بِتَوْفِيقِكَ وَأَيِّدْهُ بِتَأْيِيدِكَ، وَكُنْ لَهُ عَوْنًا فِي كُلِّ مَا أَهَمَّهُ، وَاجْمَعْ بِهِ كَلِمَةَ الْأُمَّةِ، وَانْصُرْ بِهِ الْكِتَابَ وَالسُّنَّةَ يَا ذَا الْفَضْلِ وَالْمِنَّةَ وَوَفِّقْهُ وَنَائِبَيْهِ وَأَعْوَانِهِ لِكُلِّ مَا تُحِبُّ وَتَرْضَى وَلِكُلِّ مَا فِيهِ صَلَاحٌ وَعِزٌّ وَنَصْرٌ وَتَمْكِينٌ لِلْإِسْلَامِ وَالْمُسْلِمِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُرَابِطِينَ عَلَى ثُغُورِنَا، وَاحْفَظْهُمْ بِحِفْظِكَ، وَاكْلَأْهُمْ بِرِعَايَتِكَ، وَكُنْ لَهُمْ عَوْنًا وَنَصِيرًا وَمُؤَيِّدًا وَظَهِيرًا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ فَرِّجْ هَمَّ الْمَهْمُومِينَ، وَنَفِّسْ كَرْبَ الْمَكْرُوبِينَ وَاقْضِ الدَّيْنَ عَنِ الْمَدِينِينَ وَاشْفِ مَرْضَانَا وَمَرْضَى الْمُسْلِمِينَ.\nاللَّهُمَّ ارْحَمْ مَوْتَانَا وَمَوْتَى الْمُسْلِمِينَ، وَاخْصُصْ مِنْهُمُ الْآبَاءَ وَالْأُمَّهَاتِ إِلَهَنَا وَرَبُّنَا هَدَأَتِ الْعُيُونُ وَهَجَعَتِ الْجُفُونُ وَغَارَتِ النُّجُومُ وَأَنْتَ حَيُّ قَيُّومُ هَذِهِ أَيْدِينَا لَمْ تُرْفَعْ لِغَيْرِكَ وَهَذِهِ جِبَاهُنَا لَمْ تَسْجُدْ لِسِوَاكَ نَطْرُقُ بَابَكَ وَنَسْتَمْطِرُ رَحْمَتَكَ هَا نَحْنُ بِبَابِكَ وَاقِفُونَ وَلِجَنَّاتِكَ رَاجُونَ، وَلِجَنَّاتِكَ رَاجُونَ وَمِنْ عَذَابِكَ مُشْفِقُونَ إِلَهَنَا وَرَبُّنَا جِئْنَا بِبَابِكَ مُذْنِبِينَ فَارْحَمْ ضَعْفَنَا وَجِئْنَا بِبَابِكَ تَائِبِينَ فَتُبْ عَلَيْنَا وَجِئْنَا بِبَابِكَ مُسْتَغْفِرِينَ فَاغْفِرْ لَنَا.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ جَوَادٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ اكْتُبْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَاخْتِمْ لَنَا شَهْرَ رَمَضَانَ بِغُفْرَانِكَ وَبِالْعِتْقِ مِنْ نِيرَانِكَ وَاكْتُبْنَا فِيهِ مَنْ صَامَهُ وَقَامَهُ وَقَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا وَاكْتُبْنَا فِيهِ مِنْ عِبَادِكَ الْمَقْبُولِينَ وَلَا تَجْعَلْنَا فِيهِ مِنْ عِبَادِكَ الْمَرْدُودِينَ الْخَاسِرِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ أَعِدْ عَلَيْنَا رَمَضَانَ أَعْوَامًا عَدِيدَةً وَأَزْمِنَةً مَدِيدَةً فِي حَيَاةٍ رَغِيدَةٍ.\nاللَّهُمَّ إِنْ كَانَ فِي سَابِقِ عِلْمِكَ أَنْ تَجْمَعَنَا فِي مِثْلِ هَذَا الشَّهْرِ فَبَارِكْ لَنَا فِيهِ وَإِنْ قَضَيْتَ بِقَطْعِ آجَالِنَا، وَإِنْ قَضَيْتَ بِقَطْعِ آجَالِنَا فَأَحْسِنِ الْخِلَافَةَ عَلَى بَاقِينَا وَاجْعَلِ الْمَوْعِدَ جَنَّاتِ النَّعِيمِ، وَاجْعَلِ الْمَوْعِدَ جَنَّاتِ النَّعِيمِ إِلَهَنَا هَذَا الدُّعَاءُ وَمِنْكَ الْإِجَابَةُ، وَهَذَا الْجُهْدُ، وَهَذَا الْجُهْدُ وَعَلَيْكَ التُّكْلَانُ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.\nاللَّهُمَّ إِنَّا نَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ وَبِكَ مِنْكَ لَا نُحْصِي ثَنَاءً عَلَيْكَ.\nأَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20347.opus"
         ]
@@ -4352,6 +5618,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ حَمْدًا يُوَافِي نِعَمَهُ وَيُكَافِئُ مَزِيدَهُ.\nاللَّهُمَّ لَكَ الْحَمْدُ بِالْإِسْلَامِ، وَلَكَ الْحَمْدُ بِالْإِيمَانِ، وَلَكَ الْحَمْدُ بِالْقُرْآنِ، وَلَكَ الْحَمْدُ أَنْ بَلَّغْتَنَا رَمَضَانَ.\nاللَّهُمَّ أَصْلِحْ قُلُوبَنَا وَأَزِلْ عُيُوبَنَا وَتَوَلَّنَا بِالْحُسْنَى وَزَيِّنَّا بِالتَّقْوَى، وَاجْمَعْ لَنَا خَيْرَ الْآخِرَةِ وَالْأُولَى وَارْزُقْنَا طَاعَتَكَ يَا رَبَّنَا.\nاللَّهُمَّ يَسِّرْنَا لِلْيُسْرَى وَجَنِّبْنَا الْعُسْرَى وَأَعِذْنَا مِنْ شُرُورِ أَنْفُسِنَا وَسَيِّئَاتِ أَعْمَالِنَا بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، وَأَعِذْنَا مِنْ عَذَابِ النَّارِ وَعَذَابِ الْقَبْرِ وَفِتْنَةِ الْمَحْيَا وَالْمَمَاتِ وَفِتْنَةِ الْمَسِيحِ الدَّجَّالِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدِّينِ وَالدُّنْيَا وَالْآخِرَةِ، وَاجْمَعْ بَيْنَنَا وَبَيْنَ أَحْبَابِنَا فِي دَارِ كَرَامَتِكَ بِفَضْلِكَ وَرَحْمَتِكَ، وَاجْمَعْ بَيْنَنَا وَبَيْنَ أَحْبَابِنَا فِي دَارِ كَرَامَتِكَ بِفَضْلِكَ وَرَحْمَتِكَ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ، بِرَحْمَتِكَ يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ إِنَّا عَبِيدُكَ بَنُو عَبِيدُكَ بَنُو إِمَائِكَ، نَوَاصِينَا بِيَدِكَ، مَاضٍ فِينَا حُكْمُكَ، عَدْلٌ فِينَا قَضَاؤُكَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ، سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا.\nاللَّهُمَّ ذَكِّرْنَا مِنْهُ مَا نَسِينَا، وَعَلِّمْنَا مِنْهُ مَا جَهِلْنَا، وَارْزُقْنَا تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لَنَا حُجَّةً، يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِنَا بِشِفَائِكَ، اللَّهُمَّ اشْفِنَا بِشِفَائِكَ، وَدَاوِنَا بِدَوَائِكَ، وَأَغْنِنَا بِفَضْلِكَ عَمَّنْ سِوَاكَ.\nلَا إِلَهَ إِلَّا اللَّهُ الْمَلِكُ الْحَقُّ الْمُبِينُ مُحَمَّدٍ رَسُولُ اللَّهِ، الصَّادِقُ الْوَعْدِ الْأَمِينُ.\nاللَّهُمَّ ارْزُقْنَا شَفَاعَتَهُ، وَأَوْرِدْنَا حَوْضَهُ، وَاسْقِنَا مِنْ يَدِهِ الشَّرِيفَةِ شَرْبَةً هَنِيئَةً مَرِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا.\nاللَّهُمَّ كَمَا آمَنَّا بِهِ وَلَمْ نَرَهُ، فَلَا تُفَرِّقْ بَيْنَنَا وَبَيْنَهُ حَتَّى تُدْخِلَنَا مُدْخَلَهُ، اللَّهُمَّ كَمَا آمَنَّا بِهِ وَلَمْ نَرَهُ، فَلَا تُفَرِّقْ بَيْنَنَا وَبَيْنَهُ حَتَّى تُدْخِلَنَا مُدْخَلَهُ.\nاللَّهُمَّ اجْزِهِ عَنَّا خَيْرَ مَا جَزَيْتَ بِهِ نَبِيًّا عَنْ قَوْمِهِ، وَرَسُولًا عَنْ أُمَّتِهِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ، مَا لَنَا سِوَاكَ نَرْجُوهُ مَا لَنَا سِوَاكَ نَدْعُوهُ، فَاسْتَجِبْ لَنَا دُعَاءَنَا كَمَا وَعَدْتَنَا.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nإِلَهَنَا وَخَالِقَنَا وَرَازِقَنَا، اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، وَمِنَّا الشَّبَابُ، وَمِنَّا الْأَطْفَالُ، وَمِنَّا الشُّيُوخُ، وَمِنَّا النِّسَاءُ.\nدَعَوْنَاكَ دُعَاءً وَاحِدًا وَسُؤَالًا وَاحِدًا وَرَجَاءً وَاحِدًا.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20348.opus"
         ]
@@ -4361,6 +5629,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ أَنْتَ رَبُّنَا لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنَا وَنَحْنُ عَبِيدُكَ وَنَحْنُ عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْنَا نَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْنَا وَنَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيْنَا وَنَبُوءُ بِذُنُوبِنَا فَاغْفِرْ لَنَا فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ، نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ تَوْبَةَ عَبْدٍ ظَالِمٍ لِنَفْسِهِ، لَا يَمْلِكُ لِنَفْسِهِ ضَرًّا وَلَا نَفْعًا، وَلَا مَوْتًا وَلَا حَيَاةً وَلَا نُشُورًا تُبْنَا إِلَيْكَ يَا اللَّهُ، وَنَدِمْنَا عَلَى مَا فَعَلْنَا وَعَزَمْنَا عَزْمًا أَكِيدًا عَلَى أَنَّنَا لَا نَعْصِيكَ أَبَدًا وَبَرِّئْنَا مِنْ كُلِّ دِينٍ يُخَالِفُ دِينَ الْإِسْلَامِ وَنَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ وَأَنْ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ.\nاللَّهُمَّ يَا مُجِيبَ السَّائِلِينَ يَا خَيْرَ الْمَسْؤُولِينَ يَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ، يَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ نَسْأَلُكَ يَا رَبَّنَا، التَّوْبَةَ الْكَامِلَةَ وَالْمَغْفِرَةَ الشَّامِلَةَ وَالْأَرْزَاقَ الْوَاسِعَةَ وَالْمَحَبَّةَ الْجَامِعَةَ وَالشَّفَاعَةَ الْقَائِمَةَ وَالدَّعْوَةَ الْمُسْتَجَابَةَ وَالْخُلَّةَ الصَّافِيَةَ وَفُكَّ وِثَاقِنَا مِنَ الْمَعْصِيَةِ نَسْأَلُكَ التَّوْبَةَ وَدَوَامَهَا وَنَعُوذُ بِكَ مِنَ الْمَعْصِيَةِ وَأَسْبَابِهَا نَسْأَلُكَ يَا رَبَّنَا، أَنْ تَجْعَلَ آخِرَ كَلَامِنَا مِنَ الدُّنْيَا لَا إِلَهَ إِلَّا اللَّهُ، لَا إِلَهَ إِلَّا اللَّهُ مُوقِنِينَ بِهَا وَلُطْفًا بِنَا يَا رَبَّنَا، لُطْفِ الْحَبِيبِ فِي الشِّدَّةِ وَنُزُولِهَا وَنَسْأَلُكَ يَا رَبَّنَا، مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ وَلَا خَطَرَ عَلَى قَلْبِ بَشَرٍ يَا مَنْ، يُجِيرُ وَلَا يُجَارُ عَلَيْهِ أَجِرْنَا مِنَ النَّارِ وَمِنْ خِزْيِ النَّارِ، أَجِرْنَا مِنَ النَّارِ وَمِنْ خِزْيِ النَّارِ وَمِنْ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى النَّارِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ ارْفَعْ عَنَّا مِنَ الْبَلَاءِ مَا نَعْلَمُ وَمَا لَا نَعْلَمُ وَمَا أَنْتَ بِهِ أَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ يَا صَاحِبَ كُلِّ نَجْوَى يَا مُنْتَهَى كُلِّ شَكْوَى نَشْكُو إِلَيْكَ يَا رَبَّنَا، ضَعْفَنَا وَقِلَّةَ حِيلَتِنَا وَهَوَانَنَا عَلَى النَّاسِ يَا رَبَّ الْمُسْتَضْعَفِينَ يَا رَاحِمَ الضُّعَفَاءِ وَالْمَسَاكِينِ إِلَى مَنْ تَكِلُنَا إِلَى أَنْفُسِنَا لِنَهْلِكَ أَمْ إِلَى النَّاسِ فَنَكُونَ مِنَ الْمُعْدَمِينَ إِنْ كَانَتْ رَحْمَتُكَ وَقْفًا عَلَى الْمُحْسِنِينَ، فَمَنْ يَكُونُ لِلْمُسِيئِينَ إِلَّا أَنْتَ يَا رَبَّ الْعَالَمِينَ، وَإِنْ كُنْتَ لَا تَتَقَبَّلُ إِلَّا مِنْ عِبَادِكَ الْمُتَّقِينَ، فَمَنْ يَكُونُ لِلتَّائِبِينَ، فَمَنْ يَكُونُ لِلتَّائِبِينَ إِلَّا أَنْتَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تُبْ عَلَيْنَا لِنَتُوبَ لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنَّا كُنَّا مِنَ الظَّالِمِينَ.\nرَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا، وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ.\nاللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِنَا، وَاخْتِمْ بِالْبَاقِيَاتِ الصَّالِحَاتِ أَعْمَالَنَا وَاجْعَلِ بِلَادَنَا آمِنَةً مُطْمَئِنَّةً سَخَاءً رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَدَمِّرْ أَعْدَاءَ الدِّينِ، وَانْصُرْ عِبَادَكَ الْمُوَحِّدِينَ، وَانْصُرْ عِبَادَكَ الْمُوَحِّدِينَ فِي كُلِّ مَكَانٍ.\nاللَّهُمَّ أَغْنِنَا بِحَلَالِكَ عَنْ حَرَامِكَ وَبِطَاعَتِكَ عَنْ مَعْصِيَتِكَ وَبِفَضْلِكَ وَجُودِكَ وَكَرَمِكَ عَمَّنْ سِوَاكَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20349.opus"
         ]
@@ -4370,6 +5640,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا؛ فَاغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا. إِنَّكَ أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ.\nاللَّهُمَّ مَتِّعْنَا بِالنَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ. اللَّهُمَّ اجْعَلْنَا مِنَ الَّذِينَ تَجْرِي مِنْ تَحْتِهِمُ الْأَنْهَارُ فِي جَنَّاتِ النَّعِيمِ؛ دَعْوَاهُمْ فِيهَا سُبْحَانَكَ اللَّهُمَّ، وَتَحِيَّتُهُمْ فِيهَا سَلَامٌ، وَآخِرُ دَعْوَاهُمْ أَنِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nاللَّهُمَّ ثَبِّتْنَا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ، اللَّهُمَّ ثَبِّتْنَا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ. اللَّهُمَّ ثَقِّلْ مَوَازِينَنَا، وَارْفَعْ دَرَجَاتِنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَحَقِّقْ إِيمَانَنَا، وَتَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا وَدُعَاءَنَا، وَنَسْأَلُكَ الْعُلَا مِنَ الْجَنَّةِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ لَنَا فِي الدُّنْيَا قَرِينًا، وَفِي الْقَبْرِ مُؤْنِسًا، وَعَلَى الصِّرَاطِ نُورًا، وَفِي الْقِيَامَةِ شَفِيعًا، وَفِي الْجَنَّةِ رَفِيقًا، وَمِنَ النَّارِ سِتْرًا وَحِجَابًا، وَإِلَى الْخَيْرَاتِ كُلِّهَا دَلِيلًا وَإِمَامًا، بِفَضْلِكَ وَكَرَمِكَ يَا أَكْرَمَ الْأَكْرَمِينَ. اللَّهُمَّ اجْعَلْهُ حُجَّةً لَنَا لَا عَلَيْنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ يَا صَاحِبَ كُلِّ نَجْوَى، وَيَا مُنْتَهَى كُلِّ شَكْوَى، يَا رَبَّ الْمُسْلِمِينَ، نَشْكُو إِلَيْكَ حَالَ الْمُسْلِمِينَ فِي كُلِّ مَكَانٍ، وَنَشْكُو إِلَيْكَ بَثَّنَا وَحُزْنَنَا وَمَا أَهَمَّنَا؛ فَلَا تَكِلْنَا يَا رَبَّنَا إِلَى مَنْ لَا يَخَافُكَ وَلَا يَرْحَمُنَا بِذُنُوبِنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَجِبْ دَعْوَتَنَا، وَاقْبَلْ تَوْبَتَنَا، وَسَدِّدْ أَلْسِنَتَنَا، وَارْحَمْ فِي الدُّنْيَا غُرْبَتَنَا، وَفِي الْقُبُورِ وَحْشَتَنَا، وَثَبِّتْ تَحْتَ التُّرَابِ حُجَّتَنَا؛ فَأَنْتَ قُلْتَ وَقَوْلُكَ الْحَقُّ: «يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ». وَارْحَمْ مَوْقِفَنَا غَدًا عُرَاةً بَيْنَ يَدَيْكَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ يَا صَاحِبَ كُلِّ نَجْوَى، وَيَا مُنْتَهَى كُلِّ شَكْوَى، إِنَّا ضُعَفَاءُ فَقَوِّنَا، أَذِلَّاءُ فَأَعِزَّنَا، مَغْلُوبُونَ فَانْصُرْنَا، مُذْنِبُونَ فَاغْفِرْ لَنَا، مُقَصِّرُونَ فَاعْفُ عَنَّا، مُتَفَرِّقُونَ فَاجْمَعْنَا، مُخْتَلِفُونَ فَوَحِّدْنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَعْطِنَا وَلَا تَحْرِمْنَا، وَأَكْرِمْنَا وَلَا تُهِنَّا، وَأَعِنَّا وَلَا تُعِنْ عَلَيْنَا، وَانْصُرْنَا وَلَا تَنْصُرْ عَلَيْنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِنَا بِشِفَائِكَ، وَدَاوِنَا بِدَوَائِكَ، وَأَغْنِنَا بِفَضْلِكَ عَمَّنْ سِوَاكَ. لَا إِلَهَ إِلَّا اللَّهُ، لَا إِلَهَ إِلَّا اللَّهُ، مُحَمَّدٌ رَسُولُ اللَّهِ.\nاللَّهُمَّ ارْزُقْنَا شَفَاعَتَهُ، وَأَوْرِدْنَا حَوْضَهُ، وَأَوْرِدْنَا حَوْضَهُ، وَاسْقِنَا مِنْ يَدِهِ الشَّرِيفَةِ شَرْبَةً هَنِيئَةً لَا نَظْمَأُ بَعْدَهَا أَبَدًا. اللَّهُمَّ كَمَا آمَنَّا بِهِ وَلَمْ نَرَهُ، فَلَا تُفَرِّقْ بَيْنَنَا وَبَيْنَهُ حَتَّى تُدْخِلَنَا مُدْخَلَهُ. اللَّهُمَّ اجْزِهِ عَنَّا خَيْرَ مَا جَزَيْتَ نَبِيًّا عَنْ قَوْمِهِ، وَرَسُولًا عَنْ أُمَّتِهِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nمَا لَنَا سِوَاكَ نَرْجُوهُ، وَمَا لَنَا سِوَاكَ نَدْعُوهُ؛ فَاسْتَجِبْ لَنَا دُعَاءَنَا كَمَا وَعَدْتَنَا.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، إِلَهَنَا، يَا أَكْرَمَ الْأَكْرَمِينَ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ، وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20350.opus"
         ]
@@ -4379,6 +5651,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا.\nوَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا.\nوَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا.\nوَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nيَا اللَّهُ، يَا صَمَدُ، يَا مَنْ لَمْ يَلِدْ وَلَمْ يُولَدْ اجْعَلْنَا مِنْ عُتَقَاءِ شَهْرِ رَمَضَانَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، اللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا.\nكَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، كَمَا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ تَقَبَّلْ صِيَامَنَا، اللَّهُمَّ تَقَبَّلْ صِيَامَنَا.\nاللَّهُمَّ تَقَبَّلْ تَرَاوِيحَنَا اللَّهُمَّ تَقَبَّلْ خُشُوعَنَا وَرُكُوعَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20351.opus"
         ]
@@ -4388,6 +5662,8 @@ const adyaData = [
         "text": "اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ وَمِلْءَ مَا بَيْنَهُمَا وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ، أَهْلَ الثَّنَاءِ وَالْمَجْدِ، أَحَقُّ مَا قَالَ الْعَبْدُ وَكُلُّنَا لَكَ عَبْدٌ.\nاللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ.\nاللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ اللَّهُمَّ لَكَ أَسْلَمْنَا، وَبِكَ آمَنَّا، وَعَلَيْكَ تَوَكَّلْنَا، وَإِلَيْكَ أَنَبْنَا، وَبِكَ خَاصَمْنَا، وَإِلَيْكَ حَاكَمْنَا فَاغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِنَا وَدُنْيَانَا وَأَهْلِينَا وَأَمْوَالِنَا.\nاللَّهُمَّ اسْتُرْ عَوْرَاتِنَا وَآمِنْ رَوْعَاتِنَا، وَاحْفَظْنَا مِنْ بَيْنِ أَيْدِينَا، وَمِنْ خَلْفِنَا، وَعَنْ أَيْمَانِنَا، وَعَنْ شَمَائِلِنَا، وَمِنْ فَوْقِنَا، وَنَعُوذُ بِعَظَمَتِكَ أَنْ نُغْتَالَ مِنْ تَحْتِنَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ، وَنَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ مَا عَلِمْنَا مِنْهُ وَمَا لَمْ نَعْلَمْ.\nاللَّهُمَّ ثَبِّتْ قُلُوبَنَا عَلَى دِينِكَ، وَطَهِّرْ أَعْمَالَنَا مِنَ الرِّيَاءِ وَقُلُوبَنَا مِنَ النِّفَاقِ وَأَلْسِنَتَنَا مِنَ الْكَذِبِ وَأَعْيُنَنَا مِنَ الْخِيَانَةِ فَإِنَّكَ تَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ.\nرَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا.\nاللَّهُمَّ أَصْلِحْ أَوْلَادَنَا وَشَبَابَنَا وَفَتَيَاتِنَا وَنِسَاءَنَا وَاجْعَلْنَا، وَإِيَّاهُمْ هُدَاةً مُهْتَدِينَ غَيْرِ ضَالِّينَ وَلَا مُضِلِّينَ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ وَاحْمِ حَوْزَةَ الدِّينِ آمِنًا مُطْمَئِنًّا رَخَاءً، وَسَائِرَ بِلَادِ الْمُسْلِمِينَ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا خَادِمَ الْحَرَمَيْنِ الشَّرِيفَيْنِ بِتَوْفِيقِكَ وَأَيِّدْهُ بِتَأْيِيدِكَ، وَانْصُرْ بِهِ دِينَكَ، وَكُنْ لَهُ عَوْنًا فِي كُلِّ مَا أَهَمَّهُ، وَاجْمَعْ بِهِ كَلِمَةَ الْأُمَّةِ، وَانْصُرْ بِهِ الْكِتَابَ وَالسُّنَّةَ وَوَفِّقْهُ وَنَائِبَهُ، وَأَعْوَانَهُمْ لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَاجْزِهِمْ عَنَّا وَعَنِ الْمُسْلِمِينَ خَيْرَ الْجَزَاءِ.\nاللَّهُمَّ احْفَظْ رِجَالَ أَمْنِنَا وَجُنُودَنَا الْمُرَابِطِينَ عَلَى ثُغُورِنَا بِعَيْنِكَ الَّتِي لَا تَنَامُ وَبِرُكْنِكَ الَّذِي لَا يُضَامُ.\nاللَّهُمَّ اكْشِفِ الْغُمَّةَ عَنْ هَذِهِ الْأُمَّةِ اللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ.\nاللَّهُمَّ اضْرِبِ الظَّالِمِينَ بِالظَّالِمِينَ، وَأَخْرِجِ الْمُسْلِمِينَ مِنْ بَيْنِهِمْ سَالِمِينَ أَنْقِذْ الْمَسْجِدَ الْأَقْصَى مِنْ بَرَاثِنِ الْيَهُودِ وَالْمُشْرِكِينَ وَاجْعَلْهُ شَامِخًا عَزِيزًا إِلَى يَوْمِ الدِّينِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ يَا فَارِجَ الْهَمِّ، يَا كَاشِفَ الْغَمِّ، يَا رَحْمَنُ الدُّنْيَا وَالْآخِرَةِ وَرَحِيمَهُمَا نَسْأَلُكَ رَحْمَةً مِنْ عِنْدِكَ تُغْنِينَا عَنْ رَحْمَةِ مَنْ سِوَاكَ يَا حَيُّ يَا قَيُّومُ، أَصْلِحْ لَنَا شَأْنَنَا كُلَّهُ وَلَا تَكِلْنَا إِلَى أَنْفُسِنَا طَرْفَةَ عَيْنٍ.\nاللَّهُمَّ فَرِّجْ هُمُومَنَا وَنَفِّسْ كُرُوبَنَا وَاقْضِ دُيُونَنَا وَاشْفِ مَرْضَانَا وَفُكَّ أَسْرَانَا، وَارْحَمْ مَوْتَانَا، وَاخْصُصْ مِنْهُمُ الْآبَاءَ وَالْأُمَّهَاتِ هَدَأَتِ الْعُيُونُ وَهَجَعَتِ الْجُفُونُ وَغَارَتِ النُّجُومُ وَأَنْتَ حَيُّ قَيُّومُ لَا إِلَهَ إِلَّا اللَّهُ، عَدَدَ مَا مَشَى فَوْقَ السَّمَاوَاتِ وَالْأَرَضِينَ وَدَرَجَ الَّذِي بِيَدِهِ مَفَاتِيحُ الْفَرَجِ يَا فَرَجَنَا، إِذَا أُغْلِقَتِ الْأَبْوَابُ يَا إِلَهَنَا، وَيَا رَبَّنَا وَيَا سَيِّدِنَا وَيَا خَالِقَنَا نَسْأَلُكَ فِي هَذِهِ السَّاعَةِ الْمُبَارَكَةِ زَلَّتْ بِنَا عَنْ سَبِيلِكَ الْأَقْدَامُ وَغَرِقْنَا فِي لُجَجِ الْمَعَاصِي وَالْآثَامِ لِمَعْرُوفِكَ تَعَرَّضْنَا وَلِبَابِكَ طَرَقْنَا جِئْنَا بِبَابِكَ وَاقِفِينَ فَارْحَمْ ضَعْفَنَا وَجِئْنَا بِبَابِكَ مُسْتَغْفِرِينَ فَاغْفِرْ لَنَا وَجِئْنَا بِبَابِكَ تَائِبِينَ فَتُبْ عَلَيْنَا يَا مَنْ، أَظْهَرَ الْجَمِيلَ وَسَتَرَ الْقَبِيحَ يَا مَنْ لَا يَأْخُذُ بِالْجَرِيرَةِ وَلَا يَهْتِكُ السِّتْرَ يَا حَسَنَ التَّجَاوُزِ يَا وَاسِعَ الْمَغْفِرَةِ.\nاللَّهُمَّ أَعْتِقْ رِقَابَنَا مِنَ النَّارِ وَوَالِدِينَا وَأَزْوَاجِنَا وَذُرِّيَّاتِنَا وَأَحْبَابَنَا وَعُلَمَائِنَا وَوُلَاةَ أَمْرِنَا، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ وَنَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ.\nاللَّهُمَّ مَا قَسَمْتَ فِي هَذِهِ اللَّيْلَةِ الشَّرِيفَةِ مِنْ خَيْرٍ وَصِحَّةٍ وَسَعَةٍ رِزْقٍ فَاجْعَلْ لَنَا مِنْهُ أَوْفَرَ الْحَظِّ وَالنَّصِيبِ وَمَا قَسَمْتَ فِيهَا مِنْ شَرٍّ وَبَلَاءٍ وَفِتْنَةٍ فَاصْرِفْهُ عَنَّا وَعَنِ الْمُسْلِمِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا الصِّيَامَ وَالْقِيَامَ، وَتَجَاوَزْ عَمَّا تَعْلَمُ مِنَ الْمَعَاصِي وَالْآثَامِ وَاجْعَلْنَا مِمَّنْ قَبِلْتَ صِيَامَهُ وَقِيَامَهُ، وَاخْتِمْ لَنَا شَهْرَ رَمَضَانَ بِغُفْرَانِكَ وَبِالْعِتْقِ مِنْ نِيرَانِكَ.\nاللَّهُمَّ أَعِدْ رَمَضَانَ عَلَيْنَا أَعْوَامًا عَدِيدَةً وَأَزْمِنَةً مَدِيدَةً فِي حَيَاةٍ رَغِيدَةٍ.\nاللَّهُمَّ إِنْ كَانَ فِي سَابِقِ عِلْمِكَ أَنْ تَجْمَعَنَا فِي مِثْلِ هَذَا الشَّهْرِ فَبَارِكْ لَنَا فِيهِ وَإِنْ قَضَيْتَ بِقَطْعِ آجَالِنَا فَأَحْسِنِ الْخِلَافَةَ عَلَى بَاقِينَا وَاجْعَلِ الْمَوْعِدَ جَنَّاتِ النَّعِيمِ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.\nاللَّهُمَّ مَا سَأَلْنَاكَ مِنْ خَيْرٍ فَأَعْطِنَا وَمَا لَمْ نَسْأَلُكَ فَابْتَدِئْنَا هَذَا الدُّعَاءُ وَمِنْكَ الْإِجَابَةُ، وَهَذَا الْجُهْدُ وَعَلَيْكَ التُّكْلَانُ نَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ وَبِكَ مِنْكَ لَا نُحْصِي ثَنَاءً عَلَيْكَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ وَصَلَّى اللَّهُ، وَسَلِّمْ، وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20352.opus"
         ]
@@ -4397,6 +5673,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا. وَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا. وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا. وَلَا تَجْعَلِ النَّارَ مَصِيرَنَا. وَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nيَا اللَّهُ، يَا صَمَدُ، يَا مَنْ لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ فِي شَهْرِ رَمَضَانَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا.\nإِلَهَنَا، فَاعْفُ عَنَّا. فَاعْفُ عَنَّا يَا كَرِيمُ، وَاعْفُ عَنَّا يَا رَحِيمُ، وَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20353.opus"
         ]
@@ -4406,6 +5684,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا آتَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ كُلِّ ذَنْبٍ وَخَطِيئَةٍ، وَنَتُوبُ إِلَيْكَ، وَنُؤْمِنُ بِكَ، وَنَتَوَكَّلُ عَلَيْكَ.\nأَنْتَ الْغَنِيُّ وَنَحْنُ الْفُقَرَاءُ أَنْتَ الْقَوِيُّ وَنَحْنُ الضُّعَفَاءُ إِلَيْكَ.\nاللَّهُمَّ يَا وَاصِلَ الْمُنْقَطِعِينَ، أَوْصِلْنَا إِلَيْكَ.\nاللَّهُمَّ هَبْ لَنَا مِنْكَ عَمَلًا صَالِحًا يُقَرِّبُنَا إِلَيْكَ.\nاللَّهُمَّ اسْتُرْنَا فَوْقَ الْأَرْضِ، وَتَحْتَ الْأَرْضِ، وَيَوْمَ الْعَرْضِ عَلَيْكَ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ رُدَّ الْمُسْلِمِينَ إِلَى دِينِكَ رَدًّا جَمِيلًا، اللَّهُمَّ رُدَّ الْمُسْلِمِينَ إِلَى دِينِكَ رَدًّا جَمِيلًا، رُدَّ الْمُسْلِمِينَ إِلَى دِينِكَ رَدًّا جَمِيلًا اللَّهُمَّ انْصُرْنَا عَلَى أَنْفُسِنَا.\nاللَّهُمَّ اسْتَجِبْ دُعَاءَنَا اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنَ الْمَوْتِ وَكَرْبَتِهِ، وَالْقَبْرِ وَغُمَّتِهِ، وَالصِّرَاطِ وَزَلَّتِهِ، وَيَوْمِ الْقِيَامَةِ وَرَوْعَتِهِ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلْنَا نَخْشَاكَ كَأَنَّنَا نَرَاكَ، وَأَسْعِدْنَا بِتَقْوَاكَ، وَمَتِّعْنَا بِرُؤْيَاكَ، وَاجْمَعْنَا مَعَ نَبِيِّكَ وَمُصْطَفَاكَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ، اللَّهُمَّ انْصُرِ الْإِسْلَامَ وَأَعِزَّ الْمُسْلِمِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اهْدِنَا وَوَفِّقْنَا إِلَى الْحَقِّ وَإِلَى الصِّرَاطِ الْمُسْتَقِيمِ بِبَرَكَةِ الْقُرْآنِ وَاعْفُ عَنَّا يَا كَرِيمُ، وَعَافِنَا يَا رَحِيمُ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا اللَّهُمَّ اجْعَلِ الْقُرْآنَ حُجَّةً لَنَا وَلَا تَجْعَلْهُ حُجَّةً عَلَيْنَا.\nاللَّهُمَّ اجْعَلْنَا مِمَّنْ يَقْرَأُهُ فَيَرْقَى، اللَّهُمَّ اجْعَلْنَا مِمَّنْ يَقْرَأُهُ فَيَرْقَى وَلَا تَجْعَلْنَا مِمَّنْ يَقْرَأُهُ فَيَزِلَّ وَيَشْقَى بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ارْزُقْنَا الْقَنَاعَةَ، اللَّهُمَّ ارْزُقْنَا الْقَنَاعَةَ، ارْزُقْنَا الْقَنَاعَةَ اللَّهُمَّ حَبِّبْنَا فِي صَلَاةِ الْجَمَاعَةِ.\nاللَّهُمَّ ذَكِّرْنَا بِالْمَوْتِ كُلَّ سَاعَةٍ.\nاللَّهُمَّ احْشُرْنَا مَعَ النَّبِيِّ الْمُصْطَفَى صَاحِبَ الشَّفَاعَةِ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ زَيِّنَّا بِزِينَةِ الْقُرْآنِ.\nاللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ بِشَفَاعَةِ الْقُرْآنِ.\nاللَّهُمَّ أَكْرِمْنَا بِكَرَامَةِ الْقُرْآنِ.\nاللَّهُمَّ أَلْبِسْنَا بِخِلْعَةِ الْقُرْآنِ.\nاللَّهُمَّ شَرِّفْنَا بِشَرَفِ الْقُرْآنِ بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَحْسِنْ وُقُوفَنَا بَيْنَ يَدَيْكَ، اللَّهُمَّ لَا تُخْزِنَا يَوْمَ الْعَرْضِ عَلَيْكَ.\nاللَّهُمَّ تَقَبَّلْ صَلَاتَنَا اللَّهُمَّ تَقَبَّلْ صِيَامَنَا.\nاللَّهُمَّ تَقَبَّلْ قِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا.\nاللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ أَجِرْنَا مِنَ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنْ خِزْيِ النَّارِ.\nاللَّهُمَّ أَجِرْنَا مِنْ كُلِّ عَمَلٍ يُقَرِّبُنَا إِلَى النَّارِ.\nاللَّهُمَّ أَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ.\nاللَّهُمَّ اجْعَلْنَا يَا مَوْلَانَا فِي شَهْرِنَا هَذَا، وَفِي يَوْمِنَا هَذَا، وَفِي لَيْلَتِنَا هَذِهِ، مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ، وَاجْعَلْنَا مِنَ الْمَقْبُولِينَ الْفَائِزِينَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ ارْحَمْنَا.\nيَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا أَرْحَمَ الرَّاحِمِينَ، وَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20354.opus"
         ]
@@ -4415,6 +5695,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِرَحْمَتِكَ، وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nاللَّهُمَّ آتِ نُفُوسَنَا تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ وَنَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ وَعَمَلٍ.\nاللَّهُمَّ أَحْسِنْ عَاقِبَتَنَا فِي الْأُمُورِ كُلِّهَا، وَأَجِرْنَا مِنْ خِزْيِ الدُّنْيَا وَعَذَابِ الْآخِرَةِ يَا حَيُّ يَا قَيُّومُ، بِرَحْمَتِكَ نَسْتَغِيثُ، أَصْلِحْ لَنَا شَأْنَنَا كُلَّهُ وَلَا تَكِلْنَا إِلَى أَنْفُسِنَا طَرْفَةَ عَيْنٍ يَا مَنْ، يُجِيرُ وَلَا يُجَارُ عَلَيْهِ يَا مَنْ لَا مَلْجَأَ مِنْهُ إِلَّا إِلَيْهِ.\nاللَّهُمَّ احْرُسْنَا بِعَيْنِكَ الَّتِي لَا تَنَامُ وَاكْنُفْنَا بِكَنَفِكَ الَّذِي لَا يُرَامُ وَاحْفَظْنَا بِعِزِّكَ الَّذِي لَا يُضَامُ.\nاللَّهُمَّ إِنَّا نَسْتَدْفِعُ بِكَ كُلَّ سُوءٍ، اللَّهُمَّ إِنَّا نَسْتَدْفِعُ بِكَ كُلَّ سُوءٍ وَنَعُوذُ بِكَ مِنْ شَرِّ قَضَاءِ السُّوءِ، وَمِنْ شَرِّ كُلِّ ذِي شَرٍّ أَنْ تَأْخُذَ بِنَاصِيَتِهِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ دَوَامَ عَافِيَةٍ مِنْ جَمِيعِ الْأَمْرَاضِ وَالْبَلَايَا.\nاللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا مُبْتَلًى إِلَّا عَافَيْتَهُ وَلَا مَرِيضًا إِلَّا شَفَيْتَهُ، وَلَا وَلَدًا إِلَّا أَصْلَحْتَهُ وَلَا تَائِبًا إِلَّا قَبِلْتَهُ وَلَا ضَالًّا إِلَّا هَدَيْتَهُ وَلَا عَمَلًا صَالِحًا إِلَّا قَبِلْتَهُ وَلَا مَيِّتًا إِلَّا رَحِمْتَهُ وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ هِيَ لَكَ رِضًا وَلَنَا فِيهَا صَلَاحٌ إِلَّا أَعَنْتَنَا عَلَى قَضَائِهَا.\nاللَّهُمَّ احْفَظْ بِلَادَنَا وَبِلَادَ الْمُسْلِمِينَ مِنْ كُلِّ سُوءٍ وَمَكْرُوهٍ وَاجْعَلِ هَذِهِ الْبِلَادَ شَامِخَةً عَزِيزَةً حَامِيَةً لِجَنَابِ التَّوْحِيدِ وَالسُّنَّةِ إِلَى يَوْمِ الدِّينِ.\nاللَّهُمَّ وَفِّقْ وَلِيَّ أَمْرِنَا وَإِمَامَنَا وَوَلِيَّ عَهْدِهِ لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَاجْزِهِمْ عَنَّا وَعَنِ الْبِلَادِ وَعَنِ الْإِسْلَامِ وَالْمُسْلِمِينَ خَيْرَ الْجَزَاءِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ هَذَا الدُّعَاءُ وَمِنْكَ الْإِجَابَةُ، وَهَذَا الْجُهْدُ وَعَلَيْكَ التُّكْلَانُ وَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20355.opus"
         ]
@@ -4424,6 +5706,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، اللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا، فَاعْفُ عَنَّا يَا كَرِيمُ، فَاعْفُ عَنَّا يَا رَحِيمُ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ، فَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا، يَا رَبَّ الْعَالَمِينَ.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nوَصَلَّى اللَّهُ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20356.opus"
         ]
@@ -4433,6 +5717,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِرَحْمَتِكَ، وَاصْرِفْ عَنَّا شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ.\nتَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ.\nلَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ.\nنَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا، وَجَلَاءَ أَحْزَانِنَا، وَذَهَابَ هُمُومِنَا وَغُمُومِنَا وَسَابِقَنَا وَدَلِيلَنَا إِلَيْكَ وَإِلَى جَنَّاتِكَ جَنَّاتِ النَّعِيمِ.\nاللَّهُمَّ اجْعَلْنَا مِمَّنْ يَقْرَأُ الْقُرْآنَ فَيَرْقَى وَلَا تَجْعَلْنَا مِمَّنْ يَقْرَأُ الْقُرْآنَ فَيَشْقَى.\nاللَّهُمَّ لَا تَجْعَلْنَا مِمَّنْ اسْتَهْوَتْهُ الشَّيَاطِينُ فَشَغَلَتْهُ بِالدُّنْيَا عَنِ الدِّينِ فَأَصْبَحَ مِنَ الْخَاسِرِينَ وَفِي الْآخِرَةِ مِنَ النَّادِمِينَ.\nاللَّهُمَّ آتِ نُفُوسَنَا تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا.\nاللَّهُمَّ أَصْلِحْ لَنَا دِينَنَا الَّذِي هُوَ عِصْمَةُ أَمْرِنَا، وَأَصْلِحْ لَنَا دُنْيَانَا الَّتِي فِيهَا مَعَاشُنَا، وَأَصْلِحْ لَنَا آخِرَتَنَا الَّتِي إِلَيْهَا مَعَادُنَا، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لَنَا فِي كُلِّ خَيْرٍ، وَالْمَوْتَ رَاحَةً لَنَا مِنْ كُلِّ شَرٍّ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى.\nاللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ.\nاللَّهُمَّ يَا مُعَلِّمَ إِبْرَاهِيمَ عِلْمِنَا وَيَا مُفَهِّمَ سُلَيْمَانَ فَهِّمْنَا.\nاللَّهُمَّ ارْزُقْنَا الْعِلْمَ النَّافِعَ وَالْعَمَلِ الصَّالِحَ اللَّهُمَّ اجْعَلْنَا مَفَاتِيحَ لِلْخَيْرِ مَغَالِيقَ لِلشَّرِّ فِي كُلِّ مَكَانٍ.\nاللَّهُمَّ اجْعَلْنَا مُبَارَكِينَ حَيْثُ مَا كُنَّا اللَّهُمَّ فَرِّجْ هُمُومَنَا، وَنَفِّسْ كُرُوبَنَا وَاقْضِ دُيُونَنَا وَاشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا.\nاللَّهُمَّ أَصْلِحْ ذُرِّيَّاتِنَا وَاجْعَلْهُمْ هُدَاةً مُهْتَدِينَ غَيْرِ ضَالِّينَ وَلَا مُضِلِّينَ.\nاللَّهُمَّ أَصْلِحْ فَتَيَاتِنَا وَفَتَيَاتِ الْمُسْلِمِينَ، وَأَصْلِحْ نِسَاءَنَا وَنِسَاءَ الْمُسْلِمِينَ وَاجْعَلْهُنَّ طَاهِرَاتٍ عَفِيفَاتٍ لِرَبِّهِنَّ طَائِعَاتٍ وَلِسُنَّةِ نَبِيِّكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُتَّبِعَاتٍ وَبِالصَّحَابِيَّاتِ مُقْتَدِيَاتٍ هَادِيَاتٍ مُهْدِيَاتٍ وَاحْفَظْهُنَّ مِنْ أَنْ يُفْتَنَّ.\nاللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَدَمِّرْ أَعْدَاءَكَ أَعْدَاءَ الدِّينِ.\nاللَّهُمَّ كُنْ لِإِخْوَانِنَا الْمُسْتَضْعَفِينَ فِي كُلِّ مَكَانٍ اللَّهُمَّ إِنَّكَ تَعْلَمُ مِنْ حَالِهِمْ مَا لَا نَعْلَمُ وَتَرَى مِنْ حَالِهِمْ مَا لَا نَرَى وَتَسْمَعُ مِنْ أَنِينِهِمْ، وَشَكْوَاهُمْ مَا لَا نَسْمَعُ.\nاللَّهُمَّ إِنَّكَ قُلْتَ وَقَوْلُكَ الْحَقُّ أَلَا إِنَّ نَصْرَ اللَّهِ قَرِيبٌ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ لَهُمْ فَرَجًا عَاجِلًا وَنَصْرًا قَرِيبًا.\nاللَّهُمَّ اضْرِبِ الظَّالِمِينَ بِالظَّالِمِينَ، وَأَخْرِجِ الْمُسْلِمِينَ مِنْ بَيْنِهِمْ سَالِمِينَ.\nاللَّهُمَّ آمِنَّا فِي أَوْطَانِنَا، وَأَصْلِحْ أَئِمَّتَنَا وَوُلَاةَ أُمُورِنَا، وَوَفِّقْ وَلِيَّ أَمْرِنَا لِكُلِّ مَا تُحِبُّ وَتَرْضَى، وَكُنْ لَهُ عَوْنًا فِي كُلِّ مَا أَهَمَّهُ، وَاجْمَعْ بِهِ كَلِمَةَ الْأُمَّةِ، وَانْصُرْ بِهِ الْكِتَابَ وَالسُّنَّةَ وَوَفِّقْهُ وَنَائِبَيْهِ وَأَعْوَانِهِ لِكُلِّ مَا تُحِبُّ وَتَرْضَى وَلِكُلِّ مَا فِيهِ صَلَاحٌ لِلْبِلَادِ وَالْعِبَادِ وَلِكُلِّ مَا فِيهِ نَصْرٍ وَعِزٍّ وَتَمْكِينٍ لِلْإِسْلَامِ وَالْمُسْلِمِينَ إِلَهَنَا وَرَبُّنَا هَدَأَتِ الْعُيُونُ وَهَجَعَتِ الْجُفُونُ وَغَارَتِ النُّجُومُ وَأَنْتَ حَيُّ قَيُّومُ إِنَّكَ تَرَى مَكَانَنَا وَتَسْمَعُ كَلَامَنَا وَتَعْلَمُ سِرَّنَا وَعَلَانِيَتَنَا لَا يَخْفَى عَلَيْكَ شَيْءٌ مِنْ أَمْرِنَا نَحْنُ الْفُقَرَاءُ بَيْنَ يَدَيْكَ نَحْنُ الْمُقِرُّونَ الْمُعْتَرِفُونَ بِذُنُوبِنَا سَيِّدِنَا وَمَوْلَانَا زَلَّتْ بِنَا عَنْ سَبِيلِكَ الْأَقْدَامُ وَغَرِقْنَا فِي لُجَجِ الْمَعَاصِي وَالْآثَامِ لِمَعْرُوفِكَ تَعَرَّضْنَا وَلِبَابِكَ طَرَقْنَا وَمِنْ فَضْلِكَ سَأَلْنَا مَا عَصَيْنَاكَ إِذْ عَصَيْنَاكَ وَنَحْنُ بِعَذَابِكَ جَاهِلُونَ وَلَا بِعَذَابِكَ مُسْتَخِفُّونَ وَلَكِنْ سَوَّلَتْ لَنَا أَنْفُسُنَا وَغَرَّنَا سِتْرُكَ الْمُرْخَى عَلَيْنَا فَعَصَيْنَاكَ بِجَهْلٍ وَخَالَفْنَاكَ بِجَهْلٍ رَبَّنَا إِنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ، رَبَّنَا إِنَّنَا وَإِنْ عَصَيْنَاكَ فَإِنَّنَا نُحِبُّكَ وَنَخَافُ عِقَابَكَ وَنَخْشَى عَذَابَكَ وَنَرْجُو رَحْمَتَكَ يَا مَنْ، أَظْهَرَ الْجَمِيلَ وَسَتَرَ الْقَبِيحَ يَا مَنْ لَا يَأْخُذُ بِالْجَرِيرَةِ وَلَا يَهْتِكُ السِّتْرَ يَا حَسَنَ التَّجَاوُزِ يَا وَاسِعَ الْمَغْفِرَةِ يَا مَلَاذَنَا، إِذَا ضَاقَتْ الْحِيَلُ وَمَلْجَأَنَا إِذَا انْقَطَعَ الْأَمَلُ، وَمَلْجَأَنَا إِذَا انْقَطَعَ الْأَمَلُ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ فِي هَذِهِ اللَّيْلَةِ الْمُبَارَكَةِ وَفِي هَذَا الشَّهْرِ الْمُبَارَكِ وَفِي هَذَا الْمَسْجِدِ الْمُبَارَكِ بِأَيْدٍ مُرْتَفِعَةٍ وَرِقَابٍ خَاضِعَةٍ أَنْ تُعْتِقَ رِقَابَنَا مِنَ النَّارِ، وَرِقَابَ وَالِدَيْنَا مِنَ النَّارِ.\nاللَّهُمَّ بَشِّرْنَا بِرَوْحٍ وَرَيْحَانٍ وَبِرَبٍّ رَاضٍ غَيْرِ غَضْبَانَ وَاجْعَلْنَا فِي هَذَا الشَّهْرِ الْكَرِيمِ مِنْ عُتَقَائِكَ مِنَ النَّارِ وَمِنْ عِبَادِكَ الْمَقْبُولِينَ وَلَا تَجْعَلْنَا مِنَ الْمَرْدُودِينَ الْخَاسِرِينَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nاللَّهُمَّ تَقَبَّلْ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَاغْفِرْ لَنَا إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ، وَتُبْ عَلَيْنَا، إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ إِلَهَنَا وَرَبُّنَا هَذَا الدُّعَاءُ وَمِنْكَ الْإِجَابَةُ، وَهَذَا الْجُهْدُ وَعَلَيْكَ التُّكْلَانُ.\nسُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.\nوَصَلِّ اللَّهُمَّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
         "note": "الشيخ ياسر الدوسري",
         "noteEs": "Sheij Yasser ad-Dosari",
+        "noteFr": "Cheikh Yasser ad-Dossari",
+        "noteEn": "Shaykh Yasser ad-Dosari",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20357.opus"
         ]
@@ -4442,6 +5728,8 @@ const adyaData = [
         "text": "اللَّهُمَّ اهْدِنَا فِيمَنْ هَدَيْتَ، وَعَافِنَا فِيمَنْ عَافَيْتَ، وَتَوَلَّنَا فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لَنَا فِيمَا أَعْطَيْتَ، وَقِنَا بِعِزَّتِكَ شَرَّ مَا قَضَيْتَ؛ فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ. تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ. لَكَ الْحَمْدُ عَلَى مَا قَضَيْتَ، وَلَكَ الشُّكْرُ عَلَى مَا أَعْطَيْتَ. نَسْتَغْفِرُكَ اللَّهُمَّ مِنْ جَمِيعِ الذُّنُوبِ وَالْخَطَايَا، وَنَتُوبُ إِلَيْكَ.\nاللَّهُمَّ اقْسِمْ لَنَا مِنْ خَشْيَتِكَ مَا تَحُولُ بِهِ بَيْنَنَا وَبَيْنَ مَعْصِيَتِكَ، وَمِنْ طَاعَتِكَ مَا تُبَلِّغُنَا بِهِ جَنَّتَكَ، وَمِنَ الْيَقِينِ مَا تُهَوِّنُ بِهِ عَلَيْنَا مَصَائِبَ الدُّنْيَا. وَمَتِّعْنَا اللَّهُمَّ بِأَسْمَاعِنَا وَأَبْصَارِنَا وَقُوَّاتِنَا أَبَدًا مَا أَبْقَيْتَنَا، وَاجْعَلْهُ الْوَارِثَ مِنَّا، وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا، وَانْصُرْنَا عَلَى مَنْ عَادَانَا. وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّنَا، وَلَا مَبْلَغَ عِلْمِنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا، وَلَا إِلَى النَّارِ مَصِيرَنَا. وَاجْعَلِ اللَّهُمَّ الْجَنَّةَ دَارَنَا وَقَرَارَنَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا. فَاعْفُ عَنَّا يَا كَرِيمُ، وَاعْفُ عَنَّا يَا رَحِيمُ، وَاعْفُ عَنَّا يَا أَكْرَمَ الْأَكْرَمِينَ.\nاللَّهُمَّ اغْفِرْ لَنَا مَا قَدَّمْنَا وَمَا أَخَّرْنَا، وَمَا أَسْرَرْنَا وَمَا أَعْلَنَّا، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنَّا؛ إِنَّكَ أَنْتَ السَّمِيعُ الْقَرِيبُ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ خَيْرَ الْمَسْأَلَةِ، وَخَيْرَ الدُّعَاءِ، وَخَيْرَ النَّجَاحِ، وَخَيْرَ الْعِلْمِ، وَخَيْرَ الْعَمَلِ، وَخَيْرَ الثَّوَابِ، وَخَيْرَ الْحَيَاةِ، وَخَيْرَ الْمَمَاتِ. وَثَبِّتْنَا، وَثَقِّلْ مَوَازِينَنَا، وَحَقِّقْ إِيمَانَنَا، وَارْفَعْ دَرَجَاتِنَا، وَتَقَبَّلْ صَلَاتَنَا وَصِيَامَنَا وَسُجُودَنَا وَرُكُوعَنَا، وَاغْفِرْ خَطِيئَاتِنَا، وَنَسْأَلُكَ الْعُلَا مِنَ الْجَنَّةِ.\nاللَّهُمَّ إِنَّا نَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ، وَعَزَائِمَ مَغْفِرَتِكَ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ، وَالْفَوْزَ بِالْجَنَّةِ، وَالنَّجَاةَ مِنَ النَّارِ. اللَّهُمَّ أَجِرْنَا مِنَ النَّارِ، وَأَجِرْنَا مِنْ خِزْيِ النَّارِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ، بِرَحْمَتِكَ يَا عَزِيزُ يَا غَفَّارُ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.\nإِلَهَنَا وَخَالِقَنَا وَرَازِقَنَا، اجْتَمَعْنَا فِي مَسْجِدِنَا هَذَا، وَمِنَّا الشَّبَابُ، وَمِنَّا الْأَطْفَالُ، وَمِنَّا الشُّيُوخُ، وَمِنَّا النِّسَاءُ. دَعَوْنَاكَ دُعَاءً وَاحِدًا، وَرَجَوْنَاكَ رَجَاءً وَاحِدًا. اللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، اللَّهُمَّ اجْعَلْنَا مِنْ عُتَقَائِكَ مِنَ النَّارِ، وَاجْعَلْنَا مِنْ عُتَقَائِكَ فِي شَهْرِ رَمَضَانَ، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اشْفِ مَرْضَانَا، وَارْحَمْ مَوْتَانَا، وَفُكَّ أَسْرَانَا، وَنَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى. اللَّهُمَّ لَا تَدَعْ لَنَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا دَيْنًا إِلَّا قَضَيْتَهُ، وَلَا حَاجَةً مِنْ حَوَائِجِ الدُّنْيَا وَالْآخِرَةِ إِلَّا قَضَيْتَهَا، بِرَحْمَتِكَ يَا رَبَّ الْعَالَمِينَ.\nاللَّهُمَّ اجْعَلِ الْقُرْآنَ الْعَظِيمَ رَبِيعَ قُلُوبِنَا، وَنُورَ صُدُورِنَا.\nرَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ.\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ. اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.",
         "note": "الشيخ قادر الكردي",
         "noteEs": "Sheij Qadir al-Kurdi",
+        "noteFr": "Cheikh Qadir al-Kurdi",
+        "noteEn": "Shaykh Qadir al-Kurdi",
         "audioUrls": [
           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Qunut/dua%20358.opus"
         ]
