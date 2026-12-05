@@ -782,7 +782,9 @@ function renderItemLinks(item, isEs) {
   const pre = isEs ? T('Ver en') : 'انظر في';
   return `<div class="zad-links" dir="${isEs ? 'ltr' : 'rtl'}">` + ls.map(l => {
     const sn = T((names[l.section] || ['', ''])[isEs ? 1 : 0]);
-    const label = isEs ? T(l.es || l.ar) : (l.ar || l.es);
+    let _lf = '';
+    try { _lf = (typeof appLang !== 'undefined' && (appLang === 'fr' || appLang === 'en')) ? (l['es' + (appLang === 'fr' ? 'Fr' : 'En')] || '') : ''; } catch (e) {}
+    const label = isEs ? (_lf || T(l.es || l.ar)) : (l.ar || l.es);
     if (l.sura) return `<a href="#" class="zad-xref zad-chip" data-xs="quran" data-xsura="${l.sura}">📖 ${isEs ? 'Leer en el Mushaf' : 'اقرأ في المصحف'}: ${label}</a>`;
     return `<a href="#" class="zad-xref zad-chip" data-xs="${l.section}" data-xg="${l.group}"${l.num ? ` data-xn="${l.num}"` : ''}>↗ ${pre} ${sn}: ${label}${l.num ? ` (${isEs ? 'n.º ' : 'رقم '}${l.num})` : ''}</a>`;
   }).join('') + '</div>';
