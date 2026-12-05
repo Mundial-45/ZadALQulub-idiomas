@@ -99,7 +99,7 @@ button[onclick*="openRuqyaSection"], button[onclick*="showSection('ruqyah')"] {
   color: #ffffff !important;
 }
 
-button[onclick*="showFavorites"] {
+#homeView button[onclick*="showFavorites"] {
   background: linear-gradient(135deg, #e11d48 0%, #991b1b 100%) !important;
   color: #ffffff !important;
 }
