@@ -181,7 +181,7 @@
       if (gr) Array.prototype.forEach.call(gr.children, function (c) { if (!c.offsetParent) return; if (c.classList.contains('home-category-wide') || c.id === 'rtHomeCard') nW++; else nN++; });
       var ROWS = Math.max(1, nW + Math.ceil(nN / 2));
       var rowH = (raw - 40 - 30) / ROWS;          // con título de bienvenida
-      var noh2 = rowH < 88;
+      var noh2 = true; // el título «Elige una categoría» no se muestra nunca
       if (noh2) rowH = (raw - 30) / ROWS;
       var avail = Math.max(raw, ROWS * 62 + 30 + (noh2 ? 0 : 40));
       rowH = Math.max(rowH, 62);
