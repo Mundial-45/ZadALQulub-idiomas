@@ -466,16 +466,16 @@ const adyaData = [
                     ]
     },
     {
+      "note": "رواه مسلم",
+      "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "itemNumber": 34,
       "text": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي جِدِّي وَهَزْلِي، وَخَطَئِي وَعَمْدِي، وَكُلُّ ذَلِكَ عِنْدِي، اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
       "latin": "Allāhumma-ghfir lī khaṭīʾatī wa-jahlī, wa-isrāfī fī amrī, wa-mā anta aʿlamu bihi minnī. Allāhumma-ghfir lī jiddī wa-hazlī, wa-khaṭaʾī wa-ʿamdī, wa-kullu dhālika ʿindī. Allāhumma-ghfir lī mā qaddamtu wa-mā akhkhartu, wa-mā asrartu wa-mā aʿlantu, wa-mā anta aʿlamu bihi minnī. Anta-l-muqaddimu wa-anta-l-muʾakhkhiru, wa-anta ʿalā kulli shayʾin qadīr.",
       "explanationEs": "¡Oh, Dios! Perdona mis errores y mi ignorancia, mis excesos en mis asuntos y aquello que Tú sabes mejor que yo.\n¡Oh, Dios! Perdona lo que hago en serio y en broma, mis equivocaciones y mis acciones intencionadas, pues todo ello forma parte de mí.\n¡Oh, Dios! Perdona lo que he hecho anteriormente y lo que haga después, lo que he ocultado y lo que he manifestado, y aquello que Tú sabes mejor que yo.\nTú eres Quien adelanta y Quien retrasa, y Tú tienes poder sobre todas las cosas.",
       "explanationFr": "Ô Dieu ! Pardonne mes erreurs et mon ignorance, mes excès dans mes affaires et ce que Tu connais mieux que moi.\nÔ Dieu ! Pardonne ce que je fais sérieusement et en plaisantant, mes méprises et mes actes intentionnels, car tout cela fait partie de moi.\nÔ Dieu ! Pardonne ce que j'ai fait auparavant et ce que je ferai ensuite, ce que j'ai caché et ce que j'ai manifesté, et ce que Tu connais mieux que moi.\nTu es Celui qui avance et Celui qui retarde, et Tu as pouvoir sur toute chose.",
       "explanationEn": "O God! Forgive my mistakes and my ignorance, my excesses in my affairs, and what You know better than I.\nO God! Forgive what I do in earnest and in jest, my errors and my deliberate acts, for all of that is part of me.\nO God! Forgive what I have done before and what I will do after, what I have concealed and what I have revealed, and what You know better than I.\nYou are the One who advances and the One who delays, and You have power over all things.",
-      "note": "رواه البخاري ومسلم",
-      "noteEs": "Bujari y Muslim",
-      "noteFr": "Bukhari et Muslim",
-      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2034.opus"
       ]
@@ -526,21 +526,25 @@ const adyaData = [
       ]
     },
     {
+      "note": "رواه البخاري",
+      "noteEs": "Bujari",
+      "noteFr": "Boukhari",
+      "noteEn": "Bukhari",
       "itemNumber": 38,
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكَسَلِ وَالْهَرَمِ، وَالْمَأْثَمِ وَالْمَغْرَمِ، وَمِنْ فِتْنَةِ الْقَبْرِ وَعَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ النَّارِ وَعَذَابِ النَّارِ، وَمِنْ شَرِّ فِتْنَةِ الْغِنَى، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْفَقْرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، اللَّهُمَّ اغْسِلْ عَنِّي خَطَايَايَ بِمَاءِ الثَّلْجِ وَالْبَرَدِ، وَنَقِّ قَلْبِي مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَبَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ.",
       "latin": "Allāhumma innī aʿūdhu bika minal-kasali wal-harami wal-maʾthami wal-maghram, wa min fitnatil-qabri wa ʿadhābil-qabr, wa min fitnatin-nāri wa ʿadhābin-nār, wa min sharri fitnatil-ghinā, wa aʿūdhu bika min fitnatil-faqr, wa aʿūdhu bika min fitnatil-masīḥid-dajjāl. Allāhummag-sil ʿannī khaṭāyāya bi-māʾith-thalji wal-barad, wa naqqi qalbī minal-khaṭāyā kamā naqqaytat-thawbal-abyaḍa minad-danas, wa bāʿid baynī wa bayna khaṭāyāya kamā bāʿadta baynal-mashriqi wal-maghrib.",
       "explanationEs": "¡Oh, Dios! Me refugio en Ti de la pereza, de la decrepitud de la vejez, de los pecados y de las deudas; me refugio en Ti de las pruebas de la tumba y de su castigo, de las pruebas del Fuego y de su castigo, del mal de las tentaciones de la riqueza y de las pruebas de la pobreza, y me refugio en Ti de la prueba del Falso Mesías (Al-Masih Ad-Dajjal).\n\n¡Oh, Dios! Lava mis pecados con agua de nieve y granizo, purifica mi corazón de las faltas como se purifica la ropa blanca de la suciedad, y aleja entre mí y mis pecados tanto como has alejado el Oriente del Occidente.",
       "explanationFr": "Ô Dieu ! Je cherche refuge auprès de Toi contre la paresse, la décrépitude de la vieillesse, les péchés et les dettes ; je cherche refuge auprès de Toi contre les épreuves de la tombe et son châtiment, les épreuves du Feu et son châtiment, le mal des tentations de la richesse et les épreuves de la pauvreté, et je cherche refuge auprès de Toi contre l'épreuve du Faux Messie (Al-Masih Ad-Dajjal).\n\nÔ Dieu ! Lave mes péchés avec de l'eau de neige et de grêle, purifie mon cœur des fautes comme on purifie un vêtement blanc de la saleté, et éloigne-moi de mes péchés autant que Tu as éloigné l'Orient de l'Occident.",
       "explanationEn": "O God! I seek refuge in You from laziness, the decrepitude of old age, sins and debts; I seek refuge in You from the trials of the grave and its punishment, the trials of the Fire and its punishment, the evil of the temptations of wealth and the trials of poverty, and I seek refuge in You from the trial of the False Messiah (Al-Masih Ad-Dajjal).\n\nO God! Wash my sins with water of snow and hail, cleanse my heart of faults as a white garment is cleansed of dirt, and put as much distance between me and my sins as You have put between the East and the West.",
-      "note": "رواه البخاري ومسلم",
-      "noteEs": "Bujari y Muslim",
-      "noteFr": "Bukhari et Muslim",
-      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2038.opus"
       ]
     },
     {
+      "note": "رواه مسلم",
+      "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "itemNumber": 39,
       "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
       "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
@@ -612,16 +616,16 @@ const adyaData = [
       ]
     },
     {
+      "note": "رواه مسلم",
+      "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "itemNumber": 44,
       "text": "اللَّهُمَّ لَكَ أَسْلَمْتُ وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ وَإِلَيْكَ أَنَبْتُ وَبِكَ خَاصَمْتُ، اللَّهُمَّ إِنِّي أَعُوذُ بِعِزَّتِكَ لَا إِلَهَ إِلَّا أَنْتَ أَنْ تُضِلَّنِي، أَنْتَ الْحَيُّ الَّذِي لَا يَمُوتُ وَالْجِنُّ وَالْإِنْسُ يَمُوتُونَ.",
       "latin": "Allāhumma laka aslamtu wa bika āmantu, wa ʿalayka tawakkaltu wa ilayka anabtu wa bika khāṣamtu. Allāhumma innī aʿūdhu bi-ʿizzatika lā ilāha illā Anta an tuḍillanī, Antal-Ḥayyulladhī lā yamūtu wal-jinnu wal-insu yamūtūn.",
       "explanationEs": "¡Oh, Dios! A Ti me someto, en Ti creo, en Ti deposito mi confianza, hacia Ti me vuelvo arrepentido y por Ti contiendo.\n\n¡Oh, Dios! Me refugio en Tu poder y majestad para que no me desvíes del camino recto. No hay divinidad digna de adoración excepto Tú. Tú eres el Viviente que nunca muere, mientras que los genios y los seres humanos sí mueren.",
       "explanationFr": "Ô Dieu ! À Toi je me soumets, en Toi je crois, en Toi je place ma confiance, vers Toi je reviens repentant et par Toi je combats.\n\nÔ Dieu ! Je cherche refuge dans Ta puissance et Ta majesté pour que Tu ne m'égares pas du droit chemin. Il n'y a de divinité digne d'adoration que Toi. Tu es le Vivant qui ne meurt jamais, tandis que les djinns et les êtres humains meurent.",
       "explanationEn": "O God! To You I submit, in You I believe, in You I place my trust, to You I turn in repentance and by You I contend.\n\nO God! I seek refuge in Your power and majesty that You not let me stray from the straight path. There is no deity worthy of worship except You. You are the Ever-Living who never dies, while the jinn and humankind die.",
-      "note": "رواه البخاري ومسلم",
-      "noteEs": "Bujari y Muslim",
-      "noteFr": "Bukhari et Muslim",
-      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2044.opus"
       ]
@@ -672,16 +676,16 @@ const adyaData = [
       ]
     },
     {
+      "note": "رواه أبو داود والنسائي وابن ماجه",
+      "noteEs": "Abu Dawud, An-Nasa'i y Ibn Mayah",
+      "noteFr": "Abou Daoud, An-Nasa'i et Ibn Maja",
+      "noteEn": "Abu Dawud, An-Nasa’i and Ibn Majah",
       "itemNumber": 48,
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ.",
       "latin": "Allāhumma innī aʿūdhu bi-riḍāka min sakhaṭika, wa bi-muʿāfātika min ʿuqūbatika, wa aʿūdhu bika minka, lā uḥṣī thanāʾan ʿalayka, Anta kamā athnayta ʿalā nafsik.",
       "explanationEs": "¡Oh Dios! Me refugio en Tu complacencia de Tu ira, en Tu indulgencia frente a Tu castigo y me refugio en Ti de Ti. No puedo enumerar todos los elogios que Te corresponden; Tú eres tal como Te has elogiado a Ti mismo.",
       "explanationFr": "Ô Dieu ! Je me réfugie dans Ton agrément contre Ta colère, dans Ton pardon contre Ton châtiment, et je me réfugie en Toi contre Toi. Je ne saurais énumérer toutes les louanges qui Te reviennent ; Tu es tel que Tu T'es loué Toi-même.",
       "explanationEn": "O God! I take refuge in Your pleasure from Your anger, in Your pardon from Your punishment, and I seek refuge in You from You. I cannot count all the praises that are due to You; You are as You have praised Yourself.",
-      "note": "رواه مسلم",
-      "noteEs": "Muslim",
-      "noteFr": "Muslim",
-      "noteEn": "Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2048.opus"
       ]
@@ -693,15 +697,15 @@ const adyaData = [
       "explanationEs": "¡Oh Dios! Me refugio en Ti de las pruebas severas, de caer en la miseria, de un mal decreto y de la maliciosa alegría de los enemigos.",
       "explanationFr": "Ô Dieu ! Je cherche refuge auprès de Toi contre les épreuves sévères, la chute dans le malheur, un mauvais décret et la joie malveillante des ennemis.",
       "explanationEn": "O God! I seek refuge in You from severe trials, from falling into misery, from an evil decree and from the gloating of enemies.",
-      "note": "رواه البخاري ومسلم",
-      "noteEs": "Bujari y Muslim",
-      "noteFr": "Bukhari et Muslim",
-      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2049.opus"
       ]
     },
     {
+      "note": "رواه مسلم",
+      "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "itemNumber": 50,
       "text": "اللَّهُمَّ اجْعَلْ لِي فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ بَيْنِ يَدَيَّ نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ فِي نَفْسِي نُورًا، وَأَعْظِمْ لِي نُورًا.",
       "latin": "Allāhummaj-ʿal fī qalbī nūran, wa fī lisānī nūran, wa fī samʿī nūran, wa fī baṣarī nūran, wa min fawqī nūran, wa min taḥtī nūran, wa ʿan yamīnī nūran, wa ʿan shimālī nūran, wa min bayni yadayya nūran, wa min khalfī nūran, waj-ʿal fī nafsī nūran, wa aʿẓim lī nūran.",
@@ -760,10 +764,6 @@ const adyaData = [
       "explanationEs": "¡Oh Dios! Conocedor de lo oculto y de lo manifiesto, Creador de los cielos y de la tierra, Señor de todas las cosas y su Soberano. Testifico que no hay más divinidad que Tú. Me refugio en Ti del mal de mi alma, del mal de Shaitán y de su idolatría, y de cometer un mal contra mí mismo o infligírselo a un musulmán.",
       "explanationFr": "Ô Dieu ! Connaisseur de l'invisible et du visible, Créateur des cieux et de la terre, Seigneur de toute chose et son Souverain. J'atteste qu'il n'y a de divinité que Toi. Je cherche refuge auprès de Toi contre le mal de mon âme, contre le mal de Satan et de son polythéisme, et contre le fait de commettre un mal contre moi-même ou de l'infliger à un musulman.",
       "explanationEn": "O God! Knower of the unseen and the seen, Creator of the heavens and the earth, Lord and Sovereign of all things. I bear witness that there is no deity but You. I seek refuge in You from the evil of my soul, from the evil of Shaytan and his polytheism, and from committing evil against myself or inflicting it on a Muslim.",
-      "note": "رواه الترمذي (إسناد صحيح)",
-      "noteEs": "Tirmidhi (cadena sahih)",
-      "noteFr": "At-Tirmidhi (chaîne authentique)",
-      "noteEn": "Tirmidhi (authentic chain)",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2013.opus"
                     ]
@@ -930,16 +930,16 @@ const adyaData = [
       ]
     },
     {
+      "note": "رواه أبو داود",
+      "noteEs": "Abu Dawud",
+      "noteFr": "Abou Daoud",
+      "noteEn": "Abu Dawud",
       "itemNumber": 66,
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبَرَصِ، وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ",
       "latin": "Allāhumma innī aʿūdhu bika minal-baraṣ, wal-junūn, wal-judhām, wa min sayyiʾil-asqām.",
       "explanationEs": "¡Oh Dios! Me refugio en Ti del albarazo, de la locura, de la lepra y de las enfermedades graves.",
       "explanationFr": "Ô Dieu ! Je cherche refuge auprès de Toi contre la vitiligo, la folie, la lèpre et les maladies graves.",
       "explanationEn": "O God! I seek refuge in You from vitiligo, madness, leprosy and serious illnesses.",
-      "note": "رواه أبو داود والنسائي",
-      "noteEs": "Abu Dawud y Nasai",
-      "noteFr": "Abou Dawoud et An-Nasa’i",
-      "noteEn": "Abu Dawud and Nasa’i",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2066.opus"
       ]
@@ -960,16 +960,16 @@ const adyaData = [
       ]
     },
     {
+      "note": "رواه أبو داود",
+      "noteEs": "Abu Dawud",
+      "noteFr": "Abou Daoud",
+      "noteEn": "Abu Dawud",
       "itemNumber": 68,
       "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ، وَالْقِلَّةِ، وَالذِّلَّةِ، وَأَعُوذُ بِكَ مِنْ أَنْ أَظْلِمَ أَوْ أُظْلَمَ",
       "latin": "Allāhumma innī aʿūdhu bika minal-faqri wal-qillati wadh-dhillah, wa aʿūdhu bika min an aẓlima aw uẓlam.",
       "explanationEs": "¡Oh Dios! Me refugio en Ti de la pobreza, de la escasez y de la humillación, y me refugio en Ti de oprimir o de ser oprimido.",
       "explanationFr": "Ô Dieu ! Je cherche refuge auprès de Toi contre la pauvreté, le manque et l'humiliation, et je cherche refuge auprès de Toi contre l'oppression, que je l'exerce ou que je la subisse.",
       "explanationEn": "O God! I seek refuge in You from poverty, scarcity and humiliation, and I seek refuge in You from oppressing or being oppressed.",
-      "note": "رواه أبو داود والنسائي",
-      "noteEs": "Abu Dawud y Nasai",
-      "noteFr": "Abou Dawoud et An-Nasa’i",
-      "noteEn": "Abu Dawud and Nasa’i",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2068.opus"
       ]
@@ -1558,16 +1558,16 @@ const adyaData = [
       "noteEn": "Quran 35:1"
     },
     {
+      "note": "رواه البخاري",
+      "noteEs": "Bujari",
+      "noteFr": "Boukhari",
+      "noteEn": "Bukhari",
       "itemNumber": 384,
       "text": "اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ الْحَقُّ، وَوَعْدُكَ حَقٌّ، وَقَوْلُكَ حَقٌّ، وَلِقَاؤُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالسَّاعَةُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ ﷺ حَقٌّ، اللَّهُمَّ لَكَ أَسْلَمْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَبِكَ آمَنْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، وَإِلَيْكَ حَاكَمْتُ، فَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ",
       "latin": "Allāhumma laka l-ḥamd, anta nūrus-samāwāti wal-arḍi wa man fīhinn, wa laka l-ḥamd, anta qayyimus-samāwāti wal-arḍi wa man fīhinn, wa laka l-ḥamd, antal-ḥaqq, wa waʿduka ḥaqq, wa qawluka ḥaqq, wa liqāʾuka ḥaqq, wal-jannatu ḥaqq, wan-nāru ḥaqq, was-sāʿatu ḥaqq, wan-nabiyyūna ḥaqq, wa Muḥammadun ṣallallāhu ʿalayhi wa sallama ḥaqq. Allāhumma laka aslamtu, wa ʿalayka tawakkaltu, wa bika āmantu, wa ilayka anabtu, wa bika khāṣamtu, wa ilayka ḥākamtu, faghfir lī mā qaddamtu wa mā akhkhartu, wa mā asrartu wa mā aʿlantu, antal-muqaddimu wa antal-muʾakhkhiru, lā ilāha illā ant.",
       "explanationEs": "«Oh Dios, para Ti es la alabanza: Tú eres la luz de los cielos y de la tierra y de cuantos hay en ellos. Para Ti es la alabanza: Tú eres quien sostiene los cielos y la tierra y a cuantos hay en ellos. Para Ti es la alabanza: Tú eres la Verdad; tu promesa es verdad, tu palabra es verdad, el encuentro contigo es verdad, el Paraíso es verdad, el Fuego es verdad, la Hora es verdad, los Profetas son verdad y Muhammad ﷺ es verdad. Oh Dios, a Ti me he sometido, en Ti he puesto mi confianza, en Ti he creído, a Ti me he vuelto arrepentido, por Ti he discutido y a Ti he recurrido para que juzgues. Perdóname lo que he hecho antes y lo que haré después, lo que he ocultado y lo que he manifestado. Tú eres Quien adelanta y Quien atrasa; no hay más dios que Tú».",
       "explanationFr": "« Ô Dieu, à Toi la louange : Tu es la lumière des cieux et de la terre et de tous ceux qui s'y trouvent. À Toi la louange : Tu es Celui qui soutient les cieux et la terre et tous ceux qui s'y trouvent. À Toi la louange : Tu es la Vérité ; Ta promesse est vérité, Ta parole est vérité, la rencontre avec Toi est vérité, le Paradis est vérité, le Feu est vérité, l'Heure est vérité, les Prophètes sont vérité et Muhammad ﷺ est vérité. Ô Dieu, à Toi je me suis soumis, en Toi j'ai placé ma confiance, en Toi j'ai cru, vers Toi je suis revenu repentant, par Toi j'ai plaidé et à Toi j'ai eu recours pour que Tu juges. Pardonne-moi ce que j'ai fait auparavant et ce que je ferai ensuite, ce que j'ai caché et ce que j'ai manifesté. Tu es Celui qui avance et Celui qui retarde ; il n'y a de dieu que Toi. »",
-      "explanationEn": "“O God, to You belongs praise: You are the light of the heavens and the earth and all within them. To You belongs praise: You are the Sustainer of the heavens and the earth and all within them. To You belongs praise: You are the Truth; Your promise is true, Your word is true, meeting You is true, Paradise is true, the Fire is true, the Hour is true, the Prophets are true and Muhammad ﷺ is true. O God, to You I have submitted, in You I have placed my trust, in You I have believed, to You I have turned in repentance, by You I have argued and to You I have referred for judgement. Forgive me what I have done before and what I will do after, what I have concealed and what I have revealed. You are the One who advances and the One who delays; there is no god but You.”",
-      "note": "البخاري ومسلم",
-      "noteEs": "Bujari y Muslim",
-      "noteFr": "Bukhari et Muslim",
-      "noteEn": "Bukhari and Muslim"
+      "explanationEn": "“O God, to You belongs praise: You are the light of the heavens and the earth and all within them. To You belongs praise: You are the Sustainer of the heavens and the earth and all within them. To You belongs praise: You are the Truth; Your promise is true, Your word is true, meeting You is true, Paradise is true, the Fire is true, the Hour is true, the Prophets are true and Muhammad ﷺ is true. O God, to You I have submitted, in You I have placed my trust, in You I have believed, to You I have turned in repentance, by You I have argued and to You I have referred for judgement. Forgive me what I have done before and what I will do after, what I have concealed and what I have revealed. You are the One who advances and the One who delays; there is no god but You.”"
     },
     {
       "itemNumber": 385,
@@ -1601,11 +1601,7 @@ const adyaData = [
       "latin": "Al-ḥamdu lillāhi ʿadada mā khalaq, wal-ḥamdu lillāhi milʾa mā khalaq, wal-ḥamdu lillāhi ʿadada mā fil-arḍi was-samāʾ, wal-ḥamdu lillāhi milʾa mā fil-arḍi was-samāʾ, wal-ḥamdu lillāhi ʿadada mā aḥṣā kitābuh, wal-ḥamdu lillāhi milʾa mā aḥṣā kitābuh, wal-ḥamdu lillāhi ʿadada kulli shayʾ, wal-ḥamdu lillāhi milʾa kulli shayʾ.",
       "explanationEs": "«Alabado sea Dios en número de lo que ha creado; alabado sea Dios en plenitud de lo que ha creado; alabado sea Dios en número de lo que hay en la tierra y en el cielo; alabado sea Dios en plenitud de lo que hay en la tierra y en el cielo; alabado sea Dios en número de lo que ha registrado su Libro; alabado sea Dios en plenitud de lo que ha registrado su Libro; alabado sea Dios en número de todas las cosas; alabado sea Dios en plenitud de todas las cosas».",
       "explanationFr": "« Louange à Dieu autant que ce qu'Il a créé ; louange à Dieu pour la plénitude de ce qu'Il a créé ; louange à Dieu autant que ce qu'il y a sur la terre et dans le ciel ; louange à Dieu pour la plénitude de ce qu'il y a sur la terre et dans le ciel ; louange à Dieu autant que ce que Son Livre a consigné ; louange à Dieu pour la plénitude de ce que Son Livre a consigné ; louange à Dieu autant que toutes choses ; louange à Dieu pour la plénitude de toutes choses. »",
-      "explanationEn": "“Praise be to God, as many as what He has created; praise be to God, filling what He has created; praise be to God, as many as what is on the earth and in the sky; praise be to God, filling what is on the earth and in the sky; praise be to God, as many as what His Book has recorded; praise be to God, filling what His Book has recorded; praise be to God, as many as all things; praise be to God, filling all things.”",
-      "note": "النسائي وابن حبان",
-      "noteEs": "Nasai e Ibn Hibban",
-      "noteFr": "Nasai et Ibn Hibban",
-      "noteEn": "Nasai and Ibn Hibban"
+      "explanationEn": "“Praise be to God, as many as what He has created; praise be to God, filling what He has created; praise be to God, as many as what is on the earth and in the sky; praise be to God, filling what is on the earth and in the sky; praise be to God, as many as what His Book has recorded; praise be to God, filling what His Book has recorded; praise be to God, as many as all things; praise be to God, filling all things.”"
     },
     {
       "itemNumber": 388,
@@ -1779,6 +1775,10 @@ const adyaData = [
       ]
     },
     {
+      "note": "رواه مسلم",
+      "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "itemNumber": 107,
       "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
       "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
@@ -1865,6 +1865,10 @@ const adyaData = [
       ]
     },
     {
+      "note": "رواه مسلم",
+      "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "itemNumber": 113,
       "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
       "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
@@ -2445,16 +2449,16 @@ const adyaData = [
                     ]
     },
     {
+      "note": "رواه مسلم",
+      "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "itemNumber": 151,
       "text": "اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي جِدِّي وَهَزْلِي، وَخَطَئِي وَعَمْدِي، وَكُلُّ ذَلِكَ عِنْدِي، اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ المُقَدِّمُ وَأَنْتَ المُؤَخِّرُ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
       "latin": "Allāhummaghfir lī khaṭīʾatī wa jahlī, wa isrāfī fī amrī, wa mā Anta aʿlamu bihī minnī. Allāhumma-ghfir lī jiddī wa hazlī, wa khaṭaʾī wa ʿamdī, wa kullu dhālika ʿindī. Allāhumma-ghfir lī mā qaddamtu wa mā akhkhartu, wa mā asrartu wa mā aʿlantu, wa mā Anta aʿlamu bihī minnī. Antal-Muqaddimu wa Antal-Muʾakhkhiru, wa Anta ʿalā kulli shayʾin qadīr.",
       "explanationEs": "¡Oh Dios! Perdona mi error y mi ignorancia, mis excesos en mis asuntos y aquello que Tú conoces mejor que yo. ¡Oh Dios! Perdona lo que hago en serio y en broma, mis errores y lo que hago deliberadamente; todo eso está en mí. ¡Oh Dios! Perdona lo que hice antes y lo que haga después, lo que oculté y lo que manifesté, y aquello que Tú conoces mejor que yo. Tú eres Quien adelanta y Quien retrasa, y Tú tienes poder sobre todas las cosas.",
       "explanationFr": "Ô Dieu ! Pardonne mon erreur et mon ignorance, mes excès dans mes affaires et ce que Tu connais mieux que moi. Ô Dieu ! Pardonne ce que je fais sérieusement et en plaisantant, mes erreurs et ce que je fais délibérément ; tout cela est en moi. Ô Dieu ! Pardonne ce que j'ai fait auparavant et ce que je ferai ensuite, ce que j'ai caché et ce que j'ai manifesté, et ce que Tu connais mieux que moi. Tu es Celui qui avance et Celui qui retarde, et Tu as pouvoir sur toute chose.",
       "explanationEn": "O God! Forgive my error and my ignorance, my excesses in my affairs and what You know better than I. O God! Forgive what I do in earnest and in jest, my errors and what I do deliberately; all of that is in me. O God! Forgive what I did before and what I will do after, what I concealed and what I revealed, and what You know better than I. You are the One who advances and the One who delays, and You have power over all things.",
-      "note": "صحيح البخاري ومسلم",
-      "noteEs": "Sahih al-Bujari y Sahih Muslim",
-      "noteFr": "Sahih al-Boukhari et Sahih Muslim",
-      "noteEn": "Sahih al-Bukhari and Sahih Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2034.opus"
       ]
@@ -4054,6 +4058,10 @@ const adyaData = [
                     ]
     },
     {
+      "note": "رواه مسلم",
+      "noteEs": "Muslim",
+      "noteFr": "Muslim",
+      "noteEn": "Muslim",
       "itemNumber": 257,
       "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
       "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
@@ -4571,10 +4579,6 @@ const adyaData = [
           "explanationEs": "¡Oh Dios! Perdona a (nombre), eleva su rango entre los guiados, sé su sucesor entre los que quedan de su descendencia, perdónanos a nosotros y a él, Señor de los mundos, amplíale su tumba e ilumínasela. El Profeta ﷺ dijo esto al cerrar los ojos de Abu Salama, y añadió: «No supliquéis por vosotros mismos sino el bien, pues los ángeles dicen “amén” a lo que decís».",
           "explanationFr": "Ô Dieu ! Pardonne à (nom), élève son rang parmi les bien guidés, sois son successeur auprès de ceux qui restent de sa descendance, pardonne-nous, à nous et à lui, Seigneur des mondes, élargis sa tombe et illumine-la-lui. Le Prophète ﷺ dit cela en fermant les yeux d'Abu Salama, et ajouta : « N'invoquez pour vous-mêmes que le bien, car les anges disent “amîn” à ce que vous dites. »",
           "explanationEn": "O God! Forgive (name), raise his rank among the guided, be his successor among those of his descendants who remain, forgive us and him, Lord of the worlds, widen his grave and illuminate it for him. The Prophet ﷺ said this when closing the eyes of Abu Salama, and added: “Do not supplicate for yourselves except for good, for the angels say ‘Amen’ to what you say.”",
-          "note": "رواه مسلم",
-          "noteEs": "Muslim",
-          "noteFr": "Muslim",
-          "noteEn": "Muslim",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20364.opus"
           ]
@@ -4662,6 +4666,10 @@ const adyaData = [
           ]
         },
         {
+          "note": "رواه النسائي",
+          "noteEs": "An-Nasa'i",
+          "noteFr": "An-Nasa'i",
+          "noteEn": "An-Nasa’i",
           "itemNumber": 368,
           "subtitleAr": "عِنْدَ زِيَارَةِ الْقُبُورِ",
           "subtitleEs": "Al visitar los cementerios",
@@ -4743,6 +4751,10 @@ const adyaData = [
           ]
         },
         {
+          "note": "رواه ابن ماجه",
+          "noteEs": "Ibn Mayah",
+          "noteFr": "Ibn Maja",
+          "noteEn": "Ibn Majah",
           "itemNumber": 372,
           "subtitleAr": "الدُّعَاءُ الْعَامُّ لِلْمَيِّتِ فِي صَلَاةِ الْجَنَازَةِ",
           "subtitleEs": "Súplica general en la oración fúnebre",
@@ -4753,10 +4765,6 @@ const adyaData = [
           "explanationEs": "¡Oh Dios! Perdona a nuestros vivos y a nuestros muertos, a los presentes y a los ausentes, a nuestros pequeños y a nuestros grandes, a nuestros hombres y a nuestras mujeres. ¡Oh Dios! A quien de nosotros mantengas con vida, hazlo vivir en el Islam, y a quien hagas morir, hazlo morir en la fe. ¡Oh Dios! No nos prives de su recompensa ni nos extravíes después de él.",
           "explanationFr": "Ô Dieu ! Pardonne à nos vivants et à nos morts, à nos présents et à nos absents, à nos petits et à nos grands, à nos hommes et à nos femmes. Ô Dieu ! Celui d'entre nous que Tu maintiens en vie, fais-le vivre dans l'Islam, et celui que Tu fais mourir, fais-le mourir dans la foi. Ô Dieu ! Ne nous prive pas de sa récompense et ne nous égare pas après lui.",
           "explanationEn": "O God! Forgive our living and our dead, those present and those absent, our young and our old, our men and our women. O God! Whoever of us You keep alive, let him live in Islam, and whoever You cause to die, let him die in faith. O God! Do not deprive us of his reward and do not let us go astray after him.",
-          "note": "أبو داود والترمذي وابن ماجه",
-          "noteEs": "Abu Dawud, Tirmidhi e Ibn Maya",
-          "noteFr": "Abou Dawoud, At-Tirmidhi et Ibn Majah",
-          "noteEn": "Abu Dawud, Tirmidhi and Ibn Majah",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20372.opus"
           ]
@@ -4781,6 +4789,10 @@ const adyaData = [
           ]
         },
         {
+          "note": "رواه ابن ماجه",
+          "noteEs": "Ibn Mayah",
+          "noteFr": "Ibn Maja",
+          "noteEn": "Ibn Majah",
           "itemNumber": 374,
           "subtitleAr": "طَلَبُ الْحِفْظِ مِنْ فِتْنَةِ الْقَبْرِ",
           "subtitleEs": "Pedir protección de la prueba de la tumba",
@@ -4791,10 +4803,6 @@ const adyaData = [
           "explanationEs": "¡Oh Dios! Ciertamente (Fulano hijo de Fulano) está bajo Tu protección y Tu amparo; protégelo de la prueba de la tumba y del castigo del Fuego. Tú eres el Dueño del cumplimiento y de la Verdad, perdónalo y ten misericordia de él, ciertamente Tú eres el Absolvedor, el Misericordioso.",
           "explanationFr": "Ô Dieu ! Certes, (un tel fils d'un tel) est sous Ta protection et Ton abri ; protège-le de l'épreuve de la tombe et du châtiment du Feu. Tu es le Maître de la fidélité et de la Vérité, pardonne-lui et fais-lui miséricorde, certes Tu es le Pardonneur, le Miséricordieux.",
           "explanationEn": "O God! Indeed, (so-and-so son of so-and-so) is under Your protection and Your shelter; protect him from the trial of the grave and the punishment of the Fire. You are the Possessor of fulfilment and of Truth, so forgive him and have mercy on him, indeed You are the Forgiving, the Merciful.",
-          "note": "رواه أبو داود وابن ماجه، وصححه الألباني",
-          "noteEs": "Abu Dawud e Ibn Maya; lo declara sahih al-Albani",
-          "noteFr": "Abou Dawoud et Ibn Majah ; jugé authentique par al-Albani",
-          "noteEn": "Abu Dawud and Ibn Majah; declared sahih by al-Albani",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20374.opus"
           ]

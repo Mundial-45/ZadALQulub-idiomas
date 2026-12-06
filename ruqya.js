@@ -8,6 +8,10 @@ const ruqyahData = [
         "titleEn": "Sharʿi Ruqyah for Healing",
         "items": [
           {
+            "note": "رواه أبو داود والترمذي",
+            "noteEs": "Abu Dawud y At-Tirmidhi",
+            "noteFr": "Abou Daoud et At-Tirmidhi",
+            "noteEn": "Abu Dawud and At-Tirmidhi",
             "itemNumber": 1,
             "text": "أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ، مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ",
             "latin": "Aʿūdhu billāhis-Samīʿil-ʿAlīmi minash-Shayṭānir-rajīm, min hamzihi wa nafkhihī wa nafthih.",
@@ -136,6 +140,10 @@ const ruqyahData = [
             ]
           },
           {
+            "note": "رواه ابن ماجه",
+            "noteEs": "Ibn Mayah",
+            "noteFr": "Ibn Maja",
+            "noteEn": "Ibn Majah",
             "itemNumber": 9,
             "text": "بِسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِسْمِ اللَّهِ أَرْقِيكَ",
             "latin": "Bismillāhi arqīk, min kulli shayʾin yuʾdhīk, min sharri kulli nafsin aw ʿayni ḥāsid, Allāhu yashfīk, bismillāhi arqīk.",
@@ -149,6 +157,10 @@ const ruqyahData = [
             ]
           },
           {
+            "note": "رواه أبو داود والترمذي وابن ماجه",
+            "noteEs": "Abu Dawud, At-Tirmidhi y Ibn Mayah",
+            "noteFr": "Abou Daoud, At-Tirmidhi et Ibn Maja",
+            "noteEn": "Abu Dawud, At-Tirmidhi and Ibn Majah",
             "itemNumber": 10,
             "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
             "latin": "Bismillāhil-ladhī lā yaḍurru maʿa ismihi shayʾun fīl-arḍi wa lā fīs-samāʾi wa Huwas-Samīʿul-ʿAlīm.",
@@ -201,6 +213,10 @@ const ruqyahData = [
             ]
           },
           {
+            "note": "رواه البخاري وابن ماجه",
+            "noteEs": "Bujari y Ibn Mayah",
+            "noteFr": "Boukhari et Ibn Maja",
+            "noteEn": "Bukhari and Ibn Majah",
             "itemNumber": 13,
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
             "latin": "Aʿūdhu bi-kalimātillāhit-tāmmati, min kulli shayṭānin wa hāmmah, wa min kulli ʿaynin lāmmah.",
@@ -270,6 +286,10 @@ const ruqyahData = [
         "titleEn": "Complete Sharʿi Ruqyah for the Treatment of Sorcery, Possession, the Evil Eye and Envy",
         "items": [
           {
+            "note": "رواه أبو داود والترمذي",
+            "noteEs": "Abu Dawud y At-Tirmidhi",
+            "noteFr": "Abou Daoud et At-Tirmidhi",
+            "noteEn": "Abu Dawud and At-Tirmidhi",
             "itemNumber": 17,
             "text": "أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ، مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ",
             "latin": "Aʿūdhu billāhis-Samīʿil-ʿAlīmi minash-Shayṭānir-rajīm, min hamzihi wa nafkhihī wa nafthih.",
@@ -486,6 +506,10 @@ const ruqyahData = [
             ]
           },
           {
+            "note": "رواه البخاري وابن ماجه",
+            "noteEs": "Bujari y Ibn Mayah",
+            "noteFr": "Boukhari et Ibn Maja",
+            "noteEn": "Bukhari and Ibn Majah",
             "itemNumber": 30,
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
             "latin": "Aʿūdhu bi-kalimātillāhit-tāmmati, min kulli shayṭānin wa hāmmah, wa min kulli ʿaynin lāmmah.",
@@ -512,6 +536,10 @@ const ruqyahData = [
             ]
           },
           {
+            "note": "رواه أبو داود والترمذي وابن ماجه",
+            "noteEs": "Abu Dawud, At-Tirmidhi y Ibn Mayah",
+            "noteFr": "Abou Daoud, At-Tirmidhi et Ibn Maja",
+            "noteEn": "Abu Dawud, At-Tirmidhi and Ibn Majah",
             "itemNumber": 32,
             "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
             "latin": "Bismillāhil-ladhī lā yaḍurru maʿa ismihi shayʾun fīl-arḍi wa lā fīs-samāʾi wa Huwas-Samīʿul-ʿAlīm.",
@@ -525,6 +553,10 @@ const ruqyahData = [
             ]
           },
           {
+            "note": "رواه ابن ماجه",
+            "noteEs": "Ibn Mayah",
+            "noteFr": "Ibn Maja",
+            "noteEn": "Ibn Majah",
             "itemNumber": 33,
             "text": "بِسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِسْمِ اللَّهِ أَرْقِيكَ",
             "latin": "Bismillāhi arqīk, min kulli shayʾin yuʾdhīk, min sharri kulli nafsin aw ʿayni ḥāsid, Allāhu yashfīk, bismillāhi arqīk.",
@@ -603,6 +635,10 @@ const ruqyahData = [
         "titleEn": "Ruqyah of the House",
         "items": [
           {
+            "note": "رواه أبو داود والترمذي",
+            "noteEs": "Abu Dawud y At-Tirmidhi",
+            "noteFr": "Abou Daoud et At-Tirmidhi",
+            "noteEn": "Abu Dawud and At-Tirmidhi",
             "itemNumber": 37,
             "text": "أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ، مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ",
             "latin": "Aʿūdhu billāhis-Samīʿil-ʿAlīmi minash-Shayṭānir-rajīm, min hamzihi wa nafkhihī wa nafthih.",
@@ -823,6 +859,10 @@ const ruqyahData = [
             ]
           },
           {
+            "note": "رواه أبو داود والترمذي وابن ماجه",
+            "noteEs": "Abu Dawud, At-Tirmidhi y Ibn Mayah",
+            "noteFr": "Abou Daoud, At-Tirmidhi et Ibn Maja",
+            "noteEn": "Abu Dawud, At-Tirmidhi and Ibn Majah",
             "itemNumber": 50,
             "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
             "latin": "Bismillāhil-ladhī lā yaḍurru maʿa ismihi shayʾun fīl-arḍi wa lā fīs-samāʾi wa Huwas-Samīʿul-ʿAlīm.",
@@ -836,6 +876,10 @@ const ruqyahData = [
             ]
           },
           {
+            "note": "رواه البخاري وابن ماجه",
+            "noteEs": "Bujari y Ibn Mayah",
+            "noteFr": "Boukhari et Ibn Maja",
+            "noteEn": "Bukhari and Ibn Majah",
             "itemNumber": 51,
             "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
             "latin": "Aʿūdhu bi-kalimātillāhit-tāmmati, min kulli shayṭānin wa hāmmah, wa min kulli ʿaynin lāmmah.",

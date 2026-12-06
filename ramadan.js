@@ -190,6 +190,10 @@ const ramadanData = [
     "itemNumber": 7
    },
    {
+    "note": "رواه البخاري",
+    "noteEs": "Bujari",
+    "noteFr": "Boukhari",
+    "noteEn": "Bukhari",
     "text": "فَإِذَا كَانَ رَمَضَانُ اعْتَمِرِي فِيهِ فَإِنَّ عُمْرَةً فِي رَمَضَانَ حَجَّةٌ",
     "explanationEs": "(El Profeta ﷺ dijo a una mujer de los Ansar:) «Cuando llegue Ramadán, haz la umra en él, pues una umra en Ramadán equivale a una peregrinación».",
     "explanationFr": "(Le Prophète ﷺ dit à une femme des Ansar :) « Lorsque viendra le Ramadan, accomplis la ʿumra pendant celui-ci, car une ʿumra pendant le Ramadan équivaut à un pèlerinage. »",
@@ -439,6 +443,10 @@ const ramadanData = [
     "itemNumber": 18
    },
    {
+    "note": "رواه البخاري",
+    "noteEs": "Bujari",
+    "noteFr": "Boukhari",
+    "noteEn": "Bukhari",
     "text": "مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ",
     "explanationEs": "A quien no abandone el falso testimonio y el obrar según él, Dios no necesita que deje su comida y su bebida.",
     "explanationFr": "Celui qui n’abandonne pas le faux témoignage et d’agir selon lui, Dieu n’a pas besoin qu’il renonce à sa nourriture et à sa boisson.",
@@ -495,6 +503,10 @@ const ramadanData = [
     "itemNumber": 20
    },
    {
+    "note": "رواه الترمذي والنسائي",
+    "noteEs": "At-Tirmidhi y An-Nasa'i",
+    "noteFr": "At-Tirmidhi et An-Nasa'i",
+    "noteEn": "At-Tirmidhi and An-Nasa’i",
     "text": "إِنَّهُ مَنْ قَامَ مَعَ الْإِمَامِ حَتَّى يَنْصَرِفَ كُتِبَ لَهُ قِيَامُ لَيْلَةٍ",
     "explanationEs": "(Dijo el Profeta ﷺ:) Quien reza de pie con el imam hasta que termine, se le registra como si hubiera rezado toda la noche.",
     "explanationFr": "(Le Prophète ﷺ dit :) Celui qui prie debout avec l’imam jusqu’à ce qu’il termine, il lui est inscrit comme s’il avait prié toute la nuit.",
@@ -632,6 +644,10 @@ const ramadanData = [
     "itemNumber": 26
    },
    {
+    "note": "رواه الترمذي",
+    "noteEs": "At-Tirmidhi",
+    "noteFr": "At-Tirmidhi",
+    "noteEn": "At-Tirmidhi",
     "text": "قُولِي اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
     "explanationEs": "(Aisha preguntó: «Si supiera cuál es la Noche del Decreto, ¿qué diría en ella?». Dijo:) «Di: Allahumma innaka afuwwun karímun tuhibbu l-afwa fa-fu anni (Oh Dios, Tú eres Perdonador, generoso, amas el perdón; perdóname)».",
     "explanationFr": "(ʿAïcha demanda : « Si je savais quelle est la Nuit du Destin, que dirais-je en elle ? » Il dit :) « Dis : Allahumma innaka ʿafuwwun karîmun tuhibbu l-ʿafwa faʿfu ʿannî (Ô Dieu, Tu es Pardonneur, généreux, Tu aimes le pardon ; pardonne-moi). »",

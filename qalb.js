@@ -525,6 +525,10 @@ const qalbData = [
     "itemNumber": 21
    },
    {
+    "note": "رواه الترمذي",
+    "noteEs": "At-Tirmidhi",
+    "noteFr": "At-Tirmidhi",
+    "noteEn": "At-Tirmidhi",
     "text": "إِنَّ اللَّهَ يَقْبَلُ تَوْبَةَ الْعَبْدِ مَا لَمْ يُغَرْغِرْ",
     "explanationEs": "Dios acepta el arrepentimiento del siervo mientras no llegue al estertor de la muerte.",
     "explanationFr": "Dieu accepte le repentir du serviteur tant qu'il n'est pas arrivé au râle de la mort.",
@@ -1286,6 +1290,10 @@ const qalbData = [
     "itemNumber": 54
    },
    {
+    "note": "رواه البخاري",
+    "noteEs": "Bujari",
+    "noteFr": "Boukhari",
+    "noteEn": "Bukhari",
     "text": "فَوَالَّذِي نَفْسِي بِيَدِهِ لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
     "explanationEs": "¡Por Aquel en Cuya mano está mi alma! Ninguno de ustedes creerá [plenamente] hasta que yo le sea más querido que su padre y su hijo.",
     "explanationFr": "Par Celui qui tient mon âme dans Sa main ! Aucun de vous ne croira [pleinement] tant que je ne lui serai pas plus cher que son père et son enfant.",
@@ -2674,14 +2682,14 @@ const qalbData = [
     "itemNumber": 112
    },
    {
+    "note": "رواه أبو داود",
+    "noteEs": "Abu Dawud",
+    "noteFr": "Abou Daoud",
+    "noteEn": "Abu Dawud",
     "text": "إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلَامِ النُّبُوَّةِ الْأُولَى: إِذَا لَمْ تَسْتَحِ فَافْعَلْ مَا شِئْتَ",
     "explanationEs": "De lo que la gente ha recibido de las palabras de la profecía anterior: si no tienes pudor, haz lo que quieras.",
     "explanationFr": "Parmi ce que les gens ont reçu des paroles de la prophétie antérieure : si tu n'as pas de pudeur, fais ce que tu veux.",
     "explanationEn": "Among what people have received of the words of earlier prophecy: if you have no modesty, do as you wish.",
-    "note": "صحيح البخاري (3483) · صحيح",
-    "noteEs": "Sahih al-Bujari 3483 · Sahih",
-    "noteFr": "Sahih al-Bukhari 3483 · Sahih",
-    "noteEn": "Sahih al-Bukhari 3483 · Sahih",
     "sharhAr": "أَخْبَرَ النَّبِيُّ ﷺ أَنَّ مِمَّا بَلَغَ النَّاسَ مِنْ كَلَامِ النُّبُوَّاتِ الْأُولَى: «إِذَا لَمْ تَسْتَحِ فَاصْنَعْ مَا شِئْتَ». وَلِلْعُلَمَاءِ فِي مَعْنَاهَا قَوْلَانِ: أَنَّهَا أَمْرُ تَهْدِيدٍ، أَيْ افْعَلْ مَا شِئْتَ فَسَتُحَاسَبُ، أَوْ أَنَّ مَنْ لَا حَيَاءَ لَهُ لَا يَرْدَعُهُ شَيْءٌ عَنِ الْقَبِيحِ فَيَفْعَلُ مَا يَشَاءُ. وَفِي كِلَا الْمَعْنَيَيْنِ بَيَانٌ لِمَنْزِلَةِ الْحَيَاءِ حَارِسًا لِلْخُلُقِ وَالدِّينِ.",
     "sharhEs": "El Profeta ﷺ informó de que entre lo que llegó a la gente de las palabras de las profecías anteriores está: «Si no tienes pudor, haz lo que quieras». Los sabios dieron dos explicaciones: que es una orden de advertencia (haz lo que quieras, que se te pedirán cuentas), o que quien carece de pudor no tiene nada que lo frene de lo feo y hace lo que quiere. En ambas se ve el lugar del pudor como guardián del carácter y de la religión.",
     "sharhFr": "Le Prophète ﷺ a informé que parmi ce qui est parvenu aux gens des paroles des prophéties antérieures figure : « Si tu n'as pas de pudeur, fais ce que tu veux ». Les savants ont donné deux explications : que c'est un ordre d'avertissement (fais ce que tu veux, on te demandera des comptes), ou que celui qui manque de pudeur n'a rien pour le retenir du laid et fait ce qu'il veut. Dans les deux, on voit la place de la pudeur comme gardienne du caractère et de la religion.",

@@ -93,6 +93,10 @@ const azkarData = [
                     ],
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 6,
                     "text": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ.",
                     "latin": "Allāhumma bika aṣbaḥnā, wa bika amsaynā, wa bika naḥyā, wa bika namūtu wa ilaykan-nushūr.",
@@ -101,10 +105,6 @@ const azkarData = [
                     "explanationEn": "O God! By You we reach the morning, by You we reach the evening, by You we live, by You we die, and to You is the resurrection.",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه أبو داود والترمذي",
-                    "noteEs": "Abu Dawud y At-Tirmidhi",
-                    "noteFr": "Abou Daoud et At-Tirmidhi",
-                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%206.opus"
                     ]
@@ -152,15 +152,15 @@ const azkarData = [
                     "explanationEn": "O God! Whatever blessing I or any of Your creation have this morning is from You alone, with no partner. To You belongs all praise and to You all thanks.",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه أبو داود",
-                    "noteEs": "Abu Dawud",
-                    "noteFr": "Abou Daoud",
-                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%209.opus"
                     ]
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 10,
                     "text": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ.",
                     "latin": "Allāhumma ʿāfinī fī badanī, Allāhumma ʿāfinī fī samʿī, Allāhumma ʿāfinī fī baṣarī, lā ilāha illā ant. Allāhumma innī aʿūdhu bika minal-kufri wal-faqr, wa aʿūdhu bika min ʿadhābil-qabr, lā ilāha illā ant.",
@@ -234,6 +234,10 @@ const azkarData = [
                     ]
                   },
                   {
+                    "note": "رواه الترمذي وابن ماجه",
+                    "noteEs": "At-Tirmidhi y Ibn Mayah",
+                    "noteFr": "At-Tirmidhi et Ibn Maja",
+                    "noteEn": "At-Tirmidhi and Ibn Majah",
                     "itemNumber": 15,
                     "text": "رَضِيتُ بِاللَّهِ رَبّاً، وَبِالإِسْلَامِ دِيناً، وَبِمُحَمَّدٍ ﷺ نَبِيّاً.",
                     "latin": "Raḍītu billāhi Rabban, wa bil-Islāmi dīnan, wa bi-Muḥammadin ṣall-Allāhu ʿalayhi wa sallama nabiyyā.",
@@ -242,10 +246,6 @@ const azkarData = [
                     "explanationEn": "I am pleased with God as my Lord, with Islam as my religion and with Muhammad (peace and blessings of God be upon him) as my Prophet.",
                     "count": 3,
                     "maxCount": 3,
-                    "note": "رواه أبو داود والترمذي",
-                    "noteEs": "Abu Dawud y At-Tirmidhi",
-                    "noteFr": "Abou Daoud et At-Tirmidhi",
-                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2015.opus"
                     ]
@@ -541,15 +541,15 @@ const azkarData = [
                     "explanationEn": "O God! Whatever blessing I or any of Your creation have this evening is from You alone, with no partner. To You belongs all praise and to You all thanks.",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه أبو داود",
-                    "noteEs": "Abu Dawud",
-                    "noteFr": "Abou Daoud",
-                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2033.opus"
                     ]
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 34,
                     "text": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ.",
                     "latin": "Allāhumma ʿāfinī fī badanī, Allāhumma ʿāfinī fī samʿī, Allāhumma ʿāfinī fī baṣarī, lā ilāha illā ant. Allāhumma innī aʿūdhu bika minal-kufri wal-faqr, wa aʿūdhu bika min ʿadhābil-qabr, lā ilāha illā ant.",
@@ -623,6 +623,10 @@ const azkarData = [
                     ]
                   },
                   {
+                    "note": "رواه الترمذي وابن ماجه",
+                    "noteEs": "At-Tirmidhi y Ibn Mayah",
+                    "noteFr": "At-Tirmidhi et Ibn Maja",
+                    "noteEn": "At-Tirmidhi and Ibn Majah",
                     "itemNumber": 39,
                     "text": "رَضِيتُ بِاللَّهِ رَبّاً، وَبِالإِسْلَامِ دِيناً، وَبِمُحَمَّدٍ ﷺ نَبِيّاً.",
                     "latin": "Raḍītu billāhi Rabban, wa bil-Islāmi dīnan, wa bi-Muḥammadin ṣall-Allāhu ʿalayhi wa sallama nabiyyā.",
@@ -631,10 +635,6 @@ const azkarData = [
                     "explanationEn": "I am pleased with God as my Lord, with Islam as my religion and with Muhammad (peace and blessings of God be upon him) as my Prophet.",
                     "count": 3,
                     "maxCount": 3,
-                    "note": "رواه أبو داود والترمذي",
-                    "noteEs": "Abu Dawud y At-Tirmidhi",
-                    "noteFr": "Abou Daoud et At-Tirmidhi",
-                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2039.opus"
                     ]
@@ -661,13 +661,9 @@ const azkarData = [
                     "explanationEn": "We have reached the evening and the dominion belongs to God, Lord of the worlds. O God! I ask You for the good of this night: its conquest, its victory, its light, its blessing and its guidance; and I seek refuge in You from the evil within it and the evil of what follows it.",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه أبو داود",
-                    "noteEs": "Abu Dawud",
-                    "noteFr": "Abou Daoud",
-                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2041.opus"
-                    ],
+                    ]
                   },
                   {
                     "itemNumber": 42,
@@ -847,6 +843,10 @@ const azkarData = [
                     ]
                   },
                   {
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                     "itemNumber": 52,
                     "text": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا، بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ.",
                     "latin": "Bismika rabbī waḍaʿtu janbī wa-bika arfaʿuh, fa-in amsakta nafsī far-ḥamhā, wa-in arsaltahā faḥ-faẓhā bimā taḥfaẓu bihi ʿibādaka aṣ-ṣāliḥīn.",
@@ -855,10 +855,6 @@ const azkarData = [
                     "explanationEn": "In Your name, my Lord, I lie down, and in Your name I rise. If You take my soul, have mercy on it; and if You return it, protect it as You protect Your righteous servants.",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه مسلم",
-                    "noteEs": "Muslim",
-                    "noteFr": "Muslim",
-                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2052.opus"
                     ]
@@ -962,6 +958,10 @@ const azkarData = [
                     ]
                   },
                   {
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "itemNumber": 59,
                     "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَرَبَّ الأَرْضِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ، وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ.",
                     "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa-rabbal-arḍi wa-rabba al-ʿarshi al-ʿaẓīm, rabbanā wa-rabba kulli shayʾ, fāliqal-ḥabbi wan-nawā, wa-munzila at-tawrāti wal-injīli wal-furqān, aʿūdhu bika min sharri kulli shayʾin anta ākhidhun bi-nāṣiyatih. Allāhumma anta al-awwalu fa-laysa qablaka shayʾ, wa-anta al-ākhiru fa-laysa baʿdaka shayʾ, wa-anta aẓ-ẓāhiru fa-laysa fawqaka shayʾ, wa-anta al-bāṭinu fa-laysa dūnaka shayʾ, iqḍi ʿannā ad-dayna wa-aghninā minal-faqr.",
@@ -1084,6 +1084,10 @@ const azkarData = [
                     ]
                   },
                   {
+                    "note": "رواه ابن ماجه",
+                    "noteEs": "Ibn Mayah",
+                    "noteFr": "Ibn Maja",
+                    "noteEn": "Ibn Majah",
                     "itemNumber": 66,
                     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ، رَبِّ اغْفِرْ لِي",
                     "latin": "Lā ilāha illa-llāhu waḥdahu lā sharīka lah, lahu-l-mulku wa-lahu-l-ḥamd, wa-huwa ʿalā kulli shayʾin qadīr. Subḥāna-llāhi, wa-l-ḥamdu lillāhi, wa-lā ilāha illa-llāhu, wa-llāhu akbar, wa-lā ḥawla wa-lā quwwata illā billāhi-l-ʿaliyyi-l-ʿaẓīm. Rabbi-ghfir lī.",
@@ -1092,15 +1096,15 @@ const azkarData = [
                     "explanationEn": "There is no deity worthy of worship except God, the One, with no partner. His is the dominion and His is the praise, and He is All-Powerful. Glory be to God, praise be to God, there is no deity but God, God is the Greatest, and there is no might and no power except with God, the Most High, the Most Great. My Lord, forgive me!",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه البخاري ومسلم",
-                    "noteEs": "Bujari y Muslim",
-                    "noteFr": "Boukhari et Muslim",
-                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2066.opus"
                     ]
                   },
                   {
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                     "itemNumber": 67,
                     "text": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي، وَرَدَّ عَلَيَّ رُوحِي، وَأَذِنَ لِي بِذِكْرِهِ.",
                     "latin": "Al-ḥamdu lillāhi-lladhī ʿāfānī fī jasadī, wa-radda ʿalayya rūḥī, wa-adhina lī bi-dhikrih.",
@@ -1283,6 +1287,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                     "itemNumber": 76,
                     "subtitleAr": "الذِّكْرُ بَعْدَ الفَرَاغِ مِنَ الوُضُوءِ",
                     "subtitleEs": "Súplica al terminar las abluciones (Wudu)",
@@ -1301,6 +1309,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "itemNumber": 77,
                     "subtitleAr": "الذِّكْرُ بَعْدَ الفَرَاغِ مِنَ الوُضُوءِ",
                     "subtitleEs": "Súplica al terminar las abluciones (Wudu)",
@@ -1328,6 +1340,10 @@ const azkarData = [
             "titleEn": "Azkar for the Mosque",
             "items": [
                   {
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "itemNumber": 78,
                     "subtitleAr": "دُعَاءُ الذَّهَابِ إِلَى المَسْجِدِ",
                     "subtitleEs": "Súplica al ir a la mezquita",
@@ -1421,6 +1437,10 @@ const azkarData = [
                     "noteBeforeEn": "He repeats the same words as the muezzin (the caller to prayer), except when hearing “Come to prayer” and “Come to success”, when he should say:"
                   },
                   {
+                    "note": "رواه الترمذي والنسائي",
+                    "noteEs": "At-Tirmidhi y An-Nasa'i",
+                    "noteFr": "At-Tirmidhi et An-Nasa'i",
+                    "noteEn": "At-Tirmidhi and An-Nasa’i",
                     "itemNumber": 82,
                     "subtitleAr": "مَا يُقَالُ أَثْنَاءَ الْأَذَانِ",
                     "subtitleEs": "Lo que se dice durante el adhán",
@@ -1508,6 +1528,10 @@ const azkarData = [
             "titleEn": "Azkar of the Prayer",
             "items": [
                   {
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                     "itemNumber": 86,
                     "subtitleAr": "دعاء استفتاح الصلاة",
                     "subtitleEs": "Súplicas de apertura de la oración",
@@ -1520,10 +1544,6 @@ const azkarData = [
                     "explanationEn": "O God, keep my sins far from me as You have kept the East far from the West. O God, purify me of my sins as a white garment is cleansed of dirt. O God, wash away my sins with water, snow and hail.",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه البخاري ومسلم",
-                    "noteEs": "Bujari y Muslim",
-                    "noteFr": "Boukhari et Muslim",
-                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2086.opus"
                     ],
@@ -1944,6 +1964,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه أبو داود والنسائي وابن ماجه",
+                    "noteEs": "Abu Dawud, An-Nasa'i y Ibn Mayah",
+                    "noteFr": "Abou Daoud, An-Nasa'i et Ibn Maja",
+                    "noteEn": "Abu Dawud, An-Nasa’i and Ibn Majah",
                     "itemNumber": 106,
                     "subtitleAr": "دُعَاءُ السُّجُودِ",
                     "subtitleEs": "Súplica durante la prosternación (Suyūd)",
@@ -2020,6 +2044,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه البخاري وابن ماجه",
+                    "noteEs": "Bujari y Ibn Mayah",
+                    "noteFr": "Boukhari et Ibn Maja",
+                    "noteEn": "Bukhari and Ibn Majah",
                     "itemNumber": 110,
                     "subtitleAr": "الصَّلَاةُ عَلَى النَّبِيِّ بَعْدَ التَّشَهُّدِ",
                     "subtitleEs": "Súplica por el Profeta tras el Tashahhud",
@@ -2038,6 +2066,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "itemNumber": 111,
                     "subtitleAr": "الصَّلَاةُ عَلَى النَّبِيِّ بَعْدَ التَّشَهُّدِ",
                     "subtitleEs": "Súplica por el Profeta tras el Tashahhud",
@@ -2056,6 +2088,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                     "itemNumber": 112,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلَامِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
@@ -2092,6 +2128,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه مسلم وأبو داود والترمذي",
+                    "noteEs": "Muslim, Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Muslim, Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Muslim, Abu Dawud and At-Tirmidhi",
                     "itemNumber": 114,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلَامِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
@@ -2110,6 +2150,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 115,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلَامِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
@@ -2128,6 +2172,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه البخاري والنسائي",
+                    "noteEs": "Bujari y An-Nasa'i",
+                    "noteFr": "Boukhari et An-Nasa'i",
+                    "noteEn": "Bukhari and An-Nasa’i",
                     "itemNumber": 116,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلَامِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
@@ -2146,6 +2194,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه أبو داود وابن ماجه",
+                    "noteEs": "Abu Dawud y Ibn Mayah",
+                    "noteFr": "Abou Daoud et Ibn Maja",
+                    "noteEn": "Abu Dawud and Ibn Majah",
                     "itemNumber": 117,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلَامِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
@@ -2164,6 +2216,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه النسائي",
+                    "noteEs": "An-Nasa'i",
+                    "noteFr": "An-Nasa'i",
+                    "noteEn": "An-Nasa’i",
                     "itemNumber": 118,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلَامِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
@@ -2183,6 +2239,10 @@ const azkarData = [
                     "audioConfirmed": true
                   },
                   {
+                    "note": "رواه النسائي",
+                    "noteEs": "An-Nasa'i",
+                    "noteFr": "An-Nasa'i",
+                    "noteEn": "An-Nasa’i",
                     "itemNumber": 119,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلَامِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
@@ -2255,6 +2315,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "itemNumber": 123,
                     "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، لَا إِلَهَ إِلَّا اللَّهُ، وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ وَلَهُ الثَّنَاءُ الْحَسَنُ، لَا إِلَهَ إِلَّا اللَّهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ.",
                     "latin": "Lā ilāha illā Allāhu waḥdahu lā sharīka lah, lahu al-mulku, wa lahu al-ḥamdu, wa huwa ʿalā kulli shayʾin qadīr. Lā ḥawla wa lā quwwata illā billāh, lā ilāha illā Allāhu, wa lā naʿbudu illā iyyāh, lahu an-niʿmatu wa lahu al-faḍlu wa lahu ath-thanāʾu al-ḥasan, lā ilāha illā Allāhu mukhliṣīna lahu ad-dīna wa law kariha al-kāfirūn.",
@@ -2348,6 +2412,10 @@ const azkarData = [
                     "noteBeforeEn": "10 times after Maghrib and Fajr"
                   },
                   {
+                    "note": "رواه ابن ماجه",
+                    "noteEs": "Ibn Mayah",
+                    "noteFr": "Ibn Maja",
+                    "noteEn": "Ibn Majah",
                     "itemNumber": 128,
                     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نَافِعاً، وَرِزْقاً طَيِّباً، وَعَمَلاً مُتَقَبَّلاً.",
                     "latin": "Allāhumma innī asʾaluka ʿilman nāfiʿā, wa rizqan ṭayyibā, wa ʿamalan mutaqabbalā.",
@@ -2389,6 +2457,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                     "itemNumber": 130,
                     "text": "اللَّهُمَّ اكْتُبْ لِي بِهَا عِنْدَكَ أَجْراً، وَضَعْ عَنِّي بِهَا وِزْراً، وَاجْعَلْهَا لِي عِنْدَكَ ذُخْراً، وَتَقَبَّلْهَا مِنِّي كَمَا تَقَبَّلْتَهَا مِنْ عَبْدِكَ دَاوُدَ.",
                     "latin": "Allāhumma iktub lī bihā ʿindaka ajran, wa ḍaʿ ʿannī bihā wizran, wa ijʿalhā lī ʿindaka dhukhran, wa taqabbalhā minnī kamā taqabbaltahā min ʿabdika Dāwūd.",
@@ -2430,6 +2502,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه أبو داود والنسائي وابن ماجه",
+                    "noteEs": "Abu Dawud, An-Nasa'i y Ibn Mayah",
+                    "noteFr": "Abou Daoud, An-Nasa'i et Ibn Maja",
+                    "noteEn": "Abu Dawud, An-Nasa’i and Ibn Majah",
                     "itemNumber": 132,
                     "subtitleAr": "دُعَاءُ قُنُوتِ الوِتْرِ",
                     "subtitleEs": "Súplica del Qunūt en la oración del Witr",
@@ -2693,10 +2769,6 @@ const azkarData = [
                         "explanationEn": "O God! You are my support and You are my helper. By You I move, by You I strike and by You I fight.",
                         "count": 1,
                         "maxCount": 1,
-                    "note": "رواه أبو داود والترمذي",
-                    "noteEs": "Abu Dawud y At-Tirmidhi",
-                    "noteFr": "Abou Daoud et At-Tirmidhi",
-                    "noteEn": "Abu Dawud and At-Tirmidhi",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20143.opus"
@@ -2751,10 +2823,6 @@ const azkarData = [
                         "explanationEn": "God is the Greatest, God is mightier than all His creation, God is mightier than what I fear and guard against. I seek refuge in God, there is no deity but Him, who holds the seven heavens so that they do not fall upon the earth except by His permission, from the evil of Your servant (so-and-so), of his armies, his followers and his supporters, among the jinn and mankind. O God! Be a protector for me against their evils. Glorious is Your praise, mighty is the one You protect, blessed is Your name and there is no deity but You.",
                         "count": 3,
                         "maxCount": 3,
-                    "note": "رواه البخاري في الأدب المفرد",
-                    "noteEs": "Bujari, Al-Adab Al-Mufrad",
-                    "noteFr": "Boukhari, Al-Adab Al-Mufrad",
-                    "noteEn": "Bukhari, Al-Adab Al-Mufrad",
                         "noCounter": true,
                         "noteAfter": "(يُقَالُ ثَلَاثَ مَرَّاتٍ)",
                         "noteAfterEs": "(Se dice tres veces)",
@@ -3048,6 +3116,10 @@ const azkarData = [
                     ]
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 159,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20159.opus"
@@ -3261,6 +3333,10 @@ const azkarData = [
             "titleEn": "Azkar for Clothing",
             "items": [
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 168,
                     "subtitleAr": "دعاءُ لُبْسِ الثَّوْبِ",
                     "subtitleEs": "Súplica al vestirse",
@@ -3273,16 +3349,16 @@ const azkarData = [
                     "explanationEn": "Praise be to God, who has clothed me with this and provided it for me without any might or power on my part.",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه أبو داود والترمذي",
-                    "noteEs": "Abu Dawud y At-Tirmidhi",
-                    "noteFr": "Abou Daoud et At-Tirmidhi",
-                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20168.opus"
                     ],
                     "noCounter": true
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 169,
                     "subtitleAr": "دعاءُ لُبْسِ الثَّوْبِ الجَدِيدِ",
                     "subtitleEs": "Súplica al vestirse con ropa nueva",
@@ -3295,10 +3371,6 @@ const azkarData = [
                     "explanationEn": "O God! To You belong all praises. You have clothed me with it. I ask You for its good and the good for which it was made, and I seek refuge in You from its evil and the evil for which it was made.",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه أبو داود والترمذي",
-                    "noteEs": "Abu Dawud y At-Tirmidhi",
-                    "noteFr": "Abou Daoud et At-Tirmidhi",
-                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20169.opus"
                     ],
@@ -3327,6 +3399,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه ابن ماجه",
+                    "noteEs": "Ibn Mayah",
+                    "noteFr": "Ibn Maja",
+                    "noteEn": "Ibn Majah",
                     "itemNumber": 171,
                     "subtitleAr": "الدُّعَاءُ لِمَنْ لَبِسَ ثَوْباً جَدِيداً",
                     "subtitleEs": "Súplica por alguien que estrena ropa nueva",
@@ -3390,6 +3466,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 174,
                     "subtitleAr": "الذِّكْرُ عِنْدَ الخُرُوجِ مِنَ المَنْزِلِ",
                     "subtitleEs": "Súplica al salir de casa",
@@ -3408,6 +3488,10 @@ const azkarData = [
                     "noCounter": true
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 175,
                     "subtitleAr": "الذِّكْرُ عِنْدَ دُخُولِ المَنْزِلِ",
                     "subtitleEs": "Súplica al entrar a casa",
@@ -3461,6 +3545,10 @@ const azkarData = [
                     ]
                   },
                   {
+                        "note": "رواه ابن ماجه",
+                        "noteEs": "Ibn Mayah",
+                        "noteFr": "Ibn Maja",
+                        "noteEn": "Ibn Majah",
                         "itemNumber": 177,
                         "subtitleAr": "الدُّعَاءُ عِنْدَ إِفْطَارِ الصَّائِمِ",
                         "subtitleEs": "Súplica al romper el ayuno",
@@ -3568,6 +3656,10 @@ const azkarData = [
                     ]
                   },
                   {
+                        "note": "رواه أبو داود والترمذي",
+                        "noteEs": "Abu Dawud y At-Tirmidhi",
+                        "noteFr": "Abou Daoud et At-Tirmidhi",
+                        "noteEn": "Abu Dawud and At-Tirmidhi",
                         "itemNumber": 182,
                         "subtitleAr": "دُعَاءُ الضَّيْفِ لِصَاحِبِ الطَّعَامِ",
                         "subtitleEs": "Súplica del invitado para el anfitrión que ofrece la comida",
@@ -3580,10 +3672,6 @@ const azkarData = [
                         "explanationEn": "O God! Bless for them the provision You have granted them, forgive them and have mercy on them.",
                         "count": 1,
                         "maxCount": 1,
-                    "note": "رواه مسلم",
-                    "noteEs": "Muslim",
-                    "noteFr": "Muslim",
-                    "noteEn": "Muslim",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20182.opus"
@@ -3716,6 +3804,10 @@ const azkarData = [
                         ]
                   },
                   {
+                        "note": "رواه الترمذي وابن ماجه",
+                        "noteEs": "At-Tirmidhi y Ibn Mayah",
+                        "noteFr": "At-Tirmidhi et Ibn Maja",
+                        "noteEn": "At-Tirmidhi and Ibn Majah",
                         "itemNumber": 189,
                         "subtitleAr": "دُعَاءُ دُخُولِ السُّوقِ",
                         "subtitleEs": "Súplica al entrar al mercado",
@@ -3824,10 +3916,6 @@ const azkarData = [
                         "explanationEn": "Jabir (may God be pleased with him) said: When we ascended (a slope or a mountain) we would say “Allahu Akbar” (God is the Greatest), and when we descended we would say “Subhanallah” (Glory be to God).",
                         "count": 1,
                         "maxCount": 1,
-                    "note": "رواه البخاري",
-                    "noteEs": "Bujari",
-                    "noteFr": "Boukhari",
-                    "noteEn": "Bukhari",
                         "noCounter": true,
                         "audioUrls": [
                           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20194.opus"
@@ -3886,10 +3974,6 @@ const azkarData = [
                         "explanationEn": "God is the Greatest (x3). There is no deity but God, the One, with no partner. His is the dominion and His is the praise, and He is Omnipotent over all things. We return repenting, worshipping and praising our Lord. God has fulfilled His promise, aided His servant and defeated the enemy factions alone.",
                         "count": 1,
                         "maxCount": 1,
-                    "note": "رواه البخاري ومسلم",
-                    "noteEs": "Bujari y Muslim",
-                    "noteFr": "Boukhari et Muslim",
-                    "noteEn": "Bukhari and Muslim",
                         "noCounter": true,
                         "audioUrls": [
                           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20197.opus"
@@ -3991,10 +4075,6 @@ const azkarData = [
                     "explanationEn": "Place your hand on the part of your body where you feel pain and say “Bismillah” (In the name of God) three times, then say seven times: “I seek refuge in God and in His power from the evil that I feel and fear.”",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه مسلم",
-                    "noteEs": "Muslim",
-                    "noteFr": "Muslim",
-                    "noteEn": "Muslim",
                     "noCounter": true,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20201.opus"
@@ -4010,6 +4090,10 @@ const azkarData = [
             "titleEn": "Marriage",
             "items": [
                   {
+                        "note": "رواه أبو داود والترمذي",
+                        "noteEs": "Abu Dawud y At-Tirmidhi",
+                        "noteFr": "Abou Daoud et At-Tirmidhi",
+                        "noteEn": "Abu Dawud and At-Tirmidhi",
                         "itemNumber": 202,
                         "subtitleAr": "الدُّعَاءُ لِلْمُتَزَوِّجِ",
                         "subtitleEs": "Súplica de felicitación al recién casado",
@@ -4050,6 +4134,10 @@ const azkarData = [
                         ]
                   },
                   {
+                        "note": "رواه البخاري وأبو داود والترمذي",
+                        "noteEs": "Bujari, Abu Dawud y At-Tirmidhi",
+                        "noteFr": "Boukhari, Abou Daoud et At-Tirmidhi",
+                        "noteEn": "Bukhari, Abu Dawud and At-Tirmidhi",
                         "itemNumber": 204,
                         "subtitleAr": "الدُّعَاءُ قَبْلَ إِتْيَانِ الزَّوْجَةِ",
                         "subtitleEs": "Súplica antes de la intimidad con la esposa",
@@ -4225,6 +4313,10 @@ const azkarData = [
                     ]
                   },
                   {
+                        "note": "رواه الترمذي وابن ماجه",
+                        "noteEs": "At-Tirmidhi y Ibn Mayah",
+                        "noteFr": "At-Tirmidhi et Ibn Maja",
+                        "noteEn": "At-Tirmidhi and Ibn Majah",
                         "itemNumber": 212,
                         "subtitleAr": "دُعَاءُ مَنْ رَأَى مُبْتَلًى",
                         "subtitleEs": "Súplica al ver a una persona afligida o con alguna prueba",
@@ -4243,6 +4335,10 @@ const azkarData = [
                         ]
                   },
                   {
+                        "note": "رواه الترمذي",
+                        "noteEs": "At-Tirmidhi",
+                        "noteFr": "At-Tirmidhi",
+                        "noteEn": "At-Tirmidhi",
                         "itemNumber": 213,
                         "subtitleAr": "مَا يُقَالُ فِي المَجْلِسِ",
                         "subtitleEs": "Lo que se dice durante una reunión o asamblea",
@@ -4265,6 +4361,10 @@ const azkarData = [
                         ]
                   },
                   {
+                        "note": "رواه أبو داود والترمذي",
+                        "noteEs": "Abu Dawud y At-Tirmidhi",
+                        "noteFr": "Abou Daoud et At-Tirmidhi",
+                        "noteEn": "Abu Dawud and At-Tirmidhi",
                         "itemNumber": 214,
                         "subtitleAr": "كَفَّارَةُ المَجْلِسِ",
                         "subtitleEs": "Súplica de expiación al concluir una reunión",
@@ -4337,6 +4437,10 @@ const azkarData = [
                         ]
                   },
                   {
+                        "note": "رواه النسائي",
+                        "noteEs": "An-Nasa'i",
+                        "noteFr": "An-Nasa'i",
+                        "noteEn": "An-Nasa’i",
                         "itemNumber": 218,
                         "subtitleAr": "الدُّعَاءُ لِمَنْ أَقْرَضَ عِنْدَ القَضَاءِ",
                         "subtitleEs": "Súplica para el prestamista al saldar la deuda",
@@ -4382,6 +4486,10 @@ const azkarData = [
             "titleEn": "The Greeting of Peace",
             "items": [
                   {
+                    "note": "رواه ابن ماجه",
+                    "noteEs": "Ibn Mayah",
+                    "noteFr": "Ibn Maja",
+                    "noteEn": "Ibn Majah",
                     "itemNumber": 220,
                     "subtitleAr": "إِفْشَاءُ السَّلَامِ",
                     "subtitleEs": "Difundir el saludo de paz (Salam)",
@@ -4399,7 +4507,7 @@ const azkarData = [
                     "noCounter": true,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20220.opus"
-                    ],
+                    ]
                   },
                   {
                     "itemNumber": 221,
@@ -4442,6 +4550,10 @@ const azkarData = [
                     ]
                   },
                   {
+                        "note": "رواه البخاري ومسلم وابن ماجه",
+                        "noteEs": "Bujari, Muslim y Ibn Mayah",
+                        "noteFr": "Boukhari, Muslim et Ibn Maja",
+                        "noteEn": "Bukhari, Muslim and Ibn Majah",
                         "itemNumber": 223,
                         "subtitleAr": "كَيْفَ يَرُدُّ السَّلَامَ عَلَى الكَافِرِ إِذَا سَلَّمَ",
                         "subtitleEs": "Cómo responder el saludo a un no musulmán",
@@ -4469,6 +4581,10 @@ const azkarData = [
             "titleEn": "Sneezing",
             "items": [
                   {
+                        "note": "رواه البخاري",
+                        "noteEs": "Bujari",
+                        "noteFr": "Boukhari",
+                        "noteEn": "Bukhari",
                         "itemNumber": 224,
                         "subtitleAr": "دُعَاءُ العَطَاسِ",
                         "subtitleEs": "Etiqueta y súplica al estornudar",
@@ -4521,6 +4637,10 @@ const azkarData = [
             "titleEn": "Supplication for someone you have insulted or abused",
             "items": [
                   {
+                        "note": "رواه البخاري ومسلم",
+                        "noteEs": "Bujari y Muslim",
+                        "noteFr": "Boukhari et Muslim",
+                        "noteEn": "Bukhari and Muslim",
                         "itemNumber": 226,
                         "text": "اللَّهُمَّ فَأَيُّمَا مُؤْمِنٍ سَبَبْتُهُ فَاجْعَلْ ذَلِكَ لَهُ قُرْبَةً إِلَيْكَ يَوْمَ الْقِيَامَةِ.",
                         "latin": "Allāhumma fa-ayyumā muʾminin sababtuhu fajʿal dhālika lahu qurbatan ilayka yawma al-qiyāmah.",
@@ -4544,6 +4664,10 @@ const azkarData = [
             "titleEn": "What is said when praising another believer",
             "items": [
                   {
+                        "note": "رواه مسلم",
+                        "noteEs": "Muslim",
+                        "noteFr": "Muslim",
+                        "noteEn": "Muslim",
                         "itemNumber": 227,
                         "text": "إِذَا كَانَ أَحَدُكُمْ مَادِحاً صَاحِبَهُ لَا مَحَالَةَ فَلْيَقُلْ:\n\nأَحْسِبُ فُلَاناً وَاللَّهُ حَسِيبُهُ، وَلَا أُزَكِّي عَلَى اللَّهِ أَحَداً، أَحْسِبُهُ (إِنْ كَانَ يَعْلَمُ ذَاكَ) كَذَا وَكَذَا.",
                         "latin": "Si alguno de vosotros no tiene más remedio que elogiar a su hermano, que diga:\n\nAḥsibu fulānan wallāhu ḥasībuh, wa lā uzakkī ʿalā Allāhi aḥadā, aḥsibuhu (si lo sabe de él) kadhā wa kadhā.",
@@ -4617,6 +4741,10 @@ const azkarData = [
             "titleEn": "Wind, Rain and the New Moon",
             "items": [
                   {
+                        "note": "رواه مسلم وأبو داود وابن ماجه",
+                        "noteEs": "Muslim, Abu Dawud y Ibn Mayah",
+                        "noteFr": "Muslim, Abou Daoud et Ibn Maja",
+                        "noteEn": "Muslim, Abu Dawud and Ibn Majah",
                         "itemNumber": 230,
                         "subtitleAr": "دُعَاءُ الرِّيحِ",
                         "subtitleEs": "Súplica cuando sopla el viento",
@@ -4635,6 +4763,10 @@ const azkarData = [
                         ]
                   },
                   {
+                        "note": "رواه مسلم والترمذي",
+                        "noteEs": "Muslim y At-Tirmidhi",
+                        "noteFr": "Muslim et At-Tirmidhi",
+                        "noteEn": "Muslim and At-Tirmidhi",
                         "itemNumber": 231,
                         "subtitleAr": "دُعَاءُ الرِّيحِ",
                         "subtitleEs": "Súplica cuando sopla el viento",
@@ -4671,6 +4803,10 @@ const azkarData = [
                         ]
                   },
                   {
+                        "note": "رواه أبو داود",
+                        "noteEs": "Abu Dawud",
+                        "noteFr": "Abou Daoud",
+                        "noteEn": "Abu Dawud",
                         "itemNumber": 233,
                         "subtitleAr": "مِنْ أَدْعِيَةِ الاسْتِسْقَاءِ",
                         "subtitleEs": "Súplicas para pedir la lluvia (Istisqa')",
@@ -4689,6 +4825,10 @@ const azkarData = [
                         ]
                   },
                   {
+                        "note": "رواه البخاري ومسلم",
+                        "noteEs": "Bujari y Muslim",
+                        "noteFr": "Boukhari et Muslim",
+                        "noteEn": "Bukhari and Muslim",
                         "itemNumber": 234,
                         "subtitleAr": "مِنْ أَدْعِيَةِ الاسْتِسْقَاءِ",
                         "subtitleEs": "Súplicas para pedir la lluvia (Istisqa')",
@@ -4761,6 +4901,10 @@ const azkarData = [
                         ]
                   },
                   {
+                        "note": "رواه البخاري والنسائي",
+                        "noteEs": "Bujari y An-Nasa'i",
+                        "noteFr": "Boukhari et An-Nasa'i",
+                        "noteEn": "Bukhari and An-Nasa’i",
                         "itemNumber": 238,
                         "subtitleAr": "مِنْ أَدْعِيَةِ الاسْتِصْحَاءِ",
                         "subtitleEs": "Súplica para detener el exceso de lluvia (Istishā')",
