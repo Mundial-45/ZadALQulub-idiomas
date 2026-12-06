@@ -84,6 +84,10 @@ const azkarData = [
                     "explanationEn": "We have reached the morning and the dominion belongs to God, and all praise is for God. There is no deity but God, the One, with no partner. His is the dominion and His is the praise, and He is over all things capable. My Lord, I ask You for the good of this day and the good of what follows it, and I seek refuge in You from the evil of this day and the evil of what follows it. My Lord, I seek refuge in You from laziness and the evil of old age. My Lord, I seek refuge in You from the punishment of the Fire and the punishment of the grave.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%205.opus"
                     ],
@@ -97,6 +101,10 @@ const azkarData = [
                     "explanationEn": "O God! By You we reach the morning, by You we reach the evening, by You we live, by You we die, and to You is the resurrection.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%206.opus"
                     ]
@@ -417,6 +425,10 @@ const azkarData = [
                     "explanationEn": "We have reached the evening and the dominion belongs to God, and all praise is for God. There is no deity but God, the One, with no partner. His is the dominion and His is the praise, and He is over all things capable. My Lord, I ask You for the good of this night and the good of what follows it, and I seek refuge in You from the evil of this night and the evil of what follows it. My Lord, I seek refuge in You from laziness and the evil of old age. My Lord, I seek refuge in You from the punishment of the Fire and the punishment of the grave.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2029.opus"
                     ]
@@ -430,6 +442,10 @@ const azkarData = [
                     "explanationEn": "O God! By You we reach the evening, by You we reach the morning, by You we live, by You we die, and to You is the return.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2030.opus"
                     ]
