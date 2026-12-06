@@ -46,7 +46,9 @@ function renderTasbeehVirtues() {
   var isEs = currentLang === 'es';
   box.innerHTML = '<h3 class="text-base font-bold text-slate-700 dark:text-slate-200 text-center mb-3">' + (isEs ? 'Virtudes del dhikr y el perdón' : 'فَضَائِلُ الذِّكْرِ وَالِاسْتِغْفَارِ') + '</h3>' +
     '<div class="grid gap-3 sm:grid-cols-2">' + TASBEEH_VIRTUE_GROUPS.map(function (g) {
-      return '<button type="button" onclick="openGroup(\'' + g.id + '\', false, \'rosario\')" class="tasbeeh-virtue-btn">' + (isEs ? g.es : g.ar) + '</button>';
+      var rg = (typeof rosarioData !== 'undefined' && rosarioData.find(function (x) { return x.id === g.id; })) || null;
+      var esTitle = rg && typeof langField === 'function' ? langField(rg, 'title') : g.es;
+      return '<button type="button" onclick="openGroup(\'' + g.id + '\', false, \'rosario\')" class="tasbeeh-virtue-btn">' + (isEs ? (esTitle || g.es) : g.ar) + '</button>';
     }).join('') + '</div>';
 }
 
