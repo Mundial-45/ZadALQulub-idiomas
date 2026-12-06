@@ -3693,10 +3693,6 @@ const adyaData = [
     "explanationEs": "¡Oh, Dios! Perdona a mis padres, concédeles bienestar y absuélvelos de sus faltas. Honra su morada, ensancha su lugar de descanso y lávalos con agua, nieve y granizo. Purifícalos de sus pecados y faltas como se purifica una vestidura blanca de toda suciedad.",
     "explanationFr": "Ô Dieu ! Pardonne à mes parents, accorde-leur le bien-être et absous-les de leurs fautes. Honore leur demeure, élargis leur lieu de repos et lave-les avec de l'eau, de la neige et de la grêle. Purifie-les de leurs péchés et fautes comme on purifie un vêtement blanc de toute saleté.",
     "explanationEn": "O God! Forgive my parents, grant them well-being and absolve them of their faults. Honour their dwelling, widen their resting place and wash them with water, snow and hail. Cleanse them of their sins and faults as a white garment is cleansed of all dirt.",
-    "note": "صحيح مسلم",
-    "noteEs": "Sahih Muslim",
-    "noteFr": "Sahih Muslim",
-    "noteEn": "Sahih Muslim",
     "audioUrls": [
       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20231.opus"
     ]
@@ -4431,10 +4427,6 @@ const adyaData = [
       "explanationEs": "No hay divinidad digna de adoración excepto Dios, el Generoso, el Clemente. ¡Glorificado y bendito sea Dios, Señor del Trono grandioso! Y toda alabanza pertenece a Dios, Señor de los mundos.",
       "explanationFr": "Il n'y a de divinité digne d'adoration que Dieu, le Généreux, le Clément. Gloire et bénédiction à Dieu, Seigneur du Trône immense ! Et toute la louange appartient à Dieu, Seigneur des mondes.",
       "explanationEn": "There is no deity worthy of worship except God, the Generous, the Forbearing. Glorified and blessed be God, Lord of the Mighty Throne! And all praise belongs to God, Lord of the worlds.",
-      "note": "أحمد والنسائي",
-      "noteEs": "Ahmad y Nasai",
-      "noteFr": "Ahmad et An-Nasa’i",
-      "noteEn": "Ahmad and Nasa’i",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20279.opus"
       ]
@@ -4712,10 +4704,6 @@ const adyaData = [
           "explanationEs": "La paz sea con vosotros, habitantes de estas moradas, creyentes y musulmanes. Si Dios quiere, nos reuniremos con vosotros. Vosotros nos habéis precedido y nosotros os seguiremos. Pido a Dios bienestar para nosotros y para vosotros.",
           "explanationFr": "Paix sur vous, habitants de ces demeures, croyants et musulmans. Si Dieu le veut, nous vous rejoindrons. Vous nous avez précédés et nous vous suivrons. Je demande à Dieu le bien-être pour nous et pour vous.",
           "explanationEn": "Peace be upon you, inhabitants of these abodes, believers and Muslims. If God wills, we will join you. You have preceded us and we will follow you. I ask God for well-being for us and for you.",
-          "note": "رواه مسلم",
-          "noteEs": "Muslim",
-          "noteFr": "Muslim",
-          "noteEn": "Muslim",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20368.opus"
           ]
@@ -4897,10 +4885,6 @@ const adyaData = [
           "explanationEs": "¡Oh Dios! Presérvalo del castigo de la tumba. ¡Oh Dios! Hazlo un adelantado y un tesoro para sus padres, y un intercesor aceptado. ¡Oh Dios! Haz pesar con él sus balanzas, engrandece con él su recompensa, reúnelo con los justos de los creyentes, ponlo bajo el cuidado de Ibrahim, protégelo con Tu misericordia del castigo del Infierno, dale una morada mejor que la suya y una familia mejor que la suya. ¡Oh Dios! Perdona a nuestros antepasados, a los que se nos adelantaron y a quienes nos precedieron en la fe. Es la fórmula que citan los juristas (Ibn Qudama); Ibn Uzaymin dijo que no toda ella es transmitida, pero que es una buena súplica.",
           "explanationFr": "Ô Dieu ! Préserve-le du châtiment de la tombe. Ô Dieu ! Fais-en un devancier et un trésor pour ses parents, et un intercesseur dont l'intercession est acceptée. Ô Dieu ! Fais peser par lui leurs balances, rends grande par lui leur récompense, réunis-le avec les justes parmi les croyants, place-le sous la garde d'Ibrahim, protège-le par Ta miséricorde du châtiment de l'Enfer, donne-lui une demeure meilleure que la sienne et une famille meilleure que la sienne. Ô Dieu ! Pardonne à nos ancêtres, à ceux qui nous ont devancés et à ceux qui nous ont précédés dans la foi. C'est la formule que citent les juristes (Ibn Qudama) ; Ibn Uthaymin a dit qu'elle n'est pas toute rapportée, mais que c'est une belle invocation.",
           "explanationEn": "O God! Protect him from the punishment of the grave. O God! Make him a forerunner and a treasure for his parents, and an intercessor whose intercession is accepted. O God! Make their scales heavy through him, make their reward great through him, join him with the righteous among the believers, place him in the care of Ibrahim, protect him by Your mercy from the punishment of Hell, give him a home better than his home and a family better than his family. O God! Forgive our ancestors, those who preceded us and those who went before us in faith. This is the formula cited by the jurists (Ibn Qudama); Ibn Uthaymin said that not all of it is transmitted, but that it is a good supplication.",
-          "note": "حصن المسلم",
-          "noteEs": "Hisn al-Muslim (Fortaleza del musulmán)",
-          "noteFr": "Hisn al-Muslim (Forteresse du musulman)",
-          "noteEn": "Hisn al-Muslim (Fortress of the Muslim)",
           "audioUrls": [
             "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20376.opus"
           ]
