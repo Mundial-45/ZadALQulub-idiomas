@@ -1026,3 +1026,9 @@ details.ah-dd>summary::after{content:' ▾'}
 details.ah-dd[open]>summary::after{content:' ▴'}
 details.ah-dd[open]{padding-bottom:.6rem}
 details.ah-dd>*:not(summary){margin-top:.4rem}
+
+/* Barra superior más baja y menos hueco hasta la primera tarjeta */
+body > header.sticky { padding-top: 0.4rem !important; padding-bottom: 0.4rem !important; }
+main.container { padding-top: 0.375rem !important; }
+#homeView { padding-top: 0 !important; }
+#homeView > .home-category-grid:first-of-type, #homeView > h2 + * { margin-top: 0 !important; }
