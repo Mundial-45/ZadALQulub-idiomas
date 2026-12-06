@@ -166,7 +166,7 @@
     };
   }
 
-  (function () { var st = document.createElement('style'); st.textContent = '#homeView.zx-fit{height:var(--zx-home-h,auto);min-height:0;display:flex!important;flex-direction:column;margin-top:0!important;margin-bottom:0!important;padding-top:0!important}\n#homeView.zx-fit.hidden{display:none!important}\n#homeView.zx-fit>h2{flex:none;margin:.1rem 0 .45rem!important;font-size:1rem}\n#homeView.zx-fit .home-category-grid{flex:1 1 auto;min-height:0;grid-auto-rows:minmax(0,1fr)!important;gap:.5rem!important}\n#homeView.zx-fit .home-category-card{min-height:0!important;height:90%;align-self:center;padding:.25rem .35rem!important;gap:.12rem!important;justify-content:center}\n#homeView.zx-fit .home-category-card.home-category-wide{min-height:0!important;padding:.25rem .8rem!important}\n#homeView.zx-fit .home-icon-wrap{flex:0 0 var(--zx-ic,44px)!important;width:var(--zx-ic,44px)!important;height:var(--zx-ic,44px)!important}\n#homeView.zx-fit .home-category-icon{width:var(--zx-ic,44px)!important;height:var(--zx-ic,44px)!important;max-width:var(--zx-ic,44px)!important;max-height:var(--zx-ic,44px)!important}\n#homeView.zx-fit .home-category-card [id$=Title]{font-size:var(--zx-fs,.95rem)!important;line-height:1.25!important}\n#homeView.zx-fit.zx-noh2>h2{display:none}\n#homeView.zx-fit.zx-row .home-category-card:not(.home-category-wide){flex-direction:row!important;justify-content:flex-start!important;text-align:start!important;gap:.5rem!important;padding:.3rem .6rem!important}\n#homeView.zx-fit.zx-row .home-category-card:not(.home-category-wide)>span:last-child{width:auto!important;flex:1 1 auto;min-width:0}\n#homeView.zx-fit .home-category-card [id$=Sub]{-webkit-line-clamp:2!important;font-size:.62rem!important;line-height:1.25!important}\n#homeView.zx-fit.zx-row .home-category-card:not(.home-category-wide) [id$=Title]{white-space:normal!important;line-height:1.2!important}'; document.head.appendChild(st); })();
+  (function () { var st = document.createElement('style'); st.textContent = '#homeView.zx-fit{height:var(--zx-home-h,auto);min-height:0;display:flex!important;flex-direction:column;margin-top:0!important;margin-bottom:0!important;padding-top:0!important}\n#homeView.zx-fit.hidden{display:none!important}\n#homeView.zx-fit>h2{flex:none;margin:.1rem 0 .45rem!important;font-size:1rem}\n#homeView.zx-fit .home-category-grid{flex:1 1 auto;min-height:0;grid-auto-rows:minmax(0,1fr)!important;gap:.5rem!important}\n#homeView.zx-fit .home-category-card{min-height:0!important;height:100%;padding:.25rem .35rem!important;gap:.12rem!important;justify-content:center}\n#homeView.zx-fit .home-category-card.home-category-wide{min-height:0!important;padding:.25rem .8rem!important}\n#homeView.zx-fit .home-icon-wrap{flex:0 0 var(--zx-ic,44px)!important;width:var(--zx-ic,44px)!important;height:var(--zx-ic,44px)!important}\n#homeView.zx-fit .home-category-icon{width:var(--zx-ic,44px)!important;height:var(--zx-ic,44px)!important;max-width:var(--zx-ic,44px)!important;max-height:var(--zx-ic,44px)!important}\n#homeView.zx-fit .home-category-card [id$=Title]{font-size:var(--zx-fs,.95rem)!important;line-height:1.25!important}\n#homeView.zx-fit.zx-noh2>h2{display:none}\n#homeView.zx-fit.zx-row .home-category-card:not(.home-category-wide){flex-direction:row!important;justify-content:flex-start!important;text-align:start!important;gap:.5rem!important;padding:.3rem .6rem!important}\n#homeView.zx-fit.zx-row .home-category-card:not(.home-category-wide)>span:last-child{width:auto!important;flex:1 1 auto;min-width:0}\n#homeView.zx-fit .home-category-card [id$=Sub]{-webkit-line-clamp:2!important;font-size:.62rem!important;line-height:1.25!important}\n#homeView.zx-fit.zx-row .home-category-card:not(.home-category-wide) [id$=Title]{white-space:normal!important;line-height:1.2!important}'; document.head.appendChild(st); })();
 
   /* Pantalla de inicio: todos los botones visibles sin desplazar, en cualquier tamaño de pantalla. */
   function fitHome() {
@@ -178,13 +178,13 @@
       var vh = window.innerHeight || document.documentElement.clientHeight;
       var raw = vh - hd.offsetHeight - ft.offsetHeight - pad;
       var gr = hv.querySelector('.home-category-grid'), nW = 0, nN = 0;
-      if (gr) Array.prototype.forEach.call(gr.children, function (c) { if (c.classList.contains('home-category-wide') || c.id === 'rtHomeCard') nW++; else nN++; });
-      var ROWS = Math.max(6, nW + Math.ceil(nN / 2));
+      if (gr) Array.prototype.forEach.call(gr.children, function (c) { if (!c.offsetParent) return; if (c.classList.contains('home-category-wide') || c.id === 'rtHomeCard') nW++; else nN++; });
+      var ROWS = Math.max(1, nW + Math.ceil(nN / 2));
       var rowH = (raw - 40 - 30) / ROWS;          // con título de bienvenida
       var noh2 = rowH < 88;
       if (noh2) rowH = (raw - 30) / ROWS;
-      var avail = Math.max(raw, ROWS * 74 + 30 + (noh2 ? 0 : 40));
-      rowH = Math.max(rowH, 74);
+      var avail = Math.max(raw, ROWS * 62 + 30 + (noh2 ? 0 : 40));
+      rowH = Math.max(rowH, 62);
       hv.classList.toggle('zx-noh2', noh2);
       hv.style.setProperty('--zx-home-h', avail + 'px');
       var row = rowH < 118;
