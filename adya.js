@@ -547,10 +547,6 @@ const adyaData = [
       "explanationEs": "¡Oh Dios! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Dios! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
       "explanationFr": "Ô Dieu ! Seigneur des sept cieux, Seigneur de la terre et Seigneur du Trône immense, notre Seigneur et Seigneur de toute chose, Toi qui fais germer le grain et le noyau, qui as révélé la Torah, l'Évangile et le Discernement (le Coran). Je cherche refuge auprès de Toi contre le mal de toute chose qui est sous Ta domination. Ô Dieu ! Tu es le Premier et rien n'est avant Toi ; Tu es le Dernier et rien n'est après Toi ; Tu es l'Apparent et rien n'est au-dessus de Toi ; Tu es le Caché et rien n'est plus proche que Toi. Acquitte nos dettes et enrichis-nous de la pauvreté.",
       "explanationEn": "O God! Lord of the seven heavens, Lord of the earth and Lord of the Mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, who revealed the Torah, the Gospel and the Criterion (the Quran). I seek refuge in You from the evil of everything that is under Your control. O God! You are the First and there is nothing before You; You are the Last and there is nothing after You; You are the Manifest and there is nothing above You; You are the Hidden and there is nothing beyond You. Settle our debts and free us from poverty.",
-      "note": "رواه مسلم",
-      "noteEs": "Muslim",
-      "noteFr": "Muslim",
-      "noteEn": "Muslim",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
                     ]
@@ -712,10 +708,6 @@ const adyaData = [
       "explanationEs": "«Oh Dios, pon en mi corazón luz, en mi lengua luz, en mi oído luz, en mi vista luz, por encima de mí luz, por debajo de mí luz, a mi derecha luz, a mi izquierda luz, delante de mí luz, detrás de mí luz, pon en mi alma luz, y aumenta mi luz».",
       "explanationFr": "« Ô Dieu, mets de la lumière dans mon cœur, de la lumière dans ma langue, de la lumière dans mon ouïe, de la lumière dans ma vue, de la lumière au-dessus de moi, de la lumière en dessous de moi, de la lumière à ma droite, de la lumière à ma gauche, de la lumière devant moi, de la lumière derrière moi, mets de la lumière dans mon âme, et augmente ma lumière. »",
       "explanationEn": "“O God, place light in my heart, light in my tongue, light in my hearing, light in my sight, light above me, light below me, light on my right, light on my left, light in front of me, light behind me, place light in my soul, and increase my light.”",
-      "note": "رواه البخاري ومسلم",
-      "noteEs": "Bujari y Muslim",
-      "noteFr": "Bukhari et Muslim",
-      "noteEn": "Bukhari and Muslim",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2050.opus"
       ]
@@ -742,10 +734,10 @@ const adyaData = [
       "explanationEs": "¡Oh Dios! Por Tu conocimiento de lo oculto y Tu poder sobre la creación, mantenme con vida mientras sepas que la vida es mejor para mí, y hazme morir cuando sepas que la muerte es mejor para mí. Te pido que Te tema en privado y en público, que diga la verdad tanto en la satisfacción como en la ira, y que mantenga la moderación tanto en la pobreza como en la riqueza. Te pido un deleite que no se agote, una alegría que nunca se extinga, estar complacido después del decreto, una vida apacible después de la muerte, el placer de contemplar Tu Rostro y el anhelo de encontrarte, sin adversidad perjudicial ni prueba que me haga extraviarme. ¡Oh Dios! Adórnanos con la belleza de la fe y haz que seamos guías bien guiados.",
       "explanationFr": "Ô Dieu ! Par Ta science de l'invisible et Ton pouvoir sur la création, garde-moi en vie tant que Tu sais que la vie est meilleure pour moi, et fais-moi mourir quand Tu sais que la mort est meilleure pour moi. Je Te demande de Te craindre en privé comme en public, de dire la vérité dans la satisfaction comme dans la colère, et de garder la modération dans la pauvreté comme dans la richesse. Je Te demande un délice qui ne s'épuise pas, une joie qui ne s'éteigne jamais, d'être satisfait après le décret, une vie paisible après la mort, le plaisir de contempler Ton Visage et le désir de Te rencontrer, sans adversité nuisible ni épreuve qui m'égare. Ô Dieu ! Pare-nous de la beauté de la foi et fais de nous des guides bien guidés.",
       "explanationEn": "O God! By Your knowledge of the unseen and Your power over creation, keep me alive as long as You know life is better for me, and cause me to die when You know death is better for me. I ask You for fear of You in private and in public, for speaking the truth in both contentment and anger, and for moderation in both poverty and wealth. I ask You for a delight that does not run out, a joy that never fades, for contentment after the decree, a peaceful life after death, the pleasure of looking upon Your Face and a longing to meet You, without harmful hardship or a trial that leads me astray. O God! Adorn us with the beauty of faith and make us guides who are rightly guided.",
-      "note": "رواه النسائي (إسناد حسن)",
-      "noteEs": "Nasai (cadena hasan)",
-      "noteFr": "An-Nasa’i (chaîne bonne)",
-      "noteEn": "Nasa’i (hasan chain)",
+      "note": "رواه النسائي",
+      "noteEs": "Nasai",
+      "noteFr": "An-Nasa’i",
+      "noteEn": "Nasa’i",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2052.opus"
       ]
@@ -757,10 +749,6 @@ const adyaData = [
       "explanationEs": "¡Oh Dios! Te pido el perdón y la salud en esta vida y en la otra. ¡Oh Dios! Te pido el perdón y la salud en mi religión, mis asuntos mundanales, mi familia y mis bienes. ¡Oh Dios! Cubre mis faltas y calma mis temores. ¡Oh Dios! Protégeme por delante, por detrás, a mi derecha, a mi izquierda y por encima de mí; y me refugio en Tu grandeza de ser tragado por la tierra.",
       "explanationFr": "Ô Dieu ! Je Te demande le pardon et la santé en cette vie et dans l'autre. Ô Dieu ! Je Te demande le pardon et la santé dans ma religion, mes affaires d'ici-bas, ma famille et mes biens. Ô Dieu ! Couvre mes défauts et apaise mes craintes. Ô Dieu ! Protège-moi par devant, par derrière, à ma droite, à ma gauche et au-dessus de moi ; et je cherche refuge dans Ta grandeur contre le fait d'être englouti par la terre.",
       "explanationEn": "O God! I ask You for forgiveness and well-being in this world and the next. O God! I ask You for forgiveness and well-being in my religion, my worldly affairs, my family and my wealth. O God! Conceal my faults and calm my fears. O God! Protect me from in front of me, from behind me, from my right, from my left and from above me; and I seek refuge in Your greatness from being swallowed up by the earth beneath me.",
-      "note": "رواه أبو داود (إسناد صحيح)",
-      "noteEs": "Abu Dawud (cadena sahih)",
-      "noteFr": "Abou Dawoud (chaîne authentique)",
-      "noteEn": "Abu Dawud (authentic chain)",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2053.opus"
       ]
@@ -787,10 +775,6 @@ const adyaData = [
       "explanationEs": "¡Oh Dios! Te pido firmeza en todos mis asuntos y determinación para seguir la rectitud. Te pido aquello que atrae Tu misericordia y aquello que conduce a Tu perdón. Te pido que me inspires gratitud por Tus bendiciones y excelencia en Tu adoración. Te pido un corazón sano y una lengua veraz. Te pido todo el bien que Tú conoces, me refugio en Ti de todo el mal que Tú conoces y Te pido perdón por aquello que Tú conoces. Ciertamente, Tú eres el Conocedor de lo oculto.",
       "explanationFr": "Ô Dieu ! Je Te demande la fermeté dans toutes mes affaires et la détermination de suivre la droiture. Je Te demande ce qui attire Ta miséricorde et ce qui conduit à Ton pardon. Je Te demande de m'inspirer la gratitude pour Tes bienfaits et l'excellence dans Ton adoration. Je Te demande un cœur sain et une langue véridique. Je Te demande tout le bien que Tu connais, je cherche refuge auprès de Toi contre tout le mal que Tu connais et je Te demande pardon pour ce que Tu connais. Certes, Tu es le Connaisseur de l'invisible.",
       "explanationEn": "O God! I ask You for firmness in all my affairs and determination to follow righteousness. I ask You for what attracts Your mercy and what leads to Your forgiveness. I ask You to inspire me with gratitude for Your blessings and excellence in worshipping You. I ask You for a sound heart and a truthful tongue. I ask You for all the good that You know, I seek refuge in You from all the evil that You know, and I ask Your forgiveness for what You know. Indeed, You are the Knower of the unseen.",
-      "note": "رواه الطبراني في الكبير",
-      "noteEs": "At-Tabarani en Al-Mu‘yam al-Kabir",
-      "noteFr": "At-Tabarani dans Al-Mu‘jam al-Kabir",
-      "noteEn": "At-Tabarani in Al-Mu‘jam al-Kabir",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2055.opus"
       ]
@@ -1607,10 +1591,6 @@ const adyaData = [
       "explanationEs": "«Oh Dios, te pido firmeza en el asunto y determinación en la rectitud; te pido agradecer tu favor y adorarte de la mejor manera; te pido un corazón sano y una lengua veraz; te pido de lo mejor que Tú conoces, me refugio en Ti de lo peor que Tú conoces y te pido perdón por lo que Tú conoces. Ciertamente, Tú eres el Conocedor de lo oculto».",
       "explanationFr": "« Ô Dieu, je Te demande la fermeté dans l'affaire et la détermination dans la droiture ; je Te demande de savoir remercier Ton bienfait et de T'adorer de la meilleure manière ; je Te demande un cœur sain et une langue véridique ; je Te demande le meilleur de ce que Tu connais, je cherche refuge auprès de Toi contre le pire de ce que Tu connais et je Te demande pardon pour ce que Tu connais. Certes, Tu es le Connaisseur de l'invisible. »",
       "explanationEn": "“O God, I ask You for steadfastness in the matter and determination in righteousness; I ask You to be grateful for Your favour and to worship You in the best manner; I ask You for a sound heart and a truthful tongue; I ask You for the best of what You know, I seek refuge in You from the worst of what You know and I ask Your forgiveness for what You know. Indeed, You are the Knower of the unseen.”",
-      "note": "النسائي وأحمد",
-      "noteEs": "Nasai y Ahmad",
-      "noteFr": "Nasai et Ahmad",
-      "noteEn": "Nasai and Ahmad",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2055.opus"
       ]
@@ -1805,10 +1785,6 @@ const adyaData = [
       "explanationEs": "¡Oh Dios! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Dios! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
       "explanationFr": "Ô Dieu ! Seigneur des sept cieux, Seigneur de la terre et Seigneur du Trône immense, notre Seigneur et Seigneur de toute chose, Toi qui fais germer le grain et le noyau, qui as révélé la Torah, l'Évangile et le Discernement (le Coran). Je cherche refuge auprès de Toi contre le mal de toute chose qui est sous Ta domination. Ô Dieu ! Tu es le Premier et rien n'est avant Toi ; Tu es le Dernier et rien n'est après Toi ; Tu es l'Apparent et rien n'est au-dessus de Toi ; Tu es le Caché et rien n'est plus proche que Toi. Acquitte nos dettes et enrichis-nous de la pauvreté.",
       "explanationEn": "O God! Lord of the seven heavens, Lord of the earth and Lord of the Mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, who revealed the Torah, the Gospel and the Criterion (the Quran). I seek refuge in You from the evil of everything that is under Your control. O God! You are the First and there is nothing before You; You are the Last and there is nothing after You; You are the Manifest and there is nothing above You; You are the Hidden and there is nothing beyond You. Settle our debts and free us from poverty.",
-      "note": "دعاء قضاء الدين والفقر",
-      "noteEs": "Súplica para saldar la deuda y contra la pobreza",
-      "noteFr": "Invocation pour s’acquitter de la dette et contre la pauvreté",
-      "noteEn": "Supplication to settle debt and against poverty",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
                     ]
@@ -1895,10 +1871,6 @@ const adyaData = [
       "explanationEs": "¡Oh Dios! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Dios! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
       "explanationFr": "Ô Dieu ! Seigneur des sept cieux, Seigneur de la terre et Seigneur du Trône immense, notre Seigneur et Seigneur de toute chose, Toi qui fais germer le grain et le noyau, qui as révélé la Torah, l'Évangile et le Discernement (le Coran). Je cherche refuge auprès de Toi contre le mal de toute chose qui est sous Ta domination. Ô Dieu ! Tu es le Premier et rien n'est avant Toi ; Tu es le Dernier et rien n'est après Toi ; Tu es l'Apparent et rien n'est au-dessus de Toi ; Tu es le Caché et rien n'est plus proche que Toi. Acquitte nos dettes et enrichis-nous de la pauvreté.",
       "explanationEn": "O God! Lord of the seven heavens, Lord of the earth and Lord of the Mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, who revealed the Torah, the Gospel and the Criterion (the Quran). I seek refuge in You from the evil of everything that is under Your control. O God! You are the First and there is nothing before You; You are the Last and there is nothing after You; You are the Manifest and there is nothing above You; You are the Hidden and there is nothing beyond You. Settle our debts and free us from poverty.",
-      "note": "دعاء قضاء الدين",
-      "noteEs": "Súplica para saldar la deuda",
-      "noteFr": "Invocation pour s’acquitter de la dette",
-      "noteEn": "Supplication to settle debt",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
                     ]
@@ -4088,10 +4060,6 @@ const adyaData = [
       "explanationEs": "¡Oh Dios! Señor de los siete cielos, Señor de la Tierra y Señor del Grandioso Trono, Señor nuestro y Señor de todas las cosas, que haces germinar el grano y el hueso, revelador de la Torá, del Evangelio y del Criterio (el Corán). Me refugio en Ti del mal de toda cosa que esté bajo Tu dominio. ¡Oh Dios! Tú eres el Primero y no hay nada antes de Ti; Tú eres el Último y no hay nada después de Ti; Tú eres el Manifiesto y no hay nada por encima de Ti; Tú eres el Oculto y no hay nada más allá de Ti. Salda nuestras deudas y líbranos de la pobreza.",
       "explanationFr": "Ô Dieu ! Seigneur des sept cieux, Seigneur de la terre et Seigneur du Trône immense, notre Seigneur et Seigneur de toute chose, Toi qui fais germer le grain et le noyau, qui as révélé la Torah, l'Évangile et le Discernement (le Coran). Je cherche refuge auprès de Toi contre le mal de toute chose qui est sous Ta domination. Ô Dieu ! Tu es le Premier et rien n'est avant Toi ; Tu es le Dernier et rien n'est après Toi ; Tu es l'Apparent et rien n'est au-dessus de Toi ; Tu es le Caché et rien n'est plus proche que Toi. Acquitte nos dettes et enrichis-nous de la pauvreté.",
       "explanationEn": "O God! Lord of the seven heavens, Lord of the earth and Lord of the Mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, who revealed the Torah, the Gospel and the Criterion (the Quran). I seek refuge in You from the evil of everything that is under Your control. O God! You are the First and there is nothing before You; You are the Last and there is nothing after You; You are the Manifest and there is nothing above You; You are the Hidden and there is nothing beyond You. Settle our debts and free us from poverty.",
-      "note": "صحيح مسلم",
-      "noteEs": "Sahih Muslim",
-      "noteFr": "Sahih Muslim",
-      "noteEn": "Sahih Muslim",
       "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2059.opus"
                     ]
