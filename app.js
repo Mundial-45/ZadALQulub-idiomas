@@ -858,6 +858,13 @@ async function renderCardToCanvas(card) {
       cloned.style.letterSpacing = 'normal';
       cloned.querySelectorAll('*').forEach(function (el) { el.style.letterSpacing = 'normal'; });
       cloned.style.boxShadow = 'none';
+      // Los desplegables (Traducción / Texto árabe) cerrados se dibujaban encimados: se abren y se quita su cabecera y marco.
+      cloned.querySelectorAll('details').forEach(function (d) {
+        d.setAttribute('open', '');
+        d.style.cssText += ';border:0;background:transparent;padding:0;';
+        const sm = d.querySelector(':scope > summary');
+        if (sm) sm.style.display = 'none';
+      });
       cloned.style.margin = '0';
       const mark = doc.createElement('div');
       mark.textContent = 'زاد القلوب · Zad Al-Qulub';
