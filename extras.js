@@ -183,7 +183,7 @@
       var rowH = (raw - 40 - 30) / ROWS;          // con título de bienvenida
       var noh2 = rowH < 88;
       if (noh2) rowH = (raw - 30) / ROWS;
-      var avail = Math.max(raw * 0.93, ROWS * 74 + 30 + (noh2 ? 0 : 40));
+      var avail = Math.max(raw, ROWS * 74 + 30 + (noh2 ? 0 : 40));
       rowH = Math.max(rowH, 74);
       hv.classList.toggle('zx-noh2', noh2);
       hv.style.setProperty('--zx-home-h', avail + 'px');
