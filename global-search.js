@@ -37,7 +37,7 @@
   }
   var SEC_NAME = {
     azkar: ['الأذكار', 'Adhkar'], rosario: ['المسبحة', 'Rosario'], adya: ['الأدعية', 'Súplicas'], munajat: ['المناجاة', 'Munayat'], ruqyah: ['الرقية', 'Ruqya'],
-    asma: ['الأسماء الحسنى', 'Nombres de Allah'], glosario: ['المعجم', 'Glosario'], qalb: ['رحلة القلب', 'Viaje del corazón'], ramadan: ['رمضان', 'Ramadán']
+    asma: ['الأسماء الحسنى', 'Nombres de Dios'], glosario: ['المعجم', 'Glosario'], qalb: ['رحلة القلب', 'Viaje del corazón'], ramadan: ['رمضان', 'Ramadán']
   };
   var KIND_NAME = { topic: ['موضوع', 'Tema'], dua: ['دعاء', 'Súplica'], dhikr: ['ذكر', 'Dhikr'], ayah: ['آية', 'Aleya'], other: ['', ''] };
 

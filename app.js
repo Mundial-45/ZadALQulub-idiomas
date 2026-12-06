@@ -93,7 +93,7 @@ const uiTexts = {
     btnAdyaTitle: 'Súplicas',
     btnAdyaSub: 'Sustento, curación, alivio y protección',
     btnTasbeehTitle: 'Rosario Electrónico',
-    btnTasbeehSub: 'Contador digital para el recuerdo de Allah',
+    btnTasbeehSub: 'Contador digital para el recuerdo de Dios',
     btnFavTitle: 'Favoritos',
     btnFavSub: 'Invocaciones guardadas',
     back: 'Volver',
@@ -139,9 +139,9 @@ const uiTexts = {
     btnRuqyahTitle: 'Ruqya legítima',
     btnRuqyahSub: 'Curación y protección',
     ruqyahSectionTitle: 'Ruqya legítima (sharʿiyya)',
-    btnAsmaTitle: 'Los Nombres de Allah',
+    btnAsmaTitle: 'Los Nombres de Dios',
     btnAsmaSub: 'Su significado y explicación breve',
-    asmaSectionTitle: 'Los Nombres de Allah',
+    asmaSectionTitle: 'Los Nombres de Dios',
     btnGlosarioTitle: 'Glosario',
     btnGlosarioSub: 'Términos islámicos explicados',
     glosarioSectionTitle: 'Glosario de términos islámicos'
@@ -776,7 +776,7 @@ function renderSharedTextNotice(item, isEs) {
 function renderItemLinks(item, isEs) {
   const ls = item && item.links;
   if (!Array.isArray(ls) || !ls.length) return '';
-  const names = { azkar: ['الأذكار', 'Adhkar'], adya: ['الأدعية', 'Súplicas'], ruqyah: ['الرقية', 'Ruqya'], munajat: ['المناجاة', 'Munayat'], ahwal: ['أدعية حسب حالتي', 'Súplicas según mi situación'], asma: ['الأسماء الحسنى', 'Nombres de Allah'] };
+  const names = { azkar: ['الأذكار', 'Adhkar'], adya: ['الأدعية', 'Súplicas'], ruqyah: ['الرقية', 'Ruqya'], munajat: ['المناجاة', 'Munayat'], ahwal: ['أدعية حسب حالتي', 'Súplicas según mi situación'], asma: ['الأسماء الحسنى', 'Nombres de Dios'] };
   const T = x => (isEs && typeof window.zadTr === 'function') ? window.zadTr(x) : x;
   const pre = isEs ? T('Ver en') : 'انظر في';
   return `<div class="zad-links" dir="${isEs ? 'ltr' : 'rtl'}">` + ls.map(l => {

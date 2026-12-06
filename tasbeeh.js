@@ -1,23 +1,23 @@
 // tasbeeh.js - Misbaha electrónica / المسبحة الإلكترونية
 
 const tasbeehItems = [
-  { id: 't1', ar: 'سُبْحَانَ اللَّهِ', latin: 'Subḥān-Allāh', es: 'Glorificado sea Allah' },
-  { id: 't2', ar: 'الْحَمْدُ لِلَّهِ', latin: 'Al-ḥamdu lillāh', es: 'Alabado sea Allah' },
-  { id: 't3', ar: 'لا إِلَهَ إِلاَّ اللَّهُ', latin: 'Lā ilāha ill-Allāh', es: 'No hay más divinidad que Allah' },
-  { id: 't4', ar: 'اللَّهُ أَكْبَرُ', latin: 'Allāhu akbar', es: 'Allah es el más Grande' },
-  { id: 't5', ar: 'أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ', latin: 'Astaghfirullāha wa atūbu ilayh', es: 'Pido perdón a Allah y me arrepiento ante Él' },
-  { id: 't6', ar: 'لا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ', latin: 'Lā ḥawla wa lā quwwata illā billāh', es: 'No hay poder ni fuerza sino en Allah' },
-  { id: 't7', ar: 'اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ', latin: 'Allāhumma ṣalli wa sallim ʿalā nabiyyinā Muḥammad', es: '¡Oh Allah! Bendice y concede paz a nuestro Profeta Muhammad' },
-  { id: 't8', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ ، سُبْحَانَ اللَّهِ الْعَظِيمِ', latin: 'Subḥān-Allāhi wa bi-ḥamdihi, Subḥān-Allāhil-ʿaẓīm', es: 'Glorificado sea Allah y con Su alabanza, Glorificado sea Allah el Grandioso' },
-  { id: 't9', ar: 'حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ', latin: 'Ḥasbun-Allāhu wa niʿmal-wakīl', es: 'Allah nos basta, y excelente Protector' },
-  { id: 't10', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلا إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ، اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh. Allāhumma-ghfir lī, \nwar-ḥamnī, wa ʿāfinī, wah-dinī, war-zuqnī', es: 'Glorificado sea Allah, alabado sea Allah, no hay más divinidad que Allah, Allah es el más Grande, y no hay poder ni fuerza sino en Allah. ¡Oh Allah! Perdóname, ten misericordia de mí, concédeme salud, guíame y provéeme' },
-  { id: 't11', ar: 'لا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', latin: 'Lā ilāha illā-Allāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamdu yuḥyī wa yumītu wa huwa ʿalā kulli shayʾin qadīr', es: 'No hay más divinidad que Allah, Único, sin asociado. Suyo es el dominio y Suya la alabanza; da la vida y da la muerte, y Él tiene poder sobre todas las cosas' },
-  { id: 't12', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar', es: 'Glorificado sea Allah, alabado sea Allah, no hay más divinidad que Allah y Allah es el más Grande' },
-  { id: 't13', ar: 'سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ', latin: 'Subḥān-Allāhil-ʿaẓīmi wa bi-ḥamdih', es: 'Glorificado sea Allah el Grandioso, y con Su alabanza' },
-  { id: 't14', ar: 'اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي، وَارْزُقْنِي', latin: 'Allāhumma-ghfir lī, war-ḥamnī, wah-dinī, wa ʿāfinī, war-zuqnī', es: '¡Oh Allah! Perdóname, ten misericordia de mí, guíame, concédeme salud y provéeme' },
-  { id: 't15', ar: 'أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ القَيُّومُ وَأَتُوبُ إِلَيْهِ', latin: 'Astaghfirullāhal-ʿaẓīmal-ladhī lā ilāha illā huwal-ḥayyul-qayyūmu wa atūbu ilayh', es: 'Pido perdón a Allah el Grandioso, fuera del cual no hay más divinidad que Él, el Viviente, el Sustentador, y me arrepiento ante Él' },
-  { id: 't16', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ', latin: 'Subḥān-Allāhi wa bi-ḥamdih', es: 'Glorificado sea Allah y con Su alabanza' },
-  { id: 't17', ar: 'سُبْحَانَ اللَّهِ الْعَظِيمِ', latin: 'Subḥān-Allāhil-ʿaẓīm', es: 'Glorificado sea Allah el Grandioso' }
+  { id: 't1', ar: 'سُبْحَانَ اللَّهِ', latin: 'Subḥān-Allāh', es: 'Glorificado sea Dios' },
+  { id: 't2', ar: 'الْحَمْدُ لِلَّهِ', latin: 'Al-ḥamdu lillāh', es: 'Alabado sea Dios' },
+  { id: 't3', ar: 'لا إِلَهَ إِلاَّ اللَّهُ', latin: 'Lā ilāha ill-Allāh', es: 'No hay más divinidad que Dios' },
+  { id: 't4', ar: 'اللَّهُ أَكْبَرُ', latin: 'Allāhu akbar', es: 'Dios es el más Grande' },
+  { id: 't5', ar: 'أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ', latin: 'Astaghfirullāha wa atūbu ilayh', es: 'Pido perdón a Dios y me arrepiento ante Él' },
+  { id: 't6', ar: 'لا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ', latin: 'Lā ḥawla wa lā quwwata illā billāh', es: 'No hay poder ni fuerza sino en Dios' },
+  { id: 't7', ar: 'اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ', latin: 'Allāhumma ṣalli wa sallim ʿalā nabiyyinā Muḥammad', es: '¡Oh Dios! Bendice y concede paz a nuestro Profeta Muhammad' },
+  { id: 't8', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ ، سُبْحَانَ اللَّهِ الْعَظِيمِ', latin: 'Subḥān-Allāhi wa bi-ḥamdihi, Subḥān-Allāhil-ʿaẓīm', es: 'Glorificado sea Dios y con Su alabanza, Glorificado sea Dios el Grandioso' },
+  { id: 't9', ar: 'حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ', latin: 'Ḥasbun-Allāhu wa niʿmal-wakīl', es: 'Dios nos basta, y excelente Protector' },
+  { id: 't10', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلا إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللَّهِ، اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَعَافِنِي، وَاهْدِنِي، وَارْزُقْنِي', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh. Allāhumma-ghfir lī, \nwar-ḥamnī, wa ʿāfinī, wah-dinī, war-zuqnī', es: 'Glorificado sea Dios, alabado sea Dios, no hay más divinidad que Dios, Dios es el más Grande, y no hay poder ni fuerza sino en Dios. ¡Oh Dios! Perdóname, ten misericordia de mí, concédeme salud, guíame y provéeme' },
+  { id: 't11', ar: 'لا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ', latin: 'Lā ilāha illā-Allāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamdu yuḥyī wa yumītu wa huwa ʿalā kulli shayʾin qadīr', es: 'No hay más divinidad que Dios, Único, sin asociado. Suyo es el dominio y Suya la alabanza; da la vida y da la muerte, y Él tiene poder sobre todas las cosas' },
+  { id: 't12', ar: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ', latin: 'Subḥān-Allāh, wal-ḥamdu lillāh, wa lā ilāha ill-Allāh, wa-Allāhu akbar', es: 'Glorificado sea Dios, alabado sea Dios, no hay más divinidad que Dios y Dios es el más Grande' },
+  { id: 't13', ar: 'سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ', latin: 'Subḥān-Allāhil-ʿaẓīmi wa bi-ḥamdih', es: 'Glorificado sea Dios el Grandioso, y con Su alabanza' },
+  { id: 't14', ar: 'اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي، وَارْزُقْنِي', latin: 'Allāhumma-ghfir lī, war-ḥamnī, wah-dinī, wa ʿāfinī, war-zuqnī', es: '¡Oh Dios! Perdóname, ten misericordia de mí, guíame, concédeme salud y provéeme' },
+  { id: 't15', ar: 'أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ القَيُّومُ وَأَتُوبُ إِلَيْهِ', latin: 'Astaghfirullāhal-ʿaẓīmal-ladhī lā ilāha illā huwal-ḥayyul-qayyūmu wa atūbu ilayh', es: 'Pido perdón a Dios el Grandioso, fuera del cual no hay más divinidad que Él, el Viviente, el Sustentador, y me arrepiento ante Él' },
+  { id: 't16', ar: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ', latin: 'Subḥān-Allāhi wa bi-ḥamdih', es: 'Glorificado sea Dios y con Su alabanza' },
+  { id: 't17', ar: 'سُبْحَانَ اللَّهِ الْعَظِيمِ', latin: 'Subḥān-Allāhil-ʿaẓīm', es: 'Glorificado sea Dios el Grandioso' }
 
 ];
 

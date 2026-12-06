@@ -3,7 +3,7 @@
   const ZAD_CREDITS = [
     {
       ar: 'أذكار الصباح والمساء والنوم والاستيقاظ، والرقية، والقنوت: المسجَّلة بصوت الشيخ قادر الكردي، وقد استُعملت بإذنه جزاه الله خيرًا.',
-      es: 'Azkar de la mañana, de la tarde, de antes de dormir y de al despertar, la Ruqya y el Qunut: grabaciones con la voz del Sheij Qadir al-Kurdi, utilizadas con su permiso. Que Allah lo recompense.'
+      es: 'Azkar de la mañana, de la tarde, de antes de dormir y de al despertar, la Ruqya y el Qunut: grabaciones con la voz del Sheij Qadir al-Kurdi, utilizadas con su permiso. Que Dios lo recompense.'
     },
     {
       ar: 'بعض تسجيلات الأدعية والأذكار: بصوت آلي.',
@@ -11,7 +11,7 @@
     },
     {
       ar: 'بعض الأذكار والأدعية بأصوات مختلفة مأخوذة من الإنترنت، ولم نتمكن من مراسلة أصحابها لطلب الإذن لعدم توفر معلومات التواصل معهم. نسأل الله أن يجزيهم خيرًا.',
-      es: 'Algunos azkar y súplicas usan grabaciones de voces distintas tomadas de internet; no hemos podido contactar con sus autores para pedirles permiso por no disponer de sus datos. Que Allah los recompense.'
+      es: 'Algunos azkar y súplicas usan grabaciones de voces distintas tomadas de internet; no hemos podido contactar con sus autores para pedirles permiso por no disponer de sus datos. Que Dios los recompense.'
     },
     {
       ar: 'شرح آيات القرآن الكريم بالإسبانية: من شرح الشيخ عيسى غارسيا.',

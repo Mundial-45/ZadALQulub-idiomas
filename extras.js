@@ -29,7 +29,7 @@
   }
   var SEC_NAMES = {
     azkar: ['أذكار', 'Azkar'], adya: ['أدعية', 'Súplicas'], munajat: ['مناجاة', 'Munajat'],
-    ruqyah: ['رقية', 'Ruqya'], asma: ['الأسماء الحسنى', 'Nombres de Allah'], glosario: ['معجم', 'Glosario'], qalb: ['رحلة القلب', 'El viaje del corazón']
+    ruqyah: ['رقية', 'Ruqya'], asma: ['الأسماء الحسنى', 'Nombres de Dios'], glosario: ['معجم', 'Glosario'], qalb: ['رحلة القلب', 'El viaje del corazón']
   };
 
   var CSS = [
