@@ -343,12 +343,13 @@
     if (!on) { if (card) card.remove(); return; }
     if (!base || !base.parentNode) return;
     if (!card) {
-      card = mk('button', base.className.replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim());
+      card = mk('button', (base.className.replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim() + ' home-category-wide'));
       card.id = 'ahHomeCard'; card.type = 'button';
       card.style.cssText = 'background: linear-gradient(135deg, #0f766e, #064e3b) !important;';
       card.onclick = function () { showSection('ahwal'); };
       base.parentNode.insertBefore(card, document.getElementById('zxHomeCard') || base);
     }
+    base.parentNode.insertBefore(card, base); // siempre la última tarjeta (después de Rihla)
     var es = isEs();
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Situaciones.webp" alt="أدعية حسب حالتي" class="home-category-icon" loading="lazy" decoding="async"></span>' +
       '<span class="block"><span class="block text-lg sm:text-xl font-bold" id="btnAhTitle"></span><span class="block text-teal-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1" id="btnAhSub"></span></span>';
