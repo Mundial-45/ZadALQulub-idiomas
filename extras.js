@@ -187,6 +187,9 @@
       rowH = Math.max(rowH, 62);
       hv.classList.toggle('zx-noh2', noh2);
       hv.style.setProperty('--zx-home-h', avail + 'px');
+      // Autocorrección (p. ej. WebView de Android con barras del sistema): si la página desborda, se quita lo que sobra.
+      var over = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      if (over > 1) { avail = Math.max(ROWS * 62 + 30, avail - over); hv.style.setProperty('--zx-home-h', avail + 'px'); }
       var row = rowH < 118;
       hv.classList.toggle('zx-row', row);
       var ic = Math.max(30, Math.min(54, Math.round(rowH * (row ? 0.5 : 0.42))));
@@ -197,6 +200,7 @@
   window.addEventListener('resize', fitHome);
   window.addEventListener('orientationchange', function () { setTimeout(fitHome, 250); });
   window.addEventListener('load', fitHome);
+  window.addEventListener('load', function () { setTimeout(fitHome, 600); setTimeout(fitHome, 1600); });
   if (window.visualViewport) window.visualViewport.addEventListener('resize', fitHome);
 
   /* ───────────── 2) Súplicas según la situación ───────────── */
