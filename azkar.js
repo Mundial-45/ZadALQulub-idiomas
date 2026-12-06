@@ -118,6 +118,10 @@ const azkarData = [
                     "explanationEn": "O God! You are my Lord; there is no deity worthy of worship except You. You created me and I am Your servant. I hold to Your covenant and Your promise as much as I can.\n\nI seek refuge in You from the evil of what I have done. I acknowledge Your blessings upon me and I acknowledge my sins. So forgive me, for none can forgive sins except You.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.opus"
                     ]
@@ -131,6 +135,10 @@ const azkarData = [
                     "explanationEn": "O God! I have reached the morning calling You to witness, and calling to witness the bearers of Your Throne, Your angels and all Your creation, that You are God, there is no deity but You, the One, with no partner, and that Muhammad is Your servant and Your Messenger.",
                     "count": 4,
                     "maxCount": 4,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%208.opus"
                     ]
@@ -144,6 +152,10 @@ const azkarData = [
                     "explanationEn": "O God! Whatever blessing I or any of Your creation have this morning is from You alone, with no partner. To You belongs all praise and to You all thanks.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%209.opus"
                     ]
@@ -170,6 +182,10 @@ const azkarData = [
                     "explanationEn": "God is sufficient for me; there is no deity but Him. In Him I have placed my trust, and He is the Lord of the Mighty Throne.",
                     "count": 7,
                     "maxCount": 7,
+                    "note": "رواه أبو داود (موقوف)",
+                    "noteEs": "Abu Dawud (mawquf)",
+                    "noteFr": "Abou Daoud (mawqouf)",
+                    "noteEn": "Abu Dawud (mawquf)",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2011.opus"
                     ]
@@ -209,6 +225,10 @@ const azkarData = [
                     "explanationEn": "In the name of God, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
                     "count": 3,
                     "maxCount": 3,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2014.opus"
                     ]
@@ -222,6 +242,10 @@ const azkarData = [
                     "explanationEn": "I am pleased with God as my Lord, with Islam as my religion and with Muhammad (peace and blessings of God be upon him) as my Prophet.",
                     "count": 3,
                     "maxCount": 3,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2015.opus"
                     ]
@@ -248,6 +272,10 @@ const azkarData = [
                     "explanationEn": "We have reached the morning and the dominion belongs to God, Lord of the worlds. O God! I ask You for the good of this day: its conquest, its victory, its light, its blessing and its guidance; and I seek refuge in You from the evil within it and the evil of what follows it.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2017.opus"
                     ]
@@ -261,6 +289,10 @@ const azkarData = [
                     "explanationEn": "We have reached the morning upon the pure natural disposition of Islam, upon the word of sincere devotion, upon the religion of our Prophet Muhammad (peace and blessings of God be upon him) and upon the faith of our father Ibrahim, a pure monotheist and Muslim, who was not among the polytheists.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أحمد",
+                    "noteEs": "Ahmad",
+                    "noteFr": "Ahmad",
+                    "noteEn": "Ahmad",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2018.opus"
                     ]
@@ -274,6 +306,10 @@ const azkarData = [
                     "explanationEn": "Glory be to God and praise be to Him, as many times as the number of His creation, as much as pleases Him, as much as the weight of His Throne and the ink of His words.",
                     "count": 3,
                     "maxCount": 3,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2019.opus"
                     ]
@@ -287,6 +323,10 @@ const azkarData = [
                     "explanationEn": "O God! I ask You for beneficial knowledge, pure provision and accepted deeds.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه ابن ماجه",
+                    "noteEs": "Ibn Maja",
+                    "noteFr": "Ibn Majah",
+                    "noteEn": "Ibn Majah",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2020.opus"
                     ]
@@ -300,6 +340,10 @@ const azkarData = [
                     "explanationEn": "There is no deity but God, the One, with no partner. His is the dominion and His is the praise, and He is over all things capable.",
                     "count": 10,
                     "maxCount": 10,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2021.opus"
                     ]
@@ -313,6 +357,10 @@ const azkarData = [
                     "explanationEn": "Glory be to God and praise be to Him.",
                     "count": 100,
                     "maxCount": 100,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2022.opus"
                     ]
@@ -442,10 +490,10 @@ const azkarData = [
                     "explanationEn": "O God! By You we reach the evening, by You we reach the morning, by You we live, by You we die, and to You is the return.",
                     "count": 1,
                     "maxCount": 1,
-                    "note": "رواه أبو داود والترمذي",
-                    "noteEs": "Abu Dawud y At-Tirmidhi",
-                    "noteFr": "Abou Daoud et At-Tirmidhi",
-                    "noteEn": "Abu Dawud and At-Tirmidhi",
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2030.opus"
                     ]
@@ -459,6 +507,10 @@ const azkarData = [
                     "explanationEn": "O God! You are my Lord; there is no deity worthy of worship except You. You created me and I am Your servant. I hold to Your covenant and Your promise as much as I can.\n\nI seek refuge in You from the evil of what I have done. I acknowledge Your blessings upon me and I acknowledge my sins. So forgive me, for none can forgive sins except You.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.opus"
                     ]
@@ -472,6 +524,10 @@ const azkarData = [
                     "explanationEn": "O God! I have reached the evening calling You to witness, and calling to witness the bearers of Your Throne, Your angels and all Your creation, that You are God, there is no deity but You, the One, with no partner, and that Muhammad is Your servant and Your Messenger.",
                     "count": 4,
                     "maxCount": 4,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2032.opus"
                     ]
@@ -485,6 +541,10 @@ const azkarData = [
                     "explanationEn": "O God! Whatever blessing I or any of Your creation have this evening is from You alone, with no partner. To You belongs all praise and to You all thanks.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2033.opus"
                     ]
@@ -511,6 +571,10 @@ const azkarData = [
                     "explanationEn": "God is sufficient for me; there is no deity but Him. In Him I have placed my trust, and He is the Lord of the Mighty Throne.",
                     "count": 7,
                     "maxCount": 7,
+                    "note": "رواه أبو داود (موقوف)",
+                    "noteEs": "Abu Dawud (mawquf)",
+                    "noteFr": "Abou Daoud (mawqouf)",
+                    "noteEn": "Abu Dawud (mawquf)",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2011.opus"
                     ]
@@ -550,6 +614,10 @@ const azkarData = [
                     "explanationEn": "In the name of God, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
                     "count": 3,
                     "maxCount": 3,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2038.opus"
                     ]
@@ -563,6 +631,10 @@ const azkarData = [
                     "explanationEn": "I am pleased with God as my Lord, with Islam as my religion and with Muhammad (peace and blessings of God be upon him) as my Prophet.",
                     "count": 3,
                     "maxCount": 3,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2039.opus"
                     ]
@@ -589,6 +661,10 @@ const azkarData = [
                     "explanationEn": "We have reached the evening and the dominion belongs to God, Lord of the worlds. O God! I ask You for the good of this night: its conquest, its victory, its light, its blessing and its guidance; and I seek refuge in You from the evil within it and the evil of what follows it.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2041.opus"
                     ],
@@ -602,6 +678,10 @@ const azkarData = [
                     "explanationEn": "We have reached the evening upon the pure natural disposition of Islam, upon the word of sincere devotion, upon the religion of our Prophet Muhammad (peace and blessings of God be upon him) and upon the faith of our father Ibrahim, a pure monotheist and Muslim, who was not among the polytheists.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أحمد",
+                    "noteEs": "Ahmad",
+                    "noteFr": "Ahmad",
+                    "noteEn": "Ahmad",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2042.opus"
                     ]
@@ -615,6 +695,10 @@ const azkarData = [
                     "explanationEn": "Glory be to God and praise be to Him, as many times as the number of His creation, as much as pleases Him, as much as the weight of His Throne and the ink of His words.",
                     "count": 3,
                     "maxCount": 3,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2043.opus"
                     ]
@@ -641,6 +725,10 @@ const azkarData = [
                     "explanationEn": "There is no deity but God, the One, with no partner. His is the dominion and His is the praise, and He is over all things capable.",
                     "count": 10,
                     "maxCount": 10,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2045.opus"
                     ]
@@ -654,6 +742,10 @@ const azkarData = [
                     "explanationEn": "Glory be to God and praise be to Him.",
                     "count": 100,
                     "maxCount": 100,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2046.opus"
                     ]
@@ -763,6 +855,10 @@ const azkarData = [
                     "explanationEn": "In Your name, my Lord, I lie down, and in Your name I rise. If You take my soul, have mercy on it; and if You return it, protect it as You protect Your righteous servants.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2052.opus"
                     ]
@@ -806,6 +902,10 @@ const azkarData = [
                     "explanationEn": "In Your name, O God, I die and I live.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2055.opus"
                     ]
@@ -883,6 +983,10 @@ const azkarData = [
                     "explanationEn": "Praise be to God, who has fed us, given us drink, sufficed us and sheltered us; how many have no one to suffice them or shelter them!",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2060.opus"
                     ]
@@ -971,6 +1075,10 @@ const azkarData = [
                     "explanationEn": "Praise be to God, who gave us life after having caused us to die (sleep), and to Him is the resurrection.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2065.opus"
                     ]
@@ -984,6 +1092,10 @@ const azkarData = [
                     "explanationEn": "There is no deity worthy of worship except God, the One, with no partner. His is the dominion and His is the praise, and He is All-Powerful. Glory be to God, praise be to God, there is no deity but God, God is the Greatest, and there is no might and no power except with God, the Most High, the Most Great. My Lord, forgive me!",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2066.opus"
                     ]
@@ -1408,6 +1520,10 @@ const azkarData = [
                     "explanationEn": "O God, keep my sins far from me as You have kept the East far from the West. O God, purify me of my sins as a white garment is cleansed of dirt. O God, wash away my sins with water, snow and hail.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2086.opus"
                     ],
@@ -1444,6 +1560,10 @@ const azkarData = [
                     "explanationEn": "I have turned my face to Him who created the heavens and the earth, inclining toward the truth, and I am not of those who associate partners with God. My prayer, my acts of worship, my life and my death belong to God, Lord of the worlds. He has no partner. This is what I have been commanded, and I am of those who submit to Him.\n\nO God, You are the King; there is no deity but You. You are my Lord and I am Your servant. I have wronged myself and I acknowledge my sin. Forgive me all my sins, for none forgives sins except You. Guide me to the best manners; none guides to them except You. Turn away from me the evil manners; none can turn them away from me except You.\n\nHere I am, responding to Your call again and again. All good is in Your hands and evil is not attributed to You. By You and to You. Blessed and Most High are You. I ask Your forgiveness and I repent to You.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2088.opus"
                     ],
@@ -1524,6 +1644,10 @@ const azkarData = [
                     "explanationEn": "Glory be to my Lord, the Most Great.",
                     "count": 3,
                     "maxCount": 3,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2092.opus"
                     ],
@@ -1546,6 +1670,10 @@ const azkarData = [
                     "explanationEn": "Glory be to You, O God, our Lord, and praise be to You. O God! Forgive me.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2093.opus"
                     ],
@@ -1564,6 +1692,10 @@ const azkarData = [
                     "explanationEn": "Most Glorious, Most Holy, Lord of the angels and the Spirit (the angel Jibril).",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2094.opus"
                     ],
@@ -1582,6 +1714,10 @@ const azkarData = [
                     "explanationEn": "O God! To You I have bowed, in You I have believed and to You I have submitted. My hearing, my sight, my brain, my bones and my nerves have humbled themselves before You.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2095.opus"
                     ],
@@ -1600,6 +1736,10 @@ const azkarData = [
                     "explanationEn": "Glory be to the Possessor of absolute power, sovereignty, greatness and majesty.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2096.opus"
                     ],
@@ -1618,6 +1758,10 @@ const azkarData = [
                     "explanationEn": "God hears the one who praises Him.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2097.opus"
                     ],
@@ -1636,6 +1780,10 @@ const azkarData = [
                     "explanationEn": "Our Lord! To You belong all praises, abundant, pure and blessed praises.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2098.opus"
                     ],
@@ -1672,6 +1820,10 @@ const azkarData = [
                     "explanationEn": "Glory be to my Lord, the Most High.",
                     "count": 3,
                     "maxCount": 3,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20100.opus"
                     ],
@@ -1694,6 +1846,10 @@ const azkarData = [
                     "explanationEn": "Glory be to You, O God, our Lord, and praise be to You. O God! Forgive me.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20101.opus"
                     ],
@@ -1712,6 +1868,10 @@ const azkarData = [
                     "explanationEn": "Most Glorious, Most Holy, Lord of the angels and the Spirit (the angel Jibril).",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20102.opus"
                     ],
@@ -1730,6 +1890,10 @@ const azkarData = [
                     "explanationEn": "O God! To You I have prostrated, in You I have believed and to You I have submitted. My face has prostrated to the One who created it and shaped it, and granted it hearing and sight. Blessed is God, the best of creators!",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20129.opus"
                     ],
@@ -1748,6 +1912,10 @@ const azkarData = [
                     "explanationEn": "Glory be to the Possessor of absolute power, sovereignty, greatness and majesty.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20104.opus"
                     ],
@@ -1766,6 +1934,10 @@ const azkarData = [
                     "explanationEn": "O God! Forgive me all my sins: the small and the great, the first and the last, the open and the secret.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20105.opus"
                     ],
@@ -1802,6 +1974,10 @@ const azkarData = [
                     "explanationEn": "My Lord, forgive me; my Lord, forgive me.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود والنسائي وابن ماجه",
+                    "noteEs": "Abu Dawud, An-Nasa'i e Ibn Maja",
+                    "noteFr": "Abou Daoud, An-Nasa'i et Ibn Majah",
+                    "noteEn": "Abu Dawud, An-Nasa'i and Ibn Majah",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20107.opus"
                     ],
@@ -2206,6 +2382,10 @@ const azkarData = [
                     "explanationEn": "O God! To You I have prostrated, in You I have believed and to You I have submitted. My face has prostrated to the One who created it and shaped it, and granted it hearing and sight. Blessed is God, the best of creators!",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "noCounter": true
                   },
                   {
@@ -2358,6 +2538,10 @@ const azkarData = [
                     "explanationEn": "O God! Indeed, I am Your servant, son of Your servant and of Your maidservant. My forelock is in Your hand; Your decree is executed upon me and Your judgement concerning me is just. I implore You by every name that belongs to You, by which You have named Yourself, which You have revealed in Your Book, taught to any of Your creation or kept to Yourself in the knowledge of the unseen, to make the Noble Quran the spring of my heart, the light of my chest, the relief of my sadness and the removal of my worries.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أحمد",
+                    "noteEs": "Ahmad",
+                    "noteFr": "Ahmad",
+                    "noteEn": "Ahmad",
                     "noCounter": true,
                     "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
@@ -2377,6 +2561,10 @@ const azkarData = [
                         "explanationEn": "O God! I seek refuge in You from anxiety and sadness, from incapacity and laziness, from miserliness and cowardice, from the burden of debt and the oppression of men.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20137.opus"
@@ -2395,6 +2583,10 @@ const azkarData = [
                     "explanationEn": "There is no deity but God, the Great, the Forbearing. There is no deity but God, Lord of the Mighty Throne. There is no deity but God, Lord of the heavens, Lord of the earth and Lord of the noble Throne.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "noCounter": true,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20253.opus"
@@ -2414,6 +2606,10 @@ const azkarData = [
                     "explanationEn": "O God! It is Your mercy I hope for, do not leave me to myself even for the blink of an eye, and set right all my affairs. There is no deity but You.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "noCounter": true,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20255.opus"
@@ -2452,6 +2648,10 @@ const azkarData = [
                     "explanationEn": "God, God is my Lord; I associate nothing whatsoever with Him.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "noCounter": true,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
@@ -2471,6 +2671,10 @@ const azkarData = [
                         "explanationEn": "O God! We place You before them and we seek refuge in You from their evils.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20142.opus"
@@ -2489,6 +2693,10 @@ const azkarData = [
                         "explanationEn": "O God! You are my support and You are my helper. By You I move, by You I strike and by You I fight.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20143.opus"
@@ -2543,6 +2751,10 @@ const azkarData = [
                         "explanationEn": "God is the Greatest, God is mightier than all His creation, God is mightier than what I fear and guard against. I seek refuge in God, there is no deity but Him, who holds the seven heavens so that they do not fall upon the earth except by His permission, from the evil of Your servant (so-and-so), of his armies, his followers and his supporters, among the jinn and mankind. O God! Be a protector for me against their evils. Glorious is Your praise, mighty is the one You protect, blessed is Your name and there is no deity but You.",
                         "count": 3,
                         "maxCount": 3,
+                    "note": "رواه البخاري في الأدب المفرد",
+                    "noteEs": "Bujari, Al-Adab Al-Mufrad",
+                    "noteFr": "Boukhari, Al-Adab Al-Mufrad",
+                    "noteEn": "Bukhari, Al-Adab Al-Mufrad",
                         "noCounter": true,
                         "noteAfter": "(يُقَالُ ثَلَاثَ مَرَّاتٍ)",
                         "noteAfterEs": "(Se dice tres veces)",
@@ -2565,6 +2777,10 @@ const azkarData = [
                         "explanationEn": "O God! Revealer of the Book, Swift in taking account, defeat the enemy factions. O God! Defeat them and make them tremble.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20147.opus"
@@ -2778,6 +2994,10 @@ const azkarData = [
                         "explanationEn": "O God! Make Your lawful provision sufficient for me against the unlawful, and enrich me by Your favour so that I need no one besides You.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                         "noCounter": true,
                         "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
@@ -2796,6 +3016,10 @@ const azkarData = [
                         "explanationEn": "O God! I seek refuge in You from anxiety and sadness, from incapacity and laziness, from miserliness and cowardice, from the burden of debt and the oppression of men.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20157.opus"
@@ -2814,6 +3038,10 @@ const azkarData = [
                         "explanationEn": "O God! Nothing is easy except what You make easy, and You make the difficult, if You wish, easy.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه ابن حبان",
+                    "noteEs": "Ibn Hibban",
+                    "noteFr": "Ibn Hibban",
+                    "noteEn": "Ibn Hibban",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20158.opus"
@@ -2850,6 +3078,10 @@ const azkarData = [
                         "explanationEn": "It is the decree of God, and He does what He wills.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20160.opus"
@@ -2873,6 +3105,10 @@ const azkarData = [
                     "explanationEn": "Praise be to God in every circumstance.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه ابن ماجه",
+                    "noteEs": "Ibn Maja",
+                    "noteFr": "Ibn Majah",
+                    "noteEn": "Ibn Majah",
                     "noCounter": true,
                     "noteBefore": "كَانَ النَّبِيُّ ﷺ إِذَا أَتَاهُ الأَمْرُ يَكْرَهُهُ قَالَ:",
                     "noteBeforeEs": "Cuando al Profeta (paz y bendiciones de Dios sean con él) le acontecía algo indeseado, decía:",
@@ -3037,6 +3273,10 @@ const azkarData = [
                     "explanationEn": "Praise be to God, who has clothed me with this and provided it for me without any might or power on my part.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20168.opus"
                     ],
@@ -3055,6 +3295,10 @@ const azkarData = [
                     "explanationEn": "O God! To You belong all praises. You have clothed me with it. I ask You for its good and the good for which it was made, and I seek refuge in You from its evil and the evil for which it was made.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20169.opus"
                     ],
@@ -3073,6 +3317,10 @@ const azkarData = [
                     "explanationEn": "May you wear it out (with a long life) and may God the Most High replace it for you.",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20170.opus"
                     ],
@@ -3203,6 +3451,10 @@ const azkarData = [
                         "explanationEn": "The thirst has gone, the veins are moistened and the reward is confirmed, if God wills.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20176.opus"
@@ -3288,6 +3540,10 @@ const azkarData = [
                         "explanationEn": "Praise be to God, who has fed me this and provided it for me without any might or power on my part.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20180.opus"
@@ -3324,6 +3580,10 @@ const azkarData = [
                         "explanationEn": "O God! Bless for them the provision You have granted them, forgive them and have mercy on them.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20182.opus"
@@ -3360,6 +3620,10 @@ const azkarData = [
                         "explanationEn": "May those who fast break their fast with you, may the righteous eat your food and may the angels pray for you.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20184.opus"
@@ -3424,6 +3688,10 @@ const azkarData = [
                     "explanationEn": "God is the Greatest (three times). “Glory be to Him who has subjected this to us, for we could not have [achieved] it [by our own effort], and to our Lord we shall return.” O God! We ask You on this journey for righteousness, fear of You and deeds that please You. O God! Make this journey easy for us and shorten its distance. O God! You are the Companion on the journey and the Guardian of the family. O God! I seek refuge in You from the hardships of travel, from sorrowful sights and from a bad return in my wealth and family. Upon returning, repeat the same and add: “We return repenting, worshipping and praising our Lord.”",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "noCounter": true,
                     "audioUrls": [
                           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20187.opus"
@@ -3514,6 +3782,10 @@ const azkarData = [
                         "explanationEn": "I entrust to God your religion, your trustworthiness and the last of your deeds.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                         "noCounter": true,
                         "audioUrls": [
                           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20192.opus"
@@ -3552,6 +3824,10 @@ const azkarData = [
                         "explanationEn": "Jabir (may God be pleased with him) said: When we ascended (a slope or a mountain) we would say “Allahu Akbar” (God is the Greatest), and when we descended we would say “Subhanallah” (Glory be to God).",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                         "noCounter": true,
                         "audioUrls": [
                           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20194.opus"
@@ -3570,6 +3846,10 @@ const azkarData = [
                         "explanationEn": "May a witness testify to our praise of God and His good favors upon us. Our Lord, accompany us and bestow Your bounty upon us; we seek refuge in God from the Fire.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                         "noCounter": true,
                         "audioUrls": [
                           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20195.opus"
@@ -3606,6 +3886,10 @@ const azkarData = [
                         "explanationEn": "God is the Greatest (x3). There is no deity but God, the One, with no partner. His is the dominion and His is the praise, and He is Omnipotent over all things. We return repenting, worshipping and praising our Lord. God has fulfilled His promise, aided His servant and defeated the enemy factions alone.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                         "noCounter": true,
                         "audioUrls": [
                           "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20197.opus"
@@ -3633,6 +3917,10 @@ const azkarData = [
                         "explanationEn": "No harm, it is a purification, if God wills.",
                         "count": 1,
                         "maxCount": 1,
+                    "note": "رواه البخاري",
+                    "noteEs": "Bujari",
+                    "noteFr": "Boukhari",
+                    "noteEn": "Bukhari",
                         "noCounter": true,
                         "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20198.opus"
@@ -3651,6 +3939,10 @@ const azkarData = [
                         "explanationEn": "I ask God the Mighty, Lord of the Mighty Throne, to cure you. (Seven times when visiting the sick. Abu Dawud and At-Tirmidhi)",
                         "count": 7,
                         "maxCount": 7,
+                    "note": "رواه أبو داود والترمذي",
+                    "noteEs": "Abu Dawud y At-Tirmidhi",
+                    "noteFr": "Abou Daoud et At-Tirmidhi",
+                    "noteEn": "Abu Dawud and At-Tirmidhi",
                         "noCounter": true,
                         "noteAfter": "(يُقَالُ سَبْعَ مَرَّاتٍ)",
                         "noteAfterEs": "(Se dice siete veces)",
@@ -3699,6 +3991,10 @@ const azkarData = [
                     "explanationEn": "Place your hand on the part of your body where you feel pain and say “Bismillah” (In the name of God) three times, then say seven times: “I seek refuge in God and in His power from the evil that I feel and fear.”",
                     "count": 1,
                     "maxCount": 1,
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "noCounter": true,
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20201.opus"
