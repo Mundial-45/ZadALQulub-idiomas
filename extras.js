@@ -175,7 +175,7 @@
       if (!hv || !hd || !ft || !mn) return;
       hv.classList.add('zx-fit');
       var cs = getComputedStyle(mn), pad = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
-      var vh = window.innerHeight || document.documentElement.clientHeight;
+      var vh = Math.min(window.innerHeight || 1e9, document.documentElement.clientHeight || 1e9, (window.visualViewport && window.visualViewport.height) || 1e9); /* el menor: tras recargar tirando hacia abajo, Chrome da un instante una altura mayor y el pie quedaba fuera de pantalla */
       var raw = vh - hd.offsetHeight - ft.offsetHeight - pad;
       var gr = hv.querySelector('.home-category-grid'), nW = 0, nN = 0;
       if (gr) Array.prototype.forEach.call(gr.children, function (c) { if (!c.offsetParent) return; if (c.classList.contains('home-category-wide') || c.id === 'rtHomeCard') nW++; else nN++; });
@@ -202,6 +202,11 @@
   window.addEventListener('load', fitHome);
   window.addEventListener('load', function () { setTimeout(fitHome, 600); setTimeout(fitHome, 1600); });
   if (window.visualViewport) window.visualViewport.addEventListener('resize', fitHome);
+  /* Tras recargar (tirar hacia abajo en la app instalada) el tamaño real tarda en estabilizarse: volver a medir varias veces y cuando cambie el encabezado o el pie. */
+  window.addEventListener('pageshow', function () { try { window.scrollTo(0, 0); } catch (e) {} fitHome(); });
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) { fitHome(); setTimeout(fitHome, 300); } });
+  (function () { var n = 0, t = setInterval(function () { fitHome(); if (++n > 20) clearInterval(t); }, 150); })();
+  try { if (window.ResizeObserver) { var ro = new ResizeObserver(function () { fitHome(); }); ['header', 'footer', 'main'].forEach(function (q) { var el = document.querySelector(q); if (el) ro.observe(el); }); ro.observe(document.documentElement); } } catch (e) {}
 
   /* ───────────── 2) Súplicas según la situación ───────────── */
   var SITUATIONS = [
