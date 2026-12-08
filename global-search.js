@@ -131,7 +131,7 @@
     if (document.getElementById('gsStyle')) return;
     var s = document.createElement('style'); s.id = 'gsStyle';
     s.textContent =
-      '#gsOverlay{position:fixed;inset:0;z-index:80;background:#f8fafc;color:#0f172a;display:flex;flex-direction:column}' +
+      '#gsOverlay{position:fixed;top:0;right:0;bottom:0;left:0;z-index:80;background:#f8fafc;color:#0f172a;display:flex;flex-direction:column}' +
       '.dark #gsOverlay{background:#0f172a;color:#f1f5f9}' +
       '#gsOverlay .gs-bar{display:flex;gap:.5rem;align-items:center;padding:.7rem .8rem;background:#047857;color:#fff}' +
       '.dark #gsOverlay .gs-bar{background:#064e3b}' +

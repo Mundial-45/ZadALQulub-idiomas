@@ -89,7 +89,7 @@
       '#quran3View .q3-pg{border-bottom:.32rem solid #b8924a;box-shadow:inset 0 -1px 0 rgba(0,0,0,.35)}#quran3View .q3-night .q3-pg{border-bottom-color:#4d3f22}' +
       '#quran3View .q3-cad{height:.55rem;background-size:100% 100%;background-repeat:no-repeat}' +
       '' +
-      '#quran3View .q3-hd{display:flex;align-items:center;justify-content:space-between;direction:rtl;height:2.7rem;padding:0 1.6rem;gap:.35rem;font-size:calc(min(.78rem,2.75vw) * var(--q3z,1));white-space:nowrap;overflow:hidden;color:#5b3a12;background:#f6e2b8;position:relative}' +
+      '#quran3View .q3-hd{display:flex;align-items:center;justify-content:space-between;direction:rtl;height:2.7rem;padding:0 1.6rem;gap:.35rem;font-size:calc(.78rem * var(--q3z,1));font-size:calc(min(.78rem,2.75vw) * var(--q3z,1));white-space:nowrap;overflow:hidden;color:#5b3a12;background:#f6e2b8;position:relative}' +
       '#quran3View .q3-hd>span{display:inline-block}#quran3View .q3-hd i{font-style:normal;margin-inline-start:.4rem}' +
       '#quran3View .q3-hz{padding:.12rem .65rem;border-radius:999px;transition:background .2s,color .2s,box-shadow .2s}#quran3View .q3-hz.q3-lit{color:#9f0f1d;font-weight:800;background:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.55),0 1px 6px rgba(0,0,0,.25)}' +
       '@keyframes q3pulse{0%{transform:scale(1)}40%{transform:scale(1.25);box-shadow:0 0 0 3px #fff,0 0 18px 6px rgba(255,255,255,.95)}100%{transform:scale(1)}}' +
@@ -113,11 +113,11 @@
       '#quran3View .q3-tag.hz0 .m,#quran3View .q3-tag.hz0 .n{background:#a8742a;color:#fff4d6}' +
       '#quran3View .q3-ros{position:absolute;top:50%;transform:translateY(-52%);font-size:calc(1.15rem * var(--q3z,1));line-height:1;color:#a8742a}' +
       '#quran3View .q3-ros.r{right:.45rem}#quran3View .q3-ros.l{left:.45rem}' +
-      '#quran3View .q3-num{height:2.2rem;line-height:2.2rem;text-align:center;font-size:calc(min(.9rem,3.4vw) * var(--q3z,1));color:#5b3a12;background:#f6e2b8;border-bottom:2px solid rgba(91,58,18,.22)}' +
-      '#q3Drawer{position:fixed;top:0;bottom:0;right:0;width:min(82vw,20rem);z-index:60;background:#0f172a;color:#f1f5f9;box-shadow:-6px 0 24px rgba(0,0,0,.45);transform:translateX(105%);transition:transform .22s;display:flex;flex-direction:column;padding:.7rem;gap:.55rem;direction:rtl}' +
+      '#quran3View .q3-num{height:2.2rem;line-height:2.2rem;text-align:center;font-size:calc(.9rem * var(--q3z,1));font-size:calc(min(.9rem,3.4vw) * var(--q3z,1));color:#5b3a12;background:#f6e2b8;border-bottom:2px solid rgba(91,58,18,.22)}' +
+      '#q3Drawer{position:fixed;top:0;bottom:0;right:0;width:20rem;max-width:82vw;width:min(82vw,20rem);z-index:60;background:#0f172a;color:#f1f5f9;box-shadow:-6px 0 24px rgba(0,0,0,.45);transform:translateX(105%);transition:transform .22s;display:flex;flex-direction:column;padding:.7rem;gap:.55rem;direction:rtl}' +
       '#q3Drawer{visibility:hidden;pointer-events:none;transform:translateX(130%)}#q3Drawer.open{transform:none;visibility:visible;pointer-events:auto}' +
-      '#q3Drawer{right:4.4rem;width:min(68vw,17rem);top:.6rem;bottom:.6rem;border-radius:1rem;background:rgba(15,23,42,.94)}' +
-      '#q3Drawer{top:50%!important;bottom:auto!important;height:min(26rem,86vh);margin-top:calc(min(26rem,86vh)/-2)}#q3Drawer[data-tab=h],#q3Drawer[data-tab=j],#q3Drawer[data-tab=l]{width:min(48vw,12rem)}#q3Drawer[data-tab=l]{height:auto!important;margin-top:-3.5rem!important}' +
+      '#q3Drawer{right:4.4rem;width:17rem;max-width:68vw;width:min(68vw,17rem);top:.6rem;bottom:.6rem;border-radius:1rem;background:rgba(15,23,42,.94)}' +
+      '#q3Drawer{top:50%!important;bottom:auto!important;height:26rem;max-height:86vh;height:min(26rem,86vh);margin-top:-13rem;margin-top:calc(min(26rem,86vh)/-2)}#q3Drawer[data-tab=h],#q3Drawer[data-tab=j],#q3Drawer[data-tab=l]{width:12rem;max-width:48vw;width:min(48vw,12rem)}#q3Drawer[data-tab=l]{height:auto!important;margin-top:-3.5rem!important}' +
       '#q3Drawer .q3-tabs,#q3Drawer>div:nth-child(1),#q3Drawer>div:nth-child(2),#q3Range{display:none!important}' +
       '#q3Drawer{background:rgba(253,243,221,.97);color:#3b2a10;border:2px solid #b8862b;box-shadow:-4px 0 18px rgba(91,58,18,.35)}' +
       '#q3Drawer .q3-field{background:#fff!important;border:1px solid #c9a24a!important;color:#3b2a10!important}' +

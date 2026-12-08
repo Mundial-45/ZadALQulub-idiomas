@@ -420,7 +420,7 @@
     if (old) { old.remove(); return; }
     var wrap = document.createElement('div');
     wrap.id = 'zadLangMenu';
-    wrap.style.cssText = 'position:fixed;inset:0;z-index:10000;background:rgba(15,23,42,.45);display:flex;align-items:flex-start;justify-content:flex-end;padding:3.6rem .8rem 0';
+    wrap.style.cssText = 'position:fixed;top:0;right:0;bottom:0;left:0;z-index:10000;background:rgba(15,23,42,.45);display:flex;align-items:flex-start;justify-content:flex-end;padding:3.6rem .8rem 0';
     var box = document.createElement('div');
     box.style.cssText = 'background:#fff;color:#0f172a;border-radius:1rem;box-shadow:0 12px 40px rgba(0,0,0,.35);min-width:11rem;overflow:hidden;font-weight:700';
     if (document.documentElement.classList.contains('dark')) box.style.cssText += ';background:#1e293b;color:#f1f5f9';
