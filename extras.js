@@ -198,9 +198,10 @@
       rowH = Math.max(rowH, 62);
       hv.classList.toggle('zx-noh2', noh2);
       hv.style.setProperty('--zx-home-h', avail + 'px'); hv.style.setProperty('--zx-home-min', (ROWS * 62 + 30) + 'px');
+      hv.style.minHeight = avail + 'px';
       // Autocorrección solo en el WebView de Android (barras del sistema). En Chrome/Firefox móvil 100vh es mayor que innerHeight y encogería la pantalla dejando franjas blancas.
       var over = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-      if (over > 1 && /; wv\)/.test(navigator.userAgent)) { avail = Math.max(ROWS * 62 + 30, avail - over); hv.style.setProperty('--zx-home-h', avail + 'px'); }
+      if (over > 1 && /; wv\)/.test(navigator.userAgent)) { avail = Math.max(ROWS * 62 + 30, avail - over); hv.style.setProperty('--zx-home-h', avail + 'px'); hv.style.minHeight = avail + 'px'; }
       var row = rowH < 118;
       hv.classList.toggle('zx-row', row);
       var ic = Math.max(30, Math.min(54, Math.round(rowH * (row ? 0.5 : 0.42))));
