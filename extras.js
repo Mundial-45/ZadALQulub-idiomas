@@ -199,9 +199,13 @@
       hv.classList.toggle('zx-noh2', noh2);
       hv.style.setProperty('--zx-home-h', avail + 'px'); hv.style.setProperty('--zx-home-min', (ROWS * 62 + 30) + 'px');
       hv.style.minHeight = avail + 'px';
+      /* Filas con altura en píxeles (no fr/flex): un WebView antiguo (Chrome 74) no estira bien las filas. */
+      var gap = gr ? parseFloat(getComputedStyle(gr).rowGap) : 0; if (!(gap >= 0)) gap = 8;
+      function zxRows(total) { if (gr) gr.style.setProperty('grid-auto-rows', Math.max(62, Math.floor((total - 30 - (ROWS - 1) * gap) / ROWS)) + 'px', 'important'); }
+      zxRows(avail);
       // Autocorrección solo en el WebView de Android (barras del sistema). En Chrome/Firefox móvil 100vh es mayor que innerHeight y encogería la pantalla dejando franjas blancas.
       var over = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-      if (over > 1 && /; wv\)/.test(navigator.userAgent)) { avail = Math.max(ROWS * 62 + 30, avail - over); hv.style.setProperty('--zx-home-h', avail + 'px'); hv.style.minHeight = avail + 'px'; }
+      if (over > 1 && /; wv\)/.test(navigator.userAgent)) { avail = Math.max(ROWS * 62 + 30, avail - over); hv.style.setProperty('--zx-home-h', avail + 'px'); hv.style.minHeight = avail + 'px'; zxRows(avail); }
       var row = rowH < 118;
       hv.classList.toggle('zx-row', row);
       var ic = Math.max(30, Math.min(54, Math.round(rowH * (row ? 0.5 : 0.42))));
