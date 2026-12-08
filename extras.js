@@ -198,14 +198,31 @@
       rowH = Math.max(rowH, 62);
       hv.classList.toggle('zx-noh2', noh2);
       hv.style.setProperty('--zx-home-h', avail + 'px'); hv.style.setProperty('--zx-home-min', (ROWS * 62 + 30) + 'px');
-      hv.style.minHeight = avail + 'px';
-      /* Filas con altura en píxeles (no fr/flex): un WebView antiguo (Chrome 74) no estira bien las filas. */
+      hv.style.minHeight = '';
+      /* Filas con altura en píxeles (no fr/flex): un WebView antiguo (Chrome 74) no estira bien las filas.
+         En vez de fiarse de una fórmula, se MIDE dónde acaba el contenido y se ajustan las filas hasta tocar el pie. */
       var gap = gr ? parseFloat(getComputedStyle(gr).rowGap) : 0; if (!(gap >= 0)) gap = 8;
-      function zxRows(total) { if (gr) gr.style.setProperty('grid-auto-rows', Math.max(62, Math.floor((total - 30 - (ROWS - 1) * gap) / ROWS)) + 'px', 'important'); }
-      zxRows(avail);
-      // Autocorrección solo en el WebView de Android (barras del sistema). En Chrome/Firefox móvil 100vh es mayor que innerHeight y encogería la pantalla dejando franjas blancas.
-      var over = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-      if (over > 1 && /; wv\)/.test(navigator.userAgent)) { avail = Math.max(ROWS * 62 + 30, avail - over); hv.style.setProperty('--zx-home-h', avail + 'px'); hv.style.minHeight = avail + 'px'; zxRows(avail); }
+      var rowsPx = Math.max(54, Math.floor((avail - 30 - (ROWS - 1) * gap) / ROWS));
+      if (gr) {
+        gr.style.setProperty('flex', '0 0 auto', 'important');
+        var padB = parseFloat(cs.paddingBottom) || 0, target = vh - ft.offsetHeight - padB;
+        for (var it = 0; it < 5; it++) {
+          gr.style.setProperty('grid-auto-rows', rowsPx + 'px', 'important');
+          var bottom = 0, tops = {}, nr = 0, kids = hv.children;
+          for (var k = 0; k < kids.length; k++) {
+            var el = kids[k]; if (!el.offsetParent) continue;
+            var rc = el.getBoundingClientRect(); if (rc.height <= 0) continue;
+            bottom = Math.max(bottom, rc.bottom + (window.pageYOffset || 0) + (parseFloat(getComputedStyle(el).marginBottom) || 0));
+          }
+          Array.prototype.forEach.call(gr.children, function (c) { if (!c.offsetParent) return; var t = Math.round(c.getBoundingClientRect().top); if (!tops[t]) { tops[t] = 1; nr++; } });
+          var delta = target - bottom;
+          if (Math.abs(delta) < 2 || nr < 1) break;
+          var next = Math.max(54, Math.floor(rowsPx + delta / nr));
+          if (next === rowsPx) break;
+          rowsPx = next;
+        }
+        rowH = rowsPx;
+      }
       var row = rowH < 118;
       hv.classList.toggle('zx-row', row);
       var ic = Math.max(30, Math.min(54, Math.round(rowH * (row ? 0.5 : 0.42))));
