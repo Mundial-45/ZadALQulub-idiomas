@@ -3,7 +3,7 @@
 Destino: `C:\Users\Perso\AndroidStudioProjects\Misbaha\app\src\main\assets`. Siempre copia de seguridad antes (`_backup_antes_sync_web_AAAAMMDD` en la raíz del proyecto).
 
 Reglas (el usuario las fijó):
-- Admin y editor (modales itemEditor/pendingPublish, token de GitHub) solo en la web de GitHub: NO van en Android. En app.js `isAdminMode()` ya devuelve false con `AndroidBridge`.
+- Admin y editor (modales itemEditor/pendingPublish, token de GitHub) solo en la web de GitHub: NO van en Android. El `app.js` de Android NO debe contener nada del editor: ni `EDITOR_*`, `pendingItemEdits`, `isAdminMode`, `handleHeaderTitleTap`, `openItemEditor`, `publishPendingChanges`, ni el botón ✏️ Editar. Si se vuelve a copiar `app.js` desde la web, quitar ese código (en Android `isRamadanVisible()` devuelve false y el título de `index.html` solo llama a `goHome()`). Comprobar con `grep -nE "isAdminMode|EDITOR_|pendingItemEdits|itemEditor|pendingPublish|handleHeaderTitleTap" app.js index.html` (debe salir vacío).
 - index.html de Android = index.html de la web SIN: manifest/meta PWA, `pwa.js`, `audio-overrides.js`, bloque del editor/publicación; CON `<script src="reminders.js">` tras `daily-routine-ui.js`.
 - `reminders.js` es solo de Android: no tocarlo.
 - No copiar: tools/, notas/, pwa.js, manifest.webmanifest, audio-overrides.js, Iconos *.png, **sw.js** (en Android nadie registra el service worker: el archivo no hace nada y solo pesa; se movió a `_to_delete/assets_sobrantes_20261208`).
