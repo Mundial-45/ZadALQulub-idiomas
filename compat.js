@@ -117,3 +117,31 @@
     }
   });
 })();
+
+/* Botón/gesto «atrás» de Android: la app decide qué hacer, no el historial del WebView.
+   Devuelve true si ha gestionado el gesto (cerrar ventana o subir un nivel) y false si estamos en
+   el inicio (entonces Android cierra la app). Si history.back() no mueve nada (entradas de historial
+   saltadas o perdidas), se vuelve al inicio en vez de salir de la app. */
+(function () {
+  function homeVisible() {
+    var h = document.getElementById('homeView');
+    return !!h && !h.classList.contains('hidden');
+  }
+  window.zadBack = function () {
+    try {
+      var m = document.getElementById('transliterationModal');
+      if (m && !m.classList.contains('hidden') && typeof hideTransliterationGuide === 'function') { hideTransliterationGuide(); return true; }
+      if (homeVisible()) return false;
+      var moved = false;
+      var onPop = function () { moved = true; };
+      window.addEventListener('popstate', onPop);
+      var hadHistory = window.history && window.history.length > 1;
+      if (hadHistory) window.history.back();
+      setTimeout(function () {
+        window.removeEventListener('popstate', onPop);
+        if (!moved && !homeVisible() && typeof goHome === 'function') { try { goHome(true); } catch (e) {} }
+      }, 350);
+      return true;
+    } catch (e) { return false; }
+  };
+})();
