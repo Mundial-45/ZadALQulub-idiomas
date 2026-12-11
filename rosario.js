@@ -8,6 +8,10 @@ const rosarioData = [
             "titleEn": "Virtue of sending blessings upon the Prophet",
             "items": [
                   {
+                        "note": "رواه مسلم",
+                        "noteEs": "Muslim",
+                        "noteFr": "Muslim",
+                        "noteEn": "Muslim",
                         "itemNumber": 1,
                         "tasbeehLinks": ["t7"],
                         "text": "قَالَ النَّبِيُّ ﷺ: \n«مَنْ صَلَّى عَلَيَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْراً.»",
@@ -25,6 +29,10 @@ const rosarioData = [
                         ]
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 2,
                     "tasbeehLinks": ["t7"],
                     "text": "وَقَالَ ﷺ: \n«لاَ تَجْعَلُوا قَبْرِي عِيداً وَصَلُّوا عَلَيَّ؛ فَإِنَّ صَلاَتَكُمْ تَبْلُغُنِي حَيْثُ كُنْتُمْ».",
@@ -42,6 +50,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                     "itemNumber": 3,
                     "tasbeehLinks": ["t7"],
                     "text": "وَقَالَ ﷺ: \n«الْبَخِيلُ مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ».",
@@ -59,6 +71,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                    "note": "رواه النسائي",
+                    "noteEs": "An-Nasa'i",
+                    "noteFr": "An-Nasa'i",
+                    "noteEn": "An-Nasa’i",
                     "itemNumber": 4,
                     "tasbeehLinks": ["t7"],
                     "text": "وَقَالَ ﷺ: \n«إِنَّ لِلَّهِ مَلاَئِكَةً سَيَّاحِينَ فِي الأَرْضِ يُبَلِّغُونِي مِنْ أُمَّتِي السَّلاَمَ».",
@@ -76,6 +92,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                    "note": "رواه أبو داود",
+                    "noteEs": "Abu Dawud",
+                    "noteFr": "Abou Daoud",
+                    "noteEn": "Abu Dawud",
                     "itemNumber": 5,
                     "tasbeehLinks": ["t7"],
                     "text": "وَقَالَ ﷺ: \n«مَا مِنْ أَحَدٍ يُسَلِّمُ عَلَيَّ إِلاَّ رَدَّ اللَّهُ عَلَيَّ رُوحِيَ حَتَّى أَرُدَّ عَلَيْهِ السَّلاَمَ».",
@@ -102,6 +122,10 @@ const rosarioData = [
             "titleEn": "Seeking forgiveness (Istighfar) and repentance (Tawba)",
             "items": [
                   {
+                        "note": "رواه البخاري",
+                        "noteEs": "Bujari",
+                        "noteFr": "Boukhari",
+                        "noteEn": "Bukhari",
                         "itemNumber": 6,
                         "tasbeehLinks": ["t5"],
                         "text": "قَالَ رَسُولُ اللَّهِ ﷺ: \n«وَاللَّهِ إِنِّي لأَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً.»",
@@ -119,6 +143,10 @@ const rosarioData = [
                         ]
                   },
                   {
+                        "note": "رواه مسلم",
+                        "noteEs": "Muslim",
+                        "noteFr": "Muslim",
+                        "noteEn": "Muslim",
                         "itemNumber": 7,
                         "tasbeehLinks": ["t5"],
                         "text": "وَقَالَ ﷺ: \n«يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللَّهِ فَإِنِّي أَتُوبُ فِي الْيَوْمِ إِلَيْهِ مِائَةَ مَرَّةٍ.»",
@@ -136,6 +164,10 @@ const rosarioData = [
                         ]
                   },
                   {
+                    "note": "رواه الترمذي وأبو داود",
+                    "noteEs": "At-Tirmidhi y Abu Dawud",
+                    "noteFr": "At-Tirmidhi et Abou Daoud",
+                    "noteEn": "At-Tirmidhi and Abu Dawud",
                     "itemNumber": 8,
                     "tasbeehLinks": ["t15"],
                     "text": "وَقَالَ ﷺ: \n«مَنْ قَالَ: أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ القَيُّومُ وَأَتُوبُ إِلَيْهِ، غَفَرَ اللَّهُ لَهُ وَإِنْ كَانَ فَرَّ مِنَ الزَّحْفِ.»",
@@ -153,6 +185,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                        "note": "رواه الترمذي",
+                        "noteEs": "At-Tirmidhi",
+                        "noteFr": "At-Tirmidhi",
+                        "noteEn": "At-Tirmidhi",
                         "itemNumber": 9,
                         "text": "وَقَالَ ﷺ: \n«أَقْرَبُ مَا يَكُونُ الرَّبُّ مِنَ الْعَبْدِ فِي جَوْفِ اللَّيْلِ الآخِرِ، فَإِنِ اسْتَطَعْتَ أَنْ تَكُونَ مِمَّنْ يَذْكُرُ اللَّهَ فِي تِلْكَ السَّاعَةِ فَكُنْ.»",
                         "latin": "Y dijo ﷺ:\nAqrabu mā yakūnu ar-rabbu minal-ʿabdi fī jawfi al-layli al-ākhir, fa-inis-taṭaʿta an takūna mimman yadhkuru Allāha fī tilka as-sāʿati fa-kun.",
@@ -169,6 +205,10 @@ const rosarioData = [
                         ]
                   },
                   {
+                        "note": "رواه مسلم",
+                        "noteEs": "Muslim",
+                        "noteFr": "Muslim",
+                        "noteEn": "Muslim",
                         "itemNumber": 10,
                         "text": "وَقَالَ ﷺ: \n«أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ فَأَكْثِرُوا الدُّعَاءَ.»",
                         "latin": "Y dijo ﷺ:\nAqrabu mā yakūnu al-ʿabdu min rabbihi wa huwa sājidun fa-akthirū ad-duʿāʾ.",
@@ -185,6 +225,10 @@ const rosarioData = [
                         ]
                   },
                   {
+                        "note": "رواه مسلم",
+                        "noteEs": "Muslim",
+                        "noteFr": "Muslim",
+                        "noteEn": "Muslim",
                         "itemNumber": 11,
                         "tasbeehLinks": ["t5"],
                         "text": "وَقَالَ ﷺ: \n«إِنَّهُ لَيُغَانُ عَلَى قَلْبِي وَإِنِّي لأَسْتَغْفِرُ اللَّهَ فِي الْيَوْمِ مِائَةَ مَرَّةٍ.»",
@@ -253,6 +297,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "itemNumber": 14,
                     "tasbeehLinks": ["t8"],
                     "text": "وَقَالَ ﷺ: \n«كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ.»",
@@ -270,6 +318,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "itemNumber": 15,
                     "tasbeehLinks": ["t12"],
                     "text": "وَقَالَ ﷺ: \n«لَأَنْ أَقُولَ: سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، أَحَبُّ إِلَيَّ مِمَّا طَلَعَتْ عَلَيْهِ الشَّمْسُ.»",
@@ -287,6 +339,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "itemNumber": 16,
                     "tasbeehLinks": ["t1"],
                     "text": "وَقَالَ ﷺ: \n«أَيَعْجِزُ أَحَدُكُمْ أَنْ يَكْسِبَ كُلَّ يَوْمٍ أَلْفَ حَسَنَةٍ؟ يُسَبِّحُ مِائَةَ تَسْبِيحَةٍ، فَيُكْتَبُ لَهُ أَلْفُ حَسَنَةٍ أَوْ يُحَطُّ عَنْهُ أَلْفُ خَطِيئَةٍ.»",
@@ -304,6 +360,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                     "itemNumber": 17,
                     "tasbeehLinks": ["t13"],
                     "text": "وَقَالَ ﷺ: «مَنْ قَالَ: سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ، غُرِسَتْ لَهُ نَخْلَةٌ فِي الْجَنَّةِ».",
@@ -321,6 +381,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                    "note": "رواه البخاري ومسلم",
+                    "noteEs": "Bujari y Muslim",
+                    "noteFr": "Boukhari et Muslim",
+                    "noteEn": "Bukhari and Muslim",
                     "itemNumber": 18,
                     "tasbeehLinks": ["t6"],
                     "text": "وَقَالَ ﷺ: \n«يَا عَبْدَ اللَّهِ بْنَ قَيْسٍ أَلاَ أَدُلُّكَ عَلَى كَنْزٍ مِنْ كُنُوزِ الْجَنَّةِ؟ قُلْ: لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ.»",
@@ -338,6 +402,10 @@ const rosarioData = [
                     ]
                   },
                   {
+                    "note": "رواه مسلم",
+                    "noteEs": "Muslim",
+                    "noteFr": "Muslim",
+                    "noteEn": "Muslim",
                     "itemNumber": 19,
                     "tasbeehLinks": ["t12"],
                     "text": "وَقَالَ ﷺ: \n«أَحَبُّ الْكَلاَمِ إِلَى اللَّهِ أَرْبَعٌ: سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ، لاَ يَضُرُّكَ بِأَيِّهِنَّ بَدَأْتَ.»",
@@ -397,6 +465,10 @@ const rosarioData = [
                         ]
                   },
                   {
+                    "note": "رواه الترمذي",
+                    "noteEs": "At-Tirmidhi",
+                    "noteFr": "At-Tirmidhi",
+                    "noteEn": "At-Tirmidhi",
                     "itemNumber": 22,
                     "tasbeehLinks": [
                       "t3",
@@ -441,6 +513,10 @@ const rosarioData = [
             "titleEn": "How the Prophet counted the glorifications",
             "items": [
                   {
+                        "note": "رواه أبو داود والترمذي",
+                        "noteEs": "Abu Dawud y At-Tirmidhi",
+                        "noteFr": "Abou Daoud et At-Tirmidhi",
+                        "noteEn": "Abu Dawud and At-Tirmidhi",
                         "itemNumber": 24,
                         "text": "عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو رَضِيَ اللَّهُ عَنْهُمَا قَالَ: رَأَيْتُ النَّبِيَّ ﷺ يَعْقِدُ التَّسْبِيحَ بِيَمِينِهِ.",
                         "latin": "De ʿAbd Allāh ibn ʿAmr (que Dios esté complacido con ambos), que dijo: Vi al Profeta ﷺ contar el tasbīḥ con su mano derecha.",
